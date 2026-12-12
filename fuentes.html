@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doble L Fit · 10 letras</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Lexend:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #101012; color: #f5f5f7; font-family: Inter, "Segoe UI", Arial, sans-serif; padding: 26px 22px 40px; }
+  h1 { font-size: 22px; font-weight: 700; }
+  .intro { color: #a9a6b4; font-size: 14px; margin: 4px 0 22px; max-width: 900px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, 262px); gap: 26px 20px; justify-content: center; }
+  figcaption { margin-top: 10px; }
+  figcaption b { display: block; font-size: 15px; }
+  figcaption span { color: #a9a6b4; font-size: 12.5px; line-height: 1.35; display: block; }
+  .tel { position: relative; width: 262px; height: 500px; border-radius: 32px; overflow: hidden; background: #0c0a12; border: 1px solid #ffffff2b; box-shadow: 0 18px 40px #000a; padding: 18px 15px; display: flex; flex-direction: column; gap: 10px; }
+  .tel::before { content: ''; position: absolute; inset: -15%; filter: blur(26px); background: radial-gradient(40% 30% at 15% 10%, #a78bfa70, transparent 70%), radial-gradient(45% 34% at 92% 42%, #f472b670, transparent 72%), radial-gradient(38% 28% at 25% 88%, #5b21b68c, transparent 70%); }
+  .tel > * { position: relative; }
+  .cab { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14.5px; }
+  .cab svg { width: 20px; height: 20px; }
+  .cab i { font-style: normal; opacity: .7; font-weight: 500; }
+  .fecha { font-size: 9.5px; letter-spacing: .09em; text-transform: uppercase; color: #b4b0c0; font-weight: 600; margin-top: 6px; }
+  .hola { font-size: 25px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; color: #fff; }
+  .sub { font-size: 12.5px; color: #c9c5d6; }
+  .v { background: linear-gradient(145deg, #ffffff1f, #ffffff0a 55%, #ffffff12); border: 1px solid #ffffff24; border-radius: 18px; box-shadow: inset 0 1px 0 #ffffff3d, 0 8px 20px #00000052; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .v.r { background: linear-gradient(150deg, #a78bfa42, #f472b626 50%, #ffffff0d); border-color: #a78bfa66; }
+  .etq { align-self: flex-start; font-size: 10px; font-weight: 600; padding: 3px 8px; border-radius: 6px; background: #a78bfa2b; color: #d6c8ff; }
+  .v h3 { font-size: 17px; font-weight: 700; color: #fff; }
+  .v p { font-size: 11.5px; line-height: 1.4; color: #c9c5d6; }
+  .btn { height: 40px; border-radius: 14px; display: grid; place-items: center; font-weight: 700; font-size: 13.5px; background: linear-gradient(160deg, #d6c8ff, #a78bfa 55%, #8b5cf6); color: #120a24; border: 1px solid #e9e0ff99; box-shadow: inset 0 1px 0 #ffffff80, 0 8px 20px #a78bfa55; }
+  .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .d { padding: 9px; border-radius: 14px; gap: 1px; }
+  .d span { font-size: 9.5px; color: #b4b0c0; }
+  .d b { font-size: 17px; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
+  .d small { font-size: 9.5px; color: #b4b0c0; font-weight: 500; }
+  ol { padding-left: 16px; font-size: 11.5px; line-height: 1.45; color: #e4e1ee; display: flex; flex-direction: column; gap: 3px; }
+  ol li::marker { color: #a78bfa; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Doble L Fit · 10 letras para elegir</h1>
+<p class="intro">Mismo diseño Aurora, sólo cambia la letra. En todas el título va en blanco liso y un poco menos grueso que ahora, para que se lea mejor.</p>
+<div class="rejilla" id="r"></div>
+<script>
+const F = [
+  ['Inter', 'La más clara en pantallas chicas. Neutra, tipo Apple.'],
+  ['Manrope', 'Moderna y limpia, números muy bonitos.'],
+  ['Plus Jakarta Sans', 'Elegante y actual, letras abiertas.'],
+  ['Outfit', 'Redonda y deportiva, muy de app fitness.'],
+  ['Poppins', 'Geométrica y amigable, muy conocida.'],
+  ['Montserrat', 'Ancha y con presencia, estilo marca.'],
+  ['DM Sans', 'Compacta y fácil de leer, discreta.'],
+  ['Lexend', 'Hecha para leerse rápido; letras separadas.'],
+  ['Urbanist', 'Delgada y fina, se ve premium.'],
+  ['Figtree', 'Suave y clara, moderna sin exagerar.'],
+];
+const LOGO = '<svg viewBox="0 0 32 32"><path d="M3 3h6.5v19.5H21V29H3z" fill="#F5F5F7"/><path d="M29 29h-6.5V9.5H11V3h18z" fill="#A78BFA"/></svg>';
+document.getElementById('r').innerHTML = F.map(([f, d], i) => `<figure><div class="tel" style="font-family:'${f}',sans-serif">
+  <div class="cab">${LOGO}<span>Doble L <i>Fit</i></span></div>
+  <p class="fecha">Sábado, 12 de diciembre</p><p class="hola">Buenos días.</p><p class="sub">Objetivo: ganar músculo.</p>
+  <div class="v r"><span class="etq">Hoy toca · ~60 min</span><h3>Pierna A</h3><p>Sentadilla en Smith 3 × 6–10 · Peso muerto rumano 4 × 6–10 y 5 más</p><div class="btn">Empezar entrenamiento</div></div>
+  <div class="tres"><div class="v d"><span>Semana</span><b>1<small> / 4</small></b></div><div class="v d"><span>Calorías</span><b>3,095</b></div><div class="v d"><span>Proteína</span><b>144<small> g</small></b></div></div>
+  <div class="v"><ol><li>Pies al ancho de la cadera, espinillas verticales</li><li>Sube la cadera hasta alinear rodillas y hombros</li></ol></div>
+  </div><figcaption><b>${i + 1} · ${f}</b><span>${d}</span></figcaption></figure>`).join('');
+</script>
+</body>
+</html>
