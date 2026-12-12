@@ -12,6 +12,7 @@ const VACIO = {
   alacena: [], // ids de alimentos que hay en casa
   ajusteKcal: 0, // ajuste adaptativo acumulado
   pasos: {}, // { fecha: pasos }
+  fuera: null, // { fecha, tipo, kcal, prot }: comida de hoy fuera de casa
 };
 
 let estado = cargar();

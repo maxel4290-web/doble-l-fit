@@ -22,6 +22,8 @@ function resumen(p) {
         <div class="dato"><span>Peso</span><b>${esc(p.peso ?? '—')}<i> kg</i></b></div>
         <div class="dato"><span>Estatura</span><b>${esc(p.estatura ?? '—')}<i> cm</i></b></div>
         <div class="dato"><span>Edad</span><b>${esc(p.edad ?? '—')}<i> años</i></b></div>
+        <div class="dato"><span>Equipo del gimnasio</span><b>${p.lugar === 'gimnasio' ? (Array.isArray(p.equipo) ? p.equipo.length : 'Todo') : '—'}<i>${Array.isArray(p.equipo) && p.lugar === 'gimnasio' ? ' marcados' : ''}</i></b></div>
+        <div class="dato"><span>No como</span><b>${(p.noCome || []).length}<i> cosas</i></b></div>
       </div>
       <a class="btn sec" href="#/cuestionario">Cambiar mis respuestas</a>
     </div>

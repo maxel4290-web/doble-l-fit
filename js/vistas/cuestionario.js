@@ -1,6 +1,7 @@
 // Cuestionario inicial: de aquí salen la rutina y la dieta.
 import { OBJETIVOS, NIVELES, ACTIVIDAD, AVISOS } from '../reglas.js';
-import { generarRutina } from '../motor-rutina.js';
+import { generarRutina, EQUIPO_SIEMPRE } from '../motor-rutina.js';
+import { NO_COME, GUSTOS } from '../motor-dieta.js';
 import { esc, en, $, aviso } from '../ui.js';
 import { hoy } from '../store.js';
 
@@ -10,9 +11,13 @@ const PASOS = [
   { id: 'dias', titulo: '¿Cuántos días a la semana puedes ir?', sub: 'Elige los que sí vas a cumplir. Con 3 bien hechos se progresa.', tipo: 'numero', opciones: [2, 3, 4, 5, 6] },
   { id: 'minutos', titulo: '¿Cuánto tiempo tienes por sesión?', sub: 'Contando el calentamiento.', tipo: 'una', opciones: [[30, '30 minutos', 'Lo esencial'], [45, '45 minutos', ''], [60, '1 hora', 'Lo más común'], [75, '1 hora 15', ''], [90, '1 hora y media', '']] },
   { id: 'lugar', titulo: '¿Dónde entrenas?', sub: '', tipo: 'una', opciones: [['gimnasio', 'Gimnasio', 'Máquinas, barras y mancuernas'], ['casa_mancuernas', 'Casa con mancuernas', 'Mancuernas y, si hay, un banco'], ['sin_equipo', 'Sin equipo', 'Sólo tu cuerpo']] },
+  { id: 'equipo', titulo: '¿Qué hay en tu gimnasio?', sub: 'Viene todo marcado. Quita lo que tu gimnasio NO tiene y la rutina sólo usará lo que sí hay.', tipo: 'equipo', soloSi: (x) => x.lugar === 'gimnasio' },
   { id: 'molestias', titulo: '¿Alguna zona te molesta?', sub: 'Evitamos ejercicios que suelen cargarla. Puedes dejarlo vacío.', tipo: 'varias', opciones: [['hombro', 'Hombro'], ['rodilla', 'Rodilla'], ['espalda_baja', 'Espalda baja'], ['codo', 'Codo'], ['muneca', 'Muñeca']] },
   { id: 'cuerpo', titulo: 'Tus datos', sub: 'Para calcular tus calorías y tu proteína. Se quedan en tu teléfono.', tipo: 'datos' },
   { id: 'actividad', titulo: 'Fuera del gimnasio, ¿cómo es tu día?', sub: '', tipo: 'una', opciones: Object.entries(ACTIVIDAD).map(([v, o]) => [v, o.nombre, '']) },
+  { id: 'comidas', titulo: '¿Cuántas veces comes al día?', sub: 'Contando colaciones. Repartimos tus calorías y tu proteína en esas comidas.', tipo: 'numero', opciones: [3, 4, 5] },
+  { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto, costumbre o alergia. No saldrá en tus menús. Puedes dejarlo vacío.', tipo: 'varias', opciones: Object.entries(NO_COME).map(([v, o]) => [v, o.nombre]), nota: 'Si tienes alergia, revisa siempre las etiquetas: la app filtra por el nombre del alimento, no por sus ingredientes.' },
+  { id: 'gustos', titulo: '¿Qué te gusta más?', sub: 'Lo que marques sale primero cuando te armemos el menú.', tipo: 'varias', chips: true, opciones: Object.entries(GUSTOS).map(([v, o]) => [v, o[0]]) },
   { id: 'condiciones', titulo: 'Tu salud', sub: 'Marca lo que aplique. Si marcas algo, la app te da referencias y te pide revisarlas con tu médico.', tipo: 'varias', opciones: [['corazon', 'Problema del corazón o presión alta'], ['diabetes', 'Diabetes'], ['embarazo', 'Embarazo o lactancia'], ['lesion', 'Lesión u operación reciente'], ['tca', 'Antecedente de trastorno alimentario'], ['otro', 'Otra condición o tomo medicamentos']] },
 ];
 
@@ -28,15 +33,27 @@ function AYUDA_OBJ(v) {
 
 let paso = 0;
 let r = null;
+const pasos = () => PASOS.filter((p) => !p.soloSi || p.soloSi(r));
+const GRUPO_EQUIPO = { selectorizada: 'Máquinas de placas', discos: 'Máquinas de discos', poleas: 'Poleas', peso_libre: 'Peso libre', accesorio: 'Bancos y accesorios' };
+const elegible = (datos) => datos.equipo.filter((e) => GRUPO_EQUIPO[e.categoria] && !EQUIPO_SIEMPRE.includes(e.id));
 
 function pintar(ctx) {
-  const p = PASOS[paso];
+  const lista = pasos();
+  const p = lista[paso];
   const v = r[p.id];
   let cuerpo = '';
   if (p.tipo === 'una') {
     cuerpo = `<div class="opciones">${p.opciones.map(([val, nom, ayuda]) => `<button class="opcion" data-val="${esc(val)}" aria-pressed="${String(v) === String(val)}"><b>${esc(nom)}</b>${ayuda ? `<small>${esc(ayuda)}</small>` : ''}</button>`).join('')}</div>`;
   } else if (p.tipo === 'numero') {
     cuerpo = `<div class="opciones fila7">${p.opciones.map((n) => `<button class="opcion" data-val="${n}" aria-pressed="${v === n}">${n}</button>`).join('')}</div>`;
+  } else if (p.tipo === 'equipo') {
+    const todo = elegible(ctx.datos);
+    const tengo = new Set(Array.isArray(r.equipo) ? r.equipo : todo.map((e) => e.id));
+    cuerpo = `<div class="botones"><button class="btn sec fino" data-eq-todo="1" style="flex:1">Marcar todo</button><button class="btn sec fino" data-eq-todo="0" style="flex:1">Quitar todo</button></div>
+      ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="chips" style="flex-wrap:wrap;overflow:visible">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="chip" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${esc(e.nombre)}</button>`).join('')}</div>`).join('')}
+      <p class="nota">¿No sabes cuál es una máquina? Después puedes buscarla o tomarle foto en Guía, y cambiar esta lista en tu perfil.</p>`;
+  } else if (p.tipo === 'varias' && p.chips) {
+    cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible">${p.opciones.map(([val, nom]) => `<button class="chip" data-multi="${esc(val)}" aria-pressed="${(v || []).includes(val)}">${esc(nom)}</button>`).join('')}</div>`;
   } else if (p.tipo === 'varias') {
     cuerpo = `<div class="opciones">${p.opciones.map(([val, nom]) => `<button class="opcion" data-multi="${esc(val)}" aria-pressed="${(v || []).includes(val)}"><b>${esc(nom)}</b></button>`).join('')}</div>`;
   } else {
@@ -48,12 +65,13 @@ function pintar(ctx) {
       </div>
       <p class="nota">Para las calorías se usa una fórmula distinta según el sexo.</p>`;
   }
-  const ultimo = paso === PASOS.length - 1;
-  return `<div class="avance"><div style="width:${((paso + 1) / PASOS.length) * 100}%"></div></div>
-    <p class="sec">Paso ${paso + 1} de ${PASOS.length}</p>
+  const ultimo = paso === lista.length - 1;
+  return `<div class="avance"><div style="width:${((paso + 1) / lista.length) * 100}%"></div></div>
+    <p class="sec">Paso ${paso + 1} de ${lista.length}</p>
     <h2 class="titulo">${esc(p.titulo)}</h2>
     ${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}
     ${cuerpo}
+    ${p.nota ? `<p class="nota">${esc(p.nota)}</p>` : ''}
     ${ultimo ? `<p class="nota">${esc(AVISOS.medico)}</p>` : ''}
     <div class="pie-fijo"><div class="botones">
       ${paso > 0 ? '<button class="btn sec" data-a="atras" style="flex:0 0 34%">Atrás</button>' : ''}
@@ -62,8 +80,9 @@ function pintar(ctx) {
 }
 
 function valido() {
-  const p = PASOS[paso];
+  const p = pasos()[paso];
   if (p.tipo === 'varias') return true;
+  if (p.tipo === 'equipo') return (r.equipo || [1]).length ? true : 'Marca al menos un equipo.';
   if (p.tipo === 'datos') {
     const { edad, estatura, peso, sexo } = r;
     if (!sexo) return 'Elige una opción.';
@@ -79,35 +98,43 @@ export default {
   sinNav: true,
   cabecera: (ctx) => ({ titulo: ctx.estado.perfil ? 'Editar mi plan' : 'Empecemos', sinPerfil: true, atras: ctx.estado.perfil ? 'perfil' : null }),
   render(ctx) {
-    if (!r) { r = { molestias: [], condiciones: [], comidas: 4, ...(ctx.estado.perfil || {}) }; paso = 0; }
+    if (!r) { r = { molestias: [], condiciones: [], noCome: [], gustos: [], comidas: 4, ...(ctx.estado.perfil || {}) }; paso = 0; }
     return pintar(ctx);
   },
   montar(el, ctx) {
     const repintar = () => { el.innerHTML = pintar(ctx); window.scrollTo(0, 0); };
     en(el, 'click', '[data-val]', (e, b) => {
-      const p = PASOS[paso];
+      const p = pasos()[paso];
       const val = b.dataset.val;
       r[p.id] = p.tipo === 'numero' || p.id === 'minutos' ? Number(val) : val;
       repintar();
     });
     en(el, 'click', '[data-multi]', (e, b) => {
-      const id = PASOS[paso].id;
+      const id = pasos()[paso].id;
       const set = new Set(r[id] || []);
       set.has(b.dataset.multi) ? set.delete(b.dataset.multi) : set.add(b.dataset.multi);
       r[id] = [...set];
       b.setAttribute('aria-pressed', set.has(b.dataset.multi));
     });
+    en(el, 'click', '[data-eq]', (e, b) => {
+      const set = new Set(Array.isArray(r.equipo) ? r.equipo : elegible(ctx.datos).map((x) => x.id));
+      set.has(b.dataset.eq) ? set.delete(b.dataset.eq) : set.add(b.dataset.eq);
+      r.equipo = [...set];
+      b.setAttribute('aria-pressed', set.has(b.dataset.eq));
+    });
+    en(el, 'click', '[data-eq-todo]', (e, b) => { r.equipo = b.dataset.eqTodo === '1' ? elegible(ctx.datos).map((x) => x.id) : []; repintar(); });
     en(el, 'click', '[data-sexo]', (e, b) => { r.sexo = b.dataset.sexo; el.querySelectorAll('[data-sexo]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     en(el, 'input', '[data-campo]', (e, inp) => { r[inp.dataset.campo] = Number(String(inp.value).replace(',', '.')) || null; });
     en(el, 'click', '[data-a="atras"]', () => { paso -= 1; repintar(); });
     en(el, 'click', '[data-a="sigue"]', () => {
       const ok = valido();
       if (ok !== true) return aviso(ok);
-      if (paso < PASOS.length - 1) { paso += 1; return repintar(); }
+      if (paso < pasos().length - 1) { paso += 1; return repintar(); }
       const perfil = { ...r };
+      if (perfil.lugar !== 'gimnasio') delete perfil.equipo;
       const rutina = generarRutina(perfil, ctx.datos.ejercicios, ctx.datos.equipo);
       ctx.guardar((s) => {
-        const cambioPlan = !s.perfil || ['objetivo', 'nivel', 'dias', 'minutos', 'lugar'].some((k) => s.perfil[k] !== perfil[k]) || String(s.perfil.molestias) !== String(perfil.molestias);
+        const cambioPlan = !s.perfil || ['objetivo', 'nivel', 'dias', 'minutos', 'lugar'].some((k) => s.perfil[k] !== perfil[k]) || String(s.perfil.molestias) !== String(perfil.molestias) || String([...(s.perfil.equipo || ['todo'])].sort()) !== String([...(perfil.equipo || ['todo'])].sort());
         s.perfil = perfil;
         if (cambioPlan || !s.rutina) { s.rutina = rutina; s.cambios = {}; s.ajusteKcal = 0; }
         if (!s.pesos.length || s.pesos[s.pesos.length - 1].kg !== perfil.peso) s.pesos.push({ fecha: hoy(), kg: perfil.peso });

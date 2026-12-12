@@ -114,7 +114,34 @@ export function sumar(lista) {
 }
 
 // Reparto del día entre comidas.
-const REPARTO = {
+// Lo que la persona no come (por gusto, costumbre o alergia). `re` busca en el id del alimento; `txt`, en nombres libres (platos de restaurante).
+export const NO_COME = {
+  res: { nombre: 'Res', re: /res_|bistec|arrachera|ribeye|hamburguesa|burrito/, txt: /\bres\b|bistec|arrachera|hamburguesa|sirloin|asada|alambre/ },
+  cerdo: { nombre: 'Cerdo', re: /cerdo|tocino|chorizo|chicharron|pepperoni/, txt: /cerdo|pastor|tocino|chorizo|carnitas|jamon|pepperoni|costilla|longaniza|chicharron/ },
+  pollo: { nombre: 'Pollo y pavo', re: /pollo|pavo/, txt: /pollo|pavo|nugget/ },
+  pescado: { nombre: 'Pescado y mariscos', re: /tilapia|atun|salmon|sardina|camaron/, txt: /pescado|atun|salmon|camaron|marisco|sushi|sardina/ },
+  huevo: { nombre: 'Huevo', re: /huevo|hot_cakes/, txt: /huevo|omelet/ },
+  lacteos: { nombre: 'Lácteos (leche, queso, yogur)', grupo: 'lacteo', re: /queso|leche|proteina_suero|pizza|nachos|requeson|yogur/, txt: /queso|leche|yogur|crema|latte|malteada|pizza/ },
+  leguminosas: { nombre: 'Frijoles, lentejas y garbanzos', grupo: 'leguminosa', re: /frijol/, txt: /frijol|lenteja|garbanzo/ },
+  carne: { nombre: 'Ninguna carne ni pescado (vegetariano)', re: /pollo|pavo|res_|bistec|arrachera|ribeye|cerdo|tocino|chorizo|chicharron|tilapia|atun|salmon|sardina|camaron|jamon|salchicha|hamburguesa|burrito|pepperoni|nuggets|taco_res/, txt: /pollo|pavo|\bres\b|bistec|arrachera|cerdo|pastor|tocino|chorizo|carnitas|jamon|pescado|atun|salmon|camaron|hamburguesa|asada|costilla|alambre|nugget/ },
+};
+// Lo que más le gusta: sale primero en los menús.
+export const GUSTOS = {
+  pollo: ['Pollo', /pollo/], res: ['Res', /res_|bistec|arrachera/], huevo: ['Huevo', /huevo|clara/], atun: ['Atún y pescado', /atun|tilapia|salmon|sardina/],
+  yogur: ['Yogur', /yogur/], queso: ['Queso', /queso|requeson/], frijol: ['Frijoles', /frijol/], arroz: ['Arroz', /arroz/], tortilla: ['Tortilla', /tortilla|tostadas/],
+  avena: ['Avena', /avena/], pan: ['Pan', /pan_|bolillo/], pasta: ['Pasta', /pasta/], papa: ['Papa y camote', /papa_|camote/], platano: ['Plátano', /platano/],
+  manzana: ['Manzana', /manzana/], aguacate: ['Aguacate', /aguacate/], nueces: ['Nueces y cacahuates', /nuez|almendra|cacahuate/],
+};
+export function permitido(a, perfil) {
+  return !((perfil && perfil.noCome) || []).some((k) => { const r = NO_COME[k]; return r && (r.grupo === a.grupo || r.re.test(a.id)); });
+}
+export const platoPermitido = (nombre, perfil) => {
+  const t = String(nombre).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return !((perfil && perfil.noCome) || []).some((k) => NO_COME[k] && NO_COME[k].txt.test(t));
+};
+const favorito = (a, perfil) => ((perfil && perfil.gustos) || []).some((k) => GUSTOS[k] && GUSTOS[k][1].test(a.id));
+
+export const REPARTO = {
   3: [['Desayuno', 0.3], ['Comida', 0.4], ['Cena', 0.3]],
   4: [['Desayuno', 0.25], ['Comida', 0.35], ['Colación', 0.12], ['Cena', 0.28]],
   5: [['Desayuno', 0.22], ['Colación 1', 0.1], ['Comida', 0.33], ['Colación 2', 0.1], ['Cena', 0.25]],
@@ -189,12 +216,33 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0) {
 }
 
 // Menú de un día con lo que hay en la alacena.
-export function armarMenu(disponibles, dieta, semilla = 0) {
-  const reparto = REPARTO[dieta.comidas] || REPARTO[4];
+// opciones.perfil: respeta lo que no come y pone primero lo que le gusta.
+// opciones.fuera: { tipo, kcal, prot } si una comida de hoy es fuera de casa; el menú reparte el resto.
+export function armarMenu(todos, dieta, semilla = 0, opciones = {}) {
+  const { perfil, fuera } = opciones;
+  const permitidos = todos.filter((a) => permitido(a, perfil));
+  const disponibles = [...permitidos.filter((a) => favorito(a, perfil)), ...permitidos.filter((a) => !favorito(a, perfil))];
+  const completo = REPARTO[dieta.comidas] || REPARTO[4];
+  const afuera = fuera && completo.find(([tipo]) => tipo === fuera.tipo);
+  const reparto = afuera ? completo.filter(([tipo]) => tipo !== fuera.tipo) : completo;
+  let meta = dieta;
+  let comidaFuera = null;
+  if (afuera) {
+    // Sin dato del plato, se cuenta como la porción normal de esa comida.
+    const kcal = fuera.kcal > 0 ? fuera.kcal : dieta.kcal * afuera[1];
+    const prot = fuera.prot > 0 ? fuera.prot : dieta.prot * afuera[1];
+    const resto = 1 - afuera[1];
+    const kcalResto = Math.max(dieta.kcal * 0.35, dieta.kcal - kcal);
+    const escala = kcalResto / (dieta.kcal * resto);
+    meta = { ...dieta, kcal: kcalResto / resto, prot: Math.max(0, dieta.prot - prot) / resto, carb: dieta.carb * escala, grasa: dieta.grasa * escala };
+    comidaFuera = { tipo: fuera.tipo, kcal, prot, estimado: !(fuera.kcal > 0) };
+  }
   const comidas = reparto.map(([tipo, f], i) =>
-    armarPlato(disponibles, { kcal: dieta.kcal * f, prot: dieta.prot * f, carb: dieta.carb * f, grasa: dieta.grasa * f }, tipo, semilla + i),
+    armarPlato(disponibles, { kcal: meta.kcal * f, prot: meta.prot * f, carb: meta.carb * f, grasa: meta.grasa * f }, tipo, semilla + i),
   );
   const total = sumar(comidas.map((c) => c.total));
+  if (comidaFuera) { total.kcal += comidaFuera.kcal; total.prot += comidaFuera.prot; }
+  const quitados = todos.length - permitidos.length;
   const faltantes = [];
   const grupos = new Set(disponibles.map((a) => a.grupo));
   if (!disponibles.some((a) => ['proteina_animal', 'suplemento'].includes(a.grupo) || (a.grupo === 'leguminosa') || (a.grupo === 'lacteo' && a.por100.prot >= 7)))
@@ -202,7 +250,7 @@ export function armarMenu(disponibles, dieta, semilla = 0) {
   if (!grupos.has('verdura')) faltantes.push('No hay verduras: agrega jitomate, nopales, calabacita o lo que tengas a la mano.');
   if (!grupos.has('cereal') && !grupos.has('leguminosa')) faltantes.push('No hay carbohidrato base (tortilla, arroz, avena, frijoles).');
   if (dieta.prot - total.prot > dieta.prot * 0.15) faltantes.push(`Con esto te quedas ~${Math.round(dieta.prot - total.prot)} g abajo de tu proteína. Compra una fuente más de proteína.`);
-  return { comidas, total, faltantes };
+  return { comidas, total, faltantes, fuera: comidaFuera, quitados };
 }
 
 export const fmt = (n) => Math.round(n).toLocaleString('es-MX');

@@ -1,7 +1,7 @@
 // Comida: diario del día, foto del plato, menú con lo que hay en casa y opciones para comer fuera.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, barra, num, sinAcentos } from '../ui.js';
 import { dietaActual, totalDia } from '../plan.js';
-import { macrosDe, armarMenu, sumar } from '../motor-dieta.js';
+import { macrosDe, armarMenu, sumar, permitido, platoPermitido, REPARTO } from '../motor-dieta.js';
 import { hoy } from '../store.js';
 import { analizarFoto, pedirFoto } from '../ia.js';
 
@@ -9,6 +9,9 @@ const GRUPOS = { proteina_animal: 'Carnes, huevo y pescado', lacteo: 'Lácteos',
 const MOMENTOS = ['Desayuno', 'Comida', 'Cena', 'Colación'];
 let semilla = 0;
 let menu = null;
+
+// Comida de hoy fuera de casa (si la hay).
+const fueraHoy = (estado) => (estado.fuera && estado.fuera.fecha === hoy() ? estado.fuera : null);
 
 const momentoAhora = () => { const h = new Date().getHours(); return h < 11 ? 'Desayuno' : h < 17 ? 'Comida' : h < 19 ? 'Colación' : 'Cena'; };
 const macrosTxt = (m) => `${num(m.kcal)} kcal · ${num(m.prot)} g proteína`;
@@ -152,9 +155,12 @@ async function conFoto(boton, tarea, alTener) {
 function alacena(ctx) {
   const tengo = new Set(ctx.estado.alacena);
   const porGrupo = {};
-  ctx.datos.alimentos.forEach((a) => { if (!['preparado', 'azucar', 'bebida'].includes(a.grupo)) (porGrupo[a.grupo] ||= []).push(a); });
+  ctx.datos.alimentos.forEach((a) => { if (!['preparado', 'azucar', 'bebida'].includes(a.grupo) && permitido(a, ctx.estado.perfil)) (porGrupo[a.grupo] ||= []).push(a); });
+  const fh = fueraHoy(ctx.estado);
   return `
     <div><h2 class="titulo">¿Qué tienes en casa?</h2><p class="sub">Marca lo que hay y te armo el día para cumplir tus ${num(dietaActual(ctx.estado).kcal)} kcal.</p></div>
+    ${fh ? `<p class="nota"><span class="etq acento">Hoy comes fuera</span> ${esc(fh.tipo)}: el menú cubre sólo las otras comidas. <a href="#/comida/fuera"><b>Cambiar</b></a></p>` : ''}
+    ${(ctx.estado.perfil.noCome || []).length ? '<p class="nota">No aparece lo que dijiste que no comes. Se cambia en tu perfil.</p>' : ''}
     <button class="btn sec" data-a="foto-alacena">${ICONO.camara} Foto de mi alacena o refri</button>
     <button class="btn" data-a="armar" ${tengo.size ? '' : 'disabled'}>Armar mi menú (${tengo.size})</button>
     <div data-menu>${menu ? pintarMenu(ctx) : ''}</div>
@@ -165,6 +171,7 @@ function alacena(ctx) {
 
 function pintarMenu(ctx) {
   return `<p class="sec">Tu menú de hoy · ${macrosTxt(menu.total)}</p>
+    ${menu.fuera ? `<div class="tarjeta realce"><div class="entre"><h3>${esc(menu.fuera.tipo)} · fuera de casa</h3><span class="etq acento">${macrosTxt(menu.fuera)}</span></div><p class="nota">${menu.fuera.estimado ? 'Sin dato del plato: se cuenta como tu porción normal de esa comida.' : 'Con el dato que anotaste.'} Lo demás está repartido en las otras comidas.</p></div>` : ''}
     ${menu.faltantes.map((f) => `<p class="nota"><span class="etq ojo">Falta</span> ${esc(f)}</p>`).join('')}
     ${menu.comidas.map((c, i) => `<div class="tarjeta"><div class="entre"><h3>${esc(c.tipo)}</h3><span class="etq">${macrosTxt(c.total)}</span></div>
       ${c.items.length ? `<ul class="pasos">${c.items.map((it) => `<li><b>${num(it.g)} g</b> de ${esc(it.alimento.nombre.toLowerCase())}${it.alimento.porcion ? ` <span class="nota">(≈ ${num(it.g / it.alimento.porcion.g, 1)} × ${esc(it.alimento.porcion.nombre.replace(/^1\s+/, ''))})</span>` : ''}</li>`).join('')}</ul>
@@ -180,7 +187,33 @@ function fuera(ctx) {
   const tope = Math.max(350, Math.min(resta, d.kcal * 0.45));
   const f = ctx.datos.fuera || {};
   const cadenas = f.cadenas || [];
+  const p = ctx.estado.perfil;
+  const reparto = REPARTO[d.comidas] || REPARTO[4];
+  const fh = fueraHoy(ctx.estado);
+  const sel = fh?.tipo || (reparto.find(([t]) => t === 'Comida') || reparto[0])[0];
+  const ajuste = () => {
+    if (!fh) return '';
+    const frac = reparto.find(([t]) => t === fh.tipo)?.[1] || 0.35;
+    const kcal = fh.kcal > 0 ? fh.kcal : d.kcal * frac;
+    const prot = fh.prot > 0 ? fh.prot : d.prot * frac;
+    const otras = reparto.length - 1;
+    const kcalResto = Math.max(0, d.kcal - kcal);
+    const protResto = Math.max(0, d.prot - prot);
+    return `<p class="nota"><span class="etq bien">Día ajustado</span> Para tus otras ${otras} comidas quedan <b>${num(kcalResto)} kcal</b> y <b>${num(protResto)} g de proteína</b> (unas ${num(kcalResto / otras)} kcal y ${num(protResto / otras)} g por comida).${fh.kcal > 0 ? '' : ' Como no anotaste el plato, se contó tu porción normal de esa comida.'}</p>
+      ${kcal > d.kcal * 0.6 ? '<p class="nota"><span class="etq ojo">Ojo</span> Ese plato se lleva más de la mitad de tu día. No te saltes las otras comidas: hazlas ligeras y con proteína.</p>' : ''}
+      <a class="btn" href="#/comida/alacena">Armar el resto con lo que tengo</a>
+      <button class="btn sec fino" data-a="fuera-quitar">Ya no voy a comer fuera</button>`;
+  };
+  const visible = (o) => platoPermitido(o.nombre, p);
   return `
+    <div class="tarjeta realce" data-fuera><h3>Hoy como fuera: ajusta mi día</h3>
+      <p class="nota">Dime en cuál comida y, si lo sabes, cuánto trae el plato. Reparto lo demás en tus otras comidas.</p>
+      <div class="chips" style="flex-wrap:wrap;overflow:visible">${reparto.map(([t]) => `<button class="chip" data-fuera-tipo="${esc(t)}" aria-pressed="${t === sel}">${esc(t)}</button>`).join('')}</div>
+      <div class="rejilla"><label class="campo"><span>Calorías del plato (opcional)</span><input inputmode="numeric" data-fuera-kcal value="${fh?.kcal || ''}" placeholder="kcal"></label>
+        <label class="campo"><span>Proteína (opcional)</span><input inputmode="numeric" data-fuera-prot value="${fh?.prot || ''}" placeholder="g"></label></div>
+      <button class="btn ${fh ? 'sec' : ''}" data-a="fuera-ajustar">${fh ? 'Volver a ajustar' : 'Ajustar mi día'}</button>
+      ${ajuste()}</div>
+  ` + `
     <div><h2 class="titulo">Comer fuera sin salirte</h2><p class="sub">Te quedan ${num(resta)} kcal hoy. Busca platos de hasta ~${num(tope)} kcal con al menos ${d.protPorComida} g de proteína.</p></div>
     <div class="tarjeta"><h3>Regla rápida en cualquier lugar</h3><ol class="pasos">
       <li>Primero la proteína: pollo, res, pescado, huevo o frijoles como base del plato.</li>
@@ -190,7 +223,7 @@ function fuera(ctx) {
       <li>Si el plato es grande, come despacio y guarda la mitad.</li></ol></div>
     ${(f.reglas || []).map((r) => `<div class="tarjeta"><h3>${esc(r.lugar)}</h3><ul class="pasos">${r.consejos.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></div>`).join('')}
     ${cadenas.length ? `<p class="sec">Cadenas</p>${cadenas.map((c) => `<div class="tarjeta"><div class="entre"><h3>${esc(c.nombre)}</h3>${c.oficial ? '<span class="etq bien">Dato oficial</span>' : '<span class="etq">Regla general</span>'}</div>
-      ${(c.opciones || []).length ? `<div class="lista">${c.opciones.map((o) => `<div><div class="crece"><b style="white-space:normal">${esc(o.nombre)}</b><small>${o.kcal ? `${num(o.kcal)} kcal` : ''}${o.prot ? ` · ${num(o.prot)} g proteína` : ''}${o.nota ? ` · ${esc(o.nota)}` : ''}</small></div>${o.kcal && o.kcal <= tope ? '<span class="etq bien">Cabe</span>' : ''}</div>`).join('')}</div>` : ''}
+      ${(c.opciones || []).length ? `<div class="lista">${c.opciones.filter(visible).map((o) => `<div><div class="crece"><b style="white-space:normal">${esc(o.nombre)}</b><small>${o.kcal ? `${num(o.kcal)} kcal` : ''}${o.prot ? ` · ${num(o.prot)} g proteína` : ''}${o.nota ? ` · ${esc(o.nota)}` : ''}</small></div>${o.kcal && o.kcal <= tope ? '<span class="etq bien">Cabe</span>' : ''}${o.kcal ? `<button class="btn sec fino" data-usar="${o.kcal}|${o.prot || ''}">Usar</button>` : ''}</div>`).join('')}</div>` : ''}
       ${(c.consejos || []).length ? `<ul class="pasos">${c.consejos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       ${c.fuente ? `<p class="nota">Fuente: ${esc(c.fuente)}</p>` : ''}</div>`).join('')}` : ''}
     <p class="nota">Los menús cambian: confirma en la sucursal o en la página de la cadena. Los datos son por pieza o porción estándar.</p>`;
@@ -209,10 +242,29 @@ export default {
     en(el, 'click', '[data-a="foto"]', (e, b) => conFoto(b, 'comida', (r) => hojaFoto(ctx, r)));
     en(el, 'click', '[data-borrar]', (e, b) => { ctx.guardar((s) => { s.diario[hoy()].splice(Number(b.dataset.borrar), 1); }); ctx.refrescar(); });
 
+    // Comer fuera: ajustar el día
+    en(el, 'click', '[data-fuera-tipo]', (e, b) => { el.querySelectorAll('[data-fuera-tipo]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
+    en(el, 'click', '[data-usar]', (e, b) => {
+      const [k, pr] = b.dataset.usar.split('|');
+      $('[data-fuera-kcal]', el).value = k; $('[data-fuera-prot]', el).value = pr;
+      $('[data-fuera]', el).scrollIntoView({ behavior: 'smooth', block: 'start' });
+      aviso('Plato puesto: toca «Ajustar mi día»');
+    });
+    en(el, 'click', '[data-a="fuera-ajustar"]', () => {
+      const tipo = el.querySelector('[data-fuera-tipo][aria-pressed="true"]')?.dataset.fueraTipo;
+      const n = (s) => Math.max(0, Number(String($(s, el).value).replace(',', '.')) || 0);
+      const kcal = n('[data-fuera-kcal]');
+      if (kcal && (kcal < 50 || kcal > 4000)) return aviso('Revisa las calorías del plato');
+      ctx.guardar({ fuera: { fecha: hoy(), tipo, kcal, prot: Math.min(300, n('[data-fuera-prot]')) } });
+      menu = null;
+      ctx.refrescar();
+    });
+    en(el, 'click', '[data-a="fuera-quitar"]', () => { ctx.guardar({ fuera: null }); menu = null; ctx.refrescar(); });
+
     // Alacena
     const armar = () => {
       const disp = ctx.estado.alacena.map((id) => ctx.datos.porId.alimento[id]).filter(Boolean);
-      menu = armarMenu(disp, dietaActual(ctx.estado), semilla);
+      menu = armarMenu(disp, dietaActual(ctx.estado), semilla, { perfil: ctx.estado.perfil, fuera: fueraHoy(ctx.estado) });
       $('[data-menu]', el).innerHTML = pintarMenu(ctx);
     };
     en(el, 'click', '[data-al]', (e, b) => {

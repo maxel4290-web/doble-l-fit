@@ -1,7 +1,8 @@
 // Sesión en vivo: registrar series, ver la sugerencia de peso y descansar con cronómetro.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, num } from '../ui.js';
 import { ejercicioDe, textoPlan, textoDescanso } from '../plan.js';
-import { sugerir } from '../motor-rutina.js';
+import { sugerir, variantesSinEquipo } from '../motor-rutina.js';
+import { demo, NOMBRE_MUSCULO } from '../ui.js';
 import { historialDe, hoy } from '../store.js';
 import { abrirCambio } from './entreno.js';
 
@@ -74,7 +75,7 @@ function tarjeta(ctx, dia, i) {
     </div>`).join('')}
     <div class="botones">
       <a class="btn sec fino" href="#/guia/ejercicio/${esc(ej.id)}" style="flex:1">${ICONO.info} Técnica</a>
-      <button class="btn sec fino" data-a="cambiar" style="flex:1">${ICONO.cambiar} Cambiar</button>
+      <button class="btn sec fino" data-a="ocupada" style="flex:1.4">${ICONO.cambiar} Está ocupada</button>
       <button class="btn sec fino" data-a="mas" aria-label="Agregar una serie">${ICONO.mas}</button>
     </div>
   </section>`;
@@ -130,6 +131,28 @@ export default {
     en(el, 'click', '[data-a="mas"]', (e, b) => {
       const { i } = ubicar(b);
       ctx.guardar((s) => { const l = s.enCurso.ejercicios[i].series; l.push({ kg: l[l.length - 1]?.kg ?? '', reps: '', hecha: false }); });
+      repintarEj(i);
+    });
+    // Máquina ocupada: otra opción para lo mismo, sólo por hoy y sin el equipo ocupado.
+    en(el, 'click', '[data-a="ocupada"]', (e, b) => {
+      const { i } = ubicar(b);
+      const actual = ctx.datos.porId.ejercicio[curso().ejercicios[i].id];
+      const opciones = variantesSinEquipo(actual, ctx.datos.ejercicios, ctx.estado.perfil);
+      const equipo = (actual.equipo || []).map((id) => ctx.datos.porId.equipo[id]?.nombre).filter(Boolean).slice(0, 2).join(' y ');
+      const c = hoja('¿Está ocupada?', `<p class="nota">No esperes. Estas opciones trabajan lo mismo que <b>${esc(actual.nombre)}</b>${equipo ? ` sin usar ${esc(equipo.toLowerCase())}` : ''}. El cambio es sólo por hoy.</p>
+        ${opciones.length ? `<div class="lista">${opciones.map((x) => `<button data-var="${esc(x.id)}">${demo(x, 'mini')}<div class="crece"><b>${esc(x.nombre)}</b><small>${esc(NOMBRE_MUSCULO[x.musculo] || '')} · ${esc((x.equipo || []).map((id) => ctx.datos.porId.equipo[id]?.nombre).filter(Boolean)[0] || 'Sin equipo')}</small></div></button>`).join('')}</div>` : '<p class="vacio">No encontré otra opción con el equipo de tu gimnasio. Puedes adelantar el siguiente ejercicio y volver a este.</p>'}
+        <button class="btn sec" data-siempre>Cambiarlo para siempre en mi rutina</button>`);
+      en(c, 'click', '[data-var]', (ev, bv) => {
+        ctx.guardar((s) => { s.enCurso.ejercicios[i] = { id: bv.dataset.var, series: s.enCurso.ejercicios[i].series.map(() => ({ kg: '', reps: '', hecha: false })) }; });
+        cerrarHoja();
+        aviso('Listo: cambiado sólo por hoy');
+        repintarEj(i);
+      });
+      en(c, 'click', '[data-siempre]', () => { cerrarHoja(); abrirPermanente(i); });
+    });
+    const abrirPermanente = (i) => abrirCambio(ctx, dia, i, () => {
+      const ej = ejercicioDe(ctx.estado, ctx.datos, dia, i);
+      ctx.guardar((s) => { s.enCurso.ejercicios[i] = { id: ej.id, series: s.enCurso.ejercicios[i].series.map(() => ({ kg: '', reps: '', hecha: false })) }; });
       repintarEj(i);
     });
     en(el, 'click', '[data-a="cambiar"]', (e, b) => {

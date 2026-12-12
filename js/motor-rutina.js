@@ -33,7 +33,17 @@ export const DIAS_SEMANA = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'
 // Músculos que ya reciben trabajo indirecto en los ejercicios compuestos.
 const INDIRECTO = { biceps: 0.7, triceps: 0.7, hombro: 0.85, gluteo: 0.8, abdomen: 0.6, pantorrilla: 0.7 };
 
+// Cosas chicas que cualquier gimnasio tiene: no se preguntan.
+export const EQUIPO_SIEMPRE = ['discos', 'collarines', 'agarres_polea', 'tapete'];
+
+// ¿El gimnasio del usuario tiene todo lo que pide el ejercicio? Sin lista guardada, se supone que sí.
+export function hayEquipo(ej, perfil) {
+  if ((perfil.lugar || 'gimnasio') !== 'gimnasio' || !Array.isArray(perfil.equipo)) return true;
+  return (ej.equipo || []).every((id) => EQUIPO_SIEMPRE.includes(id) || perfil.equipo.includes(id));
+}
+
 export function disponible(ej, perfil) {
+  if (!hayEquipo(ej, perfil)) return false;
   const lugar = perfil.lugar || 'gimnasio';
   if (ej.lugar && ej.lugar.length && !ej.lugar.includes(lugar)) {
     // Lo de casa y sin equipo también se puede hacer en el gimnasio.
@@ -171,6 +181,22 @@ export function sustitutosDe(ej, lib, perfil) {
   const vistos = new Set();
   return [...directos, ...parecidos, ...mismos]
     .filter((e) => disponible(e, perfil) && !vistos.has(e.id) && vistos.add(e.id))
+    .slice(0, 6);
+}
+
+// Máquina ocupada: opciones que trabajan lo mismo SIN usar el equipo que está ocupado.
+export function variantesSinEquipo(ej, lib, perfil) {
+  const ocupado = (ej.equipo || []).filter((id) => !EQUIPO_SIEMPRE.includes(id));
+  const libre = (e) => !(e.equipo || []).some((id) => ocupado.includes(id));
+  const porId = new Map(lib.map((e) => [e.id, e]));
+  const mismo = (e) => e.musculo === ej.musculo || (e.secundarios || []).includes(ej.musculo);
+  const directos = (ej.sustitutos || []).map((id) => porId.get(id)).filter((e) => e && mismo(e));
+  const patron = lib.filter((e) => e.musculo === ej.musculo && e.patron === ej.patron);
+  const musculo = lib.filter((e) => e.musculo === ej.musculo && Boolean(e.compuesto) === Boolean(ej.compuesto));
+  const resto = lib.filter((e) => e.musculo === ej.musculo);
+  const vistos = new Set([ej.id]);
+  return [...directos, ...patron, ...musculo, ...resto]
+    .filter((e) => libre(e) && disponible(e, perfil) && !vistos.has(e.id) && vistos.add(e.id))
     .slice(0, 6);
 }
 
