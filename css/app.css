@@ -252,3 +252,17 @@ select option { background: #1d1d1f; color: var(--texto); }
 .btn { font-weight: 700; }
 .marca { font-weight: 600; }
 body { font-feature-settings: "cv11", "ss03"; }
+
+/* Equipo del gimnasio: tarjetas con foto */
+.eq-rejilla { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.eq { position: relative; display: flex; flex-direction: column; text-align: left; border-radius: 18px; overflow: hidden; background: var(--vidrio); border: 1px solid var(--linea); box-shadow: var(--brillo), 0 4px 14px #00000033; transition: opacity .2s, border-color .2s; }
+.eq img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #ffffff0d; }
+.eq b { font-size: 13.5px; font-weight: 600; line-height: 1.25; padding: 9px 10px 2px; }
+.eq small { font-size: 11.5px; line-height: 1.3; color: var(--suave); padding: 0 10px; margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.eq b:last-child { padding-bottom: 10px; }
+.eq-ok { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(160deg, #d6c8ff, #a78bfa); color: #120a24; border: 1px solid #e9e0ff; box-shadow: 0 2px 10px #00000066; }
+.eq-ok svg { width: 16px; height: 16px; stroke-width: 2.6; }
+.eq[aria-pressed="true"] { border-color: #a78bfa99; }
+.eq[aria-pressed="false"] { opacity: .45; }
+.eq[aria-pressed="false"] img { filter: grayscale(1); }
+.eq[aria-pressed="false"] .eq-ok { background: #0c0a12cc; color: transparent; border-color: #ffffff59; }

@@ -2,7 +2,7 @@
 import { OBJETIVOS, NIVELES, ACTIVIDAD, AVISOS } from '../reglas.js';
 import { generarRutina, EQUIPO_SIEMPRE } from '../motor-rutina.js';
 import { NO_COME, GUSTOS } from '../motor-dieta.js';
-import { esc, en, $, aviso } from '../ui.js';
+import { esc, en, $, aviso, ICONO } from '../ui.js';
 import { hoy } from '../store.js';
 
 const PASOS = [
@@ -11,7 +11,7 @@ const PASOS = [
   { id: 'dias', titulo: '¿Cuántos días a la semana puedes ir?', sub: 'Elige los que sí vas a cumplir. Con 3 bien hechos se progresa.', tipo: 'numero', opciones: [2, 3, 4, 5, 6] },
   { id: 'minutos', titulo: '¿Cuánto tiempo tienes por sesión?', sub: 'Contando el calentamiento.', tipo: 'una', opciones: [[30, '30 minutos', 'Lo esencial'], [45, '45 minutos', ''], [60, '1 hora', 'Lo más común'], [75, '1 hora 15', ''], [90, '1 hora y media', '']] },
   { id: 'lugar', titulo: '¿Dónde entrenas?', sub: '', tipo: 'una', opciones: [['gimnasio', 'Gimnasio', 'Máquinas, barras y mancuernas'], ['casa_mancuernas', 'Casa con mancuernas', 'Mancuernas y, si hay, un banco'], ['sin_equipo', 'Sin equipo', 'Sólo tu cuerpo']] },
-  { id: 'equipo', titulo: '¿Qué hay en tu gimnasio?', sub: 'Viene todo marcado. Quita lo que tu gimnasio NO tiene y la rutina sólo usará lo que sí hay.', tipo: 'equipo', soloSi: (x) => x.lugar === 'gimnasio' },
+  { id: 'equipo', titulo: '¿Qué hay en tu gimnasio?', sub: 'Viene todo marcado. Toca la foto de lo que tu gimnasio NO tiene para quitarlo. La rutina sólo usará lo que sí hay.', tipo: 'equipo', soloSi: (x) => x.lugar === 'gimnasio' },
   { id: 'molestias', titulo: '¿Alguna zona te molesta?', sub: 'Evitamos ejercicios que suelen cargarla. Puedes dejarlo vacío.', tipo: 'varias', opciones: [['hombro', 'Hombro'], ['rodilla', 'Rodilla'], ['espalda_baja', 'Espalda baja'], ['codo', 'Codo'], ['muneca', 'Muñeca']] },
   { id: 'cuerpo', titulo: 'Tus datos', sub: 'Para calcular tus calorías y tu proteína. Se quedan en tu teléfono.', tipo: 'datos' },
   { id: 'actividad', titulo: 'Fuera del gimnasio, ¿cómo es tu día?', sub: '', tipo: 'una', opciones: Object.entries(ACTIVIDAD).map(([v, o]) => [v, o.nombre, '']) },
@@ -35,6 +35,12 @@ let paso = 0;
 let r = null;
 const pasos = () => PASOS.filter((p) => !p.soloSi || p.soloSi(r));
 const GRUPO_EQUIPO = { selectorizada: 'Máquinas de placas', discos: 'Máquinas de discos', poleas: 'Poleas', peso_libre: 'Peso libre', accesorio: 'Bancos y accesorios' };
+// Foto de cada equipo: la de un ejercicio que se hace en él (posición 1). Algunos se eligen a mano porque se ve mejor el equipo.
+const FOTO_EQUIPO = { smith: 'sentadilla_smith', rack: 'sentadilla_barra', barra_olimpica: 'peso_muerto', mancuernas: 'curl_mancuernas', banco_ajustable: 'press_inclinado_mancuernas', polea_ajustable: 'extension_triceps_polea', barra_dominadas: 'dominada', jalon_polea_alta: 'jalon_al_pecho' };
+const fotoDe = (e, datos) => {
+  const id = [FOTO_EQUIPO[e.id], ...(e.ejercicios || [])].find((x) => x && datos.porId.ejercicio[x]);
+  return id ? `img/ejercicios/${id}-1.webp` : '';
+};
 const elegible = (datos) => datos.equipo.filter((e) => GRUPO_EQUIPO[e.categoria] && !EQUIPO_SIEMPRE.includes(e.id));
 
 function pintar(ctx) {
@@ -50,8 +56,8 @@ function pintar(ctx) {
     const todo = elegible(ctx.datos);
     const tengo = new Set(Array.isArray(r.equipo) ? r.equipo : todo.map((e) => e.id));
     cuerpo = `<div class="botones"><button class="btn sec fino" data-eq-todo="1" style="flex:1">Marcar todo</button><button class="btn sec fino" data-eq-todo="0" style="flex:1">Quitar todo</button></div>
-      ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="chips" style="flex-wrap:wrap;overflow:visible">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="chip" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${esc(e.nombre)}</button>`).join('')}</div>`).join('')}
-      <p class="nota">¿No sabes cuál es una máquina? Después puedes buscarla o tomarle foto en Guía, y cambiar esta lista en tu perfil.</p>`;
+      ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="eq-rejilla">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="eq" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${fotoDe(e, ctx.datos) ? `<img src="${fotoDe(e, ctx.datos)}" alt="" loading="lazy">` : ''}<span class="eq-ok">${ICONO.check}</span><b>${esc(e.nombre)}</b>${e.como_reconocer ? `<small>${esc(e.como_reconocer)}</small>` : ''}</button>`).join('')}</div>`).join('')}
+      <p class="nota">La foto muestra un modelo común; el de tu gimnasio puede verse distinto pero se usa igual. Esta lista se cambia después en tu perfil.</p>`;
   } else if (p.tipo === 'varias' && p.chips) {
     cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible">${p.opciones.map(([val, nom]) => `<button class="chip" data-multi="${esc(val)}" aria-pressed="${(v || []).includes(val)}">${esc(nom)}</button>`).join('')}</div>`;
   } else if (p.tipo === 'varias') {
