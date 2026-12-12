@@ -1,0 +1,208 @@
+// Motor de dieta: calorías, macros, ajuste con el peso real y armado de platos.
+import {
+  ACTIVIDAD, ENERGIA, KCAL_MINIMAS, PROTEINA, PROTEINA_POR_COMIDA, GRASA_MIN_GKG, GRASA_PCT,
+  FIBRA_POR_1000, FIBRA_MIN, AJUSTE_ADAPTATIVO_KCAL, DEFICIT_MAX_KCAL,
+} from './reglas.js';
+
+const r5 = (n) => Math.round(n / 5) * 5;
+export const imc = (p) => p.peso / Math.pow(p.estatura / 100, 2);
+
+// Mifflin-St Jeor
+export function basal(p) {
+  const base = 10 * p.peso + 6.25 * p.estatura - 5 * p.edad;
+  return p.sexo === 'mujer' ? base - 161 : base + 5;
+}
+
+// Peso de referencia para la proteína cuando el IMC es alto (peso a IMC 25).
+function pesoReferencia(p) {
+  const i = imc(p);
+  if (i <= 30) return p.peso;
+  return 25 * Math.pow(p.estatura / 100, 2) * 1.1;
+}
+
+export function calcularDieta(p, ajusteExtra = 0) {
+  const avisos = [];
+  const tmb = basal(p);
+  const entreno = Math.min(0.15, (p.dias || 0) * 0.025); // las pesas suman poco
+  const mantenimiento = tmb * ((ACTIVIDAD[p.actividad] || ACTIVIDAD.ligero).f + entreno);
+
+  let objetivo = p.objetivo;
+  const i = imc(p);
+  if (p.edad < 18 && (objetivo === 'grasa' || objetivo === 'recomposicion')) {
+    objetivo = 'salud';
+    avisos.push('Eres menor de edad: la app no da dietas con déficit. Te dejamos en mantenimiento; para bajar de peso ve con un profesional de salud.');
+  }
+  if (i < 18.5 && (objetivo === 'grasa' || objetivo === 'recomposicion')) {
+    objetivo = 'salud';
+    avisos.push('Tu peso ya está bajo para tu estatura: no te damos déficit. Si te preocupa tu peso, consulta a un profesional.');
+  }
+  if (p.condiciones && p.condiciones.length) {
+    avisos.push('Marcaste una condición de salud: usa estos números sólo como referencia y revísalos con tu médico o nutriólogo.');
+  }
+
+  const e = ENERGIA[objetivo];
+  const ajuste = typeof e.ajuste === 'object' ? e.ajuste[p.nivel] ?? 0.08 : e.ajuste;
+  let kcal = Math.max(mantenimiento * (1 + ajuste), mantenimiento - DEFICIT_MAX_KCAL) + ajusteExtra;
+  const piso = Math.max(KCAL_MINIMAS[p.sexo === 'mujer' ? 'mujer' : 'hombre'], tmb * 0.9);
+  if (kcal < piso) {
+    kcal = piso;
+    avisos.push('Ajustamos tus calorías al mínimo seguro. Bajar más rápido no conviene: se pierde músculo y cuesta sostenerlo.');
+  }
+
+  const ref = pesoReferencia(p);
+  const prot = PROTEINA[objetivo] * ref;
+  const grasa = Math.max(GRASA_MIN_GKG * ref, (kcal * GRASA_PCT) / 9);
+  const carb = Math.max(0, (kcal - prot * 4 - grasa * 9) / 4);
+  const comidas = p.comidas || 4;
+
+  return {
+    objetivo,
+    tmb: Math.round(tmb),
+    mantenimiento: r5(mantenimiento),
+    kcal: r5(kcal),
+    prot: Math.round(prot),
+    grasa: Math.round(grasa),
+    carb: Math.round(carb),
+    fibra: Math.max(FIBRA_MIN, Math.round((kcal / 1000) * FIBRA_POR_1000)),
+    aguaL: Math.round((p.peso * 0.033) * 10) / 10,
+    comidas,
+    protPorComida: Math.round(Math.max(PROTEINA_POR_COMIDA * ref, prot / comidas)),
+    ritmoSemanalKg: e.ritmoSemanal.map((x) => Math.round(x * p.peso * 100) / 100),
+    avisos,
+  };
+}
+
+// Promedio de peso por semana para no asustarse con un día suelto.
+export function tendenciaPeso(registros) {
+  // registros: [{fecha:'YYYY-MM-DD', kg}]
+  const orden = [...registros].sort((a, b) => a.fecha.localeCompare(b.fecha));
+  if (orden.length < 4) return null;
+  const hoy = new Date(orden[orden.length - 1].fecha);
+  const dias = (f) => (hoy - new Date(f)) / 864e5;
+  const prom = (arr) => arr.reduce((s, x) => s + x.kg, 0) / arr.length;
+  const semana1 = orden.filter((x) => dias(x.fecha) < 7);
+  const semana3 = orden.filter((x) => dias(x.fecha) >= 14 && dias(x.fecha) < 21);
+  const semana2 = orden.filter((x) => dias(x.fecha) >= 7 && dias(x.fecha) < 14);
+  const previa = semana3.length >= 2 ? { datos: semana3, semanas: 2 } : semana2.length >= 2 ? { datos: semana2, semanas: 1 } : null;
+  if (!previa || semana1.length < 2) return null;
+  return { actual: prom(semana1), cambioSemanal: (prom(semana1) - prom(previa.datos)) / previa.semanas, semanas: previa.semanas };
+}
+
+// Calorías adaptativas: compara el cambio real con el esperado y propone mover las calorías.
+export function ajusteAdaptativo(p, dieta, registros) {
+  const t = tendenciaPeso(registros);
+  if (!t || t.semanas < 2) return { cambio: 0, motivo: 'Registra tu peso al menos 2 veces por semana durante 3 semanas para ajustar con tus datos reales.' };
+  const [min, max] = ENERGIA[dieta.objetivo].ritmoSemanal.map((x) => x * p.peso);
+  const c = t.cambioSemanal;
+  const txt = `${c >= 0 ? '+' : ''}${c.toFixed(2)} kg por semana`;
+  if (c < min - 0.1) return { cambio: AJUSTE_ADAPTATIVO_KCAL, motivo: `Tu peso va ${txt}: más rápido hacia abajo de lo planeado. Sube ${AJUSTE_ADAPTATIVO_KCAL} kcal.` };
+  if (c > max + 0.1) return { cambio: -AJUSTE_ADAPTATIVO_KCAL, motivo: `Tu peso va ${txt}: por arriba de lo planeado. Baja ${AJUSTE_ADAPTATIVO_KCAL} kcal.` };
+  return { cambio: 0, motivo: `Tu peso va ${txt}: dentro de lo planeado. No cambies nada.` };
+}
+
+// ---------- Alimentos y platos ----------
+export function macrosDe(alimento, gramos) {
+  const f = gramos / 100;
+  const a = alimento.por100;
+  return { kcal: a.kcal * f, prot: a.prot * f, carb: a.carb * f, grasa: a.grasa * f, fibra: (a.fibra || 0) * f };
+}
+export function sumar(lista) {
+  return lista.reduce(
+    (s, m) => ({ kcal: s.kcal + m.kcal, prot: s.prot + m.prot, carb: s.carb + m.carb, grasa: s.grasa + m.grasa, fibra: s.fibra + (m.fibra || 0) }),
+    { kcal: 0, prot: 0, carb: 0, grasa: 0, fibra: 0 },
+  );
+}
+
+// Reparto del día entre comidas.
+const REPARTO = {
+  3: [['Desayuno', 0.3], ['Comida', 0.4], ['Cena', 0.3]],
+  4: [['Desayuno', 0.25], ['Comida', 0.35], ['Colación', 0.12], ['Cena', 0.28]],
+  5: [['Desayuno', 0.22], ['Colación 1', 0.1], ['Comida', 0.33], ['Colación 2', 0.1], ['Cena', 0.25]],
+};
+
+// Qué alimentos van bien en cada momento (por id o alias; se completa con el grupo).
+const DESAYUNO_OK = /huevo|clara|avena|yogur|leche|pan|tortilla|frijol|queso|jamon|platano|fruta|cereal|granola|requeson|cottage|proteina/;
+const COLACION_OK = /yogur|fruta|nuez|almendra|cacahuate|queso|proteina|barra|leche|atun|jamon|cottage|galleta|manzana|platano|gelatina/;
+
+const redondeo = (g, a) => {
+  const paso = a.porcion && a.porcion.g <= 70 ? a.porcion.g / 2 : 10;
+  return Math.max(paso, Math.round(g / paso) * paso);
+};
+
+const rotar = (lista, n) => (lista.length ? [...lista.slice(n % lista.length), ...lista.slice(0, n % lista.length)] : lista);
+
+// Tope razonable de un alimento en un solo plato, para que el menú se pueda comer.
+function tope(a) {
+  const porc = a.porcion?.g || 100;
+  if (a.grupo === 'grasa') return a.por100.kcal > 700 ? 15 : Math.min(60, porc * 2);
+  if (a.grupo === 'fruta') return Math.min(300, porc * 2);
+  if (a.grupo === 'verdura') return 200;
+  if (a.grupo === 'cereal') return a.por100.kcal > 300 ? Math.max(80, Math.min(120, porc * 2)) : porc <= 60 ? porc * 4 : 300;
+  if (a.grupo === 'leguminosa') return 250;
+  if (a.grupo === 'lacteo') return a.por100.kcal < 110 ? 400 : 120;
+  if (a.grupo === 'suplemento') return porc * 1.5;
+  if (a.grupo === 'proteina_animal' && porc <= 60) return porc * 4;
+  return 280;
+}
+
+// Arma un plato con lo disponible para acercarse a los macros de esa comida.
+export function armarPlato(disponibles, meta, tipo, semilla = 0) {
+  const ligero = /desayuno|colaci/i.test(tipo);
+  const apto = (a) => {
+    const t = `${a.id} ${(a.alias || []).join(' ')}`.toLowerCase();
+    if (/desayuno/i.test(tipo)) return DESAYUNO_OK.test(t) || a.grupo === 'fruta';
+    if (/colaci/i.test(tipo)) return COLACION_OK.test(t) || a.grupo === 'fruta';
+    return true;
+  };
+  const pool = disponibles.filter(apto);
+  const usar = pool.length >= 2 ? pool : disponibles;
+  const g = (...grupos) => usar.filter((a) => grupos.includes(a.grupo));
+  const protes = rotar([...g('proteina_animal', 'suplemento'), ...g('lacteo', 'leguminosa').filter((a) => a.por100.prot >= 7)], semilla);
+  const base = rotar(g('cereal').filter((a) => a.por100.carb >= 10), semilla);
+  const legum = rotar(g('leguminosa'), semilla);
+  const frutas = rotar(g('fruta'), semilla);
+  const carbos = ligero ? [base[0], frutas[0], ...base.slice(1), ...frutas.slice(1)] : [base[0], legum[0], ...base.slice(1), frutas[0]];
+  const verduras = rotar(g('verdura'), semilla);
+  const grasas = rotar(g('grasa'), semilla);
+  const items = [];
+  const total = () => sumar(items.map((i) => macrosDe(i.alimento, i.g)));
+  const tiene = (a) => items.some((i) => i.alimento.id === a.id);
+  const agregar = (a, gr) => { if (a && gr > 0 && !tiene(a)) items.push({ alimento: a, g: redondeo(Math.min(gr, tope(a)), a) }); };
+  // Llena un macro con varias fuentes, respetando el tope de cada una.
+  const llenar = (fuentes, macro, minimo, maxFuentes) => {
+    let usadas = 0;
+    for (const a of fuentes) {
+      if (!a || tiene(a) || usadas >= maxFuentes) continue;
+      const falta = meta[macro] * (macro === 'prot' ? 0.88 : 1) - total()[macro];
+      if (falta <= minimo || total().kcal > meta.kcal * 1.02) break;
+      const porKcal = ((meta.kcal * 1.05 - total().kcal) * 100) / a.por100.kcal;
+      agregar(a, Math.min((falta * 100) / a.por100[macro], porKcal));
+      usadas += 1;
+    }
+  };
+
+  llenar(protes, 'prot', meta.prot * 0.15, 2);
+  if (!/colaci/i.test(tipo) && verduras[0]) agregar(verduras[0], 120);
+  llenar(carbos.filter(Boolean), 'carb', 8, 3);
+  llenar(grasas, 'grasa', 5, 2);
+  return { tipo, items, total: total(), meta, completo: items.length > 0 && protes.length > 0 };
+}
+
+// Menú de un día con lo que hay en la alacena.
+export function armarMenu(disponibles, dieta, semilla = 0) {
+  const reparto = REPARTO[dieta.comidas] || REPARTO[4];
+  const comidas = reparto.map(([tipo, f], i) =>
+    armarPlato(disponibles, { kcal: dieta.kcal * f, prot: dieta.prot * f, carb: dieta.carb * f, grasa: dieta.grasa * f }, tipo, semilla + i),
+  );
+  const total = sumar(comidas.map((c) => c.total));
+  const faltantes = [];
+  const grupos = new Set(disponibles.map((a) => a.grupo));
+  if (!disponibles.some((a) => ['proteina_animal', 'suplemento'].includes(a.grupo) || (a.grupo === 'leguminosa') || (a.grupo === 'lacteo' && a.por100.prot >= 7)))
+    faltantes.push('Te falta una fuente de proteína (huevo, pollo, atún, frijoles, yogur griego).');
+  if (!grupos.has('verdura')) faltantes.push('No hay verduras: agrega jitomate, nopales, calabacita o lo que tengas a la mano.');
+  if (!grupos.has('cereal') && !grupos.has('leguminosa')) faltantes.push('No hay carbohidrato base (tortilla, arroz, avena, frijoles).');
+  if (dieta.prot - total.prot > dieta.prot * 0.15) faltantes.push(`Con esto te quedas ~${Math.round(dieta.prot - total.prot)} g abajo de tu proteína. Compra una fuente más de proteína.`);
+  return { comidas, total, faltantes };
+}
+
+export const fmt = (n) => Math.round(n).toLocaleString('es-MX');

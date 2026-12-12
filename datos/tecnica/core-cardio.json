@@ -1,0 +1,1542 @@
+{
+ "plancha": {
+  "ajuste": [
+   "Pon tapete o toalla bajo los antebrazos si te molestan los codos."
+  ],
+  "agarre": [
+   "Antebrazos en el piso, codos justo debajo de los hombros y cerca de los costados.",
+   "Palmas hacia abajo."
+  ],
+  "postura": [
+   "Piernas estiradas, pies juntos; aprieta los muslos y jala las puntas hacia las espinillas.",
+   "Línea recta de cabeza a talones; mirada al piso.",
+   "Hombros encima de los codos, sin encogerlos hacia las orejas.",
+   "Abdomen duro: ni cadera caída ni cadera arriba ni rodillas dobladas."
+  ],
+  "recorrido": [
+   "Es sostener: sube todo el cuerpo en bloque, mantén y baja despacio al tapete.",
+   "Empieza con 10 a 30 segundos, 2 o 3 series con descanso entre ellas (Harvard).",
+   "ACE pide mínimo 5 segundos por repetición.",
+   "Puedes llegar a 1 o 2 minutos; más de 2 ya casi no aporta (Harvard)."
+  ],
+  "respiracion": "Respira parejo todo el tiempo; no aguantes el aire.",
+  "claves": [
+   "Cuerpo como tabla.",
+   "Mejor varias series cortas bien hechas que una larga chueca.",
+   "Cuando la cadera se cae o se sube, ahí termina la serie."
+  ],
+  "seguridad": [
+   "Si duele la espalda baja, para (ACE).",
+   "Más fácil: con rodillas apoyadas, o de pie recargado en una mesa firme, cuerpo a 45°.",
+   "Si molestan los antebrazos: hazla con brazos estirados, como lagartija."
+  ],
+  "foto": {
+   "pos1": "Lying prone on a mat, forearms on the floor, elbows directly under shoulders, palms down, legs straight, toes tucked",
+   "pos2": "Forearm plank: torso and legs lifted, straight line from head through hips to heels, elbows under shoulders, gaze at the floor",
+   "musculos": "rectus abdominis, transverse abdominis, obliques, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Front Plank",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/",
+    "marca": "L"
+   },
+   {
+    "cita": "Harvard Health (M. Solan; E. L'Italien PT), 2019, Straight talk on planking",
+    "url": "https://www.harvardhealth.org/blog/straight-talk-on-planking-2019111318304",
+    "marca": "L"
+   },
+   {
+    "cita": "Lee BC, McGill SM, 2015, J Strength Cond Res 29(6):1515-26, isometric training and core stiffness (PMID 26010794)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH%3A%22McGill%20SM%22%20AND%20TITLE%3A%22isometric%20training%22%20AND%20TITLE%3A%22stiffness%22&resultType=core&format=json",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Apretar los glúteos: no aparece en ACE ni en Harvard leídos hoy.",
+   "Los «10 segundos» de McGill: sólo en prensa [B]; el resumen del estudio [R] no da ese número."
+  ],
+  "corregir": [
+   "La ficha dice «Aprieta abdomen y glúteos»; las fuentes leídas piden abdomen y muslos (glúteos sin respaldo).",
+   "ACE la marca intermedia; la ficha, principiante. Sugerir empezar con rodillas apoyadas."
+  ]
+ },
+ "plancha_lateral": {
+  "ajuste": [],
+  "agarre": [
+   "Antebrazo de abajo en el piso, codo doblado a 90° justo debajo del hombro."
+  ],
+  "postura": [
+   "De lado en el tapete, una pierna encima de la otra.",
+   "Cabeza alineada con la columna, sin colgarla.",
+   "Versión fácil (ACE): rodillas dobladas y la rodilla de abajo se queda en el tapete."
+  ],
+  "recorrido": [
+   "Aprieta el abdomen y sube la cadera del tapete; mantén la cabeza en línea.",
+   "Baja despacio a tocar el tapete y repite; luego cambia de lado.",
+   "Para subir la dificultad, quédate más tiempo arriba."
+  ],
+  "respiracion": "Exhala al subir la cadera e inhala al bajar (ACE).",
+  "claves": [
+   "Codo bajo el hombro.",
+   "Sube la cadera, no el hombro."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Side-lying on a mat, bottom forearm on floor with elbow bent 90 degrees directly under shoulder, legs stacked, hips resting on mat",
+   "pos2": "Side plank: hips lifted off the mat, body in a straight line from head to feet (or to knees in the modified version), head aligned with spine",
+   "musculos": "obliques, transverse abdominis, quadratus lumborum, gluteus medius",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Side Plank - modified",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/100/side-plank-modified/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s.f., Exercise Library: Side Plank (Modified), versión de piernas estiradas",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/99/side-plank-modified/",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Cuántos segundos sostener: ACE no da cifra.",
+   "«No girar el pecho al piso» y «no encoger el hombro»: no vienen en la ficha de ACE leída.",
+   "La versión de piernas estiradas (ACE la marca avanzada) sólo se vio en buscador [B]."
+  ],
+  "corregir": []
+ },
+ "crunch": {
+  "ajuste": [],
+  "agarre": [
+   "Manos detrás de la cabeza, codos abiertos hacia atrás; no jales la cabeza.",
+   "Más fácil: brazos más lejos de la cabeza, por ejemplo cruzados al pecho (ExRx)."
+  ],
+  "postura": [
+   "Boca arriba, rodillas dobladas, pies planos en el piso.",
+   "Talones a 30–45 cm de los glúteos.",
+   "Barbilla un poco hacia el pecho; cuello y hombros sueltos."
+  ],
+  "recorrido": [
+   "Enrolla el tronco llevando las costillas hacia la cadera.",
+   "Sube sólo hasta despegar la espalda alta; no es abdominal completa.",
+   "Pies, cadera y espalda baja no se despegan del tapete.",
+   "Pausa corta arriba y desenrolla lento."
+  ],
+  "respiracion": "Exhala al subir, inhala al bajar (ACE).",
+  "claves": [
+   "Costillas a la cadera.",
+   "Lento: si vas rápido jalan los flexores de la cadera y carga la espalda baja."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Supine on a mat, knees bent, feet flat 12-18 inches from the buttocks, hands behind head, elbows wide",
+   "pos2": "Upper back and shoulder blades curled off the mat, ribcage drawn toward pelvis, lower back and feet still on the mat, chin slightly tucked",
+   "musculos": "rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Crunch",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s.f., Incline Sit-up",
+    "url": "https://exrx.net/WeightExercises/RectusAbdominis/BWInclineSitUp",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "crunch_maquina": {
+  "ajuste": [
+   "Elige el peso antes de sentarte y mete bien el perno.",
+   "Asiento a una altura cómoda (ACE no da medida exacta).",
+   "Cadera pegada al fondo del asiento.",
+   "Espinillas contra el rodillo acojinado, o pies en la plataforma si la hay."
+  ],
+  "agarre": [
+   "Toma los manerales de arriba con las dos manos.",
+   "Si tiene cojines para brazos, apoya en ellos la parte de atrás del brazo (ExRx)."
+  ],
+  "postura": [
+   "Espalda y cadera contra los respaldos; aprieta el abdomen antes de moverte."
+  ],
+  "recorrido": [
+   "Con la cadera quieta, dobla la cintura para que los codos bajen.",
+   "Regresa despacio al inicio sin soltar las placas."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Se dobla la cintura, no la cadera.",
+   "El abdomen jala; los brazos sólo acompañan."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in an abdominal crunch machine, hips against the back pad, shins against the roller pad, hands on the overhead handles, torso upright",
+   "pos2": "Torso curled forward at the waist, elbows travelling down toward the thighs, hips still against the pad",
+   "musculos": "rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Seated Crunch (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/291/seated-crunch/",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s.f., Lever Seated Crunch",
+    "url": "https://exrx.net/WeightExercises/RectusAbdominis/LVSeatedCrunch",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta del asiento respecto al cuerpo: ninguna fuente leída la da.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "crunch_polea": {
+  "ajuste": [
+   "Polea en lo más alto, con la cuerda.",
+   "Híncate debajo de la polea (un tapete bajo las rodillas ayuda)."
+  ],
+  "agarre": [
+   "Toma la cuerda con las dos manos y pega las muñecas a la cabeza.",
+   "Con dos estribos sueltos: uno a cada lado de la cabeza."
+  ],
+  "postura": [
+   "Cadera atrás y doblada; deja que el peso te estire el tronco hacia arriba.",
+   "Si lo necesitas, cuello neutro con espacio entre barbilla y pecho."
+  ],
+  "recorrido": [
+   "Con la cadera quieta, dobla la cintura hasta que los codos vayan a la mitad de los muslos.",
+   "Regresa hasta quedar estirado arriba y repite."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Se mueve la cintura, no la cadera.",
+   "Las manos no se despegan de la cabeza."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Kneeling below a high pulley, rope held with both hands, wrists against the sides of the head, hips flexed and back, torso extended upward by the cable",
+   "pos2": "Spine flexed, elbows travelling toward the middle of the thighs, hips stationary at the same height",
+   "musculos": "rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Cable Kneeling Crunch",
+    "url": "https://exrx.net/WeightExercises/RectusAbdominis/CBKneelingCrunch",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "A qué distancia exacta de la torre hincarse.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "abdominal_declinado": {
+  "ajuste": [
+   "Engancha los pies bajo los rodillos y acuéstate con la cadera doblada.",
+   "Menos inclinación = más fácil; empieza casi plano.",
+   "Si el banco no sostiene pantorrillas o rodillas, pon un tapete enrollado bajo las piernas."
+  ],
+  "agarre": [
+   "Manos detrás o a los lados del cuello, sin jalar.",
+   "Más fácil: brazos más lejos de la cabeza, cruzados al pecho."
+  ],
+  "postura": [
+   "Cuello neutro, con espacio entre barbilla y pecho."
+  ],
+  "recorrido": [
+   "Sube el tronco doblando cintura y cadera.",
+   "Baja hasta que la parte de atrás de los hombros toque el banco.",
+   "Si la espalda alta no baja completa, el abdomen casi sólo sostiene (ExRx)."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Baja completo y con control.",
+   "Enrolla, no te avientes."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Supine on a decline bench, feet hooked under the roller pads, hips bent, hands at the sides of the neck, shoulders touching the board",
+   "pos2": "Torso raised from the bench by bending waist and hips, chest toward the thighs, neck neutral",
+   "musculos": "rectus abdominis, obliques, iliopsoas",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Incline Sit-up",
+    "url": "https://exrx.net/WeightExercises/RectusAbdominis/BWInclineSitUp",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Grados de inclinación recomendados.",
+   "Patrón de respiración: la fuente leída no lo da.",
+   "Riesgo para la espalda baja: ExRx remite a otro artículo que no se abrió."
+  ],
+  "corregir": [
+   "ExRx lo trata como sit-up (trabajan abdomen y flexores de cadera); la ficha dice «compuesto: false»."
+  ]
+ },
+ "elevacion_piernas_colgado": {
+  "ajuste": [
+   "Barra alta de la que cuelgues sin tocar el piso.",
+   "Opción: correas de abdomen para apoyar los brazos (ExRx)."
+  ],
+  "agarre": [
+   "Agarre prono (palmas al frente), un poco más abierto que los hombros."
+  ],
+  "postura": [
+   "Cuelga con brazos estirados y piernas abajo."
+  ],
+  "recorrido": [
+   "Sube doblando cadera y rodillas hasta que las rodillas queden bien arriba de la cadera.",
+   "Baja hasta estirar cadera y rodillas.",
+   "Para que trabaje el abdomen hay que enrollar la cintura: rodillas hacia los hombros.",
+   "Más difícil: rodillas estiradas todo el recorrido."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Rodillas arriba de la cadera.",
+   "Enrolla la cadera hacia las costillas."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Hanging from a high bar, overhand grip slightly wider than shoulder width, arms straight, legs extended downward",
+   "pos2": "Hips and knees flexed, knees raised well above hip level, pelvis curling toward the ribs",
+   "musculos": "iliopsoas, rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Hanging Leg Raise",
+    "url": "https://exrx.net/WeightExercises/HipFlexors/BWHangingLegRaise",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Hombros activos» y «sin balanceo»: ExRx no lo menciona.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": [
+   "ExRx: el músculo principal es el flexor de cadera (iliopsoas); el abdomen sólo estabiliza si no enrollas la cintura."
+  ]
+ },
+ "elevacion_rodillas_torre": {
+  "ajuste": [
+   "Sube a los escalones, apoya los antebrazos en los cojines y toma los manerales.",
+   "Espalda pegada al respaldo vertical."
+  ],
+  "agarre": [
+   "Manos en los manerales; el peso va en los antebrazos."
+  ],
+  "postura": [
+   "Piernas colgando estiradas, espalda en el respaldo."
+  ],
+  "recorrido": [
+   "Sube doblando cadera y rodillas hasta que las rodillas queden bien arriba de la cadera.",
+   "Baja hasta estirar cadera y rodillas.",
+   "Para trabajar el abdomen: enrolla la cintura, rodillas hacia los hombros.",
+   "Más difícil: rodillas estiradas o con peso."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Rodillas arriba de la cadera.",
+   "Espalda pegada al respaldo."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "In a captain's chair, forearms on the padded arm rests, hands on handles, back against the vertical pad, legs hanging straight",
+   "pos2": "Hips and knees flexed, knees raised well above the hips, back still against the pad",
+   "musculos": "iliopsoas, rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Vertical Leg Raise",
+    "url": "https://exrx.net/WeightExercises/HipFlexors/BWVerticalLegRaise",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Sin balanceo», «pausa arriba» y «no encoger hombros»: ExRx no los menciona.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": [
+   "ExRx: objetivo principal iliopsoas; el abdomen trabaja de verdad sólo si enrollas la cintura."
+  ]
+ },
+ "elevacion_piernas_suelo": {
+  "ajuste": [],
+  "agarre": [
+   "Manos bajo la parte baja de los glúteos, una por lado, para sostener la pelvis (ExRx).",
+   "Otra opción (ACE): brazos abiertos a los lados, palmas abajo, para equilibrio."
+  ],
+  "postura": [
+   "Boca arriba en el tapete, piernas juntas."
+  ],
+  "recorrido": [
+   "Sube las piernas doblando cadera y rodillas hasta doblar la cadera por completo.",
+   "Baja hasta estirar; en el piso deja que los talones toquen en cada repetición (más fácil).",
+   "Para más abdomen: despega la cadera llevando la pelvis hacia las costillas (ACE).",
+   "Más difícil: rodillas estiradas."
+  ],
+  "respiracion": "Exhala al subir y enrollar; inhala al bajar (ACE, crunch inverso).",
+  "claves": [
+   "Pelvis hacia las costillas.",
+   "Baja con control, sin dejar caer las piernas."
+  ],
+  "seguridad": [
+   "Controla la bajada para no cargar la espalda baja (ACE)."
+  ],
+  "foto": {
+   "pos1": "Supine on a mat, legs extended, heels lightly touching the floor, hands under the lower buttocks",
+   "pos2": "Hips and knees flexed, thighs raised past vertical toward the chest, hips beginning to curl off the mat",
+   "musculos": "iliopsoas, rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Lying Leg Raise",
+    "url": "https://exrx.net/WeightExercises/HipFlexors/BWLyingLegRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s.f., Exercise Library: Reverse Crunch",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Espalda baja pegada al piso» y hasta dónde bajar: no aparece literal en las fuentes leídas."
+  ],
+  "corregir": [
+   "ExRx: sin enrollar la pelvis, trabaja sobre todo el flexor de cadera, no el abdomen."
+  ]
+ },
+ "rueda_abdominal_ej": {
+  "ajuste": [
+   "Híncate frente a la rueda (ACE lo describe con barra con discos; el gesto es el mismo)."
+  ],
+  "agarre": [
+   "Manos al ancho de los hombros."
+  ],
+  "postura": [
+   "Cadera empujada al frente y espalda recta."
+  ],
+  "recorrido": [
+   "Deja rodar alejándola: se estiran el tronco y los brazos.",
+   "Regresa jalando los brazos hacia abajo, sin cambiar la postura del tronco."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Cadera adelante, espalda recta.",
+   "El tronco no cambia; ruedan los brazos."
+  ],
+  "seguridad": [
+   "ACE lo marca como avanzado."
+  ],
+  "foto": {
+   "pos1": "Kneeling on a mat, hands shoulder-width on an ab wheel placed under the shoulders, hips pressed forward, back straight",
+   "pos2": "Wheel rolled forward, arms and trunk extended, hips forward, straight line from knees to shoulders, back flat",
+   "musculos": "rectus abdominis, obliques, latissimus dorsi",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Roll Out (con barra)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/309/roll-out/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Hasta dónde rodar y la señal de «no hundir la espalda baja»: ACE no lo detalla.",
+   "Página de ExRx de rueda (Wheel Rollout): no se abrió.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "giro_ruso": {
+  "ajuste": [
+   "Balón ligero para empezar: alrededor de 1 kg (ACE dice 2 lb)."
+  ],
+  "agarre": [
+   "Balón con las dos manos, pegado al cuerpo, a media altura del tronco."
+  ],
+  "postura": [
+   "Sentado, rodillas dobladas, pies juntos, talones en el piso.",
+   "Principiante: tronco derecho, perpendicular al piso, sin recargarte atrás.",
+   "Intermedio: recárgate atrás como a la mitad. Avanzado: además, pies al aire.",
+   "Pecho arriba y abdomen duro; que la espalda baja no se arquee."
+  ],
+  "recorrido": [
+   "Gira tronco y balón a un lado, pausa corta y gira completo al otro.",
+   "El balón no baja al piso: sigue pegado y centrado.",
+   "En las versiones inclinadas, el codo se acerca al piso sin apoyarse."
+  ],
+  "respiracion": "Exhala al girar; inhala en la pausa (ACE).",
+  "claves": [
+   "Gira el pecho, no sólo los brazos.",
+   "Primero domina la versión con tronco derecho."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated on a mat, knees bent, feet together, heels on the floor, torso tall, medicine ball held close at mid-torso",
+   "pos2": "Torso and ball rotated fully to one side, ball close to the body, chest lifted, heels still on the floor",
+   "musculos": "obliques, rectus abdominis, transverse abdominis",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Seated Medicine Ball Trunk Rotations",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/47/seated-medicine-ball-trunk-rotations/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s.f., Exercise Library: Russian Twist (versión sobre pelota suiza)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/65/russian-twist/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ángulo exacto de inclinación (ACE dice «a la mitad») y posición de la cabeza."
+  ],
+  "corregir": [
+   "La ficha arranca con el tronco inclinado atrás; ACE deja eso como progresión y empieza con tronco derecho."
+  ]
+ },
+ "press_pallof": {
+  "ajuste": [
+   "Polea a la altura del pecho, con un maneral.",
+   "Párate de lado a la polea."
+  ],
+  "agarre": [
+   "Maneral con las dos manos, dedos entrelazados.",
+   "Codos pegados a los costados al empezar."
+  ],
+  "postura": [
+   "Pies al ancho de la cadera, rodillas apenas dobladas.",
+   "Espalda recta y alta; cadera de frente."
+  ],
+  "recorrido": [
+   "Empuja el maneral al frente hasta estirar los brazos.",
+   "Estirado, el cable queda paralelo a tu pecho.",
+   "Sostén 2 a 3 segundos.",
+   "Regresa despacio los codos a los costados; luego cambia de lado."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Que el cable no te gire.",
+   "Empuja recto al frente y aguanta."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing sideways to a cable set at chest height, feet hip-width, knees slightly bent, handle held with both hands close to the chest, elbows at the sides",
+   "pos2": "Arms pressed straight out in front of the chest, cable running parallel to the chest, torso square and not rotating",
+   "musculos": "obliques, transverse abdominis, rectus abdominis",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Standing Anti-rotation Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/332/standing-anti-rotation-press/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Distancia a la torre y altura exacta de las manos (la ficha dice esternón).",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "lenador_polea": {
+  "ajuste": [
+   "Polea con un maneral; párate de lado a la torre.",
+   "ACE describe el giro con cable a la altura del pecho y el leñador diagonal con balón."
+  ],
+  "agarre": [
+   "Toma el maneral primero con la mano lejana y encima la cercana, dedos entrelazados.",
+   "Codos estirados = más carga para abdomen y columna; empieza con codos algo doblados."
+  ],
+  "postura": [
+   "Pies más abiertos que los hombros o un pie adelantado.",
+   "Hombros abajo y atrás, sin arquear la espalda baja; tronco alto."
+  ],
+  "recorrido": [
+   "Diagonal: de arriba de un hombro hasta abajo de la cadera contraria.",
+   "Pasa el peso de la pierna cercana a la lejana; el pie de atrás gira sobre el piso.",
+   "Dobla un poco las rodillas al bajar; pausa y regresa con control."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Empuja el piso y gira con cadera y pecho.",
+   "Apréndelo por etapas: sólo brazos, luego cadera, luego completo."
+  ],
+  "seguridad": [
+   "Abdomen firme todo el tiempo para proteger la columna (ACE)."
+  ],
+  "foto": {
+   "pos1": "Standing sideways to a high pulley, feet wider than shoulders, both hands on the handle above the near shoulder, weight on the near leg",
+   "pos2": "Handle pulled diagonally down across the body to below the far hip, torso and hips rotated, weight on the far leg, rear foot pivoted, knees slightly bent",
+   "musculos": "obliques, rectus abdominis, transverse abdominis",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Standing Wood Chop (con balón)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/108/standing-wood-chop/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s.f., Exercise Library: Standing Trunk Rotation (cable)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/102/standing-trunk-rotation/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta de la polea para el leñador de arriba hacia abajo: ACE lo describe con balón, no con cable.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "rotacion_torso_ej": {
+  "ajuste": [
+   "Fija el punto de inicio del giro hacia un lado.",
+   "Siéntate con las piernas contra los cojines.",
+   "Pega el torso al cojín y toma los manerales."
+  ],
+  "agarre": [
+   "Manos en los manerales; sólo sujetan."
+  ],
+  "postura": [
+   "Piernas fijas contra los cojines; el giro sale de la cintura."
+  ],
+  "recorrido": [
+   "Gira el torso desde la cintura hacia el lado contrario.",
+   "Regresa y repite.",
+   "Cambia el ajuste al otro lado y repite en sentido contrario."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Gira la cintura; las piernas no se mueven."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a torso rotation machine, legs against the pads, chest against the torso pad, hands on the handles, torso pre-rotated to one side",
+   "pos2": "Torso rotated through the waist to the opposite side, hips and legs fixed against the pads",
+   "musculos": "obliques, quadratus lumborum",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s.f., Lever Seated Twist",
+    "url": "https://exrx.net/WeightExercises/Obliques/LVTwist",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Cuántos grados girar y con qué velocidad: ExRx no lo dice.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "bicho_muerto": {
+  "ajuste": [],
+  "agarre": [],
+  "postura": [
+   "Boca arriba; rodillas encima de la cadera, dobladas a 90°.",
+   "Codos encima de los hombros, manos apuntando al techo.",
+   "Hombros abajo y atrás, sin arquear la espalda baja ni despegar la cadera.",
+   "Mete el ombligo hacia la columna y mantenlo así."
+  ],
+  "recorrido": [
+   "Baja despacio el talón derecho y la mano izquierda hasta rozar el piso, sin apoyarlos.",
+   "Regresa al inicio y alterna con el otro lado.",
+   "Más fácil: desde pies y manos en el piso, levanta brazo y pierna contrarios."
+  ],
+  "respiracion": "Inhala al bajar brazo y pierna; exhala al regresar (ACE).",
+  "claves": [
+   "Tronco quieto: sólo se mueven brazo y pierna.",
+   "Rozar, no descansar."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Supine on a mat, knees bent 90 degrees directly over the hips, elbows over the shoulders, hands toward the ceiling",
+   "pos2": "Right heel and left hand lowered to lightly touch the floor, opposite arm and leg unchanged, pelvis and spine still",
+   "musculos": "transverse abdominis, rectus abdominis, obliques",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Supine Dead Bug",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/147/supine-dead-bug/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Espalda baja pegada al piso»: ACE pide columna y pelvis estables, no usa esa frase."
+  ],
+  "corregir": [
+   "Más fácil según ACE: desde el piso levantar brazo y pierna contrarios (la ficha dice «sólo piernas»)."
+  ]
+ },
+ "escaladores": {
+  "ajuste": [
+   "Si la cadera no te da para llevar el pie adelante, apoya las manos en un escalón o banco."
+  ],
+  "agarre": [
+   "Manos en el piso un poco adelante de los hombros, dedos al frente."
+  ],
+  "postura": [
+   "Una rodilla hacia el pecho con ese pie en el piso; la otra pierna estirada atrás.",
+   "Abdomen firme; hombros abajo y atrás.",
+   "Peso repartido entre las dos piernas: no lo eches todo al pie de adelante."
+  ],
+  "recorrido": [
+   "Cambia las piernas al mismo tiempo: una rodilla entra y la otra pierna se estira.",
+   "Los dos pies se despegan un instante en el cambio."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Manos firmes, abdomen duro.",
+   "Cambia de pies sin cargarte al de adelante."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Hands on the floor slightly in front of the shoulders, left knee drawn to the chest with foot on the floor, right leg fully extended behind",
+   "pos2": "Legs switched: right knee driven forward under the chest, left leg extended back, shoulders over hands, core braced",
+   "musculos": "rectus abdominis, obliques, hip flexors, deltoids, quadriceps",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Mountain Climbers",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura de la cadera («cadera baja y pareja»): ACE no la describe.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": [
+   "La ficha marca como error «manos adelante de los hombros»; ACE las pone un poco adelante. Cambiar a «muy adelante».",
+   "ACE lo clasifica avanzado; la ficha, intermedio."
+  ]
+ },
+ "azote_balon": {
+  "ajuste": [
+   "Balón que no rebota: necesitas piso firme que aguante el golpe.",
+   "Balón que rebota: deja bastante espacio libre alrededor."
+  ],
+  "agarre": [
+   "Balón con las dos manos frente al pecho, palmas viéndose, codos hacia abajo."
+  ],
+  "postura": [
+   "Pies al ancho de la cadera.",
+   "Espalda plana, hombros abajo y atrás, abdomen firme.",
+   "Al agacharte: cadera atrás, sin que se despeguen los talones."
+  ],
+  "recorrido": [
+   "Sube el balón sobre la cabeza y un poco atrás, estirando piernas hasta las puntas.",
+   "Azótalo recto al piso echando la cadera atrás.",
+   "Mantén la bisagra de cadera y el abdomen firme al soltar."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Estírate largo arriba.",
+   "Azota con todo el cuerpo, cadera atrás."
+  ],
+  "seguridad": [
+   "Revisa que no haya gente ni cosas cerca antes de azotar."
+  ],
+  "foto": {
+   "pos1": "Standing tall on the balls of the feet, medicine ball overhead slightly behind the head, hips forward, body fully extended",
+   "pos2": "Ball just released toward the floor in front of the feet, hips hinged back, knees bent, back flat, arms extended down",
+   "musculos": "latissimus dorsi, rectus abdominis, glutes, shoulders",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Overhead Slams",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/182/overhead-slams/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Cómo recoger el balón (la ficha dice «con espalda recta»): ACE no lo describe.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "caminata_caminadora": {
+  "ajuste": [
+   "Engancha a tu ropa el clip del cordón de paro antes de empezar (Life Fitness).",
+   "Si te alejas, el cordón jala el imán y la banda se detiene; se reactiva al volver a ponerlo.",
+   "Súbete y bájate sólo con la banda detenida.",
+   "Deja libres unos 2 m detrás de la caminadora."
+  ],
+  "agarre": [
+   "Barandales: sólo para equilibrio un momento; no son para ir agarrado todo el tiempo."
+  ],
+  "postura": [
+   "Camina siempre de frente.",
+   "Sube la inclinación poco a poco desde 0, sólo hasta donde la controles (Harvard)."
+  ],
+  "recorrido": [
+   "Calienta 5 a 10 minutos a paso lento.",
+   "Esfuerzo 5 a 7 de 10: todavía puedes platicar.",
+   "Termina con 5 a 10 minutos lentos y espera a que la banda pare.",
+   "Los sensores de pulso de mano no siempre son exactos; guíate por el esfuerzo."
+  ],
+  "respiracion": "Respira natural; si no puedes hablar, baja el ritmo.",
+  "claves": [
+   "Clip puesto antes de arrancar.",
+   "Manos libres: si necesitas colgarte, vas muy rápido o muy inclinado."
+  ],
+  "seguridad": [
+   "Si tropiezas: agarra los barandales y pon los pies en las plataformas de los lados.",
+   "Tenis con suela de hule; nunca descalzo. Agujetas, toalla y ropa suelta lejos de la banda.",
+   "Nunca camines ni trotes de espaldas.",
+   "Mareo, dolor o falta de aire: detente de inmediato."
+  ],
+  "foto": {
+   "pos1": "Standing on a stopped treadmill belt, emergency stop clip attached to clothing, hands lightly on the handrails",
+   "pos2": "Walking upright on the moving belt, arms swinging freely, eyes forward, safety lanyard attached",
+   "musculos": "quadriceps, glutes, calves, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, 2004, T9e Treadmill Operation Manual (M051-00K60-A062)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Treadmill/Life_Fitness_T_Series/9_OM_TR_T9E-xxxx-xx_M051-00K60-A062.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, s.f., Treadmill User Manual, p. 19 (paro de emergencia)",
+    "url": "https://www.manualsdir.com/manuals/165608/life-fitness-treadmill.html?page=19",
+    "marca": "L"
+   },
+   {
+    "cita": "Harvard Health (Dr. A. Tenforde), 2017, Treadmills: tips for using",
+    "url": "https://www.harvardhealth.org/blog/treadmills-are-versatile-exercise-equipment-if-you-know-how-to-use-them-2017042611642",
+    "marca": "L"
+   },
+   {
+    "cita": "Precor, s.f., manual 9.23, Treadmill Safety Features (montar a horcajadas)",
+    "url": "https://www.manualslib.com/manual/521530/Precor-9-23.html?page=13",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Dónde va exactamente el clip (cintura o playera): el manual sólo dice «a la ropa».",
+   "Arrancar parado a horcajadas en las orillas y entrar a 1 mph o menos: sólo manual Precor visto en buscador [B].",
+   "«Si necesitas agarrarte, baja velocidad o inclinación» (HSS): visto sólo en buscador [B]."
+  ],
+  "corregir": []
+ },
+ "trote_caminadora": {
+  "ajuste": [
+   "Engancha a tu ropa el clip del cordón de paro antes de empezar (Life Fitness).",
+   "Si te alejas, el cordón jala el imán y la banda se detiene; se reactiva al volver a ponerlo.",
+   "Súbete y bájate sólo con la banda detenida.",
+   "Deja libres unos 2 m detrás de la caminadora."
+  ],
+  "agarre": [
+   "Sin agarrarte: codos doblados a unos 90°, braceo adelante y atrás, sin cruzar el cuerpo.",
+   "Manos en puño suelto, hombros relajados y lejos de las orejas."
+  ],
+  "postura": [
+   "Mirada al horizonte, no a los pies.",
+   "Corre alto con una ligera inclinación al frente; ni tieso ni jorobado.",
+   "Cadera de frente y hombros parejos, sin ladearte."
+  ],
+  "recorrido": [
+   "Zancada corta y rápida; el pie cae debajo de tu cuerpo.",
+   "Rodilla un poco doblada al caer; pisa ligero y sin ruido.",
+   "Cadencia orientativa: 170 a 180 pasos por minuto; si vas abajo, sube un 5 %.",
+   "Calienta y termina con 5 a 10 minutos caminando."
+  ],
+  "respiracion": "Respira natural y rítmico; baja la velocidad si te quedas sin aire.",
+  "claves": [
+   "Mira al frente.",
+   "Pasos cortos y silenciosos.",
+   "Clip puesto siempre."
+  ],
+  "seguridad": [
+   "Si tropiezas: agarra los barandales y pon los pies en las plataformas de los lados.",
+   "Tenis con suela de hule; nunca descalzo. Agujetas, toalla y ropa suelta lejos de la banda.",
+   "Nunca camines ni trotes de espaldas.",
+   "Mareo, dolor o falta de aire: detente de inmediato."
+  ],
+  "foto": {
+   "pos1": "Jogging on a treadmill at mid-stance: foot landing under the hips, knee slightly bent, torso tall with slight forward lean, elbows bent 90 degrees",
+   "pos2": "Flight phase of the jog: opposite arm and leg forward, eyes on the horizon, shoulders relaxed, safety lanyard attached",
+   "musculos": "quadriceps, hamstrings, glutes, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, 2004, T9e Treadmill Operation Manual (M051-00K60-A062)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Treadmill/Life_Fitness_T_Series/9_OM_TR_T9E-xxxx-xx_M051-00K60-A062.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "HSS (K. Baird, ACSM-CEP, CSCS), 2024, Proper Running Form",
+    "url": "https://www.hss.edu/health-library/move-better/proper-running-form",
+    "marca": "L"
+   },
+   {
+    "cita": "Harvard Health (Dr. A. Tenforde), 2017, Treadmills: tips for using",
+    "url": "https://www.harvardhealth.org/blog/treadmills-are-versatile-exercise-equipment-if-you-know-how-to-use-them-2017042611642",
+    "marca": "L"
+   },
+   {
+    "cita": "Precor, s.f., manual 9.23, Treadmill Safety Features (montar a horcajadas)",
+    "url": "https://www.manualslib.com/manual/521530/Precor-9-23.html?page=13",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Dónde va exactamente el clip (cintura o playera): el manual sólo dice «a la ropa».",
+   "Arrancar parado a horcajadas en las orillas y entrar a 1 mph o menos: sólo manual Precor visto en buscador [B].",
+   "«Si necesitas agarrarte, baja velocidad o inclinación» (HSS): visto sólo en buscador [B].",
+   "Cadencia para principiantes: ACE da 162–168 y dice no forzar tu zancada natural (visto sólo en buscador [B])."
+  ],
+  "corregir": []
+ },
+ "eliptica_ej": {
+  "ajuste": [
+   "Sube de frente: toma el maneral de un lado y pon ese pie en su pedal.",
+   "Pasa la otra pierna, toma el otro maneral y pon el otro pie. Para bajar, al revés.",
+   "Elige programa y tiempo en el tablero; empieza a un ritmo cómodo."
+  ],
+  "agarre": [
+   "Manos cómodas en los manerales móviles.",
+   "Cuando el maneral viene hacia ti, el codo queda a unos 90°."
+  ],
+  "postura": [
+   "Espalda recta; no te dobles hacia adelante en la cintura.",
+   "Rodillas un poco dobladas siempre; no las trabes.",
+   "Pies apuntando al frente; las rodillas avanzan derechas, ni adentro ni afuera."
+  ],
+  "recorrido": [
+   "Empuja al frente el pie de arriba y jala atrás el de abajo, en círculo suave.",
+   "Los dos pies siempre en los pedales; el talón puede despegarse un poco.",
+   "Empieza con unos 10 minutos y sube poco a poco velocidad y resistencia."
+  ],
+  "respiracion": "Respira natural a un ritmo cómodo.",
+  "claves": [
+   "Espalda recta, rodillas suaves.",
+   "Empuja y jala los manerales junto con las piernas."
+  ],
+  "seguridad": [
+   "Si se te duermen los pies, pedalea hacia atrás un rato; si sigue, consulta (Cleveland Clinic).",
+   "No recomendada si tienes mal equilibrio o te cuesta subir escaleras (Cleveland Clinic)."
+  ],
+  "foto": {
+   "pos1": "Standing on an elliptical facing forward, both feet on the pedals pointing straight, hands on the moving handles, back straight, knees slightly bent",
+   "pos2": "Mid-stride: top foot pushing forward, bottom foot pulling back, near handle pulled toward the body with elbow at about 90 degrees, torso upright",
+   "musculos": "quadriceps, glutes, hamstrings, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, s.f., X3-0 Cross-Trainer manual, Correct Usage",
+    "url": "https://manualsonline.com/manuals/mfg/life_fitness/x30.html?p=15",
+    "marca": "L"
+   },
+   {
+    "cita": "Cleveland Clinic (K. Lawton, MEd), 2022, Treadmill or Elliptical?",
+    "url": "https://health.clevelandclinic.org/treadmill-or-elliptical-how-to-decide-whats-your-best-workout",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«No recargarse en el tablero» y cuánta resistencia usar: sólo blogs vistos en buscador; Mayo Clinic no abrió."
+  ],
+  "corregir": [
+   "La ficha dice «todo el pie apoyado»; Life Fitness permite que el talón se despegue un poco."
+  ]
+ },
+ "bici_estatica_ej": {
+  "ajuste": [
+   "De pie junto a la bici: sillín a la altura del hueso alto de la cadera (cresta ilíaca).",
+   "Sentado, talón en el pedal abajo (a las 6): la pierna queda recta.",
+   "Al pedalear con la punta: rodilla un poco doblada abajo, nunca trabada.",
+   "Avance: pedales a las 3 y las 9; la rótula de adelante queda sobre el eje del pedal."
+  ],
+  "agarre": [
+   "Manubrio donde mantengas la espalda neutra; si la espalda se redondea, está muy bajo.",
+   "Codos un poco doblados, hombros lejos de las orejas, agarre suelto."
+  ],
+  "postura": [
+   "Bola del pie (no el arco) sobre el eje del pedal; correas ajustadas.",
+   "Rodilla alineada con la mitad del pie.",
+   "Espalda larga y abdomen activo; poco peso en las manos."
+  ],
+  "recorrido": [
+   "Ángulo de rodilla con el pedal abajo: las fuentes van de 5–10° a 25–35° de flexión.",
+   "Prueba: sin pies en pedales, la punta del pie apenas toca el piso (HSS).",
+   "Pedaleo redondo y parejo."
+  ],
+  "respiracion": "Respira natural y continuo.",
+  "claves": [
+   "Sillín a la cadera, rodilla suave abajo.",
+   "Si la cadera se mece, bájalo; si la rodilla va muy doblada, súbelo."
+  ],
+  "seguridad": [
+   "Sillín bajo: molestia al frente de la rodilla. Sillín alto: la cadera se mece y duele atrás.",
+   "Pantalla muy alta por mucho rato cansa el cuello; no la mires todo el tiempo."
+  ],
+  "foto": {
+   "pos1": "Seated on an upright stationary bike, one pedal at the bottom (6 o'clock) with the knee slightly bent about 25-35 degrees, ball of the foot over the pedal axle",
+   "pos2": "Cranks horizontal (3 and 9 o'clock): front kneecap directly above the pedal axle, elbows slightly bent, spine neutral",
+   "musculos": "quadriceps, glutes, hamstrings, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "HSS (A. Karp, MS, ATC), 2020, How to Set Up an Exercise (or Spin) Bike",
+    "url": "https://www.hss.edu/health-library/move-better/set-up-exercise-bike",
+    "marca": "L"
+   },
+   {
+    "cita": "Bini R, Hume PA, Croft JL, 2011, Sports Med 41(6):463-76, saddle height and knee injury risk (PMID 21615188)",
+    "url": "https://read.qxmd.com/read/21615188/effects-of-bicycle-saddle-height-on-knee-injury-risk-and-cycling-performance",
+    "marca": "R"
+   },
+   {
+    "cita": "Holliday W, Swart J, 2021, Sports Med Health Sci 3(2):93-100, determinants for bicycle configuration",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219349",
+    "marca": "L"
+   },
+   {
+    "cita": "Yoke M, Armbruster C, s.f., Methods of Group Exercise Instruction 4.ª ed. (extracto Human Kinetics)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/positioning-alignmentand-safety-in-group-cycling-classes",
+    "marca": "L"
+   },
+   {
+    "cita": "Spinning (Mad Dogg Athletics), 2018, Get Ready to Ride: Bike Setup",
+    "url": "https://spinning.com/spinlife/get-ready-to-ride-bike-setup/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Rótula sobre el eje del pedal» y la altura del manubrio son guías de uso; no están validadas (Holliday 2021).",
+   "La revisión de Bini 2011 (25–30°) se leyó sólo en resumen [R]."
+  ],
+  "corregir": []
+ },
+ "spinning_ej": {
+  "ajuste": [
+   "De pie junto al sillín, sube la pierna de adentro a 90°: el sillín queda al ras de lo alto del muslo.",
+   "Con el pedal abajo: rodilla doblada 25–35° (Spinning); nunca trabada.",
+   "Avance: pedales parejos (3 y 9); la rótula de adelante sobre el eje del pedal.",
+   "Manubrio a la altura del sillín, o más alto si molesta la espalda (principiantes: alto)."
+  ],
+  "agarre": [
+   "Agarre suelto, muñecas neutras, codos un poco doblados; cambia de posición las manos."
+  ],
+  "postura": [
+   "Bola del pie sobre el eje del pedal; correas o calas bien sujetas.",
+   "Espalda neutra; no metas la cadera ni te jorobes.",
+   "Omóplatos abajo y un poco atrás; hombros lejos de las orejas."
+  ],
+  "recorrido": [
+   "Empuja en todo el círculo, no sólo hacia abajo.",
+   "Perilla: a la derecha sube la resistencia, a la izquierda la baja.",
+   "Sentado derecho o inclinado unos 45° al frente: las dos son espalda neutra."
+  ],
+  "respiracion": "Respira natural y continuo.",
+  "claves": [
+   "Ajusta antes de subirte.",
+   "Rodilla suave abajo, cadera quieta.",
+   "Pies en los pedales hasta que paren."
+  ],
+  "seguridad": [
+   "Para frenar: presiona la perilla de resistencia hacia abajo.",
+   "Es piñón fijo: los pedales siguen girando; no saques los pies hasta que paren.",
+   "Sillín bajo: dolor al frente de la rodilla. Alto: cadera que se mece y dolor atrás.",
+   "Dolor de rodilla, tobillo o espalda suele ser mal ajuste: revísalo."
+  ],
+  "foto": {
+   "pos1": "Seated on an indoor cycling bike, pedal at the bottom of the stroke with a 25-35 degree knee bend, handlebar level with the saddle, slight elbow bend",
+   "pos2": "Pedals level: forward kneecap directly above the pedal spindle, ball of the foot over the spindle, neutral spine with a forward hip hinge",
+   "musculos": "quadriceps, glutes, hamstrings, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Spinning (Mad Dogg Athletics), 2018, Get Ready to Ride: Bike Setup",
+    "url": "https://spinning.com/spinlife/get-ready-to-ride-bike-setup/",
+    "marca": "L"
+   },
+   {
+    "cita": "Yoke M, Armbruster C, s.f., Methods of Group Exercise Instruction 4.ª ed. (extracto Human Kinetics)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/positioning-alignmentand-safety-in-group-cycling-classes",
+    "marca": "L"
+   },
+   {
+    "cita": "HSS (A. Karp, MS, ATC), 2020, How to Set Up an Exercise (or Spin) Bike",
+    "url": "https://www.hss.edu/health-library/move-better/set-up-exercise-bike",
+    "marca": "L"
+   },
+   {
+    "cita": "Bini R, Hume PA, Croft JL, 2011, Sports Med 41(6):463-76, saddle height and knee injury risk (PMID 21615188)",
+    "url": "https://read.qxmd.com/read/21615188/effects-of-bicycle-saddle-height-on-knee-injury-risk-and-cycling-performance",
+    "marca": "R"
+   },
+   {
+    "cita": "Holliday W, Swart J, 2021, Sports Med Health Sci 3(2):93-100, determinants for bicycle configuration",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9219349",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Postura de pie sobre los pedales: no se leyó fuente.",
+   "Rótula sobre el eje y altura de manubrio: guías de uso, sin validación científica (Holliday 2021)."
+  ],
+  "corregir": []
+ },
+ "escaladora_ej": {
+  "ajuste": [
+   "Empieza en un nivel que puedas seguir sin colgarte."
+  ],
+  "agarre": [
+   "Yemas de los dedos apenas apoyadas en el barandal: sólo equilibrio.",
+   "Si tienes que agarrarte fuerte para seguir el ritmo, baja el nivel."
+  ],
+  "postura": [
+   "Erguido con una ligera inclinación al frente desde la cadera.",
+   "No te pongas tieso ni trabes las rodillas.",
+   "Todo el pie sobre el escalón o pedal, no sólo la punta."
+  ],
+  "recorrido": [
+   "Pasos parejos y medianamente profundos.",
+   "Evita los brinquitos cortos y rápidos: cargan la pantorrilla."
+  ],
+  "respiracion": "Respira natural; si no puedes hablar, baja el nivel.",
+  "claves": [
+   "Dedos ligeros en el barandal.",
+   "Pie completo, paso completo."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing upright on a stair climber, slight forward lean from the hips, fingertips resting lightly on the rails, whole foot on the step",
+   "pos2": "Mid-step: one knee raised to the next step with the whole foot planted, the other leg extending, torso upright, light grip",
+   "musculos": "glutes, quadriceps, calves, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Dummies.com, 2016, How to Use a Stair-Climber",
+    "url": "https://www.dummies.com/article/body-mind-spirit/physical-health-well-being/exercise-movement/cardio/how-to-use-a-stair-climber-198441",
+    "marca": "L"
+   },
+   {
+    "cita": "StairMaster, s.f., StepMill SM916 Owner's Manual (subir/bajar con barandal, STOP)",
+    "url": "https://keystonefitness.ca/wp-content/uploads/2023/07/StairMaster-SM916-StepMill-Owners-Manual.pdf",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Subir y bajar agarrado, y pulsar STOP y esperar a que pare: manual StairMaster visto sólo en buscador [B].",
+   "La fuente leída es divulgación (Dummies), no un manual ni un organismo."
+  ],
+  "corregir": []
+ },
+ "remo_ergometro": {
+  "ajuste": [
+   "Palanca (damper) entre 3 y 5; más alto no es «más nivel», sólo te cansa antes.",
+   "Correa cruzando la parte más ancha del pie (la bola).",
+   "Pie grande o espinilla larga: baja el apoyo. Pie chico o descalzo: súbelo.",
+   "Tenis de suela delgada y plana."
+  ],
+  "agarre": [
+   "Agarre suelto: dedos envolviendo el maneral y pulgares por debajo.",
+   "Muñecas planas y relajadas todo el tiempo."
+  ],
+  "postura": [
+   "Inicio (ataque): brazos rectos, hombros parejos y adelante de la cadera.",
+   "Espinillas verticales, no más allá; el talón puede despegarse.",
+   "Final: piernas estiradas, tronco apenas inclinado atrás, maneral debajo de las costillas.",
+   "Hombros bajos y relajados; cabeza neutra."
+  ],
+  "recorrido": [
+   "Jalón: primero empuja con las piernas, luego el tronco pasa la vertical, al final los brazos.",
+   "Regreso: estira los brazos, inclina el tronco desde la cadera.",
+   "Cuando las manos pasen las rodillas, dobla las rodillas y deslízate al frente.",
+   "Las manos van y vienen en línea recta."
+  ],
+  "respiracion": "Respira parejo con cada palada; no aguantes el aire.",
+  "claves": [
+   "Piernas, tronco, brazos. Brazos, tronco, piernas.",
+   "Maneral y asiento se mueven juntos.",
+   "El regreso es tu descanso."
+  ],
+  "seguridad": [
+   "No dobles los brazos antes de empujar con las piernas.",
+   "No te eches muy atrás al final ni te avientes al frente al inicio.",
+   "No jales de las correas con los pies: el abdomen sostiene el final.",
+   "Sube el tiempo poco a poco: primero salen ampollas en las manos."
+  ],
+  "foto": {
+   "pos1": "Catch position on a rowing machine: shins vertical, arms straight, torso leaning forward from the hips with shoulders in front of the hips, head neutral",
+   "pos2": "Finish position: legs extended, torso leaning slightly back, handle held lightly just below the ribs, wrists flat, shoulders low",
+   "musculos": "quadriceps, glutes, latissimus dorsi, rhomboids, biceps, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Concept2, s.f., Rowing Technique",
+    "url": "https://www.concept2.com/training/rowing-technique",
+    "marca": "L"
+   },
+   {
+    "cita": "Concept2, s.f., Damper Setting 101",
+    "url": "https://www.concept2.com/training/articles/damper-setting",
+    "marca": "L"
+   },
+   {
+    "cita": "Concept2, s.f., Find Your Optimal Foot Position on the RowErg",
+    "url": "https://www.concept2.com/blog/find-your-optimal-foot-position-on-the-rowerg",
+    "marca": "L"
+   },
+   {
+    "cita": "Concept2, s.f., Improve Your Rowing Technique (errores comunes)",
+    "url": "https://www.concept2.com/training/improve-your-rowing-technique",
+    "marca": "L"
+   },
+   {
+    "cita": "Concept2, s.f., Getting Comfortable on the RowErg",
+    "url": "https://www.concept2.com/training/articles/getting-comfortable-on-the-rowerg",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Paladas por minuto para principiante y las posiciones «11 y 1 del reloj»: no están en las páginas leídas.",
+   "«No redondear la espalda»: Concept2 habla de inclinarse desde la cadera, no usa esa frase."
+  ],
+  "corregir": [
+   "Precisar «resistencia media» como palanca 3 a 5 (Concept2)."
+  ]
+ },
+ "saltar_cuerda": {
+  "ajuste": [
+   "Párate con los dos pies juntos en el centro de la cuerda y jala los mangos hacia arriba.",
+   "El cable (sin contar el mango) debe llegar entre el esternón y las axilas.",
+   "Principiante: más larga, hacia las axilas, o tu estatura más unos 90 cm.",
+   "Si sobra, córtala o hazle un nudo para que no se enrede."
+  ],
+  "agarre": [
+   "Un mango en cada mano; brazos pegados al cuerpo, codos un poco doblados."
+  ],
+  "postura": [
+   "Hombros atrás, pecho arriba, postura atlética.",
+   "Rodillas un poco dobladas al caer."
+  ],
+  "recorrido": [
+   "Brinquitos ligeros y bajos; sube poco a poco.",
+   "Cae suave: primero la bola del pie y deja que el talón baje al piso.",
+   "Principiante: 15 segundos saltando y 15 de descanso."
+  ],
+  "respiracion": "Respira natural y rítmico.",
+  "claves": [
+   "Saltos chiquitos.",
+   "Brazos pegados.",
+   "Cuerda larga para aprender; más corta gira más rápido."
+  ],
+  "seguridad": [
+   "Calienta antes; es ejercicio de impacto: empieza con poco.",
+   "Espacio libre para girar la cuerda sin pegarle a nada."
+  ],
+  "foto": {
+   "pos1": "Rope sizing check: standing with both feet together on the middle of the rope, handles pulled up taut, cable ends reaching between sternum and armpits",
+   "pos2": "Jumping: feet a few centimeters off the floor, landing on the balls of the feet, elbows close to the body, shoulders back, rope passing under the feet",
+   "musculos": "calves, quadriceps, shoulders, forearms",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE (M. Martin, CSCS), 2015, Calorie-Burning Jump Rope Workout",
+    "url": "https://www.acefitness.org/resources/everyone/blog/5408/calorie-burning-jump-rope-workout/",
+    "marca": "L"
+   },
+   {
+    "cita": "Nike (C. Tak), s.f., How to Find the Right Jump Rope Length",
+    "url": "https://www.nike.com/a/jump-rope-size-length",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE (P. McCall, CSCS), 2017, 7 Health Benefits of Jumping Rope",
+    "url": "https://www.acefitness.org/resources/everyone/blog/6395/7-health-benefits-of-jumping-rope/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Girar con las muñecas y no con los hombros: ACE lo dice en artículos vistos sólo en buscador [B].",
+   "Altura del salto en centímetros y tipo de piso: sin fuente leída.",
+   "Otras medidas de ACE (mangos al pecho; doblada a la mitad llega al hombro): sólo buscador [B]."
+  ],
+  "corregir": [
+   "La ficha pone «caer con los talones» como error; ACE: cae con la bola y deja bajar el talón. El error es caer primero de talón."
+  ]
+ },
+ "cuerdas_batalla_ej": {
+  "ajuste": [
+   "Cuerda bien amarrada al ancla por la mitad.",
+   "Toma una punta en cada mano, con las dos líneas de cuerda frente a ti."
+  ],
+  "agarre": [
+   "Palmas hacia abajo (biblioteca ACE); el estudio de ACE usó palmas viéndose. Las dos valen."
+  ],
+  "postura": [
+   "Pies al ancho de los hombros.",
+   "Cadera y rodillas un poco dobladas.",
+   "Codos cerca del cuerpo."
+  ],
+  "recorrido": [
+   "Olas alternas: sube rápido un brazo y azótalo; mientras baja, sube el otro.",
+   "Olas dobles: sube las dos puntas a la vez y azótalas al piso.",
+   "Bloques de 15 segundos fuertes y 45 de descanso activo (protocolo del estudio ACE).",
+   "Si eres nuevo: una sola vuelta por ejercicio."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Latigazo rápido hacia abajo.",
+   "Rodillas suaves, codos pegados."
+  ],
+  "seguridad": [
+   "Es intensidad vigorosa: en el estudio el pulso promedió 79 % del máximo. Calienta 5 minutos."
+  ],
+  "foto": {
+   "pos1": "Standing facing the anchor, feet shoulder-width, hips and knees slightly bent, one rope end in each hand, elbows close to the body, both ropes straight ahead",
+   "pos2": "Alternating waves: one arm snapped down while the other is raised, visible waves travelling along both ropes, torso stable",
+   "musculos": "deltoids, latissimus dorsi, forearms, rectus abdominis, glutes",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s.f., Exercise Library: Asynchronous Waves",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/376/asynchronous-waves/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s.f., Exercise Library: Simultaneous Waves",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/374/simultaneous-waves/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE (Iwen, Porcari et al.), 2020, Relative Intensity and Energy Expenditure of Battle Rope Exercise",
+    "url": "https://www.acefitness.org/continuing-education/certified/may-2020/7526/ace-sponsored-research-the-relative-intensity-and-energy-expenditure-of-battle-rope-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, 2023, Battle Rope Ready: A Research-based Workout",
+    "url": "https://www.acefitness.org/continuing-education/certified/march-2023/8267/battle-rope-ready-a-research-based-workout",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Más cerca del ancla = más pesado»: ACE sólo dice que la posición del ancla cambia la intensidad.",
+   "El estudio se hizo en 14 hombres jóvenes con experiencia; no hay dosis probada para novatos.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": [
+   "La ficha dice «media sentadilla»; ACE pide cadera y rodillas sólo un poco dobladas.",
+   "«Acércate al ancla para hacerlo más pesado» (ficha y equipo.json) queda sin respaldo leído."
+  ]
+ },
+ "bici_aire_ej": {
+  "ajuste": [
+   "Sillín: afloja la perilla, jala el perno, sube o baja el poste y suelta; jálalo para ver que trabó.",
+   "Altura: con el talón en el pedal abajo la pierna queda recta.",
+   "Al pedalear con la bola del pie, la rodilla queda un poco doblada abajo.",
+   "Distancia: con el maneral en su punto más lejano, el codo queda apenas doblado."
+  ],
+  "agarre": [
+   "Brazo muy estirado: adelanta el sillín. Codo muy doblado: recórrelo atrás."
+  ],
+  "postura": [
+   "No tan atrás que tengas que redondear los hombros para alcanzar los manerales.",
+   "Sillín más cerca: tronco más derecho y más trabajo de piernas.",
+   "Sillín más atrás: más espalda alta, hombros, glúteo y femoral."
+  ],
+  "recorrido": [
+   "Empuja y jala los manerales mientras pedaleas.",
+   "Señal de sillín alto: la cadera se mece de lado a lado.",
+   "Señal de sillín bajo: rodillas apretadas en lo alto de la pedaleada."
+  ],
+  "respiracion": "Respira natural y continuo.",
+  "claves": [
+   "Ajusta altura y distancia antes de arrancar.",
+   "Cadera quieta sobre el sillín."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated on an air bike, one pedal at the bottom with a slight knee bend, hands on the moving handles, far handle reached with a slight elbow bend",
+   "pos2": "Mid-stroke: one arm pushing and the other pulling in time with the pedals, torso upright, hips level on the saddle",
+   "musculos": "quadriceps, glutes, hamstrings, deltoids, latissimus dorsi",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "REP Fitness (R. MacPherson, CSCS), 2026, The One Mistake Almost Every Air Bike User Makes (guía de tienda)",
+    "url": "https://uk.repfitness.com/blogs/guides/the-one-mistake-almost-every-air-bike-user-makes",
+    "marca": "L"
+   },
+   {
+    "cita": "Assault Fitness, 2022, AssaultBike Classic Owner's Manual #23-AS-100-1",
+    "url": "https://resources.fitshop.com/pdf/assault/Assualt%20Bike%20Classic%202023%20Manual.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Postura y altura de sillín salen de una guía de tienda (REP); el manual de Assault sólo explica el mecanismo.",
+   "«No bajar con los pedales girando» y ritmo de intervalos: sin fuente leída hoy."
+  ],
+  "corregir": []
+ },
+ "burpee": {
+  "ajuste": [],
+  "agarre": [
+   "Palmas en el piso frente a los pies.",
+   "En la plancha: muñecas, codos y hombros en una misma línea; manos no muy adelante."
+  ],
+  "postura": [
+   "Inicio de pie: pies al ancho de los hombros, espalda recta, pecho arriba.",
+   "En la sentadilla: pies planos, no en puntas.",
+   "En la plancha: línea recta de hombros a talones, brazos estirados, mirada un poco al frente."
+  ],
+  "recorrido": [
+   "Sentadilla y manos al piso; lanza los pies atrás a plancha alta.",
+   "Opcional: baja el pecho como lagartija y sube, cuerpo recto.",
+   "Brinca los pies hacia las manos y cae con los pies planos.",
+   "Sube los brazos y salta; cae de pie y repite."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Pies planos al agacharte.",
+   "Tabla recta en la plancha.",
+   "Hazlo a tu nivel."
+  ],
+  "seguridad": [
+   "Más fácil: quita el salto final, la lagartija o las dos cosas."
+  ],
+  "foto": {
+   "pos1": "Deep squat with feet flat and shoulder-width apart, palms on the floor in front of the feet",
+   "pos2": "High plank: arms locked, wrists under shoulders, straight line from shoulders to heels, gaze slightly ahead",
+   "musculos": "quadriceps, glutes, pectorals, deltoids, triceps, rectus abdominis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cleveland Clinic (G. Nykor, RKin, CPT), 2022, How to Correctly Do a Burpee",
+    "url": "https://health.clevelandclinic.org/how-to-do-burpee",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Caminar los pies» en vez de saltar (ficha): Cleveland Clinic no lo menciona.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "saltos_tijera": {
+  "ajuste": [
+   "Deja espacio para abrir brazos y piernas sin pegarle a nada."
+  ],
+  "agarre": [],
+  "postura": [
+   "Inicio: pies juntos, brazos a los lados, tronco derecho y abdomen firme."
+  ],
+  "recorrido": [
+   "Salta abriendo las piernas y sube los brazos sobre la cabeza.",
+   "Cae con los pies al ancho de la cadera y los brazos arriba.",
+   "Salta de regreso a pies juntos bajando los brazos y sigue sin pausa."
+  ],
+  "respiracion": "Sin patrón en la fuente: respira parejo y no aguantes el aire.",
+  "claves": [
+   "Cae suave y sin ruido.",
+   "Rodillas dobladas al caer, nunca tiesas."
+  ],
+  "seguridad": [
+   "Si ya estás cansado y caes duro o sin control, para.",
+   "Más fácil: paso lateral en vez de salto, o menos movimiento de brazos."
+  ],
+  "foto": {
+   "pos1": "Standing upright, feet together, arms at the sides, core braced",
+   "pos2": "Landed with feet hip-width or wider apart, knees slightly bent, arms raised overhead",
+   "musculos": "quadriceps, glutes, calves, deltoids",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "NASM, s.f., Exercise Library: Jumping Jacks",
+    "url": "https://www.nasm.org/resource-center/exercise-library/jumping-jacks",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Apertura exacta de pies: NASM dice ancho de cadera; otras guías (sólo buscador) dicen hombros o más.",
+   "Patrón de respiración: la fuente leída no lo da."
+  ],
+  "corregir": []
+ },
+ "bici_reclinada_ej": {
+  "ajuste": [
+   "Jala la palanca del lado derecho del asiento, deslízalo y suelta hasta que el perno trabe.",
+   "Mece el asiento para comprobar que quedó fijo.",
+   "Con la bola del pie en el pedal más lejano, la rodilla queda un poco doblada.",
+   "No ajustes el asiento mientras pedaleas."
+  ],
+  "agarre": [
+   "Manos en los manerales laterales; sólo acompañan."
+  ],
+  "postura": [
+   "Bola del pie sobre el pedal.",
+   "Siéntate de modo que pedalees sin resbalarte ni moverte en el asiento."
+  ],
+  "recorrido": [
+   "Pedalea sin trabar la rodilla en el punto más lejano.",
+   "Si tienes que estirarte o te deslizas para alcanzar el pedal, acerca el asiento."
+  ],
+  "respiracion": "Respira natural y continuo.",
+  "claves": [
+   "Rodilla suave en el punto más lejano.",
+   "Asiento trabado antes de pedalear."
+  ],
+  "seguridad": [
+   "Un perno mal metido puede soltarse y lastimarte: revísalo."
+  ],
+  "foto": {
+   "pos1": "Seated on a recumbent bike, back against the backrest, ball of the foot on the pedal at its farthest point with the knee slightly bent",
+   "pos2": "Opposite leg extended to the farthest pedal position with a slight knee bend, hips still on the seat, hands on the side handles",
+   "musculos": "quadriceps, glutes, hamstrings, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, s.f., R3 Lifecycle (reclinada) User Manual, p. 9",
+    "url": "https://www.manualsdir.com/manuals/165186/life-fitness-r3.html?page=9",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Espalda apoyada todo el tiempo» (ficha): no viene en la página leída del manual.",
+   "Asiento muy cerca carga rodilla y cuádriceps; muy lejos irrita por estirarse: otro manual Life Fitness visto en buscador [B]."
+  ],
+  "corregir": []
+ }
+}

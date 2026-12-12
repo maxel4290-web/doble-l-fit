@@ -1,0 +1,15 @@
+{
+  "name": "Doble L Fit",
+  "short_name": "Doble L Fit",
+  "description": "Tu rutina y tu dieta, armadas con evidencia.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0a12",
+  "theme_color": "#0c0a12",
+  "icons": [
+    { "src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

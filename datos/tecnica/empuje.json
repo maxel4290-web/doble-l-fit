@@ -1,0 +1,2790 @@
+{
+ "press_banca": {
+  "ajuste": [
+   "Ganchos: al tomar la barra los codos quedan un poco doblados. Brazos rectos = muy alto; si haces media repetición = muy bajo.",
+   "Acuéstate con los ojos bajo la barra o apenas adelante de ella; así no pega en los ganchos al subir.",
+   "Seguros del rack apenas abajo de tu pecho inflado: en una repetición buena la barra no los toca.",
+   "Mismos discos en los dos lados. Con peso exigente pide ayudante aunque tengas seguros."
+  ],
+  "agarre": [
+   "Manos por arriba, un poco más abiertas que los hombros: cerca de 1.5 veces el ancho de hombros para empezar.",
+   "Con la barra en el pecho, los antebrazos quedan verticales vistos de frente. Si se abren hacia afuera, cierra el agarre.",
+   "Pulgar SIEMPRE abrazando la barra. El agarre sin pulgar deja que la barra resbale hacia ti.",
+   "Barra abajo en la palma, cerca de la muñeca, y muñeca recta sobre el codo; no doblada hacia atrás."
+  ],
+  "postura": [
+   "Cinco apoyos todo el tiempo: cabeza, espalda alta y glúteos en el banco, los dos pies planos en el piso.",
+   "Junta los omóplatos y llévalos hacia abajo antes de sacar la barra. Mantenlos así toda la serie.",
+   "Arco natural en la espalda baja: cabe una mano plana entre la cintura y el banco. Glúteos pegados.",
+   "Pies separados y firmes. Si no alcanzas el piso, súbelos a unos discos o a una plataforma."
+  ],
+  "recorrido": [
+   "Saca la barra con los codos rectos y llévala hasta que quede sobre los hombros.",
+   "Baja con control a tocar suave entre la línea de los pezones y la parte baja del esternón.",
+   "Codos a unos 45°–70° del cuerpo: ni pegados a las costillas ni abiertos a 90°. Principiante: cerca de 45°.",
+   "Sube en diagonal leve: del pecho hacia arriba y hacia la cara, hasta quedar otra vez sobre los hombros."
+  ],
+  "respiracion": "Toma aire arriba, baja con el aire adentro o inhalando, y suelta al empujar o al terminar de subir; no aguantes varias repeticiones.",
+  "claves": [
+   "Omóplatos juntos y abajo, pecho arriba.",
+   "Toca el pecho, no rebotes.",
+   "Para guardar: codos rectos, barra atrás hasta tocar los postes y entonces bájala a los ganchos."
+  ],
+  "seguridad": [
+   "Si fallas con seguros: baja la barra al pecho, aplana el pecho, déjala en los seguros y sal por debajo.",
+   "No rebotes la barra en el pecho ni despegues glúteos o cabeza del banco.",
+   "Agarres muy abiertos (2 veces el ancho de hombros o más) cargan más el hombro; no hacen falta para empezar.",
+   "Baja siempre con control: bajar rápido puede forzar el hombro."
+  ],
+  "foto": {
+   "pos1": "Lying on flat bench, five-point contact, eyes under the racked bar, closed overhand grip about 1.5x shoulder width, bar locked out directly above the shoulder joints, shoulder blades retracted",
+   "pos2": "Bar lightly touching the chest between nipple line and lower sternum, forearms vertical, elbows about 45-70 degrees from torso, wrists stacked over elbows, glutes and feet planted",
+   "musculos": "pectoralis major (sternal and clavicular heads), anterior deltoid, triceps brachii",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching fundamental movement patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "IPF, 2026, Technical Rulebook: reglas del press de banca (copia de la federación irlandesa)",
+    "url": "https://www.irishpowerliftingfederation.com/wp-content/uploads/2026/03/2026-IPF-Technical-Rulebook-effective-01-March-2026-v3.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Bench Press Analysis (agarre, codos, escápulas, sacar y guardar la barra)",
+    "url": "https://exrx.net/Kinesiology/BenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Barbell Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BBBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Chest Press (barra)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM, s/f, Exercise Library: Barbell Bench Press",
+    "url": "https://www.nasm.org/resource-center/exercise-library/barbell-bench-press",
+    "marca": "L"
+   },
+   {
+    "cita": "Sandler (Human Kinetics), s/f, Fundamental Weight Training: extracto del press de banca",
+    "url": "https://us.humankinetics.com/blogs/excerpt/learn-proper-bench-press-technique",
+    "marca": "L"
+   },
+   {
+    "cita": "Nuckols (Stronger by Science), s/f, How to Bench (guía de entrenador, no organismo)",
+    "url": "https://www.strongerbyscience.com/how-to-bench/",
+    "marca": "L"
+   },
+   {
+    "cita": "StrongLifts, s/f, How to Bench Press (guía de divulgación, no organismo)",
+    "url": "https://stronglifts.com/bench-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lockie y cols., 2017, Close-grip vs traditional bench press, Sports 5(3):46",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5968970",
+    "marca": "L"
+   },
+   {
+    "cita": "Muyor y cols., 2023, Horizontal bench press vs seated chest press, J Hum Kinet 87",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203828/",
+    "marca": "L"
+   },
+   {
+    "cita": "Green y Comfort, 2007, Grip width on bench press performance and injury risk, SCJ 29(5) (citado por Lockie, Muyor y ExRx)",
+    "url": "https://salford-repository.worktribe.com/output/1804489/the-affect-of-grip-width-on-bench-press-performance-and-risk-of-injury",
+    "marca": "B"
+   },
+   {
+    "cita": "Kolber y cols., 2010, Shoulder injuries attributed to resistance training: a brief review, JSCR",
+    "url": "https://doi.org/10.1519/jsc.0b013e3181dc4330",
+    "marca": "R"
+   },
+   {
+    "cita": "Starting Strength, s/f, The importance of using safeties in the squat and bench press",
+    "url": "https://startingstrength.com/article/the-importance-of-using-safeties-in-the-squat-and-bench-press",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Usar o no collarines cuando haces banca a solas sin seguros: no hallé una fuente abierta que lo resuelva.",
+   "Altura exacta de los ganchos en centímetros: las guías sólo dan la referencia de «codos un poco doblados».",
+   "Postura del ayudante (agarre alterno, ayudar a sacar la barra): sólo la vi en resúmenes de terceros del manual NSCA."
+  ],
+  "corregir": [
+   "«Agarre cerrado» se puede leer como manos juntas; mejor «agarre con el pulgar abrazando la barra».",
+   "«Pecho medio»: las fuentes dan un rango, de la línea de los pezones a la parte baja del esternón."
+  ]
+ },
+ "press_banca_inclinado": {
+  "ajuste": [
+   "Respaldo a unos 30°: ahí trabajó más la parte alta del pecho. De 45° para arriba trabaja más el hombro.",
+   "Ganchos a una altura que alcances con los codos un poco doblados, sin despegar los omóplatos.",
+   "Si el banco es ajustable, sube un poco el asiento para no resbalarte hacia abajo."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando la barra, cerca de 1.5 veces el ancho de hombros.",
+   "Muñecas rectas encima de los codos. Un agarre muy abierto recorta el recorrido."
+  ],
+  "postura": [
+   "Cabeza, espalda alta y glúteos en el banco; pies planos en el piso.",
+   "Omóplatos juntos y abajo; no arquees tanto que el pecho quede plano como en banca normal."
+  ],
+  "recorrido": [
+   "Saca la barra y déjala sobre los hombros con los brazos estirados.",
+   "Baja con control a la parte alta del pecho, abajo de las clavículas; nunca hacia el cuello.",
+   "Empuja hasta estirar los brazos sin rebotar."
+  ],
+  "respiracion": "Toma aire al bajar y suelta al empujar.",
+  "claves": [
+   "Barra al pecho alto, no al cuello.",
+   "Antebrazos verticales.",
+   "Glúteos pegados al asiento."
+  ],
+  "seguridad": [
+   "Con peso exigente usa ayudante o seguros: la barra queda sobre la cara y el cuello."
+  ],
+  "foto": {
+   "pos1": "Lying on a 30-degree incline bench, closed overhand grip about 1.5x shoulder width, bar locked out above the shoulders, feet flat",
+   "pos2": "Bar lowered to the upper chest just below the clavicles, forearms vertical, elbows under the bar, back and glutes on the pad",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Incline Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/BBInclineBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Bench Press Analysis (agarre, codos, escápulas, sacar y guardar la barra)",
+    "url": "https://exrx.net/Kinesiology/BenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Rodríguez-Ridao y cols., 2020, Five bench inclinations EMG, IJERPH 17(19):7339",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lauver y cols., 2016, Bench angle and muscular activation, Eur J Sport Sci 16(3)",
+    "url": "https://doi.org/10.1080/17461391.2015.1022605",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Incline Chest Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Punto exacto de contacto en el inclinado: ExRx sólo dice «pecho»; su análisis sugiere agarre de 1.5 y pecho bajo."
+  ],
+  "corregir": [
+   "ACE pone el banco inclinado entre 45° y 60°; los estudios de EMG leídos favorecen 30° para pecho alto. Dejar 30°–45° y decirlo."
+  ]
+ },
+ "press_banca_declinado": {
+  "ajuste": [
+   "Traba los pies bajo los rodillos antes de acostarte.",
+   "Ganchos al alcance con los codos un poco doblados. Pide que te pasen la barra si puedes."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando la barra, un poco más abierto que los hombros.",
+   "Muñecas rectas sobre los codos."
+  ],
+  "postura": [
+   "Espalda y cabeza apoyadas; piernas trabadas todo el tiempo.",
+   "Omóplatos juntos y abajo."
+  ],
+  "recorrido": [
+   "Saca la barra y déjala sobre el pecho con los brazos estirados.",
+   "Baja con control a tocar la parte baja del pecho y empuja hasta estirar."
+  ],
+  "respiracion": "Toma aire al bajar y suelta al empujar.",
+  "claves": [
+   "Piernas trabadas primero.",
+   "Barra al pecho bajo, lejos del cuello.",
+   "Levántate despacio al terminar."
+  ],
+  "seguridad": [
+   "No lo hagas a solas con peso alto: con las piernas trabadas no puedes salir de abajo de la barra.",
+   "Al terminar siéntate despacio; puedes marearte por estar con la cabeza abajo."
+  ],
+  "foto": {
+   "pos1": "Lying on a decline bench, feet locked under the leg pads, closed overhand grip slightly wider than shoulders, bar locked out above the chest",
+   "pos2": "Bar touching the lower chest, forearms vertical, elbows about 45-70 degrees from torso",
+   "musculos": "pectoralis major (sternal head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Decline Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BBDeclineBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Bench Press Analysis (agarre, codos, escápulas, sacar y guardar la barra)",
+    "url": "https://exrx.net/Kinesiology/BenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Lauver y cols., 2016, Bench angle and muscular activation, Eur J Sport Sci 16(3)",
+    "url": "https://doi.org/10.1080/17461391.2015.1022605",
+    "marca": "R"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching fundamental movement patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Grados exactos del declinado (se suele decir 15°–30°): Lauver usó –15°; no hallé guía de ajuste.",
+   "El mareo al levantarse y el riesgo de fallar a solas: avisos comunes de coach; sin fuente leída."
+  ],
+  "corregir": []
+ },
+ "press_mancuernas": {
+  "ajuste": [
+   "Banco plano. Siéntate en la orilla con las mancuernas paradas sobre los muslos, cerca de las rodillas.",
+   "Acuéstate y ayúdate con las rodillas para llevar las mancuernas a los lados del pecho."
+  ],
+  "agarre": [
+   "Palmas hacia los pies, pulgar abrazando el mango.",
+   "Muñeca recta: la mancuerna queda encima del codo, no vencida hacia atrás."
+  ],
+  "postura": [
+   "Cabeza, hombros y glúteos en el banco; pies planos en el piso o en una plataforma.",
+   "Omóplatos hacia atrás y abajo, apretados contra el banco."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados y las mancuernas sobre los hombros.",
+   "Baja juntas y con control hacia los lados del pecho, a la altura del pecho medio, hasta sentir un estirón leve.",
+   "Sube en arco suave: abajo van abiertas, arriba terminan sobre los hombros sin chocar."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Antebrazos verticales, codo debajo de la mancuerna.",
+   "Codos más pegados = más tríceps; más abiertos = más pecho.",
+   "No las dejes caer: regresa a los muslos y siéntate."
+  ],
+  "seguridad": [
+   "Si las mancuernas pesan, pide que te las pasen y avisa antes de soltarlas.",
+   "No rebotes ni arquees la espalda baja para ayudarte."
+  ],
+  "foto": {
+   "pos1": "Lying on a flat bench, dumbbells pressed above the shoulders with arms extended, palms facing the feet, wrists neutral, feet flat",
+   "pos2": "Dumbbells lowered beside the mid chest near the armpits, elbows bent under the wrists, forearms vertical, shoulder blades retracted",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/DBBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Chest Press (mancuernas)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Bench Press Analysis (agarre, codos, escápulas, sacar y guardar la barra)",
+    "url": "https://exrx.net/Kinesiology/BenchPress",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ángulo exacto del codo con mancuernas: ExRx sugiere unos 45° si hay factores de riesgo; no hay cifra única."
+  ],
+  "corregir": []
+ },
+ "press_inclinado_mancuernas": {
+  "ajuste": [
+   "Respaldo a unos 30° (hasta 45°). Más inclinado trabaja más el hombro que el pecho.",
+   "Siéntate con las mancuernas en los muslos, llévalas a los hombros con ayuda de las rodillas y recárgate."
+  ],
+  "agarre": [
+   "Palmas al frente, pulgar abrazando el mango.",
+   "Muñecas rectas, codo debajo de la muñeca."
+  ],
+  "postura": [
+   "Cabeza, hombros y glúteos en el banco; pies firmes en el piso.",
+   "Omóplatos atrás y abajo. No arquees la espalda baja; si se arquea, sube los pies a una plataforma."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados, mancuernas sobre los ojos o un poco más arriba.",
+   "Baja hacia los lados de la parte alta del pecho, rumbo a las axilas, hasta un estirón leve.",
+   "Empuja hasta estirar, acercándolas arriba sin chocarlas."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Codo debajo de la mancuerna.",
+   "Hombros lejos de las orejas.",
+   "Baja lento, sube firme."
+  ],
+  "seguridad": [
+   "Sin dolor en el frente del hombro: si duele, baja menos o inclina menos el banco."
+  ],
+  "foto": {
+   "pos1": "Lying on a 30-degree incline bench, dumbbells pressed above the eyes with arms extended, palms forward, feet flat",
+   "pos2": "Dumbbells lowered beside the upper chest toward the armpits, elbows under the wrists, back and head on the pad",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid, triceps brachii",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Incline Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/DBInclineBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Incline Chest Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Rodríguez-Ridao y cols., 2020, Five bench inclinations EMG, IJERPH 17(19):7339",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lauver y cols., 2016, Bench angle and muscular activation, Eur J Sport Sci 16(3)",
+    "url": "https://doi.org/10.1080/17461391.2015.1022605",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "ACE indica banco a 45°–60°; el EMG leído (Rodríguez-Ridao 2020) favorece 30° para pecho alto. Son criterios distintos."
+  ]
+ },
+ "press_pecho_maquina": {
+  "ajuste": [
+   "Sube o baja el asiento hasta que los manerales queden a medio pecho.",
+   "Respaldo o palanca de inicio: que al empezar los codos no queden muy atrás de los hombros.",
+   "Si hay pedal, písalo para acercar los manerales, tómalos y suéltalo. Al terminar písalo otra vez.",
+   "Perno metido hasta el fondo en la placa elegida."
+  ],
+  "agarre": [
+   "Palmas al frente (o neutro si la máquina tiene manerales verticales), pulgar abrazando.",
+   "Muñecas rectas, en línea con el antebrazo."
+  ],
+  "postura": [
+   "Cabeza, espalda alta y glúteos pegados al respaldo; pies planos.",
+   "Codos abiertos a los lados, un poco debajo de los hombros."
+  ],
+  "recorrido": [
+   "Empuja al frente hasta estirar los brazos sin trabar de golpe.",
+   "Regresa despacio hasta sentir un estirón leve en el pecho, sin que las placas choquen."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Manerales a medio pecho.",
+   "Espalda pegada.",
+   "Las placas no se tocan entre repeticiones."
+  ],
+  "seguridad": [
+   "Asiento muy bajo deja los manerales a la altura del cuello y carga el hombro."
+  ],
+  "foto": {
+   "pos1": "Seated in a chest press machine, handles at mid-chest height, elbows out slightly below shoulder level, back and head against the pad, feet flat",
+   "pos2": "Arms extended forward at chest height, back still against the pad, shoulders down",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Chest Press",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/LVChestPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Muyor y cols., 2023, Horizontal bench press vs seated chest press, J Hum Kinet 87",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203828/",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Manual original de Life Fitness, Precor o Matrix: no pude abrirlos (403); el ajuste viene de la guía Cybex de Munson."
+  ],
+  "corregir": []
+ },
+ "press_pecho_palanca": {
+  "ajuste": [
+   "Asiento a la altura en que los manerales quedan a medio pecho.",
+   "Carga los mismos discos en cada brazo y empújalos hasta el tope del poste."
+  ],
+  "agarre": [
+   "Palmas al frente, agarre abierto pero no al extremo: muy abierto recorta el recorrido.",
+   "Pulgar abrazando, muñecas rectas."
+  ],
+  "postura": [
+   "Espalda y cabeza en el respaldo, pies planos.",
+   "Codos a los lados, un poco debajo de los hombros."
+  ],
+  "recorrido": [
+   "Empuja las palancas hasta estirar los brazos.",
+   "Regresa lento hasta un estirón leve en el pecho; puedes alternar brazos."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Los dos brazos suben parejos.",
+   "Espalda pegada.",
+   "Regreso lento."
+  ],
+  "seguridad": [
+   "Quita los discos de un lado y otro por turnos para que la máquina no se ladee."
+  ],
+  "foto": {
+   "pos1": "Seated in a plate-loaded chest press, handles at mid-chest, elbows out slightly below shoulders, back on the pad",
+   "pos2": "Both levers pressed forward with arms extended, back on the pad",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Chest Press (plate loaded, isolateral)",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/LVChestPressH",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Descargar discos por turnos: consejo común; no lo vi en una fuente leída."
+  ],
+  "corregir": []
+ },
+ "press_inclinado_palanca": {
+  "ajuste": [
+   "Asiento: la parte alta del pecho queda apenas arriba de los manerales.",
+   "Mismos discos en cada lado."
+  ],
+  "agarre": [
+   "Palmas al frente, pulgar abrazando; agarre abierto sin exagerar.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Espalda y cabeza apoyadas, pies planos.",
+   "Codos abiertos a los lados."
+  ],
+  "recorrido": [
+   "Empuja en diagonal hacia arriba hasta estirar los brazos.",
+   "Regresa lento hasta un estirón leve en el pecho."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Pecho alto contra el respaldo.",
+   "Hombros abajo.",
+   "Sin rebote abajo."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a plate-loaded incline chest press, upper chest just above the handles, elbows out to the sides, back on the pad",
+   "pos2": "Levers pressed diagonally upward with arms extended",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Incline Chest Press (plate loaded)",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/LVInclineChestPressPL",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ángulo del respaldo de la máquina: depende del modelo; sin manual de fabricante leído."
+  ],
+  "corregir": []
+ },
+ "press_smith": {
+  "ajuste": [
+   "Centra el banco: acostado, la barra debe caer sobre tu pecho (línea de los pezones), no sobre el cuello.",
+   "Pon los DOS topes a la misma altura, apenas abajo de tu pecho.",
+   "Barra en un gancho que alcances con los codos un poco doblados."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando, un poco más abierto que los hombros.",
+   "Para soltar: levanta un poco y gira la barra hacia atrás; para enganchar, gira al revés."
+  ],
+  "postura": [
+   "Cabeza, espalda alta y glúteos en el banco; pies planos.",
+   "Omóplatos juntos y abajo."
+  ],
+  "recorrido": [
+   "Baja con control hasta tocar suave el pecho.",
+   "Empuja hasta estirar los brazos; la barra sólo va en línea recta por el riel."
+  ],
+  "respiracion": "Toma aire al bajar y suelta al empujar.",
+  "claves": [
+   "Topes siempre puestos.",
+   "Pecho bajo la barra.",
+   "Mira que los dos ganchos queden asentados antes de soltar."
+  ],
+  "seguridad": [
+   "Antes de salir, revisa con la vista que la barra quedó bien metida en los ganchos.",
+   "No cargues más de lo que controlas: el riel no te quita el peso de encima."
+  ],
+  "foto": {
+   "pos1": "Lying on a flat bench centered in a Smith machine, bar locked out above the chest, closed overhand grip slightly wider than shoulders, safety stops set just below chest",
+   "pos2": "Bar lowered to lightly touch the chest at nipple line, forearms vertical, feet flat",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Smith Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/SMBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Basic-Fit, s/f, Smith machine safety information (rótulo del fabricante)",
+    "url": "https://www.basic-fit.com/en-fr/smith-machine-safety-information",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Bench Press Analysis (agarre, codos, escápulas, sacar y guardar la barra)",
+    "url": "https://exrx.net/Kinesiology/BenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta de los topes: el rótulo del fabricante sólo dice «altura adecuada» y «los dos iguales»."
+  ],
+  "corregir": []
+ },
+ "press_inclinado_smith": {
+  "ajuste": [
+   "Banco a unos 30° y centrado: la barra debe bajar a la parte alta del pecho.",
+   "Los dos topes a la misma altura, apenas abajo del pecho alto.",
+   "En Smith inclinado (riel a 7°–12°) prueba sin peso hacia qué lado queda cómodo el recorrido."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando, un poco más abierto que los hombros.",
+   "Suelta levantando y girando la barra hacia atrás."
+  ],
+  "postura": [
+   "Espalda, cabeza y glúteos en el banco; pies planos.",
+   "Omóplatos juntos y abajo."
+  ],
+  "recorrido": [
+   "Baja con control a la parte alta del pecho, abajo de las clavículas.",
+   "Empuja hasta estirar sin trabar de golpe."
+  ],
+  "respiracion": "Toma aire al bajar y suelta al empujar.",
+  "claves": [
+   "Barra al pecho alto, no al cuello.",
+   "Topes puestos.",
+   "Engancha y revisa."
+  ],
+  "seguridad": [
+   "Revisa con la vista que los ganchos quedaron asentados antes de soltar la barra."
+  ],
+  "foto": {
+   "pos1": "Lying on a 30-degree incline bench centered in a Smith machine, bar locked out above the upper chest, closed overhand grip",
+   "pos2": "Bar lowered to the upper chest below the clavicles, forearms vertical, back on the pad",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Smith Incline Bench Press",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/SMInclineBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Smith Shoulder Press (nota del riel inclinado)",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/SMShoulderPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Basic-Fit, s/f, Smith machine safety information (rótulo del fabricante)",
+    "url": "https://www.basic-fit.com/en-fr/smith-machine-safety-information",
+    "marca": "L"
+   },
+   {
+    "cita": "Rodríguez-Ridao y cols., 2020, Five bench inclinations EMG, IJERPH 17(19):7339",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7579505/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Hacia qué lado acostarse en un Smith inclinado para press inclinado: ExRx sólo lo explica para el press de hombro."
+  ],
+  "corregir": []
+ },
+ "lagartija": {
+  "ajuste": [],
+  "agarre": [
+   "Palmas planas, al ancho de hombros o un poco más abiertas; dedos al frente o apenas hacia adentro.",
+   "Hombros justo encima de las manos al empezar.",
+   "Si te duelen las muñecas, toma dos mancuernas hexagonales como manerales."
+  ],
+  "postura": [
+   "Cuerpo en una línea de cabeza a talones: abdomen, glúteos y muslos apretados.",
+   "Cabeza alineada con la espalda; no cuelgues la cabeza ni mires al frente.",
+   "Pies juntos, apoyado en la punta."
+  ],
+  "recorrido": [
+   "Baja en bloque hasta que el pecho o la barbilla casi toquen el piso.",
+   "Empuja hasta estirar los codos, como si alejaras el piso.",
+   "Codos: ni pegados ni abiertos en cruz; más pegados al cuerpo = más tríceps y menos carga al hombro."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Tabla de cabeza a talones.",
+   "Empuja el piso lejos.",
+   "Si se cae la cadera, pásate a la versión fácil."
+  ],
+  "seguridad": [
+   "Evita los codos abiertos a 90° del cuerpo: deja el omóplato en posición propensa a pellizcar el hombro."
+  ],
+  "foto": {
+   "pos1": "High plank, hands under the shoulders slightly wider than shoulder width, fingers forward, arms extended, body straight from head to heels, feet together",
+   "pos2": "Chest just above the floor, elbows bent about 45 degrees from the torso, body still in a straight line, head neutral",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii, serratus anterior, core",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Push-up",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BWPushup",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Push-up",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching fundamental movement patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Suprak y cols., 2013, Scapular kinematics and shoulder elevation in a push-up, J Athl Train 48(6)",
+    "url": "https://doi.org/10.4085/1062-6050-48.5.08",
+    "marca": "R"
+   },
+   {
+    "cita": "Cogley y cols., 2005, Hand positions during the push-up (EMG), JSCR 19(3)",
+    "url": "https://doi.org/10.1519/15094.1",
+    "marca": "R"
+   },
+   {
+    "cita": "Ebben y cols., 2011, Kinetic analysis of several variations of push-ups, JSCR 25(10)",
+    "url": "https://doi.org/10.1519/jsc.0b013e31820c8587",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "El número «45°» de codo es regla de coach; las fuentes sólo dicen «ni a 90° ni pegados» y que varía por persona.",
+   "Respiración en lagartija: ACE no la indica; usé la regla general de exhalar en el esfuerzo."
+  ],
+  "corregir": []
+ },
+ "lagartija_rodillas": {
+  "ajuste": [
+   "Versión de rodillas: usa un tapete bajo las rodillas.",
+   "Versión inclinada: manos en la orilla de un banco firme; entre más alto el apoyo, más fácil."
+  ],
+  "agarre": [
+   "Palmas planas al ancho de hombros o un poco más, dedos al frente.",
+   "En banco: manos en la orilla, brazos perpendiculares al cuerpo."
+  ],
+  "postura": [
+   "Línea recta de rodillas a cabeza (o de talones a cabeza en el banco); sin doblar la cadera.",
+   "Hombros sobre las manos, abdomen firme, cabeza alineada."
+  ],
+  "recorrido": [
+   "Baja en bloque hasta que el pecho o la barbilla casi toquen el piso (o la orilla del banco).",
+   "Empuja hasta estirar los codos."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "No dobles la cadera: el cuerpo baja completo.",
+   "Recorrido completo aunque sea fácil.",
+   "Cuando salgan 12–15 limpias, pasa a la lagartija normal."
+  ],
+  "seguridad": [
+   "El banco o apoyo no debe moverse."
+  ],
+  "foto": {
+   "pos1": "Kneeling push-up top position, knees on a mat, hands under the shoulders, arms extended, straight line from knees to head",
+   "pos2": "Chest just above the floor, elbows bent close to 45 degrees from the torso, hips not bent, head neutral",
+   "musculos": "pectoralis major, anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Push-up (on knees)",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BWPushupKnee",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Incline Push-up",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BWInclinePushup",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Bent Knee Push-up",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/13/bent-knee-push-up/",
+    "marca": "L"
+   },
+   {
+    "cita": "Ebben y cols., 2011, Kinetic analysis of several variations of push-ups, JSCR 25(10)",
+    "url": "https://doi.org/10.1519/jsc.0b013e31820c8587",
+    "marca": "R"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching fundamental movement patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "El criterio de «12–15 limpias» para avanzar es propuesta mía; las fuentes no dan número."
+  ],
+  "corregir": []
+ },
+ "lagartija_pies_elevados": {
+  "ajuste": [
+   "Pies sobre un banco o silla firme que no se mueva. Entre más alto, más difícil y más hombro."
+  ],
+  "agarre": [
+   "Manos en el piso un poco más abiertas que los hombros, dedos al frente."
+  ],
+  "postura": [
+   "Cuerpo en tabla de cabeza a talones, abdomen y glúteos apretados.",
+   "No arquees la espalda baja ni cuelgues la cadera."
+  ],
+  "recorrido": [
+   "Baja el pecho hacia el piso doblando los brazos.",
+   "Para bajar completo echa la cabeza un poco atrás, sin arquear la espalda.",
+   "Empuja hasta estirar los brazos."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Cadera firme.",
+   "Pecho entre las manos.",
+   "Primero domina la lagartija normal."
+  ],
+  "seguridad": [
+   "Es la variante que más peso pone en las manos; si duele hombro o muñeca regresa a la normal."
+  ],
+  "foto": {
+   "pos1": "Decline push-up top position, feet on a bench, hands on the floor slightly wider than shoulders, arms extended, body straight",
+   "pos2": "Chest near the floor between the hands, elbows bent about 45 degrees from torso, body straight, head slightly back",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Decline Push-up",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/BWDeclinePushup",
+    "marca": "L"
+   },
+   {
+    "cita": "Ebben y cols., 2011, Kinetic analysis of several variations of push-ups, JSCR 25(10)",
+    "url": "https://doi.org/10.1519/jsc.0b013e31820c8587",
+    "marca": "R"
+   },
+   {
+    "cita": "Suprak y cols., 2013, Scapular kinematics and shoulder elevation in a push-up, J Athl Train 48(6)",
+    "url": "https://doi.org/10.4085/1062-6050-48.5.08",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura recomendada del banco: Ebben midió 30 y 61 cm, pero no hay una altura «correcta»."
+  ],
+  "corregir": []
+ },
+ "fondos_paralelas": {
+  "ajuste": [
+   "Si no salen limpias, usa la máquina asistida o una liga; lastre sólo cuando domines tu peso.",
+   "Si las barras se abren en V, toma la parte en que las manos queden apenas más abiertas que los hombros."
+  ],
+  "agarre": [
+   "Barra en diagonal bajo la palma, pulgar abrazando.",
+   "Muñecas rectas y firmes."
+  ],
+  "postura": [
+   "Brazos estirados, hombros encima de las manos y lejos de las orejas.",
+   "Rodillas y cadera un poco dobladas; inclina el tronco al frente para cargar más el pecho."
+  ],
+  "recorrido": [
+   "Baja doblando los brazos, dejando que los codos se abran un poco.",
+   "Detente al sentir un estirón leve en pecho u hombro; para la mayoría es cerca de 90° de codo.",
+   "Empuja hasta estirar los brazos sin columpiarte."
+  ],
+  "respiracion": "Inhala al bajar y exhala al subir.",
+  "claves": [
+   "Hombros lejos de las orejas.",
+   "Baja lento, sin dejarte caer.",
+   "Si no salen 5 limpias, usa la máquina asistida."
+  ],
+  "seguridad": [
+   "Abajo el hombro llega cerca de su límite hacia atrás (88 % en un estudio): no fuerces más profundo.",
+   "Hay roturas de pectoral reportadas con lastre, fatiga o agarre abierto: sube el peso poco a poco."
+  ],
+  "foto": {
+   "pos1": "Supported on parallel dip bars with arms straight, shoulders above the hands and depressed, torso leaning slightly forward, knees slightly bent",
+   "pos2": "Elbows bent to about 90 degrees, torso leaning forward, upper arms about parallel to the floor, slight stretch in the chest, shoulders not shrugged",
+   "musculos": "pectoralis major (sternal head), anterior deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Chest Dip",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/BWChestDip",
+    "marca": "L"
+   },
+   {
+    "cita": "McKenzie y cols., 2022, Bench, bar and ring dips: kinematics and muscle activity, IJERPH 19(20)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«90° de codo» como tope: es referencia práctica; ExRx sólo dice «hasta un estirón leve».",
+   "Ancho exacto de las barras: ExRx dice «barra ancha»; McKenzie avisa que un agarre abierto puede subir el riesgo del pectoral."
+  ],
+  "corregir": []
+ },
+ "aperturas_mancuernas": {
+  "ajuste": [
+   "Banco plano. Sube las mancuernas como en el press y empieza con los brazos arriba.",
+   "Usa bastante menos peso que en el press."
+  ],
+  "agarre": [
+   "Palmas viéndose una a la otra, pulgar abrazando el mango.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Cabeza, hombros y glúteos en el banco; pies planos.",
+   "Omóplatos atrás y abajo. Codos un poco doblados y fijos, apuntando hacia afuera."
+  ],
+  "recorrido": [
+   "Abre los brazos en arco amplio hasta que las mancuernas lleguen a la altura de hombros o pecho.",
+   "Cierra en arco, como abrazando un barril, hasta casi juntarlas sobre el pecho.",
+   "El codo no cambia de ángulo: si lo doblas y estiras, se vuelve press."
+  ],
+  "respiracion": "Inhala al abrir y exhala al cerrar.",
+  "claves": [
+   "Codo fijo, apenas doblado.",
+   "Abraza el barril.",
+   "Abre sólo hasta un estirón cómodo."
+  ],
+  "seguridad": [
+   "No bajes las manos más allá de la línea del pecho: es la posición más delicada para el frente del hombro."
+  ],
+  "foto": {
+   "pos1": "Lying on a flat bench, dumbbells held above the chest, palms facing each other, elbows slightly bent and pointing out",
+   "pos2": "Arms opened wide in an arc, dumbbells level with the shoulders/chest, elbows still slightly bent, shoulder blades retracted",
+   "musculos": "pectoralis major, anterior deltoid",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Fly",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/DBFly",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Lying Chest Fly",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Kolber y cols., 2010, Shoulder injuries attributed to resistance training: a brief review, JSCR",
+    "url": "https://doi.org/10.1519/jsc.0b013e3181dc4330",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "aperturas_maquina": {
+  "ajuste": [
+   "Asiento: los brazos quedan a la altura de los hombros o un poco abajo.",
+   "Ajusta el inicio para que las manos no empiecen detrás de la línea del cuerpo.",
+   "Con cojines: antebrazos en los cojines y codos doblados 75°–90° a la altura del hombro."
+  ],
+  "agarre": [
+   "Con manerales: tómalos a la altura del hombro, codos apenas doblados.",
+   "Pulgar abrazando, muñecas rectas."
+  ],
+  "postura": [
+   "Espalda y cabeza pegadas al respaldo todo el tiempo.",
+   "Pies planos, separados al ancho de hombros o más."
+  ],
+  "recorrido": [
+   "Cierra los brazos al frente en arco hasta que casi se junten.",
+   "Abre despacio hasta un estirón leve en el pecho, sin que las placas choquen."
+  ],
+  "respiracion": "Exhala al cerrar e inhala al abrir.",
+  "claves": [
+   "Es un abrazo, no un empujón.",
+   "Espalda pegada.",
+   "Regreso lento."
+  ],
+  "seguridad": [
+   "Abierto y atrás el hombro queda en su posición más vulnerable: empieza con rango corto y poco peso.",
+   "Con historial de dolor de hombro, ACE sugiere evitar esta máquina."
+  ],
+  "foto": {
+   "pos1": "Seated in a pec deck machine, back against the pad, arms open to the sides at shoulder height, elbows slightly bent, hands not behind the torso line",
+   "pos2": "Arms brought together in front of the chest at shoulder height, back still on the pad",
+   "musculos": "pectoralis major, anterior deltoid",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Seated Fly",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/LVSeatedFly",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Lever Pec Deck Fly",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/LVPecDeckFly",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "cruce_de_poleas": {
+  "ajuste": [
+   "Las dos poleas arriba, por encima de los hombros, con estribos y el mismo peso.",
+   "Párate en medio, da un paso al frente para tensar los cables."
+  ],
+  "agarre": [
+   "Un estribo en cada mano, pulgar abrazando.",
+   "Codos apenas doblados y fijos."
+  ],
+  "postura": [
+   "Pies al ancho de cadera o uno adelante del otro.",
+   "Tronco un poco inclinado al frente desde la cadera, rodillas suaves, espalda recta."
+  ],
+  "recorrido": [
+   "Empieza con las manos abiertas, más abajo que los hombros y sin pasar detrás del cuerpo.",
+   "Lleva las manos abajo y al centro en arco, hasta juntarlas frente a la cadera o el ombligo.",
+   "Regresa lento hasta sentir el estirón en el pecho."
+  ],
+  "respiracion": "Exhala al cerrar e inhala al abrir.",
+  "claves": [
+   "Abraza, no empujes.",
+   "Codo fijo.",
+   "El tronco no se mece."
+  ],
+  "seguridad": [
+   "No empieces con los brazos detrás del cuerpo ni cruces de más los manerales: no aporta y arriesga el hombro."
+  ],
+  "foto": {
+   "pos1": "Standing between two high pulleys, staggered stance, torso leaning slightly forward, arms open to the sides with hands below shoulder level, elbows slightly bent",
+   "pos2": "Hands brought together in front of the hips/navel, arms nearly straight, torso still, chest contracted",
+   "musculos": "pectoralis major (sternal head), anterior deltoid",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Cable Standing Fly",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/CBStandingFly",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta de la polea: las fuentes sólo dicen «polea alta»."
+  ],
+  "corregir": [
+   "El error «echar el cuerpo encima»: ACE coincide, pero ExRx permite inclinar más el tronco con peso alto. Matizar: inclinado y quieto."
+  ]
+ },
+ "cruce_polea_baja": {
+  "ajuste": [
+   "Las dos poleas hasta abajo, con estribos y el mismo peso.",
+   "Párate en medio, un paso al frente, un pie adelante."
+  ],
+  "agarre": [
+   "Palmas hacia arriba y al frente, pulgar abrazando.",
+   "Codos apenas doblados y fijos."
+  ],
+  "postura": [
+   "Pecho arriba, hombros abajo y atrás, abdomen firme.",
+   "Tronco derecho o apenas inclinado al frente."
+  ],
+  "recorrido": [
+   "Empieza con las manos a los lados de la cadera, un poco atrás.",
+   "Sube las manos al frente y al centro en arco hasta juntarlas a la altura del pecho alto.",
+   "Baja lento por el mismo camino."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Sube en arco, codo fijo.",
+   "No encojas los hombros.",
+   "Peso ligero, arco limpio."
+  ],
+  "seguridad": [
+   "No dejes que el cable jale el brazo muy atrás al regresar."
+  ],
+  "foto": {
+   "pos1": "Standing between two low pulleys, staggered stance, arms down and slightly back beside the hips, palms facing forward/up, elbows slightly bent",
+   "pos2": "Hands brought together in front of the upper chest, palms up, elbows slightly bent, shoulders down",
+   "musculos": "pectoralis major (clavicular head), anterior deltoid",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Cable Incline Fly (referencia cercana, en banco)",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/CBInclineFly",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Cable Standing Fly",
+    "url": "https://exrx.net/WeightExercises/PectoralSternal/CBStandingFly",
+    "marca": "L"
+   },
+   {
+    "cita": "Schanke, Porcari y cols. (ACE), 2012, Top 3 most effective chest exercises (EMG, 14 hombres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/2884/ace-sponsored-research-top-3-most-effective-chest-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "No hallé ficha de organismo para el cruce de pie desde polea baja; la técnica se adaptó de la apertura inclinada con cable.",
+   "Que trabaje «más pecho alto»: lógica por dirección del movimiento; sin EMG leído para esta variante."
+  ],
+  "corregir": []
+ },
+ "press_militar": {
+  "ajuste": [
+   "Barra en el rack a la altura de las clavículas o un poco abajo: la sacas doblando apenas las rodillas.",
+   "Sácala, da uno o dos pasos atrás y quédate con los pies fijos."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando la barra, apenas más abierto que los hombros.",
+   "Con la barra abajo los antebrazos quedan verticales vistos de frente. No uses el agarre ancho de la banca.",
+   "Barra abajo en la palma, sobre el hueso del antebrazo; muñeca casi recta."
+  ],
+  "postura": [
+   "Pies al ancho de cadera, parejos, piernas estiradas y fijas.",
+   "Glúteos, abdomen y muslos apretados; costillas abajo. Espalda con su curva natural, sin echarte atrás.",
+   "Barra apoyada al frente del cuello, sobre clavículas y hombros, con el pecho arriba; codos apenas delante de la barra."
+  ],
+  "recorrido": [
+   "Empuja en línea recta, pegada a la cara: echa la cabeza un poco atrás para dejarla pasar.",
+   "Cuando pase la frente, mete la cabeza y el tronco debajo de la barra.",
+   "Termina con codos estirados y la barra sobre hombros y mitad del pie.",
+   "Baja con control al frente del cuello, hasta las clavículas."
+  ],
+  "respiracion": "Toma aire abajo, empuja y suelta al pasar el punto difícil o al regresar la barra a los hombros.",
+  "claves": [
+   "El cuerpo rodea la barra, no la barra a la cabeza.",
+   "Glúteos apretados, costillas abajo.",
+   "Arriba: bíceps junto a las orejas."
+  ],
+  "seguridad": [
+   "Si no sube, regrésala a los hombros y al rack; no la avientes ni la sueltes atrás.",
+   "No dobles las rodillas para ayudarte ni arquees la espalda baja: baja el peso.",
+   "Si la barra da un rodeo al frente de la cara, se aleja de ti y el levantamiento se vuelve mucho más pesado."
+  ],
+  "foto": {
+   "pos1": "Standing, feet hip-width, barbell resting in front of the neck on the clavicles and front shoulders, closed overhand grip just outside shoulder width, forearms vertical, elbows slightly in front of the bar, glutes tight",
+   "pos2": "Bar locked out overhead directly above the shoulders and mid-foot, elbows straight, head pushed through under the bar, ribs down, neutral spine",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii, upper pectoralis major, upper trapezius, core",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Military Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/BBMilitaryPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Barbell Seated Military Press (altura del rack)",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/BBSeatedMilitaryPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching fundamental movement patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Flagg (Human Kinetics), s/f, Foundational Strength: extracto del press sobre la cabeza",
+    "url": "https://us.humankinetics.com/blogs/excerpt/what-is-the-overhead-press",
+    "marca": "L"
+   },
+   {
+    "cita": "StrongLifts, s/f, How to Overhead Press (guía de divulgación, no organismo)",
+    "url": "https://stronglifts.com/overhead-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Saeterbakken y Fimland, 2013, Body position and loading modality in shoulder presses, JSCR",
+    "url": "https://doi.org/10.1519/jsc.0b013e318276b873",
+    "marca": "R"
+   },
+   {
+    "cita": "Coratella y cols., 2022, Front vs back and barbell vs machine overhead press, Front Physiol",
+    "url": "https://doi.org/10.3389/fphys.2022.825880",
+    "marca": "R"
+   },
+   {
+    "cita": "Verstegen (ACE), 2015, Train this, not that: the upper-body edition",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/5277/train-this-not-that-the-upper-body-edition/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta del rack de pie: ExRx la da para la versión sentada («un poco abajo del hombro»); de pie es regla de coach.",
+   "«Encoger los hombros arriba» al terminar: sólo en StrongLifts; no lo puse como regla."
+  ],
+  "corregir": [
+   "ACE (Verstegen 2015) prefiere mancuernas con codos al frente en vez de barra; anotarlo como alternativa si hay molestia."
+  ]
+ },
+ "press_hombro_mancuernas": {
+  "ajuste": [
+   "Banco con respaldo casi vertical; cabeza, hombros y glúteos apoyados.",
+   "Sube las mancuernas a los muslos y de ahí a los hombros con ayuda de las rodillas, una por una si pesan."
+  ],
+  "agarre": [
+   "Palmas al frente, pulgar abrazando el mango.",
+   "Muñecas rectas, codo debajo de la muñeca."
+  ],
+  "postura": [
+   "Pies firmes en el piso, abdomen apretado, espalda pegada al respaldo.",
+   "Omóplatos atrás y abajo. Codos un poco hacia el frente, no en cruz totalmente a los lados."
+  ],
+  "recorrido": [
+   "Empieza con las mancuernas a los lados de los hombros, a la altura de los hombros.",
+   "Empuja las dos al mismo tiempo, rectas hacia arriba, hasta estirar los codos.",
+   "Baja lento a la altura de los hombros."
+  ],
+  "respiracion": "Exhala al empujar e inhala al bajar.",
+  "claves": [
+   "Codos un poco al frente.",
+   "Espalda pegada, sin arquear.",
+   "Baja jalando con control, no dejes caer."
+  ],
+  "seguridad": [
+   "Si arqueas la espalda baja para subirlas, el peso es demasiado.",
+   "Con peso alto, un ayudante cuida desde atrás, cerca de tus muñecas."
+  ],
+  "foto": {
+   "pos1": "Seated on a bench with near-vertical back support, dumbbells beside the shoulders at shoulder height, palms forward, elbows under the wrists and slightly forward, feet flat",
+   "pos2": "Dumbbells pressed straight overhead with elbows extended, back against the pad, no lumbar arch, wrists neutral",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii, upper trapezius",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Shoulder Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/DBShoulderPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Seated Overhead Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Sweeney, Porcari y cols. (ACE), 2014, Dynamite delts: top shoulder exercises (EMG, 16 hombres)",
+    "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Saeterbakken y Fimland, 2013, Body position and loading modality in shoulder presses, JSCR",
+    "url": "https://doi.org/10.1519/jsc.0b013e318276b873",
+    "marca": "R"
+   },
+   {
+    "cita": "Verstegen (ACE), 2015, Train this, not that: the upper-body edition",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/5277/train-this-not-that-the-upper-body-edition/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Grados exactos del respaldo (se suele decir 75°–90°): ninguna fuente leída da el número."
+  ],
+  "corregir": [
+   "La ficha dice «a la altura de las orejas»; ACE y ExRx dicen a la altura de los hombros. Cambiar a hombros."
+  ]
+ },
+ "press_hombro_maquina_ej": {
+  "ajuste": [
+   "Asiento: al sentarte, las manos quedan apenas arriba de los hombros.",
+   "Perno metido hasta el fondo en la placa elegida."
+  ],
+  "agarre": [
+   "Palmas al frente (o neutro si tiene manerales paralelos), pulgar abrazando.",
+   "Muñecas rectas; un agarre muy abierto recorta el recorrido."
+  ],
+  "postura": [
+   "Cabeza, espalda y glúteos en el respaldo; pies planos.",
+   "Columna neutra: no arquees la espalda baja ni despegues los glúteos."
+  ],
+  "recorrido": [
+   "Empuja hacia arriba hasta estirar los brazos sin trabar de golpe.",
+   "Baja lento hasta que las manos regresen arriba de los hombros."
+  ],
+  "respiracion": "Exhala al empujar e inhala al bajar.",
+  "claves": [
+   "Manos apenas arriba de los hombros al empezar.",
+   "Espalda pegada.",
+   "Las placas no chocan."
+  ],
+  "seguridad": [
+   "Asiento muy bajo te hace empezar con las manos a media cabeza; muy alto recorta el recorrido."
+  ],
+  "foto": {
+   "pos1": "Seated in a shoulder press machine, handles just above shoulder height, palms forward, back and head on the pad, feet flat",
+   "pos2": "Handles pressed overhead with arms extended, back still on the pad, neutral spine",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Shoulder Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/LVShoulderPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella y cols., 2022, Front vs back and barbell vs machine overhead press, Front Physiol",
+    "url": "https://doi.org/10.3389/fphys.2022.825880",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "press_hombro_smith": {
+  "ajuste": [
+   "Banco con respaldo casi vertical, colocado para que la barra baje frente a la cara, no sobre la cabeza.",
+   "Los dos topes a la misma altura, cerca de la altura de los hombros.",
+   "En Smith inclinado, siéntate dando la espalda a la inclinación: la barra empieza al frente y termina sobre la cabeza."
+  ],
+  "agarre": [
+   "Por arriba, pulgar abrazando, más abierto que los hombros.",
+   "Suelta levantando y girando la barra hacia atrás."
+  ],
+  "postura": [
+   "Espalda, cabeza y glúteos en el respaldo; pies planos.",
+   "Echa la cabeza un poco atrás para que la barra no la toque."
+  ],
+  "recorrido": [
+   "Empieza con la barra frente a los hombros.",
+   "Empuja hasta estirar los brazos y baja con control al frente de los hombros, por la barbilla."
+  ],
+  "respiracion": "Exhala al empujar e inhala al bajar.",
+  "claves": [
+   "Barra por delante de la cara.",
+   "Topes puestos.",
+   "Engancha y revisa con la vista."
+  ],
+  "seguridad": [
+   "No la bajes detrás de la nuca.",
+   "Revisa que los ganchos quedaron asentados antes de soltar."
+  ],
+  "foto": {
+   "pos1": "Seated on a near-vertical bench inside a Smith machine, bar in front of the shoulders at chin/clavicle height, closed overhand grip wider than shoulders, back on the pad",
+   "pos2": "Bar pressed overhead with arms extended, head slightly back, back on the pad",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Smith Shoulder Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/SMShoulderPress",
+    "marca": "L"
+   },
+   {
+    "cita": "Basic-Fit, s/f, Smith machine safety information (rótulo del fabricante)",
+    "url": "https://www.basic-fit.com/en-fr/smith-machine-safety-information",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella y cols., 2022, Front vs back and barbell vs machine overhead press, Front Physiol",
+    "url": "https://doi.org/10.3389/fphys.2022.825880",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "«No detrás de la nuca»: Coratella 2022 sólo midió músculos, no lesiones; es precaución de coach, no hecho medido."
+  ],
+  "corregir": []
+ },
+ "press_arnold": {
+  "ajuste": [
+   "Sentado con respaldo casi vertical o de pie. Usa menos peso que en el press normal."
+  ],
+  "agarre": [
+   "Empieza con las palmas viendo hacia ti, pulgar abrazando el mango.",
+   "Muñecas rectas, codos debajo de las muñecas."
+  ],
+  "postura": [
+   "Mancuernas frente a los hombros, codos al frente y pegados.",
+   "Abdomen firme, espalda sin arquear."
+  ],
+  "recorrido": [
+   "Primero abre los codos hacia los lados.",
+   "Sigue abriendo mientras empujas hacia arriba hasta estirar; las palmas terminan al frente.",
+   "Baja por el mismo camino al revés, hasta el frente de los hombros."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Primero abre, luego empuja.",
+   "El giro es suave y sale solo al abrir los codos.",
+   "Regresa hasta el frente de los hombros."
+  ],
+  "seguridad": [
+   "Peso moderado: el giro con mucho peso carga el hombro."
+  ],
+  "foto": {
+   "pos1": "Seated or standing, dumbbells in front of the shoulders, palms facing the body, elbows under the wrists and pointing forward",
+   "pos2": "Dumbbells pressed overhead with arms straight, palms facing forward, elbows out to the sides",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Arnold Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/DBArnoldPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Seated Overhead Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Que el giro «carga el hombro» con mucho peso: aviso de coach; no hallé estudio leído."
+  ],
+  "corregir": []
+ },
+ "lagartija_pica": {
+  "ajuste": [],
+  "agarre": [
+   "Manos en el piso al ancho de hombros o un poco más, dedos al frente."
+  ],
+  "postura": [
+   "Cadera arriba formando una V invertida; brazos, espalda y rodillas lo más rectos que puedas.",
+   "Pies cerca de las manos: entre más cerca, más trabaja el hombro.",
+   "Si los muslos de atrás jalan, se vale una curva leve en la espalda."
+  ],
+  "recorrido": [
+   "Baja la cabeza hacia el piso, un poco adelante de las manos, doblando los brazos.",
+   "Empuja hasta estirar los brazos y volver a la V."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Cadera alta todo el tiempo.",
+   "La cabeza baja entre o delante de las manos.",
+   "Más fácil: manos sobre un banco."
+  ],
+  "seguridad": [
+   "Baja despacio: la cabeza va hacia el piso. Usa tapete."
+  ],
+  "foto": {
+   "pos1": "Pike position, hips high in an inverted V, hands on the floor shoulder-width, arms and legs straight, feet close to the hands",
+   "pos2": "Elbows bent, top of the head lowered toward the floor slightly in front of the hands, hips still high",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii, upper pectoralis major",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Pike Press",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/BWPikePress",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Dirección de los codos (afuera o atrás): ExRx no lo indica; la ficha actual lo marca como error sin fuente."
+  ],
+  "corregir": []
+ },
+ "elevacion_lateral_mancuernas": {
+  "ajuste": [],
+  "agarre": [
+   "Mancuernas a los lados de los muslos, palmas hacia el cuerpo, pulgar abrazando.",
+   "Muñecas rectas, sin doblarlas hacia arriba."
+  ],
+  "postura": [
+   "Pies un poco más abiertos que la cadera o uno adelante del otro.",
+   "Inclina el tronco apenas al frente, rodillas suaves, abdomen firme.",
+   "Omóplatos abajo y atrás; codos apenas doblados y fijos."
+  ],
+  "recorrido": [
+   "Sube los brazos a los lados guiando con los codos, hasta que los codos lleguen a la altura de los hombros.",
+   "Arriba, el codo queda directo al lado del hombro y no más abajo que la muñeca.",
+   "Baja lento, en dos o tres segundos, hasta los muslos."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Sube los codos, las mancuernas los siguen.",
+   "Hasta el hombro, no más.",
+   "Rápido arriba, lento abajo."
+  ],
+  "seguridad": [
+   "Subir arriba de 90° se asoció con signos de pellizcamiento del hombro en quienes entrenan con pesas.",
+   "Con el pulgar hacia abajo (jarra vaciándose) trabaja más trapecio; ACE sugiere girar apenas el pulgar arriba."
+  ],
+  "foto": {
+   "pos1": "Standing with a slight forward lean, dumbbells beside the thighs, palms facing the body, elbows slightly bent",
+   "pos2": "Arms raised out to the sides until the elbows are level with the shoulders, elbows slightly bent and not below the wrists, shoulders not shrugged",
+   "musculos": "lateral deltoid, anterior deltoid, supraspinatus, upper trapezius",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Lateral Raise",
+    "url": "https://exrx.net/WeightExercises/DeltoidLateral/DBLateralRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Lateral Raise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella y cols., 2020, Lateral raise variations and frontal raise EMG, IJERPH 17(17):6015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+    "marca": "L"
+   },
+   {
+    "cita": "Kolber y cols., 2014, Shoulder impingement in recreational weight training, JSCR 28(4)",
+    "url": "https://doi.org/10.1519/jsc.0000000000000250",
+    "marca": "R"
+   },
+   {
+    "cita": "Linkul (NSCA PTQ 8.4), 2021, Progressions to achieve an overhead press",
+    "url": "https://www.nsca.com/contentassets/308466ea629044a3833935c8a3d5d78d/ptq-8.4.2-resistance-training-for-the-older-adult-progressions-to-achieve-an-overhead-press.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Sweeney, Porcari y cols. (ACE), 2014, Dynamite delts: top shoulder exercises (EMG, 16 hombres)",
+    "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "elevacion_lateral_polea": {
+  "ajuste": [
+   "Polea hasta abajo (o entre el piso y medio muslo) con un estribo.",
+   "Polea baja: más difícil a media subida; a medio muslo: más difícil al empezar."
+  ],
+  "agarre": [
+   "Toma el estribo con la mano de afuera, la más lejana a la torre.",
+   "Con la otra mano agárrate de la torre si quieres apoyo."
+  ],
+  "postura": [
+   "De lado a la torre, pies al ancho de cadera, tronco derecho.",
+   "Codo apenas doblado, fijo y apuntando atrás."
+  ],
+  "recorrido": [
+   "Empieza con la mano frente al muslo de adentro.",
+   "Sube el brazo al lado, alejándolo de la polea, hasta que el codo llegue a la altura del hombro.",
+   "Baja lento sin soltar las placas."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Sube el codo, no la mano.",
+   "El tronco no gira ni se ladea.",
+   "Hasta el hombro."
+  ],
+  "seguridad": [
+   "No pases de la altura del hombro (misma razón que con mancuernas)."
+  ],
+  "foto": {
+   "pos1": "Standing sideways to a low pulley, outside hand holding the stirrup in front of the near thigh, elbow slightly bent, torso upright",
+   "pos2": "Working arm raised out to the side until the elbow is level with the shoulder, torso still upright, shoulder not shrugged",
+   "musculos": "lateral deltoid, anterior deltoid, supraspinatus",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Cable One Arm Lateral Raise",
+    "url": "https://exrx.net/WeightExercises/DeltoidLateral/CBOneArmLateralRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "Kolber y cols., 2014, Shoulder impingement in recreational weight training, JSCR 28(4)",
+    "url": "https://doi.org/10.1519/jsc.0000000000000250",
+    "marca": "R"
+   },
+   {
+    "cita": "Coratella y cols., 2020, Lateral raise variations and frontal raise EMG, IJERPH 17(17):6015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Pasar el cable por delante o por detrás del cuerpo: ExRx no lo distingue."
+  ],
+  "corregir": []
+ },
+ "elevacion_lateral_maquina_ej": {
+  "ajuste": [
+   "Asiento a la altura en que tu hombro queda alineado con el eje de giro de la máquina.",
+   "Brazos doblados entre el cojín y tu costado; toma los manerales si los hay."
+  ],
+  "agarre": [
+   "Manos relajadas en los manerales: empujas con el brazo contra el cojín, no con la mano."
+  ],
+  "postura": [
+   "Pecho o espalda apoyados según la máquina, pies planos.",
+   "Hombros abajo; si hace falta, inclínate apenas al frente para que el codo quede directo al lado."
+  ],
+  "recorrido": [
+   "Sube los brazos a los lados hasta que queden horizontales, a la altura de los hombros.",
+   "Baja lento sin soltar el peso."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Empuja con los codos.",
+   "Hasta la horizontal.",
+   "Cuello suelto."
+  ],
+  "seguridad": [
+   "No subas más allá de lo cómodo ni por arriba del hombro."
+  ],
+  "foto": {
+   "pos1": "Seated in a lateral raise machine, shoulders aligned with the machine pivot, bent arms under the pads at the sides, feet flat",
+   "pos2": "Upper arms raised out to the sides until horizontal at shoulder height, shoulders not shrugged",
+   "musculos": "lateral deltoid, supraspinatus",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Lateral Raise",
+    "url": "https://exrx.net/WeightExercises/DeltoidLateral/LVLateralRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Kolber y cols., 2014, Shoulder impingement in recreational weight training, JSCR 28(4)",
+    "url": "https://doi.org/10.1519/jsc.0000000000000250",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Alinear el hombro con el eje: es la regla general de máquinas con eje (la guía Cybex la da para otras); aquí dice «rango óptimo»."
+  ],
+  "corregir": []
+ },
+ "elevacion_frontal": {
+  "ajuste": [],
+  "agarre": [
+   "Por arriba, palmas hacia los muslos, pulgar abrazando el mango.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Pies un poco más abiertos que la cadera o uno adelante del otro.",
+   "Abdomen firme, omóplatos abajo y atrás, cabeza alineada.",
+   "Codos rectos o apenas doblados."
+  ],
+  "recorrido": [
+   "Empieza con las mancuernas frente a los muslos.",
+   "Sube al frente hasta que los brazos queden a la altura de los hombros, paralelos al piso.",
+   "Baja lento a los muslos. Puedes subir los dos brazos o alternar."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Tronco quieto, sin mecerte.",
+   "Hasta el hombro.",
+   "Peso ligero."
+  ],
+  "seguridad": [
+   "No arquees la espalda baja para subir el peso.",
+   "Detente antes de sentir tope o molestia en el hombro."
+  ],
+  "foto": {
+   "pos1": "Standing, dumbbells resting in front of the thighs, overhand grip, palms facing the thighs, elbows nearly straight",
+   "pos2": "Arms raised forward to shoulder height, parallel to the floor, torso upright without leaning back",
+   "musculos": "anterior deltoid, pectoralis major (clavicular head)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Front Raise",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/DBFrontRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Front Raise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella y cols., 2020, Lateral raise variations and frontal raise EMG, IJERPH 17(17):6015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "ExRx permite subir «un poco arriba de la horizontal»; ACE dice hasta el hombro. La ficha («hasta el hombro») queda del lado prudente."
+  ]
+ },
+ "pajaros_mancuernas": {
+  "ajuste": [
+   "Sentado en la orilla de un banco con el pecho hacia los muslos es más fácil para la espalda baja."
+  ],
+  "agarre": [
+   "Mancuernas colgando, palmas viéndose una a la otra.",
+   "Al subir, el lado del meñique va arriba: el codo queda más alto que la muñeca."
+  ],
+  "postura": [
+   "Cadera atrás, rodillas dobladas, tronco casi paralelo al piso, espalda plana.",
+   "Sostén la posición con los muslos de atrás, no con la espalda baja.",
+   "Codos doblados apenas (10°–30°) y fijos."
+  ],
+  "recorrido": [
+   "Abre los brazos a los lados hasta que los codos lleguen a la altura de los hombros.",
+   "El brazo va en cruz, perpendicular al tronco; si lo llevas hacia la cadera trabaja el dorsal.",
+   "Baja lento."
+  ],
+  "respiracion": "Exhala al abrir e inhala al bajar.",
+  "claves": [
+   "Sube los codos, no las mancuernas.",
+   "Tronco quieto y abajo.",
+   "Poco peso, bien hecho."
+  ],
+  "seguridad": [
+   "Si duele la espalda baja, enderézate, acomódate otra vez o hazlo sentado o con el pecho en un banco inclinado."
+  ],
+  "foto": {
+   "pos1": "Hip-hinged with flat back, torso close to horizontal, knees bent, dumbbells hanging below the chest, palms facing each other, elbows slightly bent",
+   "pos2": "Arms raised out to the sides until the elbows reach shoulder height, upper arms perpendicular to the torso, torso still horizontal",
+   "musculos": "posterior deltoid, infraspinatus, teres minor, middle trapezius, rhomboids",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Rear Lateral Raise",
+    "url": "https://exrx.net/WeightExercises/DeltoidPosterior/DBRearLateralRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "Linkul (NSCA PTQ 8.4), 2021, Progressions to achieve an overhead press",
+    "url": "https://www.nsca.com/contentassets/308466ea629044a3833935c8a3d5d78d/ptq-8.4.2-resistance-training-for-the-older-adult-progressions-to-achieve-an-overhead-press.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Sweeney, Porcari y cols. (ACE), 2014, Dynamite delts: top shoulder exercises (EMG, 16 hombres)",
+    "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "pec_deck_inverso": {
+  "ajuste": [
+   "Mueve los brazos de la máquina hasta atrás (posición de deltoides posterior).",
+   "Asiento: sentado de frente al respaldo, las manos quedan a la altura de los hombros."
+  ],
+  "agarre": [
+   "Manerales paralelos con el pulgar arriba, o por arriba si la máquina lo permite.",
+   "Codos apenas doblados, a la altura de los hombros."
+  ],
+  "postura": [
+   "Pecho pegado al respaldo, pies planos.",
+   "Hombros abajo, cuello largo."
+  ],
+  "recorrido": [
+   "Empieza con los brazos al frente.",
+   "Abre hacia los lados y atrás, con los codos altos, hasta que queden apenas detrás de la espalda.",
+   "Regresa lento sin que las placas choquen."
+  ],
+  "respiracion": "Exhala al abrir e inhala al regresar.",
+  "claves": [
+   "Codos altos, a la altura del hombro.",
+   "Pecho pegado.",
+   "Abre, no jales."
+  ],
+  "seguridad": [
+   "Si los codos caen debajo del hombro trabaja más el dorsal y el deltoides de en medio."
+  ],
+  "foto": {
+   "pos1": "Seated facing the pad of a pec deck / rear delt machine, chest against the pad, arms extended forward at shoulder height holding the handles, elbows slightly bent",
+   "pos2": "Arms opened out to the sides and slightly behind the torso at shoulder height, chest still on the pad, shoulders not shrugged",
+   "musculos": "posterior deltoid, infraspinatus, teres minor, middle trapezius, rhomboids",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Seated Reverse Fly",
+    "url": "https://exrx.net/WeightExercises/DeltoidPosterior/LVRearLateralRaise",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Sweeney, Porcari y cols. (ACE), 2014, Dynamite delts: top shoulder exercises (EMG, 16 hombres)",
+    "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "face_pull": {
+  "ajuste": [
+   "Polea a la altura de los ojos, o un poco arriba de la cabeza, con la cuerda.",
+   "Da un paso atrás hasta que el cable quede tenso con los brazos estirados."
+  ],
+  "agarre": [
+   "Toma cada punta de la cuerda justo arriba de la bola.",
+   "Agarre por arriba o con los pulgares hacia ti; elige uno y úsalo siempre."
+  ],
+  "postura": [
+   "Pies al ancho de cadera o uno atrás, rodillas suaves, abdomen firme.",
+   "Hombros abajo y atrás; tronco derecho o apenas echado atrás, sin columpiarte."
+  ],
+  "recorrido": [
+   "Jala la cuerda hacia la cara juntando los omóplatos y llevando los codos atrás.",
+   "Codos a la altura de los hombros y abiertos; las manos se separan y terminan junto a las orejas.",
+   "Regresa con control hasta estirar los brazos."
+  ],
+  "respiracion": "Exhala al jalar e inhala al regresar.",
+  "claves": [
+   "Codos altos y atrás.",
+   "Separa la cuerda.",
+   "Poco peso, sin jalón."
+  ],
+  "seguridad": [
+   "Si encoges los hombros o te echas atrás para jalar, baja el peso."
+  ],
+  "foto": {
+   "pos1": "Standing facing a cable set at eye height with a rope, arms extended forward, staggered stance, shoulders back and down",
+   "pos2": "Rope pulled toward the face, hands apart beside the ears, elbows flared out at shoulder height and behind the shoulders, shoulder blades squeezed",
+   "musculos": "posterior deltoid, infraspinatus, teres minor, middle and lower trapezius, rhomboids",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "NASM, s/f, Exercise Library: Face Pull",
+    "url": "https://www.nasm.org/resource-center/exercise-library/face-pull",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Cable Standing Rear Delt Row (with rope)",
+    "url": "https://exrx.net/WeightExercises/DeltoidPosterior/CBStandingRearDeltRowRope",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura de la polea: NASM dice ojos; ExRx (remo posterior con cuerda) dice cabeza o más. No hay estudio leído que decida.",
+   "El giro final con «manos arriba» (rotación externa) y el tipo de agarre: sólo en guías de divulgación, no en las fuentes leídas."
+  ],
+  "corregir": []
+ },
+ "remo_al_menton": {
+  "ajuste": [
+   "Toma la barra de un rack a medio muslo o levántala del piso con la espalda recta."
+  ],
+  "agarre": [
+   "Por arriba, al ancho de hombros o más abierto; nunca manos juntas.",
+   "Más abierto trabaja más deltoides y trapecio y menos bíceps.",
+   "Deja que las muñecas se doblen al subir; no las fuerces rectas."
+  ],
+  "postura": [
+   "De pie, pecho arriba, hombros atrás, abdomen firme.",
+   "Barra pegada al cuerpo todo el camino."
+  ],
+  "recorrido": [
+   "Empieza con la barra frente a los muslos, brazos estirados.",
+   "Sube guiando con los codos hasta que lleguen a la altura de los hombros: la barra queda por el pecho bajo.",
+   "Baja lento hasta estirar los brazos."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Codos mandan, no las manos.",
+   "Tope: codos a la altura del hombro.",
+   "Barra rozando la playera."
+  ],
+  "seguridad": [
+   "Subir los codos arriba del hombro se asoció con signos de pellizcamiento del hombro.",
+   "Agarre cerrado gira más el hombro hacia adentro y quita espacio al tendón.",
+   "Si ya te duele el hombro, sube menos o cámbialo por elevaciones laterales."
+  ],
+  "foto": {
+   "pos1": "Standing upright, EZ bar held in front of the thighs with an overhand shoulder-width or wider grip, arms straight, chest up",
+   "pos2": "Bar pulled up close to the body to lower-chest height, elbows leading and level with the shoulders (not above), wrists allowed to flex",
+   "musculos": "lateral deltoid, anterior deltoid, upper trapezius, biceps brachii",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Upright Row",
+    "url": "https://exrx.net/WeightExercises/DeltoidLateral/BBUprightRow",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Weight Training Safety: Upright Row Safety",
+    "url": "https://exrx.net/WeightTraining/Safety",
+    "marca": "L"
+   },
+   {
+    "cita": "McAllister y cols., 2013, Grip width and EMG during the upright row, JSCR 27(1)",
+    "url": "https://doi.org/10.1519/jsc.0b013e31824f23ad",
+    "marca": "R"
+   },
+   {
+    "cita": "Kolber y cols., 2014, Shoulder impingement in recreational weight training, JSCR 28(4)",
+    "url": "https://doi.org/10.1519/jsc.0000000000000250",
+    "marca": "R"
+   },
+   {
+    "cita": "Schoenfeld, Kolber y Haimes, 2011, The upright row and subacromial impingement, SCJ 33(5)",
+    "url": "https://nsuworks.nova.edu/hpd_pt_facarticles/179/",
+    "marca": "R"
+   },
+   {
+    "cita": "Verstegen (ACE), 2015, Train this, not that: the upper-body edition",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/5277/train-this-not-that-the-upper-body-edition/",
+    "marca": "L"
+   },
+   {
+    "cita": "Sweeney, Porcari y cols. (ACE), 2014, Dynamite delts: top shoulder exercises (EMG, 16 hombres)",
+    "url": "https://www.acefitness.org/continuing-education/prosource/september-2014/4972/dynamite-delts-ace-research-identifies-top-shoulder-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "Fuentes difieren: la ficha de ExRx sube «al cuello» con agarre algo cerrado; su nota de seguridad, Kolber y McAllister apoyan esta app."
+  ]
+ },
+ "press_landmine": {
+  "ajuste": [
+   "Mete una punta de la barra en el landmine (o en una esquina con protección) y carga el disco en la otra.",
+   "Pon collarín al disco para que no se salga.",
+   "Levanta la punta cargada con las dos manos hasta el hombro antes de soltar una mano."
+  ],
+  "agarre": [
+   "Toma la punta gruesa de la barra con una mano, palma hacia adentro (neutro).",
+   "Muñeca recta, codo debajo de la mano y pegado al costado."
+  ],
+  "postura": [
+   "De pie con pies al ancho de hombros, o media rodilla: abajo la rodilla del lado que empuja.",
+   "Glúteos y abdomen apretados, costillas abajo; tronco un poco inclinado hacia la barra.",
+   "La punta de la barra empieza frente al hombro que trabaja."
+  ],
+  "recorrido": [
+   "Empuja hacia arriba y al frente siguiendo el arco de la barra, hasta estirar el brazo.",
+   "Arriba, alarga el brazo y acércate apenas a la barra: el brazo queda en línea con el tronco.",
+   "Baja lento hasta el hombro."
+  ],
+  "respiracion": "Exhala al empujar e inhala al bajar.",
+  "claves": [
+   "Empuja y alcanza.",
+   "El tronco no gira ni se arquea.",
+   "Dos segundos arriba, dos abajo."
+  ],
+  "seguridad": [
+   "Baja la barra al piso con las dos manos al terminar.",
+   "Cuida que nadie pase frente a la barra."
+  ],
+  "foto": {
+   "pos1": "Half-kneeling or standing facing a landmine, end of the barbell held in one hand in front of the same-side shoulder, neutral grip, elbow tucked under the hand, ribs down",
+   "pos2": "Arm extended up and forward along the bar arc, arm in line with the slightly forward-leaning torso, shoulder blade reaching, no torso rotation",
+   "musculos": "anterior deltoid, pectoralis major (clavicular head), triceps brachii, serratus anterior, core",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Boyle (Human Kinetics), s/f, New Functional Training for Sports 3.ª ed.: standing landmine press",
+    "url": "https://us.humankinetics.com/blogs/excerpt/standing-landmine-press",
+    "marca": "L"
+   },
+   {
+    "cita": "Linkul (NSCA PTQ 8.4), 2021, Progressions to achieve an overhead press",
+    "url": "https://www.nsca.com/contentassets/308466ea629044a3833935c8a3d5d78d/ptq-8.4.2-resistance-training-for-the-older-adult-progressions-to-achieve-an-overhead-press.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "No pude abrir una ficha completa del press landmine (NSCA Coach de Szelog y ExRx piden acceso). Casi toda la técnica es de coach.",
+   "Lo leído: Boyle (pies al ancho de hombros, empuje inclinado) y NSCA PTQ 8.4 (press con pivote: brazo en línea con el tronco, 2 s y 2 s).",
+   "Que sea «más amable con el hombro» que el press vertical: se dice mucho; sin estudio leído."
+  ],
+  "corregir": []
+ },
+ "press_hombro_palanca": {
+  "ajuste": [
+   "Asiento: las manos quedan apenas arriba de los hombros al sentarte.",
+   "Mismos discos en cada brazo, empujados hasta el tope."
+  ],
+  "agarre": [
+   "Palmas al frente o neutro según los manerales, pulgar abrazando.",
+   "Muñecas rectas; no tomes más abierto de lo necesario."
+  ],
+  "postura": [
+   "Cabeza, espalda y glúteos en el respaldo; pies planos.",
+   "Columna neutra, costillas abajo."
+  ],
+  "recorrido": [
+   "Empuja hacia arriba hasta estirar los brazos.",
+   "Baja lento hasta que las manos regresen arriba de los hombros; puedes alternar brazos."
+  ],
+  "respiracion": "Exhala al empujar e inhala al bajar.",
+  "claves": [
+   "Los dos brazos parejos.",
+   "Espalda pegada.",
+   "Baja con control."
+  ],
+  "seguridad": [
+   "Si el hombro molesta abajo, sube un poco el asiento para acortar el recorrido."
+  ],
+  "foto": {
+   "pos1": "Seated in a plate-loaded shoulder press, handles just above shoulder height, back and head on the pad, feet flat",
+   "pos2": "Levers pressed overhead with arms extended, back on the pad, neutral spine",
+   "musculos": "anterior deltoid, lateral deltoid, triceps brachii",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Shoulder Press (plate loaded)",
+    "url": "https://exrx.net/WeightExercises/DeltoidAnterior/LVShoulderPressH",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, s/f, TSAC-F Módulo 3.0–3.3 Exercise Technique (puntos clave y errores)",
+    "url": "https://www.nsca.com/contentassets/24f7e187e9aa4a588439c9612231c7fd/tsac-module-3.0--3.3.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Subir el asiento para acortar el recorrido si molesta: lógica de ajuste; sin fuente leída."
+  ],
+  "corregir": []
+ },
+ "encogimientos_mancuernas": {
+  "ajuste": [
+   "Toma las mancuernas de un banco o del rack, no del piso con la espalda redonda."
+  ],
+  "agarre": [
+   "Mancuernas a los lados, palmas hacia el cuerpo, pulgar abrazando.",
+   "Aprieta fuerte el mango: brazos como ganchos."
+  ],
+  "postura": [
+   "De pie, derecho o apenas inclinado al frente, brazos estirados.",
+   "Cabeza alineada, barbilla neutra."
+  ],
+  "recorrido": [
+   "Sube los hombros rectos hacia las orejas, lo más alto que puedas.",
+   "Pausa un segundo arriba.",
+   "Baja lento hasta que los hombros cuelguen por completo."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Hombros a las orejas.",
+   "Codos estirados: no jales con los brazos.",
+   "Pausa arriba."
+  ],
+  "seguridad": [
+   "No avientes la cabeza al frente para ayudarte."
+  ],
+  "foto": {
+   "pos1": "Standing upright, dumbbells at the sides, arms straight, palms facing the body, shoulders relaxed down",
+   "pos2": "Shoulders elevated straight up toward the ears as high as possible, arms still straight, head neutral",
+   "musculos": "upper trapezius, levator scapulae, middle trapezius",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Shrug",
+    "url": "https://exrx.net/WeightExercises/TrapeziusUpper/DBShrug",
+    "marca": "L"
+   },
+   {
+    "cita": "Pizzari y cols., 2014, Modifying a shrug exercise (30° de abducción), Clin Biomech",
+    "url": "https://doi.org/10.1016/j.clinbiomech.2013.11.011",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "«No girar los hombros en círculo»: aviso muy repetido; la página de errores de ExRx no la pude abrir.",
+   "Pizzari 2014 midió más trapecio con los brazos abiertos 30°; es estudio clínico, no regla de gimnasio."
+  ],
+  "corregir": []
+ },
+ "encogimientos_barra": {
+  "ajuste": [
+   "Barra en los ganchos a la altura de medio muslo: la sacas casi de pie, sin agacharte.",
+   "Seguros del rack un poco abajo de donde cuelga la barra."
+  ],
+  "agarre": [
+   "Por arriba o mixto, al ancho de hombros o un poco más.",
+   "Pulgar abrazando la barra."
+  ],
+  "postura": [
+   "De pie, pecho arriba, espalda recta, brazos estirados.",
+   "Barra pegada a los muslos."
+  ],
+  "recorrido": [
+   "Sube los hombros rectos hacia las orejas, lo más alto que puedas.",
+   "Pausa breve y baja con control hasta colgar los hombros."
+  ],
+  "respiracion": "Exhala al subir e inhala al bajar.",
+  "claves": [
+   "Sube derecho, sin rebote.",
+   "Codos estirados.",
+   "Espalda recta al sacar y guardar la barra."
+  ],
+  "seguridad": [
+   "Saca y guarda la barra con las piernas, no con la espalda redonda."
+  ],
+  "foto": {
+   "pos1": "Standing upright, barbell held in front of the thighs with an overhand shoulder-width grip, arms straight, chest up",
+   "pos2": "Shoulders elevated straight up toward the ears, arms still straight, bar close to the thighs",
+   "musculos": "upper trapezius, levator scapulae, middle trapezius",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Shrug",
+    "url": "https://exrx.net/WeightExercises/TrapeziusUpper/BBShrug",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura de ganchos y seguros para encogimientos: regla práctica; ExRx no la da."
+  ],
+  "corregir": []
+ },
+ "extension_triceps_polea": {
+  "ajuste": [
+   "Polea arriba de la cabeza con barra recta o en V.",
+   "Párate cerca del cable: así hay resistencia también al inicio."
+  ],
+  "agarre": [
+   "Por arriba, manos juntas (más cerrado que los hombros), pulgar abrazando.",
+   "Muñecas rectas, en línea con el antebrazo."
+  ],
+  "postura": [
+   "Pies al ancho de cadera o uno adelante; tronco derecho, abdomen firme.",
+   "Hombros abajo y atrás; codos pegados a los costados."
+  ],
+  "recorrido": [
+   "Empieza con los codos pegados y las manos por el pecho alto.",
+   "Empuja hacia abajo hasta estirar los brazos, sin trabar de golpe; pausa breve.",
+   "Regresa lento hasta que los codos quieran irse al frente (manos por el pecho alto)."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Codos cosidos a las costillas.",
+   "Sólo se mueve el antebrazo.",
+   "Tronco quieto."
+  ],
+  "seguridad": [
+   "Si los codos se van al frente o te echas encima, ya trabaja el dorsal: baja el peso."
+  ],
+  "foto": {
+   "pos1": "Standing facing a high pulley, straight bar held with a narrow overhand grip at upper-chest height, elbows tucked at the sides, torso upright",
+   "pos2": "Elbows fully extended with the bar near the thighs, elbows still at the sides, wrists neutral, torso upright",
+   "musculos": "triceps brachii (lateral, medial and long heads)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Cable Pushdown",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBPushdown",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Cable Pushdown (V-bar)",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBPushdownVBar",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Triceps Pushdowns",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "ExRx permite que el codo suba un poco arriba; ACE pide codo quieto. La ficha (codos pegados) va con ACE."
+  ]
+ },
+ "extension_triceps_cuerda": {
+  "ajuste": [
+   "Polea arriba de la cabeza con la cuerda.",
+   "Párate cerca del cable."
+  ],
+  "agarre": [
+   "Toma cada punta arriba de la bola, palmas viéndose (neutro), pulgar abrazando.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Pies al ancho de cadera o uno adelante; tronco derecho.",
+   "Hombros abajo; codos pegados a los costados."
+  ],
+  "recorrido": [
+   "Empieza con las manos por el pecho alto, codos pegados.",
+   "Empuja hacia abajo y, al final, separa las manos hacia los lados de los muslos.",
+   "Regresa lento hasta que los codos quieran irse al frente."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Abajo: separa la cuerda.",
+   "Codos quietos.",
+   "Sin jalón."
+  ],
+  "seguridad": [
+   "Es fácil hacer trampa con impulso: si mueves los hombros, baja el peso."
+  ],
+  "foto": {
+   "pos1": "Standing facing a high pulley, rope held with a neutral grip at upper-chest height, elbows tucked at the sides, torso upright",
+   "pos2": "Elbows fully extended, rope ends pulled apart beside the thighs, elbows still at the sides",
+   "musculos": "triceps brachii (lateral, medial and long heads)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s/f, Exercise Library: Triceps Pushdowns",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns/",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Cable Pushdown",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBPushdown",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Separar las manos al final: es la costumbre con cuerda; ACE no lo detalla y no hay EMG leído que lo compare."
+  ],
+  "corregir": []
+ },
+ "extension_triceps_sobre_cabeza": {
+  "ajuste": [
+   "Polea hasta abajo con la cuerda.",
+   "Toma la cuerda, sube los brazos y gira para quedar de espaldas a la polea."
+  ],
+  "agarre": [
+   "Cada punta de la cuerda justo bajo la bola, palmas viéndose.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "De espaldas a la polea, un pie adelante, tronco firme, costillas abajo.",
+   "Codos arriba, junto a la cabeza y apuntando al frente; las manos empiezan detrás de la nuca.",
+   "También se puede sentado, con respaldo hasta abajo de los hombros."
+  ],
+  "recorrido": [
+   "Estira los codos hasta que los brazos queden rectos sobre la cabeza.",
+   "Baja lento hasta que el antebrazo toque el brazo: estirón detrás del brazo.",
+   "Los codos no se mueven ni se abren."
+  ],
+  "respiracion": "Exhala al estirar e inhala al bajar.",
+  "claves": [
+   "Codos junto a las orejas.",
+   "Baja hasta el estirón.",
+   "Espalda baja quieta."
+  ],
+  "seguridad": [
+   "Usa menos peso que en la polea normal: en el estudio las cargas fueron 34–39 % menores."
+  ],
+  "foto": {
+   "pos1": "Standing facing away from a low pulley, staggered stance, elbows pointing up beside the head, rope held behind the neck, forearms against upper arms",
+   "pos2": "Arms extended straight overhead, elbows still beside the head, ribs down, no lumbar arch",
+   "musculos": "triceps brachii (emphasis on the long head)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Cable Triceps Extension (with rope)",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBStandingTricepsExtensionRope",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Cable Triceps Extension",
+    "url": "https://exrx.net/WeightExercises/Triceps/CBTriExt",
+    "marca": "L"
+   },
+   {
+    "cita": "Maeo y cols., 2023, Triceps hypertrophy overhead vs neutral arm position, Eur J Sport Sci 23(7)",
+    "url": "https://doi.org/10.1080/17461391.2022.2100279",
+    "marca": "R"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "Dato confirmado: +28.5 % contra +19.6 % (cabeza larga), 12 semanas, Maeo y cols.; el año de la revista es 2023."
+  ]
+ },
+ "copa_triceps": {
+  "ajuste": [
+   "Mejor sentado en banco con respaldo bajo, que llegue abajo de los hombros para no estorbar.",
+   "Sube la mancuerna al hombro y de ahí arriba con las dos manos."
+  ],
+  "agarre": [
+   "Las dos palmas bajo el disco de arriba, formando un corazón; pulgares abrazando el mango.",
+   "Junta las muñecas para que los codos no se abran de más."
+  ],
+  "postura": [
+   "Codos arriba, junto a la cabeza y apuntando al frente.",
+   "Abdomen firme, costillas abajo; si falta movilidad, adelanta un poco la cadera en el asiento."
+  ],
+  "recorrido": [
+   "Empieza con la mancuerna sobre la cabeza, brazos estirados.",
+   "Baja detrás de la cabeza doblando sólo los codos, hasta el estirón.",
+   "Abajo dobla un poco las muñecas para no pegarte en la nuca. Estira hasta arriba."
+  ],
+  "respiracion": "Inhala al bajar y exhala al estirar.",
+  "claves": [
+   "Codos al frente, no en cruz.",
+   "Baja despacio.",
+   "Sólo se mueve el antebrazo."
+  ],
+  "seguridad": [
+   "Revisa que los discos de la mancuerna estén bien apretados: queda sobre tu cabeza.",
+   "Baja lento para no golpear nuca ni cuello."
+  ],
+  "foto": {
+   "pos1": "Seated with low back support, one dumbbell held overhead with both hands under the top plate (heart-shaped grip), arms extended, elbows beside the head",
+   "pos2": "Dumbbell lowered behind the head, elbows still pointing up and forward close to the head, forearms against the upper arms, ribs down",
+   "musculos": "triceps brachii (emphasis on the long head)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Triceps Extension",
+    "url": "https://exrx.net/WeightExercises/Triceps/DBTriExt",
+    "marca": "L"
+   },
+   {
+    "cita": "Maeo y cols., 2023, Triceps hypertrophy overhead vs neutral arm position, Eur J Sport Sci 23(7)",
+    "url": "https://doi.org/10.1080/17461391.2022.2100279",
+    "marca": "R"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Revisar los discos de la mancuerna: precaución de sentido común; sin fuente."
+  ],
+  "corregir": []
+ },
+ "press_frances": {
+  "ajuste": [
+   "Banco plano. Recibe la barra de un ayudante, del rack o del piso antes de acostarte."
+  ],
+  "agarre": [
+   "Por arriba en las curvas de adentro de la barra Z, más cerrado que los hombros, pulgar abrazando.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Cabeza, espalda y glúteos en el banco; pies planos.",
+   "Brazos verticales, codos al ancho de hombros apuntando al techo."
+  ],
+  "recorrido": [
+   "Empieza con la barra sobre los hombros o la cara, brazos estirados.",
+   "Dobla sólo los codos y baja la barra a la frente o apenas detrás de la cabeza.",
+   "Frena al acercarte a la frente. Estira hasta arriba."
+  ],
+  "respiracion": "Inhala al bajar y exhala al estirar.",
+  "claves": [
+   "Codos al techo, al ancho de hombros.",
+   "Frena antes de la frente.",
+   "Peso moderado."
+  ],
+  "seguridad": [
+   "La barra baja sobre tu cara: usa peso moderado y, si es exigente, un ayudante.",
+   "Detente si los brazos empiezan a irse hacia atrás sin control."
+  ],
+  "foto": {
+   "pos1": "Lying on a flat bench, EZ bar held with a narrow overhand grip, arms extended vertically above the shoulders/face",
+   "pos2": "Elbows bent, bar lowered to just above the forehead, upper arms still vertical, elbows shoulder-width and pointing to the ceiling",
+   "musculos": "triceps brachii (long, lateral and medial heads)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Skull Crusher",
+    "url": "https://exrx.net/WeightExercises/Triceps/BBLyingTriExtSC",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Barbell Lying Triceps Extension",
+    "url": "https://exrx.net/WeightExercises/Triceps/BBLyingTriExt",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Lying Barbell Triceps Extensions",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ancho exacto del agarre: ACE no lo da; ExRx sólo dice «angosto»."
+  ],
+  "corregir": [
+   "La ficha dice «barra sobre el pecho»: ExRx la pone sobre los hombros y ACE sobre la cara. Cambiar a «sobre los hombros»."
+  ]
+ },
+ "press_banca_cerrado": {
+  "ajuste": [
+   "Igual que la banca: ganchos al alcance con codos un poco doblados y ojos bajo la barra.",
+   "Seguros apenas abajo del pecho; aquí el punto difícil llega más arriba que en la banca normal."
+  ],
+  "agarre": [
+   "Manos al ancho de los hombros: en línea con ellos. No más cerrado.",
+   "Pulgar abrazando la barra, muñecas rectas.",
+   "Manos muy juntas recortan el recorrido, tuercen la muñeca y hacen inestable la barra."
+  ],
+  "postura": [
+   "Cinco apoyos: cabeza, espalda alta, glúteos, y los dos pies en el piso.",
+   "Omóplatos juntos y abajo; codos apuntando hacia los pies."
+  ],
+  "recorrido": [
+   "Saca la barra y déjala sobre los hombros.",
+   "Baja al pecho con los codos cerca de las costillas.",
+   "Empuja hasta estirar los brazos."
+  ],
+  "respiracion": "Toma aire al bajar y suelta al empujar.",
+  "claves": [
+   "Manos al ancho de hombros.",
+   "Codos rozando las costillas.",
+   "Toca y sube, sin rebote."
+  ],
+  "seguridad": [
+   "Con peso exigente usa ayudante o seguros.",
+   "Se levanta cerca de 5 % menos que con agarre normal: no cargues lo mismo."
+  ],
+  "foto": {
+   "pos1": "Lying on a flat bench, closed overhand grip at shoulder width, bar locked out above the shoulders, five-point contact",
+   "pos2": "Bar touching the chest, elbows tucked close to the ribs and pointing toward the feet, forearms vertical, wrists neutral",
+   "musculos": "triceps brachii, pectoralis major, anterior deltoid",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Barbell Close Grip Bench Press",
+    "url": "https://exrx.net/WeightExercises/Triceps/BBCloseGripBenchPress",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Close-grip Bench Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/311/close-grip-bench-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lockie y cols., 2017, Close-grip vs traditional bench press, Sports 5(3):46",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5968970",
+    "marca": "L"
+   },
+   {
+    "cita": "Lockie y cols., 2017, Mechanical variables in traditional and close-grip bench press, J Hum Kinet 60",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5765782",
+    "marca": "L"
+   },
+   {
+    "cita": "Muyor y cols., 2023, Horizontal bench press vs seated chest press, J Hum Kinet 87",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203828/",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Punto de contacto «pecho bajo»: ACE y ExRx sólo dicen «al pecho». No hallé respaldo para decir «bajo»."
+  ],
+  "corregir": [
+   "Quitar «pecho bajo» o dejarlo como «donde caiga con los codos pegados»; las fuentes no lo precisan."
+  ]
+ },
+ "fondos_banco": {
+  "ajuste": [
+   "Banco o silla firme que no se mueva.",
+   "Más fácil: rodillas dobladas y pies cerca. Más difícil: piernas estiradas."
+  ],
+  "agarre": [
+   "Manos en la orilla del banco, a los lados de la cadera, dedos al frente.",
+   "Brazos estirados para empezar."
+  ],
+  "postura": [
+   "Saca la cadera del banco y mantenla muy cerca de la orilla.",
+   "Pecho arriba, hombros abajo y lejos de las orejas."
+  ],
+  "recorrido": [
+   "Baja doblando los codos hacia atrás, sólo hasta que el brazo quede paralelo al piso (unos 90° de codo).",
+   "Empuja con las manos hasta estirar los brazos."
+  ],
+  "respiracion": "Inhala al bajar y exhala al subir.",
+  "claves": [
+   "Cadera pegada al banco.",
+   "Tope: brazo paralelo al piso.",
+   "Hombros abajo."
+  ],
+  "seguridad": [
+   "En un estudio, el hombro pasó su límite natural hacia atrás en este ejercicio; los autores no lo recomiendan de rutina.",
+   "Con dolor o historial de hombro, cámbialo por polea o fondos en máquina.",
+   "No bajes más por «sentir más»: ahí es donde se lastima el frente del hombro."
+  ],
+  "foto": {
+   "pos1": "Hands on the edge of a bench beside the hips, fingers forward, arms straight, hips just off the bench and close to it, knees bent, feet flat, chest up",
+   "pos2": "Elbows bent to about 90 degrees pointing straight back, upper arms parallel to the floor, hips close to the bench, shoulders down",
+   "musculos": "triceps brachii, anterior deltoid, pectoralis major",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Bench Dip",
+    "url": "https://exrx.net/WeightExercises/Triceps/BWBenchDip",
+    "marca": "L"
+   },
+   {
+    "cita": "McKenzie y cols., 2022, Bench, bar and ring dips: kinematics and muscle activity, IJERPH 19(20)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": [
+   "Agregar aviso de hombro: McKenzie 2022 midió extensión de hombro de 101 % del máximo en fondos en banco.",
+   "ExRx baja «hasta un estirón o tocar el piso»; por el dato anterior conviene el tope de ACE (brazo paralelo al piso)."
+  ]
+ },
+ "fondos_maquina": {
+  "ajuste": [
+   "Asiento a la altura en que, sentado, los codos empiezan doblados cerca de 90°.",
+   "Si los manerales giran, ponlos en la posición angosta. Usa el cinturón si la máquina lo tiene."
+  ],
+  "agarre": [
+   "Toma los manerales a los lados de la cadera, palmas hacia adentro, pulgar abrazando.",
+   "Muñecas rectas sobre los manerales."
+  ],
+  "postura": [
+   "Espalda pegada al respaldo, pies planos.",
+   "Codos apuntando atrás, hombros abajo."
+  ],
+  "recorrido": [
+   "Empuja los manerales hacia abajo hasta estirar los brazos.",
+   "Deja subir lento, codos atrás, hasta un estirón leve en los hombros."
+  ],
+  "respiracion": "Exhala al empujar e inhala al regresar.",
+  "claves": [
+   "Codos atrás, no abiertos.",
+   "No te despegues del asiento.",
+   "Hombros lejos de las orejas."
+  ],
+  "seguridad": [
+   "No dejes subir los manerales tanto que el hombro se vaya al frente."
+  ],
+  "foto": {
+   "pos1": "Seated in a dip machine, back against the pad, hands on the handles beside the hips, elbows bent about 90 degrees pointing back",
+   "pos2": "Handles pushed down with arms fully extended beside the hips, shoulders down, back on the pad",
+   "musculos": "triceps brachii, pectoralis major, anterior deltoid",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Triceps Dip",
+    "url": "https://exrx.net/WeightExercises/Triceps/LVTriDip",
+    "marca": "L"
+   },
+   {
+    "cita": "McKenzie y cols., 2022, Bench, bar and ring dips: kinematics and muscle activity, IJERPH 19(20)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Codos a 90° al inicio» como ajuste del asiento: regla práctica; ExRx sólo dice «hasta un estirón leve»."
+  ],
+  "corregir": []
+ },
+ "extension_triceps_maquina_ej": {
+  "ajuste": [
+   "Asiento: la parte de atrás de los brazos descansa plana en el cojín.",
+   "Codos alineados con el eje de giro de la máquina.",
+   "Con mucho peso, acerca el respaldo para que el tronco no se separe del cojín."
+  ],
+  "agarre": [
+   "Toma los manerales con las palmas viéndose o como marque la máquina.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Brazos paralelos sobre el cojín, codos apoyados todo el tiempo.",
+   "Tronco quieto, pies planos."
+  ],
+  "recorrido": [
+   "Empuja hasta estirar los brazos por completo.",
+   "Regresa lento hasta que el antebrazo se acerque al brazo."
+  ],
+  "respiracion": "Exhala al estirar e inhala al regresar.",
+  "claves": [
+   "Codos pegados al cojín.",
+   "Estira completo.",
+   "Regreso lento."
+  ],
+  "seguridad": [
+   "Asiento muy alto: subes el hombro para terminar. Muy bajo: pierdes el inicio del recorrido."
+  ],
+  "foto": {
+   "pos1": "Seated in a triceps extension machine, backs of the upper arms flat on the pad, elbows aligned with the pivot, forearms bent close to the upper arms",
+   "pos2": "Arms fully extended pushing the handles down/forward, elbows still on the pad, torso still",
+   "musculos": "triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Lever Triceps Extension",
+    "url": "https://exrx.net/WeightExercises/Triceps/LVTriExt",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual (guía de ajuste de máquinas)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "patada_triceps": {
+  "ajuste": [
+   "Apoya una mano y la rodilla del mismo lado en un banco, o haz un paso al frente y apoya la mano en el muslo."
+  ],
+  "agarre": [
+   "Mancuerna con la palma hacia el cuerpo (neutro), pulgar abrazando.",
+   "Muñeca recta."
+  ],
+  "postura": [
+   "Tronco inclinado al frente, espalda recta, abdomen firme; sin girar el tronco.",
+   "Brazo pegado al costado y paralelo al piso; hombro abajo y atrás.",
+   "Codo doblado a 90°: el antebrazo cuelga hacia el piso."
+  ],
+  "recorrido": [
+   "Estira el codo hacia atrás hasta que el brazo quede recto.",
+   "Pausa un segundo y regresa lento a 90°. El brazo de arriba no se mueve."
+  ],
+  "respiracion": "Exhala al estirar e inhala al regresar.",
+  "claves": [
+   "El codo es una bisagra fija.",
+   "Pausa con el brazo recto.",
+   "Si lo columpias, pesa demasiado."
+  ],
+  "seguridad": [
+   "Cabeza alineada con la espalda; no cuelgues ni arquees la espalda baja."
+  ],
+  "foto": {
+   "pos1": "One hand and same-side knee on a bench, torso near horizontal with a flat back, working upper arm parallel to the floor and close to the side, elbow bent 90 degrees, forearm hanging down",
+   "pos2": "Working elbow fully extended, whole arm straight and parallel to the floor, upper arm unmoved, torso still",
+   "musculos": "triceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ExRx.net, s/f, Dumbbell Kickback",
+    "url": "https://exrx.net/WeightExercises/Triceps/DBKickback",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, s/f, Exercise Library: Triceps Kickback",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/",
+    "marca": "L"
+   },
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "lagartija_diamante": {
+  "ajuste": [],
+  "agarre": [
+   "Manos juntas bajo el pecho: pulgares e índices se tocan formando un triángulo.",
+   "Si molestan muñecas o codos, separa las manos al ancho de hombros o un poco menos."
+  ],
+  "postura": [
+   "Cuerpo en una línea de cabeza a talones, abdomen y glúteos apretados.",
+   "Hombros sobre las manos, cabeza alineada."
+  ],
+  "recorrido": [
+   "Baja en bloque hasta que el pecho o la barbilla casi toquen las manos.",
+   "Empuja hasta estirar los codos por completo."
+  ],
+  "respiracion": "Inhala al bajar y exhala al empujar.",
+  "claves": [
+   "Pecho a las manos.",
+   "Cuerpo de tabla.",
+   "Más fácil: con las rodillas apoyadas."
+  ],
+  "seguridad": [
+   "Carga mucho codo y muñeca: empieza con pocas repeticiones o de rodillas."
+  ],
+  "foto": {
+   "pos1": "High plank with hands together under the chest, thumbs and index fingers touching to form a triangle, arms extended, body straight",
+   "pos2": "Chest lowered to just above the hands, elbows bent, body still in a straight line, head neutral",
+   "musculos": "triceps brachii, pectoralis major, anterior deltoid",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "Boehler, Porcari y cols. (ACE), 2011, Best triceps exercises (EMG, 15 mujeres)",
+    "url": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "ExRx.net, s/f, Close Grip Push-up",
+    "url": "https://exrx.net/WeightExercises/Triceps/BWCloseGripPushup",
+    "marca": "L"
+   },
+   {
+    "cita": "Cogley y cols., 2005, Hand positions during the push-up (EMG), JSCR 19(3)",
+    "url": "https://doi.org/10.1519/15094.1",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Dirección de los codos (pegados o abiertos): el estudio de ACE no lo fija; la ficha dice «pegados» sin fuente.",
+   "Que cargue «mucho codo y muñeca»: aviso de coach; sin fuente leída."
+  ],
+  "corregir": []
+ }
+}

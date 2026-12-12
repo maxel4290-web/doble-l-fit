@@ -1,0 +1,8686 @@
+[
+ {
+  "id": "press_banca",
+  "nombre": "Press de banca con barra",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "barra_olimpica",
+   "banco_press_plano",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cinco apoyos: cabeza, espalda alta y glúteos en el banco, los dos pies en el piso",
+   "Manos un poco más abiertas que los hombros, con el pulgar abrazando la barra; omóplatos juntos y abajo",
+   "Baja la barra con control al pecho, entre la línea de los pezones y la parte baja del esternón, codos a unos 45° a 70° del cuerpo",
+   "Empuja hasta estirar sin despegar los glúteos",
+   "Con peso exigente usa ayudante o seguros"
+  ],
+  "errores": [
+   "Rebotar la barra en el pecho",
+   "Despegar los glúteos del banco",
+   "Codos totalmente abiertos a 90°"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa de pecho en máquina",
+    "id": "press_pecho_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa de un segundo en el pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_mancuernas",
+   "press_pecho_maquina",
+   "press_smith",
+   "lagartija"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11) · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/ · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/"
+ },
+ {
+  "id": "press_banca_inclinado",
+  "nombre": "Press inclinado con barra",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro",
+   "triceps"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "barra_olimpica",
+   "banco_press_inclinado",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Banco entre 30° y 45°: en estudios cerca de 30° activó más la parte alta del pecho y arriba de 45° trabaja más el hombro (otras guías aceptan 45° a 60°)",
+   "Baja la barra a la parte alta del pecho",
+   "Muñecas sobre los codos",
+   "Espalda alta y glúteos apoyados"
+  ],
+  "errores": [
+   "Bajar la barra hacia el cuello",
+   "Arquear tanto que queda plano",
+   "Banco demasiado inclinado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press inclinado de discos",
+    "id": "press_inclinado_palanca"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_inclinado_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_inclinado_mancuernas",
+   "press_inclinado_palanca",
+   "press_inclinado_smith",
+   "lagartija_pies_elevados"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/ · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "press_banca_declinado",
+  "nombre": "Press declinado con barra",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "barra_olimpica",
+   "banco_press_declinado",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Traba las piernas antes de acostarte",
+   "Pide que te pasen la barra",
+   "Baja al pecho bajo y empuja en línea recta",
+   "Levántate despacio al terminar"
+  ],
+  "errores": [
+   "Hacerlo a solas con peso alto",
+   "Llevar la barra hacia el cuello",
+   "Rebotar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press plano en máquina",
+    "id": "press_pecho_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Fondos en paralelas con peso",
+    "id": "fondos_paralelas"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press plano con barra",
+    "id": "press_banca"
+   }
+  ],
+  "sustitutos": [
+   "press_banca",
+   "fondos_paralelas",
+   "press_pecho_maquina"
+  ],
+  "fuente": "Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "press_mancuernas",
+  "nombre": "Press con mancuernas en banco plano",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Siéntate con las mancuernas en los muslos y acuéstate llevándolas al pecho",
+   "Omóplatos juntos, pies firmes",
+   "Baja hasta que las manos queden a los lados del pecho",
+   "Empuja hacia arriba y un poco hacia adentro sin chocarlas",
+   "Para terminar, bájalas a los muslos y siéntate"
+  ],
+  "errores": [
+   "Bajar de más con el hombro adelantado",
+   "Chocar las mancuernas arriba",
+   "Dejarlas caer a los lados"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press en el piso con mancuernas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una mancuerna a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra",
+    "id": "press_banca"
+   }
+  ],
+  "sustitutos": [
+   "press_banca",
+   "press_pecho_maquina",
+   "lagartija"
+  ],
+  "fuente": "van den Tillaar 2012, press con barra, Smith y mancuernas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/22158100/ · NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11)"
+ },
+ {
+  "id": "press_inclinado_mancuernas",
+  "nombre": "Press inclinado con mancuernas",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro",
+   "triceps"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Respaldo a unos 30° a 45°: en un estudio 30° activó más la parte alta del pecho (otras guías aceptan 45° a 60°)",
+   "Mancuernas a los lados de la parte alta del pecho",
+   "Empuja hacia arriba, sin encoger hombros",
+   "Baja lento hasta sentir el estirón sin dolor"
+  ],
+  "errores": [
+   "Banco tan inclinado que se vuelve press de hombro",
+   "Codos muy abiertos",
+   "Arquear la espalda baja"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press inclinado de discos",
+    "id": "press_inclinado_palanca"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Bajada de tres segundos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra",
+    "id": "press_banca_inclinado"
+   }
+  ],
+  "sustitutos": [
+   "press_banca_inclinado",
+   "press_inclinado_palanca",
+   "press_inclinado_smith",
+   "lagartija_pies_elevados"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/"
+ },
+ {
+  "id": "press_pecho_maquina",
+  "nombre": "Press de pecho en máquina",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "prensa_pecho_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento ajustado: manerales a medio pecho",
+   "Espalda y cabeza apoyadas",
+   "Codos un poco debajo de los hombros",
+   "Empuja hasta casi estirar y regresa lento"
+  ],
+  "errores": [
+   "Asiento muy bajo",
+   "Despegar la espalda",
+   "Soltar las placas"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso y rango cómodo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_pecho_palanca",
+   "press_mancuernas",
+   "press_smith",
+   "lagartija"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "press_pecho_palanca",
+  "nombre": "Press de pecho de discos",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "press_pecho_discos",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Carga igual en cada brazo",
+   "Manerales a medio pecho",
+   "Empuja con los dos brazos o alternando",
+   "Regresa con control"
+  ],
+  "errores": [
+   "Cargar disparejo",
+   "Asiento mal ajustado",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa de pecho de placas",
+    "id": "press_pecho_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra",
+    "id": "press_banca"
+   }
+  ],
+  "sustitutos": [
+   "press_pecho_maquina",
+   "press_mancuernas",
+   "press_banca"
+  ],
+  "fuente": "Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "press_inclinado_palanca",
+  "nombre": "Press inclinado de discos",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro",
+   "triceps"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "press_inclinado_discos",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Manerales a la altura de la parte alta del pecho",
+   "Espalda apoyada",
+   "Empuja en diagonal hacia arriba",
+   "Baja lento"
+  ],
+  "errores": [
+   "Despegar la espalda",
+   "Codos muy abiertos",
+   "Rebote"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos carga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_inclinado_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_inclinado_mancuernas",
+   "press_banca_inclinado",
+   "press_inclinado_smith"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/"
+ },
+ {
+  "id": "press_smith",
+  "nombre": "Press de banca en Smith",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "smith",
+   "banco_ajustable",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Centra el banco: la barra debe bajar al pecho medio",
+   "Pon los dos topes a la misma altura, apenas abajo del pecho",
+   "Desengancha girando las muñecas",
+   "Baja y sube con control",
+   "Engancha y revisa antes de soltar"
+  ],
+  "errores": [
+   "Sin topes",
+   "Banco descentrado",
+   "No comprobar el enganche"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa de pecho en máquina",
+    "id": "press_pecho_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra libre",
+    "id": "press_banca"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_banca",
+   "press_pecho_maquina",
+   "press_mancuernas"
+  ],
+  "fuente": "Schick 2010, press libre vs Smith (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20093960/ · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · van den Tillaar 2012, press con barra, Smith y mancuernas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/22158100/"
+ },
+ {
+  "id": "press_inclinado_smith",
+  "nombre": "Press inclinado en Smith",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro",
+   "triceps"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "smith",
+   "banco_ajustable",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Banco a unos 30° centrado bajo la barra",
+   "Topes puestos",
+   "Baja a la parte alta del pecho",
+   "Sube sin trabar de golpe"
+  ],
+  "errores": [
+   "Barra hacia el cuello",
+   "Sin topes",
+   "Banco muy inclinado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press inclinado de discos",
+    "id": "press_inclinado_palanca"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra libre",
+    "id": "press_banca_inclinado"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_inclinado_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_inclinado_mancuernas",
+   "press_inclinado_palanca",
+   "press_banca_inclinado"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/ · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "lagartija",
+  "nombre": "Lagartijas",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro",
+   "abdomen"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Manos un poco más abiertas que los hombros",
+   "Cuerpo en línea de cabeza a talones, abdomen y glúteos apretados",
+   "Baja el pecho cerca del piso con los codos a unos 45°",
+   "Empuja hasta estirar"
+  ],
+  "errores": [
+   "Cadera caída o levantada",
+   "Cabeza colgando",
+   "Medio recorrido"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con rodillas apoyadas",
+    "id": "lagartija_rodillas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pies elevados",
+    "id": "lagartija_pies_elevados"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press con mancuernas",
+    "id": "press_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "lagartija_rodillas",
+   "press_mancuernas",
+   "press_pecho_maquina"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "lagartija_rodillas",
+  "nombre": "Lagartijas con rodillas apoyadas o manos elevadas",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Apoya las rodillas o pon las manos sobre un banco firme",
+   "Línea recta de rodillas (o talones) a cabeza",
+   "Baja con control",
+   "Empuja completo"
+  ],
+  "errores": [
+   "Doblar la cadera",
+   "Manos muy adelante",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Contra la pared",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Lagartija completa",
+    "id": "lagartija"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press de pecho en máquina",
+    "id": "press_pecho_maquina"
+   }
+  ],
+  "sustitutos": [
+   "lagartija",
+   "press_pecho_maquina"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "lagartija_pies_elevados",
+  "nombre": "Lagartijas con pies elevados",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro",
+   "triceps",
+   "abdomen"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca",
+   "hombro"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Pies sobre un banco o silla firme",
+   "Cuerpo en tabla",
+   "Baja el pecho entre las manos",
+   "Empuja sin arquear la espalda baja"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Banco inestable",
+   "Codos a 90° del cuerpo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Lagartija normal",
+    "id": "lagartija"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mochila o disco en la espalda",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press inclinado con mancuernas",
+    "id": "press_inclinado_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "lagartija",
+   "press_inclinado_mancuernas"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "fondos_paralelas",
+  "nombre": "Fondos en paralelas",
+  "musculo": "pecho",
+  "secundarios": [
+   "triceps",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "paralelas"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Brazos estirados, hombros lejos de las orejas",
+   "Inclina un poco el tronco para cargar más el pecho",
+   "Baja hasta unos 90° de codo o donde el hombro esté cómodo",
+   "Sube sin balanceo"
+  ],
+  "errores": [
+   "Bajar de más",
+   "Encoger hombros",
+   "Balancear las piernas"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "En máquina asistida",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con peso colgado",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de fondos sentado",
+    "id": "fondos_maquina"
+   }
+  ],
+  "sustitutos": [
+   "fondos_maquina",
+   "press_banca_declinado",
+   "fondos_banco"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "aperturas_mancuernas",
+  "nombre": "Aperturas con mancuernas",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Codos apenas doblados y fijos",
+   "Abre en arco hasta la altura del pecho",
+   "Cierra como si abrazaras un barril",
+   "Peso moderado"
+  ],
+  "errores": [
+   "Bajar más allá de lo cómodo para el hombro",
+   "Doblar y estirar codos",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "En máquina",
+    "id": "aperturas_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "En banco inclinado",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En poleas",
+    "id": "cruce_de_poleas"
+   }
+  ],
+  "sustitutos": [
+   "aperturas_maquina",
+   "cruce_de_poleas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "aperturas_maquina",
+  "nombre": "Aperturas en pec deck",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "pec_deck"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento: manos a la altura del hombro o apenas abajo",
+   "Rango de inicio sin pasar los codos muy atrás",
+   "Cierra en arco y aprieta",
+   "Abre despacio"
+  ],
+  "errores": [
+   "Inicio demasiado atrás",
+   "Empujar como press",
+   "Cabeza al frente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos rango de inicio",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa de dos segundos al cerrar",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En poleas",
+    "id": "cruce_de_poleas"
+   }
+  ],
+  "sustitutos": [
+   "cruce_de_poleas",
+   "aperturas_mancuernas"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "cruce_de_poleas",
+  "nombre": "Cruce de poleas",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "cruce_poleas",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Poleas arriba de los hombros, un pie adelante",
+   "Codos apenas doblados",
+   "Lleva las manos al frente y abajo en arco",
+   "Regresa hasta sentir el estirón"
+  ],
+  "errores": [
+   "Convertirlo en press",
+   "Mecer el cuerpo para empujar (inclinado sí, pero quieto)",
+   "Soltar el regreso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Pec deck",
+    "id": "aperturas_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "De polea baja hacia arriba",
+    "id": "cruce_polea_baja"
+   }
+  ],
+  "sustitutos": [
+   "aperturas_maquina",
+   "aperturas_mancuernas",
+   "cruce_polea_baja"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "cruce_polea_baja",
+  "nombre": "Cruce desde polea baja",
+  "musculo": "pecho",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "cruce_poleas",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Poleas abajo",
+   "Palmas hacia arriba y al frente",
+   "Sube las manos en arco hasta la altura del pecho alto",
+   "Baja lento"
+  ],
+  "errores": [
+   "Encoger hombros",
+   "Doblar mucho los codos",
+   "Usar impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso, un brazo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press inclinado con mancuernas",
+    "id": "press_inclinado_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "cruce_de_poleas",
+   "press_inclinado_mancuernas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "pullover_mancuerna",
+  "nombre": "Pullover con mancuerna",
+  "musculo": "pecho",
+  "secundarios": [
+   "espalda",
+   "triceps"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Acostado a lo largo del banco, mancuerna tomada con las dos manos sobre el pecho",
+   "Codos apenas doblados",
+   "Baja detrás de la cabeza hasta el estirón cómodo",
+   "Regresa en arco hasta el pecho",
+   "En un estudio trabajó más el pecho que la espalda"
+  ],
+  "errores": [
+   "Bajar de más",
+   "Doblar los codos como extensión de tríceps",
+   "Arquear la espalda baja"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Jalón con brazos rectos en polea",
+    "id": "jalon_brazos_rectos"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más lento y con pausa atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "pullover_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "jalon_brazos_rectos",
+   "pullover_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "press_militar",
+  "nombre": "Press militar con barra de pie",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps",
+   "abdomen",
+   "trapecio"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "barra_olimpica",
+   "rack",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Saca la barra del rack a la altura de las clavículas",
+   "Glúteos y abdomen apretados, costillas abajo",
+   "Empuja en línea recta moviendo la cabeza atrás y luego al frente",
+   "Termina con la barra sobre la mitad del pie",
+   "Baja con control",
+   "Si el hombro molesta, prueba con mancuernas y los codos un poco al frente"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Empujar con las piernas sin querer",
+   "Barra muy al frente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press de hombro en máquina",
+    "id": "press_hombro_maquina_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas sentado",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "press_hombro_maquina_ej",
+   "press_hombro_smith"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11)"
+ },
+ {
+  "id": "press_hombro_mancuernas",
+  "nombre": "Press de hombro con mancuernas",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps",
+   "trapecio"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Sentado con respaldo casi vertical",
+   "Mancuernas a la altura de los hombros, codos un poco al frente",
+   "Empuja hasta estirar sin chocarlas",
+   "Baja hasta la altura de inicio"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Codos muy atrás",
+   "Bajar a medias"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "En máquina",
+    "id": "press_hombro_maquina_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De pie",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra",
+    "id": "press_militar"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_maquina_ej",
+   "press_militar",
+   "press_arnold",
+   "lagartija_pica"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "press_hombro_maquina_ej",
+  "nombre": "Press de hombro en máquina",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "press_hombro_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento: manos apenas arriba de los hombros",
+   "Espalda apoyada",
+   "Empuja hasta casi estirar",
+   "Baja lento"
+  ],
+  "errores": [
+   "Asiento bajo",
+   "Arquear",
+   "Trabar los codos de golpe"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos carga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "press_hombro_smith",
+   "press_militar"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "press_hombro_smith",
+  "nombre": "Press de hombro en Smith",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "smith",
+   "banco_ajustable",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Banco casi vertical, la barra baja frente a la cara hasta la barbilla",
+   "Topes a la altura de los hombros",
+   "Empuja hasta estirar",
+   "Engancha y comprueba"
+  ],
+  "errores": [
+   "Barra detrás de la nuca",
+   "Sin topes",
+   "Banco mal centrado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "En máquina",
+    "id": "press_hombro_maquina_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra libre de pie",
+    "id": "press_militar"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_maquina_ej",
+   "press_hombro_mancuernas"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "press_arnold",
+  "nombre": "Press Arnold",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Empieza con las palmas hacia ti frente al pecho",
+   "Gira las manos mientras subes",
+   "Termina con palmas al frente y brazos estirados",
+   "Regresa girando"
+  ],
+  "errores": [
+   "Mucho peso",
+   "Girar tarde",
+   "Arquear la espalda"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press de hombro normal",
+    "id": "press_hombro_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De pie",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "press_hombro_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "press_hombro_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "lagartija_pica",
+  "nombre": "Lagartija en pica",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps",
+   "pecho"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "muneca"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Cadera arriba formando una V invertida",
+   "Manos al ancho de hombros",
+   "Baja la cabeza hacia el piso entre las manos",
+   "Empuja hasta estirar"
+  ],
+  "errores": [
+   "Convertirla en lagartija normal",
+   "Codos hacia afuera",
+   "Cuello tenso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Manos sobre un banco",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pies sobre un banco",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press de hombro con mancuernas",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "press_hombro_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "elevacion_lateral_mancuernas",
+  "nombre": "Elevaciones laterales con mancuernas",
+  "musculo": "hombro",
+  "secundarios": [
+   "trapecio"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "De pie, codos apenas doblados",
+   "Sube los brazos a los lados hasta la altura del hombro",
+   "Guía con los codos",
+   "Baja en dos o tres segundos"
+  ],
+  "errores": [
+   "Balancear el tronco",
+   "Encoger hombros",
+   "Subir más arriba del hombro con peso alto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sentado y con menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea",
+    "id": "elevacion_lateral_polea"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_lateral_polea",
+   "elevacion_lateral_maquina_ej"
+  ],
+  "fuente": "Larsen 2025, elevación lateral mancuerna vs polea (resumen leído) https://pubmed.ncbi.nlm.nih.gov/40692697/"
+ },
+ {
+  "id": "elevacion_lateral_polea",
+  "nombre": "Elevación lateral en polea",
+  "musculo": "hombro",
+  "secundarios": [
+   "trapecio"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea abajo, de lado a la torre",
+   "Toma el estribo con la mano de afuera",
+   "Sube el brazo al lado hasta el hombro",
+   "Baja lento cruzando un poco frente al cuerpo"
+  ],
+  "errores": [
+   "Girar el tronco",
+   "Jalón",
+   "Peso excesivo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con mancuerna",
+    "id": "elevacion_lateral_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Inclinado hacia afuera sujetándote de la torre",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "elevacion_lateral_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_lateral_mancuernas",
+   "elevacion_lateral_maquina_ej"
+  ],
+  "fuente": "Larsen 2025, elevación lateral mancuerna vs polea (resumen leído) https://pubmed.ncbi.nlm.nih.gov/40692697/"
+ },
+ {
+  "id": "elevacion_lateral_maquina_ej",
+  "nombre": "Elevaciones laterales en máquina",
+  "musculo": "hombro",
+  "secundarios": [
+   "trapecio"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "elevacion_lateral_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Hombro alineado con el eje de la máquina",
+   "Brazos bajo los cojines",
+   "Sube hasta la altura del hombro",
+   "Baja sin soltar"
+  ],
+  "errores": [
+   "Encoger hombros",
+   "Impulso",
+   "Asiento mal ajustado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "elevacion_lateral_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_lateral_mancuernas",
+   "elevacion_lateral_polea"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "elevacion_frontal",
+  "nombre": "Elevaciones frontales",
+  "musculo": "hombro",
+  "secundarios": [
+   "pecho"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Mancuernas frente a los muslos",
+   "Sube un brazo o los dos al frente hasta el hombro",
+   "Tronco quieto",
+   "Baja lento"
+  ],
+  "errores": [
+   "Mecerse",
+   "Subir de más",
+   "Peso alto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Alternando brazos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con disco a dos manos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea baja",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "elevacion_lateral_mancuernas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "pajaros_mancuernas",
+  "nombre": "Pájaros con mancuernas (deltoides posterior)",
+  "musculo": "hombro",
+  "secundarios": [
+   "espalda",
+   "trapecio"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Cadera atrás, tronco casi paralelo al piso, espalda recta",
+   "Codos apenas doblados",
+   "Abre los brazos a los lados",
+   "Baja con control"
+  ],
+  "errores": [
+   "Enderezarse al subir",
+   "Jalar con la espalda alta encogiendo",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Pecho apoyado en banco inclinado",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En pec deck invertido",
+    "id": "pec_deck_inverso"
+   }
+  ],
+  "sustitutos": [
+   "pec_deck_inverso",
+   "face_pull"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "pec_deck_inverso",
+  "nombre": "Pec deck invertido (deltoides posterior)",
+  "musculo": "hombro",
+  "secundarios": [
+   "espalda",
+   "trapecio"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "pec_deck"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Siéntate de frente al respaldo",
+   "Rango ajustado para empezar con los brazos al frente",
+   "Abre los brazos hacia atrás a la altura del hombro",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Encoger hombros",
+   "Despegar el pecho",
+   "Doblar codos para jalar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Face pull en polea",
+    "id": "face_pull"
+   }
+  ],
+  "sustitutos": [
+   "face_pull",
+   "pajaros_mancuernas"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "face_pull",
+  "nombre": "Face pull (jalón a la cara)",
+  "musculo": "hombro",
+  "secundarios": [
+   "trapecio",
+   "espalda"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea a la altura de la cara con cuerda",
+   "Jala hacia la frente separando las manos",
+   "Codos altos, termina con las manos junto a las orejas",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Echar el cuerpo atrás",
+   "Codos caídos",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con liga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa de dos segundos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Pec deck invertido",
+    "id": "pec_deck_inverso"
+   }
+  ],
+  "sustitutos": [
+   "pec_deck_inverso",
+   "pajaros_mancuernas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_al_menton",
+  "nombre": "Remo al mentón",
+  "musculo": "hombro",
+  "secundarios": [
+   "trapecio",
+   "biceps"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "barra_z"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "muneca"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Agarre al ancho de hombros o más abierto",
+   "Sube la barra pegada al cuerpo",
+   "Detente cuando los codos lleguen a la altura de los hombros",
+   "Baja lento"
+  ],
+  "errores": [
+   "Agarre muy cerrado",
+   "Subir los codos por encima del hombro",
+   "Jalón con el cuerpo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Elevaciones laterales",
+    "id": "elevacion_lateral_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "En polea baja",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "elevacion_lateral_mancuernas",
+   "face_pull"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "encogimientos_mancuernas",
+  "nombre": "Encogimientos de hombros con mancuernas",
+  "musculo": "trapecio",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Mancuernas a los lados, brazos estirados",
+   "Sube los hombros hacia las orejas",
+   "Pausa arriba",
+   "Baja completo"
+  ],
+  "errores": [
+   "Girar los hombros en círculo",
+   "Doblar los codos",
+   "Cabeza al frente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso con pausa",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra",
+    "id": "encogimientos_barra"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En Smith",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "encogimientos_barra",
+   "paseo_granjero"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "encogimientos_barra",
+  "nombre": "Encogimientos con barra",
+  "musculo": "trapecio",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "barra_olimpica",
+   "rack",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Saca la barra de los ganchos a la altura de los muslos",
+   "Brazos estirados",
+   "Sube los hombros en línea recta",
+   "Baja controlado"
+  ],
+  "errores": [
+   "Rebotar",
+   "Doblar codos",
+   "Redondear la espalda al sacar la barra"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con mancuernas",
+    "id": "encogimientos_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa de dos segundos arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra hexagonal",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "encogimientos_mancuernas",
+   "paseo_granjero"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "dominada",
+  "nombre": "Dominadas",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "antebrazo",
+   "abdomen"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "barra_dominadas"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Agarre con palmas al frente, un poco más ancho que los hombros",
+   "Empieza colgado con brazos estirados y baja los omóplatos",
+   "Jala los codos hacia las costillas hasta pasar la barbilla",
+   "Baja completo y lento"
+  ],
+  "errores": [
+   "Balancearse o patalear",
+   "Medio recorrido",
+   "Encoger el cuello"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Asistida con máquina o liga",
+    "id": "dominada_asistida"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con peso",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón al pecho",
+    "id": "jalon_al_pecho"
+   }
+  ],
+  "sustitutos": [
+   "dominada_asistida",
+   "jalon_al_pecho",
+   "dominada_supina"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/ · Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/"
+ },
+ {
+  "id": "dominada_supina",
+  "nombre": "Dominadas con palmas hacia ti",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "antebrazo"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "barra_dominadas"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "codo",
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Palmas hacia ti al ancho de hombros",
+   "Empieza estirado",
+   "Jala hasta pasar la barbilla",
+   "Baja lento"
+  ],
+  "errores": [
+   "Balanceo",
+   "No estirar abajo",
+   "Codos abiertos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Asistida",
+    "id": "dominada_asistida"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con peso",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón con agarre supino",
+    "id": "jalon_supino"
+   }
+  ],
+  "sustitutos": [
+   "dominada_asistida",
+   "jalon_supino",
+   "dominada"
+  ],
+  "fuente": "Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/"
+ },
+ {
+  "id": "dominada_asistida",
+  "nombre": "Dominadas asistidas",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "asistida_dominadas_fondos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Elige la ayuda: más placas, más fácil",
+   "Toma la barra y apoya las rodillas con control",
+   "Jala hasta pasar la barbilla",
+   "Baja completo",
+   "Baja un pie al escalón antes de soltar"
+  ],
+  "errores": [
+   "Tanta ayuda que no cuesta",
+   "Bajarse de golpe",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Jalón al pecho",
+    "id": "jalon_al_pecho"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Menos ayuda cada semana",
+    "id": "dominada"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con liga en barra fija",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "jalon_al_pecho",
+   "dominada",
+   "remo_invertido"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "jalon_al_pecho",
+  "nombre": "Jalón al pecho",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "jalon_polea_alta",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Muslos trabados bajo el cojín",
+   "Agarre con palmas al frente: activó más el dorsal que con palmas hacia ti, y el ancho cambió poco",
+   "Inclínate apenas atrás y baja primero los omóplatos",
+   "Jala la barra a la parte alta del pecho",
+   "Regresa hasta estirar los brazos"
+  ],
+  "errores": [
+   "Jalar detrás de la nuca",
+   "Mecerse hacia atrás",
+   "Jalar más allá de donde los codos empiezan a irse atrás"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso y pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Dominadas",
+    "id": "dominada"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con agarre cerrado neutro",
+    "id": "jalon_agarre_cerrado"
+   }
+  ],
+  "sustitutos": [
+   "dominada_asistida",
+   "jalon_agarre_cerrado",
+   "jalon_palanca",
+   "dominada"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/ · Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/ · Andersen 2014, ancho de agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/24662157/ · Sperandei 2009, jalón tras nuca (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19855327/"
+ },
+ {
+  "id": "jalon_agarre_cerrado",
+  "nombre": "Jalón con agarre cerrado (triángulo)",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "jalon_polea_alta",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Maneral en V, palmas enfrentadas",
+   "Pecho arriba",
+   "Jala hacia el pecho alto con los codos pegados",
+   "Regresa estirando completo"
+  ],
+  "errores": [
+   "Echarse muy atrás",
+   "Jalar al abdomen",
+   "Soltar el regreso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Dominada neutra",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón abierto",
+    "id": "jalon_al_pecho"
+   }
+  ],
+  "sustitutos": [
+   "jalon_al_pecho",
+   "jalon_supino",
+   "dominada_asistida"
+  ],
+  "fuente": "Sperandei 2009, jalón tras nuca (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19855327/ · Andersen 2014, ancho de agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/24662157/"
+ },
+ {
+  "id": "jalon_supino",
+  "nombre": "Jalón con palmas hacia ti",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "jalon_polea_alta",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Palmas hacia ti al ancho de hombros",
+   "Jala al pecho alto con codos al frente del cuerpo",
+   "Regresa completo",
+   "Tronco casi quieto"
+  ],
+  "errores": [
+   "Muñecas dobladas",
+   "Mecerse",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Dominada supina",
+    "id": "dominada_supina"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón abierto",
+    "id": "jalon_al_pecho"
+   }
+  ],
+  "sustitutos": [
+   "jalon_al_pecho",
+   "dominada_supina",
+   "jalon_agarre_cerrado"
+  ],
+  "fuente": "Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/"
+ },
+ {
+  "id": "jalon_palanca",
+  "nombre": "Jalón de discos",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps"
+  ],
+  "patron": "jalon_vertical",
+  "equipo": [
+   "jalon_discos",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Carga parejo",
+   "Muslos trabados",
+   "Jala los codos hacia las costillas",
+   "Regresa hasta estirar"
+  ],
+  "errores": [
+   "Echarse atrás",
+   "Disparejo",
+   "Soltar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Jalón en polea",
+    "id": "jalon_al_pecho"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Dominada asistida",
+    "id": "dominada_asistida"
+   }
+  ],
+  "sustitutos": [
+   "jalon_al_pecho",
+   "dominada_asistida"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "jalon_brazos_rectos",
+  "nombre": "Jalón con brazos rectos",
+  "musculo": "espalda",
+  "secundarios": [
+   "triceps",
+   "abdomen"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea alta con barra o cuerda",
+   "Tronco apenas inclinado, codos casi estirados y fijos",
+   "Baja la barra en arco hasta los muslos",
+   "Regresa lento hasta la altura de la cara"
+  ],
+  "errores": [
+   "Doblar los codos",
+   "Usar el peso del cuerpo",
+   "Encoger hombros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con liga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Pullover con mancuerna",
+    "id": "pullover_mancuerna"
+   }
+  ],
+  "sustitutos": [
+   "pullover_mancuerna",
+   "pullover_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "pullover_maquina_ej",
+  "nombre": "Pullover en máquina",
+  "musculo": "espalda",
+  "secundarios": [
+   "pecho"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "pullover_maquina"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Hombro alineado con el eje",
+   "Usa el pedal para tomar la barra",
+   "Baja en arco hasta el abdomen",
+   "Regresa hasta donde el hombro esté cómodo"
+  ],
+  "errores": [
+   "Ir muy atrás",
+   "No usar el pedal",
+   "Arquear"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos rango",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón con brazos rectos",
+    "id": "jalon_brazos_rectos"
+   }
+  ],
+  "sustitutos": [
+   "jalon_brazos_rectos",
+   "pullover_mancuerna"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_con_barra",
+  "nombre": "Remo con barra inclinado",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "espalda_baja",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "barra_olimpica",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cadera atrás, rodillas apenas dobladas, tronco entre 45° y casi paralelo",
+   "Espalda recta todo el tiempo",
+   "Jala la barra al abdomen llevando los codos atrás",
+   "Baja con control"
+  ],
+  "errores": [
+   "Redondear la espalda baja",
+   "Enderezarse para jalar",
+   "Jalón con impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Remo con pecho apoyado",
+    "id": "remo_pecho_apoyado"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa en el abdomen",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo con mancuerna",
+    "id": "remo_mancuerna"
+   }
+  ],
+  "sustitutos": [
+   "remo_pecho_apoyado",
+   "remo_mancuerna",
+   "remo_sentado_polea",
+   "remo_en_t"
+  ],
+  "fuente": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA) https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf · ACE Exercise Library, s/f, Bent-over Row https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/ · ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise? https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/ · Sussexsport (Univ. of Sussex), 2012, Bent Over Barbell Row https://www.sussex.ac.uk/sport/documents/bent-over-barbell-row.pdf · Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen) https://pubmed.ncbi.nlm.nih.gov/19197209/ · Ronai (ACSM Health & Fitness Journal), 2017, The Barbell Row (sólo resumen) https://digitalcommons.sacredheart.edu/pthms_fac/261"
+ },
+ {
+  "id": "remo_mancuerna",
+  "nombre": "Remo con mancuerna a una mano",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Una mano y la rodilla del mismo lado sobre el banco, espalda plana",
+   "Deja colgar la mancuerna con el brazo estirado",
+   "Jala el codo hacia la cadera",
+   "Baja lento sin girar el tronco"
+  ],
+  "errores": [
+   "Girar el tronco para subir",
+   "Jalar hacia el hombro",
+   "Espalda redondeada"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso y pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Sin apoyo de rodilla, en bisagra",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea baja",
+    "id": "remo_sentado_polea"
+   }
+  ],
+  "sustitutos": [
+   "remo_sentado_polea",
+   "remo_maquina",
+   "remo_invertido"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_sentado_polea",
+  "nombre": "Remo sentado en polea baja",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "remo_polea_baja",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Pies en la plataforma, rodillas apenas dobladas, tronco erguido",
+   "Jala el maneral al abdomen",
+   "Junta los omóplatos al final",
+   "Regresa estirando los brazos sin redondear"
+  ],
+  "errores": [
+   "Mecerse",
+   "Redondear la espalda",
+   "Encoger hombros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo con estribo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina con pecho apoyado",
+    "id": "remo_maquina"
+   }
+  ],
+  "sustitutos": [
+   "remo_maquina",
+   "remo_mancuerna",
+   "remo_palanca",
+   "remo_banda"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_maquina",
+  "nombre": "Remo sentado en máquina",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "remo_sentado_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento: manerales en línea con los hombros o apenas abajo",
+   "Cojín de pecho para alcanzar con un ligero estirón",
+   "Jala los codos atrás",
+   "Regresa completo sin despegar el pecho"
+  ],
+  "errores": [
+   "Despegar el pecho",
+   "Encoger hombros",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea baja",
+    "id": "remo_sentado_polea"
+   }
+  ],
+  "sustitutos": [
+   "remo_sentado_polea",
+   "remo_palanca",
+   "remo_mancuerna"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "remo_palanca",
+  "nombre": "Remo de discos",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "remo_discos",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Carga parejo",
+   "Pecho apoyado",
+   "Jala y junta omóplatos",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Despegar el pecho",
+   "Jalones",
+   "Disparejo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Remo en máquina de placas",
+    "id": "remo_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo con mancuerna",
+    "id": "remo_mancuerna"
+   }
+  ],
+  "sustitutos": [
+   "remo_maquina",
+   "remo_sentado_polea",
+   "remo_mancuerna"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_en_t",
+  "nombre": "Remo en T",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "espalda_baja"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "remo_t",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Pies firmes, cadera atrás y espalda recta, o pecho en el cojín",
+   "Jala el maneral al abdomen",
+   "Codos cerca del cuerpo",
+   "Baja controlado"
+  ],
+  "errores": [
+   "Redondear la espalda",
+   "Enderezarse al jalar",
+   "Discos grandes que topan"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con apoyo de pecho",
+    "id": "remo_pecho_apoyado"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo con barra",
+    "id": "remo_con_barra"
+   }
+  ],
+  "sustitutos": [
+   "remo_palanca",
+   "remo_con_barra",
+   "remo_pecho_apoyado"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_pecho_apoyado",
+  "nombre": "Remo con mancuernas y pecho apoyado",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "hombro"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Banco a unos 30° a 45°, acuéstate boca abajo con el pecho en el respaldo",
+   "Brazos colgando",
+   "Jala los codos atrás",
+   "Baja completo"
+  ],
+  "errores": [
+   "Despegar el pecho",
+   "Encoger hombros",
+   "Banco muy bajo, las mancuernas tocan el piso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo en máquina",
+    "id": "remo_maquina"
+   }
+  ],
+  "sustitutos": [
+   "remo_maquina",
+   "remo_mancuerna",
+   "remo_palanca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_invertido",
+  "nombre": "Remo invertido",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "abdomen"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "smith"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Barra del Smith enganchada a la altura de la cintura (o TRX, o una mesa firme en casa)",
+   "Cuélgate debajo con el cuerpo en tabla y talones en el piso",
+   "Jala el pecho a la barra",
+   "Baja con control"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Jalar con el cuello",
+   "Barra mal enganchada"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Barra más alta o rodillas dobladas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pies sobre un banco",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En TRX",
+    "id": "remo_trx"
+   }
+  ],
+  "sustitutos": [
+   "remo_trx",
+   "remo_sentado_polea",
+   "dominada_asistida"
+  ],
+  "fuente": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise? https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/ · Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf · Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen) https://pubmed.ncbi.nlm.nih.gov/19197209/ · Youdas et al., 2016, Activación muscular en el remo invertido (resumen) https://pubmed.ncbi.nlm.nih.gov/26422610/ · Di Fonza et al., 2026, Revisión narrativa de EMG del dorsal (resumen) https://pubmed.ncbi.nlm.nih.gov/42647355/"
+ },
+ {
+  "id": "remo_trx",
+  "nombre": "Remo en TRX",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps",
+   "abdomen"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "trx"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Comprueba el anclaje",
+   "Inclínate atrás con el cuerpo en tabla",
+   "Jala el pecho hacia las manos",
+   "Entre más camines los pies al frente, más difícil"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Correas flojas",
+   "Hombros encogidos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Más de pie",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más acostado o a un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo invertido en barra",
+    "id": "remo_invertido"
+   }
+  ],
+  "sustitutos": [
+   "remo_invertido",
+   "remo_banda",
+   "remo_sentado_polea"
+  ],
+  "fuente": "ACE Exercise Library, s/f, TRX Back Row https://www.acefitness.org/resources/everyone/exercise-library/84/trx-reg-back-row/ · ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise? https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/ · Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf · Harris et al., 2017, Activación muscular en ejercicios en suspensión (resumen) https://pubmed.ncbi.nlm.nih.gov/28217415/"
+ },
+ {
+  "id": "remo_banda",
+  "nombre": "Remo con liga",
+  "musculo": "espalda",
+  "secundarios": [
+   "biceps"
+  ],
+  "patron": "jalon_horizontal",
+  "equipo": [
+   "bandas_elasticas"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "casa_mancuernas",
+   "sin_equipo",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Ancla la liga a algo fijo a la altura del abdomen o písala sentado",
+   "Tronco erguido",
+   "Jala los codos atrás y junta omóplatos",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Liga floja al inicio",
+   "Mecerse",
+   "Anclaje inseguro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Liga más ligera",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Liga más dura o doble",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remo con mancuerna",
+    "id": "remo_mancuerna"
+   }
+  ],
+  "sustitutos": [
+   "remo_mancuerna",
+   "remo_invertido",
+   "remo_sentado_polea"
+  ],
+  "fuente": "University of Illinois Extension, s/f, Seated Row (liga) https://eat-move-save.extension.illinois.edu/move/exercise/seated-row"
+ },
+ {
+  "id": "sentadilla_barra",
+  "nombre": "Sentadilla con barra",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "aductor",
+   "espalda_baja",
+   "abdomen"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "barra_olimpica",
+   "rack",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla",
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Ganchos un poco debajo de los hombros y seguros apenas abajo de tu punto más bajo: pruébalo antes con la barra sola",
+   "Barra sobre la espalda alta, pecho arriba, omóplatos juntos",
+   "Pies un poco más abiertos que los hombros, puntas apenas hacia afuera",
+   "Baja sentándote atrás y abajo, rodillas en la dirección de los pies, talones apoyados",
+   "Baja tan profundo como puedas con la espalda recta: la sentadilla completa hizo crecer más glúteo y aductores que la media",
+   "Sube empujando el piso"
+  ],
+  "errores": [
+   "Rodillas hacia adentro",
+   "Levantar los talones",
+   "Redondear la espalda baja al fondo",
+   "Media sentadilla con peso exagerado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sentadilla goblet",
+    "id": "sentadilla_goblet"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Sentadilla frontal",
+    "id": "sentadilla_frontal"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En Smith",
+    "id": "sentadilla_smith"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_goblet",
+   "sentadilla_smith",
+   "prensa_piernas",
+   "sentadilla_hack"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/ · Kubo 2019, sentadilla completa vs media (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31230110/ · Hartmann 2013, profundidad de sentadilla y carga articular (resumen leído) https://pubmed.ncbi.nlm.nih.gov/23821469/ · NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11)"
+ },
+ {
+  "id": "sentadilla_frontal",
+  "nombre": "Sentadilla frontal",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "abdomen",
+   "espalda_baja"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "barra_olimpica",
+   "rack",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla",
+   "muneca"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Barra sobre el frente de los hombros, codos altos",
+   "Tronco lo más vertical posible",
+   "Baja entre las piernas con talones apoyados",
+   "Sube sin dejar caer los codos"
+  ],
+  "errores": [
+   "Codos caídos (la barra rueda al frente)",
+   "Talones levantados",
+   "Redondear la espalda alta"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sentadilla goblet",
+    "id": "sentadilla_goblet"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentadilla hack",
+    "id": "sentadilla_hack"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_goblet",
+   "sentadilla_hack",
+   "sentadilla_barra"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11)"
+ },
+ {
+  "id": "sentadilla_goblet",
+  "nombre": "Sentadilla goblet",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "abdomen"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Sostén una mancuerna o pesa rusa vertical pegada al pecho",
+   "Pies al ancho de hombros o un poco más",
+   "Baja con el tronco erguido, codos por dentro de las rodillas",
+   "Sube empujando con todo el pie"
+  ],
+  "errores": [
+   "Talones levantados",
+   "Rodillas hacia adentro",
+   "Separar el peso del pecho"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "A un banco o caja",
+    "id": "sentadilla_caja"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra",
+    "id": "sentadilla_barra"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Prensa de piernas",
+    "id": "prensa_piernas"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_peso_corporal",
+   "prensa_piernas",
+   "sentadilla_smith"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "sentadilla_peso_corporal",
+  "nombre": "Sentadilla con peso corporal",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "sentadilla",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Pies al ancho de hombros",
+   "Brazos al frente para equilibrar",
+   "Baja como si te sentaras, rodillas hacia las puntas",
+   "Sube completo"
+  ],
+  "errores": [
+   "Rodillas hacia adentro",
+   "Talones arriba",
+   "Encorvarse"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "A una silla",
+    "id": "sentadilla_caja"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mancuerna al pecho",
+    "id": "sentadilla_goblet"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Prensa horizontal",
+    "id": "prensa_horizontal_ej"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_caja",
+   "sentadilla_goblet",
+   "sentadilla_pared"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "sentadilla_caja",
+  "nombre": "Sentadilla a banco o silla",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "sentadilla",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Banco o silla firme detrás de ti",
+   "Baja lento hasta tocar el asiento sin dejarte caer",
+   "Párate empujando con todo el pie",
+   "Baja la altura del asiento conforme mejores"
+  ],
+  "errores": [
+   "Dejarse caer",
+   "Impulsarse con los brazos",
+   "Rodillas hacia adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Asiento más alto",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Sin asiento",
+    "id": "sentadilla_peso_corporal"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Prensa horizontal",
+    "id": "prensa_horizontal_ej"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_peso_corporal",
+   "prensa_horizontal_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "sentadilla_smith",
+  "nombre": "Sentadilla en Smith",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "aductor"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "smith",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Topes a la misma altura, apenas abajo de tu punto más bajo",
+   "Barra sobre la espalda alta, pies donde bajes cómodo con los talones apoyados",
+   "Desengancha girando las muñecas",
+   "Baja con talones apoyados y sube",
+   "Engancha y comprueba antes de salir"
+  ],
+  "errores": [
+   "Sin topes",
+   "Levantar los talones al bajar",
+   "No comprobar el enganche"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa de piernas",
+    "id": "prensa_piernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra libre en rack",
+    "id": "sentadilla_barra"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentadilla hack",
+    "id": "sentadilla_hack"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_hack",
+   "prensa_piernas",
+   "sentadilla_goblet"
+  ],
+  "fuente": "Schwanbeck 2009, sentadilla libre vs Smith (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19855308/ · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "sentadilla_hack",
+  "nombre": "Sentadilla hack",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "hack",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Espalda y cabeza en el respaldo, hombros bajo las hombreras",
+   "Pies donde bajes cómodo con todo el pie apoyado (suele ser al ancho de hombros)",
+   "Libera los seguros con las piernas estiradas",
+   "Baja hasta donde puedas con control, sin levantar talones",
+   "Sube sin trabar y vuelve a poner los seguros"
+  ],
+  "errores": [
+   "Talones levantados",
+   "Rodillas adentro",
+   "Salir sin seguros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa de piernas",
+    "id": "prensa_piernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentadilla en Smith",
+    "id": "sentadilla_smith"
+   }
+  ],
+  "sustitutos": [
+   "prensa_piernas",
+   "sentadilla_smith",
+   "sentadilla_goblet"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · Kubo 2019, sentadilla completa vs media (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31230110/"
+ },
+ {
+  "id": "prensa_piernas",
+  "nombre": "Prensa de piernas a 45°",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral",
+   "aductor"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "prensa_45",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Espalda y glúteos pegados al asiento, pies al ancho de hombros",
+   "Empuja y gira los seguros para liberar",
+   "Baja hasta donde el glúteo no se despegue",
+   "Empuja con toda la planta sin trabar las rodillas",
+   "Pon los seguros antes de quitar los pies"
+  ],
+  "errores": [
+   "Glúteo despegado y espalda baja redonda",
+   "Trabar rodillas",
+   "Rango mínimo con muchísimo peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Prensa horizontal de placas",
+    "id": "prensa_horizontal_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentadilla hack",
+    "id": "sentadilla_hack"
+   }
+  ],
+  "sustitutos": [
+   "prensa_horizontal_ej",
+   "sentadilla_hack",
+   "sentadilla_goblet"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "prensa_horizontal_ej",
+  "nombre": "Prensa de piernas horizontal",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "prensa_horizontal"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento para iniciar con rodillas a unos 90°",
+   "Pies planos al ancho de hombros",
+   "Empuja hasta casi estirar",
+   "Regresa sin que choquen las placas"
+  ],
+  "errores": [
+   "Trabar rodillas",
+   "Asiento muy lejos (rango corto)",
+   "Rodillas adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Prensa a 45°",
+    "id": "prensa_piernas"
+   }
+  ],
+  "sustitutos": [
+   "prensa_piernas",
+   "sentadilla_goblet",
+   "sentadilla_caja"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "sentadilla_sumo_mancuerna",
+  "nombre": "Sentadilla sumo con mancuerna",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "aductor",
+   "gluteo"
+  ],
+  "patron": "sentadilla",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Pies bien abiertos, puntas hacia afuera",
+   "Mancuerna colgando entre las piernas con los brazos estirados",
+   "Baja con el tronco erguido y las rodillas hacia las puntas",
+   "Sube apretando glúteos"
+  ],
+  "errores": [
+   "Rodillas hacia adentro",
+   "Encorvarse",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin peso",
+    "id": "sentadilla_peso_corporal"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Parado sobre dos escalones para bajar más",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de aductores",
+    "id": "aduccion_maquina"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_goblet",
+   "aduccion_maquina",
+   "desplante_lateral"
+  ],
+  "fuente": "Kubo 2019, sentadilla completa vs media (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31230110/"
+ },
+ {
+  "id": "sentadilla_pared",
+  "nombre": "Sentadilla contra la pared (isométrica)",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Espalda en la pared, pies adelante",
+   "Baja hasta que los muslos queden cerca de paralelos",
+   "Mantén 20 a 30 segundos respirando y sube poco a poco hasta 1 minuto",
+   "Sube empujando la pared"
+  ],
+  "errores": [
+   "Rodillas pasadas de las puntas",
+   "Aguantar la respiración"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos profundo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más tiempo o con mancuerna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Extensión de cuádriceps",
+    "id": "extension_cuadriceps_ej"
+   }
+  ],
+  "sustitutos": [
+   "extension_cuadriceps_ej",
+   "sentadilla_peso_corporal"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "desplante_mancuernas",
+  "nombre": "Desplantes con mancuernas",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "zancada",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Paso largo al frente",
+   "Baja la rodilla de atrás cerca del piso con el tronco erguido",
+   "Rodilla de adelante en línea con el pie",
+   "Empuja con el pie de adelante para regresar"
+  ],
+  "errores": [
+   "Paso corto (talón levantado)",
+   "Rodilla hacia adentro",
+   "Golpear la rodilla de atrás"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Desplante hacia atrás sin peso",
+    "id": "desplante_atras"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Caminando",
+    "id": "desplante_caminando"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En Smith",
+    "id": "desplante_smith"
+   }
+  ],
+  "sustitutos": [
+   "desplante_atras",
+   "sentadilla_bulgara",
+   "subida_cajon"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "desplante_caminando",
+  "nombre": "Desplantes caminando",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "zancada",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Avanza con pasos largos y parejos",
+   "Baja la rodilla de atrás cerca del piso",
+   "Tronco erguido",
+   "Empuja con la pierna de adelante para dar el siguiente paso"
+  ],
+  "errores": [
+   "Pasos cortos",
+   "Perder el equilibrio por ir rápido",
+   "Rodilla adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más carga o pasos más largos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Desplante fijo",
+    "id": "desplante_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "desplante_mancuernas",
+   "sentadilla_bulgara",
+   "subida_cajon"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "desplante_atras",
+  "nombre": "Desplante hacia atrás",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "zancada",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Da el paso hacia atrás, no al frente",
+   "Baja derecho",
+   "El peso queda en el pie de adelante",
+   "Regresa empujando con esa pierna"
+  ],
+  "errores": [
+   "Paso muy corto",
+   "Inclinarse de más",
+   "Rodilla adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sujetándote de algo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mancuernas",
+    "id": "desplante_mancuernas"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Subida a cajón",
+    "id": "subida_cajon"
+   }
+  ],
+  "sustitutos": [
+   "desplante_mancuernas",
+   "subida_cajon",
+   "sentadilla_caja"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "sentadilla_bulgara",
+  "nombre": "Sentadilla búlgara",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "zancada",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Empeine del pie de atrás sobre un banco",
+   "Pie de adelante lo bastante lejos para bajar derecho",
+   "Baja hasta que el muslo de adelante quede cerca de paralelo",
+   "Sube con la pierna de adelante"
+  ],
+  "errores": [
+   "Pie de adelante muy cerca",
+   "Empujar con la pierna de atrás",
+   "Perder el equilibrio por prisa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Desplante hacia atrás",
+    "id": "desplante_atras"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con más peso o pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En Smith",
+    "id": "desplante_smith"
+   }
+  ],
+  "sustitutos": [
+   "desplante_mancuernas",
+   "desplante_atras",
+   "subida_cajon"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "subida_cajon",
+  "nombre": "Subida a cajón",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "zancada",
+  "equipo": [
+   "cajon_pliometrico"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Todo el pie sobre el cajón o escalón",
+   "Sube empujando con la pierna de arriba, sin impulsarte con la de abajo",
+   "Párate completo",
+   "Baja lento con la misma pierna"
+  ],
+  "errores": [
+   "Impulsarse con la pierna de abajo",
+   "Medio pie fuera",
+   "Dejarse caer al bajar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Escalón más bajo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mancuernas o cajón más alto",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Escaladora",
+    "id": "escaladora_ej"
+   }
+  ],
+  "sustitutos": [
+   "desplante_atras",
+   "desplante_mancuernas",
+   "escaladora_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "desplante_smith",
+  "nombre": "Desplante en Smith",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "zancada",
+  "equipo": [
+   "smith",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Topes puestos",
+   "Un pie adelante y otro atrás bajo la barra",
+   "Baja derecho",
+   "Sube con la pierna de adelante",
+   "Engancha y cambia de lado"
+  ],
+  "errores": [
+   "Sin topes",
+   "Paso corto",
+   "Rodilla adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Desplante hacia atrás sin peso",
+    "id": "desplante_atras"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pie de atrás elevado",
+    "id": "sentadilla_bulgara"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "desplante_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "desplante_mancuernas",
+   "sentadilla_bulgara"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "desplante_lateral",
+  "nombre": "Desplante lateral",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "aductor",
+   "gluteo"
+  ],
+  "patron": "zancada",
+  "equipo": [],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Paso amplio hacia un lado",
+   "Cadera atrás sobre la pierna que dobla, la otra queda estirada",
+   "Pie completo en el piso",
+   "Empuja para regresar"
+  ],
+  "errores": [
+   "Talón levantado",
+   "Rodilla adentro",
+   "Encorvarse"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos profundo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mancuerna al pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de aductores",
+    "id": "aduccion_maquina"
+   }
+  ],
+  "sustitutos": [
+   "aduccion_maquina",
+   "sentadilla_sumo_mancuerna",
+   "desplante_atras"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "peso_muerto",
+  "nombre": "Peso muerto con barra",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "espalda_baja",
+   "cuadriceps",
+   "trapecio",
+   "antebrazo"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_olimpica",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Barra sobre la mitad del pie",
+   "Cadera atrás, toma la barra, espinillas la tocan, espalda recta y pecho arriba",
+   "Aprieta el abdomen y empuja el piso",
+   "La barra sube pegada a las piernas",
+   "Párate derecho sin echarte atrás y baja por el mismo camino"
+  ],
+  "errores": [
+   "Redondear la espalda baja",
+   "Barra lejos del cuerpo",
+   "Jalar con los brazos o tirón brusco"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con barra hexagonal",
+    "id": "peso_muerto_hexagonal"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa bajo la rodilla",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Peso muerto rumano",
+    "id": "peso_muerto_rumano"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_hexagonal",
+   "peso_muerto_rumano",
+   "hip_thrust_barra"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11)"
+ },
+ {
+  "id": "peso_muerto_rumano",
+  "nombre": "Peso muerto rumano",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_olimpica",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Empieza de pie con la barra en las manos",
+   "Rodillas apenas dobladas y fijas",
+   "Lleva la cadera atrás y baja la barra pegada a las piernas hasta sentir el estirón del femoral",
+   "Sube empujando la cadera al frente",
+   "Espalda recta siempre"
+  ],
+  "errores": [
+   "Convertirlo en sentadilla",
+   "Redondear la espalda para bajar más",
+   "Barra separada de las piernas"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con mancuernas",
+    "id": "peso_muerto_rumano_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A una pierna",
+    "id": "peso_muerto_una_pierna"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Hiperextensiones",
+    "id": "hiperextension"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_rumano_mancuernas",
+   "curl_femoral_sentado_ej",
+   "hiperextension"
+  ],
+  "fuente": "McAllister 2014, activación del femoral (resumen leído) https://pubmed.ncbi.nlm.nih.gov/24149748/"
+ },
+ {
+  "id": "peso_muerto_rumano_mancuernas",
+  "nombre": "Peso muerto rumano con mancuernas",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Mancuernas frente a los muslos",
+   "Cadera atrás con rodillas apenas dobladas",
+   "Baja hasta media espinilla o hasta el estirón",
+   "Sube apretando glúteos"
+  ],
+  "errores": [
+   "Redondear la espalda",
+   "Doblar mucho las rodillas",
+   "Mirar al techo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Bisagra con palo o sin peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con barra",
+    "id": "peso_muerto_rumano"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón entre piernas en polea",
+    "id": "pull_through"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_rumano",
+   "pull_through",
+   "puente_gluteo"
+  ],
+  "fuente": "McAllister 2014, activación del femoral (resumen leído) https://pubmed.ncbi.nlm.nih.gov/24149748/"
+ },
+ {
+  "id": "peso_muerto_sumo",
+  "nombre": "Peso muerto sumo",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral",
+   "aductor",
+   "cuadriceps",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_olimpica",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Pies muy abiertos, puntas afuera, manos por dentro de las piernas",
+   "Cadera baja, pecho arriba",
+   "Empuja el piso abriendo las rodillas",
+   "Barra pegada al cuerpo"
+  ],
+  "errores": [
+   "Rodillas adentro",
+   "Cadera sube antes que la barra",
+   "Espalda redonda"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con pesa rusa",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Peso muerto convencional",
+    "id": "peso_muerto"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto",
+   "peso_muerto_hexagonal",
+   "hip_thrust_barra"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "peso_muerto_hexagonal",
+  "nombre": "Peso muerto con barra hexagonal",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "femoral",
+   "trapecio",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_hexagonal",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Párate al centro",
+   "Cadera atrás y abajo, toma los manerales, espalda recta",
+   "Empuja el piso y párate",
+   "Baja con control"
+  ],
+  "errores": [
+   "Espalda redonda",
+   "Rebotar",
+   "Jalar con brazos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Manerales altos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Manerales bajos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra recta",
+    "id": "peso_muerto"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto",
+   "sentadilla_goblet",
+   "peso_muerto_rumano_mancuernas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "peso_muerto_una_pierna",
+  "nombre": "Peso muerto a una pierna",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Mancuerna en la mano contraria a la pierna de apoyo",
+   "Rodilla de apoyo apenas doblada",
+   "Inclínate desde la cadera mientras la otra pierna sube atrás",
+   "Cadera pareja, sin abrirla",
+   "Regresa apretando el glúteo"
+  ],
+  "errores": [
+   "Girar la cadera",
+   "Redondear la espalda",
+   "Ir rápido y perder el equilibrio"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Tocando el piso con la punta de atrás",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más peso",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Rumano a dos piernas",
+    "id": "peso_muerto_rumano_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_rumano_mancuernas",
+   "puente_gluteo_una_pierna"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "buenos_dias",
+  "nombre": "Buenos días con barra",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "espalda_baja"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_olimpica",
+   "rack",
+   "discos"
+  ],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Barra sobre la espalda alta como en sentadilla, peso ligero",
+   "Rodillas apenas dobladas",
+   "Cadera atrás hasta que el tronco quede cerca de paralelo",
+   "Sube con la cadera"
+  ],
+  "errores": [
+   "Mucho peso",
+   "Espalda redonda",
+   "Doblar rodillas de más"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rumano con mancuernas",
+    "id": "peso_muerto_rumano_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Hiperextensiones",
+    "id": "hiperextension"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_rumano",
+   "hiperextension"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "hip_thrust_barra",
+  "nombre": "Hip thrust con barra",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral",
+   "cuadriceps"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "barra_olimpica",
+   "banco_ajustable",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Espalda alta apoyada en el borde de un banco firme, barra con protector sobre el pliegue de la cadera",
+   "Pies al ancho de la cadera, espinillas verticales arriba",
+   "Sube la cadera hasta alinear rodillas, cadera y hombros",
+   "Cabeza en línea con la espalda o barbilla un poco metida (las dos valen), costillas abajo",
+   "Baja con control"
+  ],
+  "errores": [
+   "Arquear la espalda baja arriba",
+   "Pies muy lejos o muy cerca",
+   "Banco que se recorre"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Puente de glúteo en el piso",
+    "id": "puente_gluteo"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa de dos segundos arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "hip_thrust_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "hip_thrust_maquina_ej",
+   "puente_gluteo",
+   "patada_gluteo_polea"
+  ],
+  "fuente": "Contreras 2015, hip thrust vs sentadilla EMG (resumen leído) https://pubmed.ncbi.nlm.nih.gov/26214739/ · Plotkin 2023, hip thrust vs sentadilla 9 semanas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37877099/"
+ },
+ {
+  "id": "hip_thrust_maquina_ej",
+  "nombre": "Hip thrust en máquina",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "hip_thrust_maquina",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cinturón sobre el pliegue de la cadera",
+   "Pies para que las espinillas queden verticales arriba",
+   "Libera el seguro si tu máquina lo tiene y sube la cadera",
+   "Baja lento y vuelve a poner el seguro al terminar"
+  ],
+  "errores": [
+   "Arquear la espalda",
+   "Empujar con puntas",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Puente de glúteo",
+    "id": "puente_gluteo"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra",
+    "id": "hip_thrust_barra"
+   }
+  ],
+  "sustitutos": [
+   "hip_thrust_barra",
+   "puente_gluteo"
+  ],
+  "fuente": "Contreras 2015, hip thrust vs sentadilla EMG (resumen leído) https://pubmed.ncbi.nlm.nih.gov/26214739/ · Plotkin 2023, hip thrust vs sentadilla 9 semanas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37877099/"
+ },
+ {
+  "id": "puente_gluteo",
+  "nombre": "Puente de glúteo",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "bisagra",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Boca arriba, rodillas dobladas, pies cerca de los glúteos",
+   "Aprieta el abdomen",
+   "Sube la cadera hasta alinear rodillas y hombros",
+   "Baja lento"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Empujar con las puntas",
+   "Subir a medias"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rango corto con pausa",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A una pierna",
+    "id": "puente_gluteo_una_pierna"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Hip thrust con barra",
+    "id": "hip_thrust_barra"
+   }
+  ],
+  "sustitutos": [
+   "puente_gluteo_una_pierna",
+   "hip_thrust_barra",
+   "hip_thrust_maquina_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "puente_gluteo_una_pierna",
+  "nombre": "Puente de glúteo a una pierna",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral",
+   "abdomen"
+  ],
+  "patron": "bisagra",
+  "equipo": [],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Como el puente normal con una pierna estirada o al pecho",
+   "Cadera pareja al subir",
+   "Sube con el talón de apoyo",
+   "Baja lento"
+  ],
+  "errores": [
+   "Cadera que se inclina",
+   "Calambre por pie muy lejos",
+   "Arquear"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "A dos piernas",
+    "id": "puente_gluteo"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Espalda sobre un banco",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Patada de glúteo en polea",
+    "id": "patada_gluteo_polea"
+   }
+  ],
+  "sustitutos": [
+   "puente_gluteo",
+   "patada_gluteo_polea",
+   "hip_thrust_maquina_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "hiperextension",
+  "nombre": "Hiperextensiones",
+  "musculo": "espalda_baja",
+  "secundarios": [
+   "gluteo",
+   "femoral"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "banco_hiperextension"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cojín en el pliegue de la cadera o apenas abajo, para que puedas doblarte libre",
+   "Brazos cruzados al pecho",
+   "Baja doblando la cadera con la espalda recta",
+   "Sube hasta quedar en línea, sin pasarte"
+  ],
+  "errores": [
+   "Subir de más arqueando",
+   "Cojín muy alto",
+   "Jalones"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rango corto",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con disco al pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de extensión lumbar",
+    "id": "extension_lumbar_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "extension_lumbar_maquina_ej",
+   "peso_muerto_rumano_mancuernas",
+   "perro_pajaro"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "swing_pesa_rusa",
+  "nombre": "Swing con pesa rusa",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral",
+   "espalda_baja",
+   "abdomen",
+   "hombro"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "pesa_rusa"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Pesa adelante en el piso, bisagra de cadera con espalda recta",
+   "Llévala atrás entre las piernas",
+   "Empuja la cadera al frente con fuerza: los brazos sólo acompañan",
+   "Sube hasta el pecho y deja que regrese sola"
+  ],
+  "errores": [
+   "Hacer sentadilla",
+   "Levantar con los brazos",
+   "Espalda redonda"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Peso muerto con pesa rusa",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pesa más pesada",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Jalón entre piernas en polea",
+    "id": "pull_through"
+   }
+  ],
+  "sustitutos": [
+   "pull_through",
+   "peso_muerto_rumano_mancuernas",
+   "hip_thrust_barra"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "pull_through",
+  "nombre": "Jalón entre piernas en polea",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "bisagra",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea baja con cuerda, de espaldas a la torre",
+   "Toma la cuerda entre las piernas y da dos pasos al frente",
+   "Cadera atrás con espalda recta",
+   "Empuja la cadera al frente y aprieta glúteos"
+  ],
+  "errores": [
+   "Jalar con los brazos",
+   "Sentadilla en vez de bisagra",
+   "Arquear arriba"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Rumano con mancuernas",
+    "id": "peso_muerto_rumano_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "peso_muerto_rumano_mancuernas",
+   "swing_pesa_rusa",
+   "puente_gluteo"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "extension_cuadriceps_ej",
+  "nombre": "Extensión de cuádriceps",
+  "musculo": "cuadriceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "extension_cuadriceps"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Rodilla alineada con el eje de la máquina y corva al borde del asiento",
+   "Rodillo justo arriba del tobillo",
+   "Estira sin azotar la rodilla y pausa arriba",
+   "Baja lento y completo: la parte de abajo del recorrido aportó más crecimiento en un estudio",
+   "Respaldo más reclinado da más trabajo al recto femoral"
+  ],
+  "errores": [
+   "Patear con impulso",
+   "Dejar caer el peso",
+   "Despegar la cadera"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos rango si molesta la rodilla",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentadilla contra la pared",
+    "id": "sentadilla_pared"
+   }
+  ],
+  "sustitutos": [
+   "sentadilla_pared",
+   "prensa_piernas",
+   "sentadilla_goblet"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Hoist HD-3400, instrucciones del fabricante (leído 2026-12-11) https://www.hoistfitness.com/pages/hd-3400-leg-extension-leg-curl · Pedrosa 2022, rango parcial en extensión de rodilla (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33977835/ · Larsen 2025, ángulo de cadera en extensión de cuádriceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/39699974/"
+ },
+ {
+  "id": "curl_femoral_sentado_ej",
+  "nombre": "Curl femoral sentado",
+  "musculo": "femoral",
+  "secundarios": [
+   "pantorrilla"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "curl_femoral_sentado"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Rodilla alineada con el eje",
+   "Cojín apoyado suave sobre los muslos",
+   "Dobla las rodillas hasta unos 90° o más",
+   "Regresa lento hasta casi estirar",
+   "En un estudio de 12 semanas creció más el femoral sentado que acostado (+14 % contra +9 %)"
+  ],
+  "errores": [
+   "Cadera que se levanta",
+   "Soltar el regreso",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Acostado",
+    "id": "curl_femoral_acostado_ej"
+   }
+  ],
+  "sustitutos": [
+   "curl_femoral_acostado_ej",
+   "peso_muerto_rumano_mancuernas",
+   "curl_femoral_pelota"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Hoist HD-3400, instrucciones del fabricante (leído 2026-12-11) https://www.hoistfitness.com/pages/hd-3400-leg-extension-leg-curl · Maeo 2021, curl femoral sentado vs acostado (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33009197/"
+ },
+ {
+  "id": "curl_femoral_acostado_ej",
+  "nombre": "Curl femoral acostado",
+  "musculo": "femoral",
+  "secundarios": [
+   "pantorrilla"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "curl_femoral_acostado"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Rodillas apenas fuera del banco, alineadas con el eje",
+   "Rodillo en la parte baja de la pierna, arriba del tobillo y sin pisar el talón",
+   "Sube los talones al glúteo sin levantar la cadera",
+   "Baja lento"
+  ],
+  "errores": [
+   "Levantar la cadera",
+   "Arquear la espalda",
+   "Dejar caer"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sentado",
+    "id": "curl_femoral_sentado_ej"
+   }
+  ],
+  "sustitutos": [
+   "curl_femoral_sentado_ej",
+   "curl_femoral_pelota",
+   "peso_muerto_rumano_mancuernas"
+  ],
+  "fuente": "Maeo 2021, curl femoral sentado vs acostado (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33009197/"
+ },
+ {
+  "id": "curl_femoral_pelota",
+  "nombre": "Curl femoral con pelota",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo",
+   "abdomen"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "pelota_suiza"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Boca arriba con los talones sobre la pelota (en casa: talones sobre una toalla en piso liso)",
+   "Sube la cadera",
+   "Dobla las rodillas acercando los talones",
+   "Estira lento sin bajar la cadera"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Movimiento rápido",
+   "Arquear la espalda"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sólo el puente sobre la pelota",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Curl femoral en máquina",
+    "id": "curl_femoral_sentado_ej"
+   }
+  ],
+  "sustitutos": [
+   "curl_femoral_sentado_ej",
+   "curl_femoral_acostado_ej",
+   "puente_gluteo"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "curl_nordico",
+  "nombre": "Curl nórdico",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [],
+  "nivel": "avanzado",
+  "compuesto": false,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "De rodillas sobre tapete con los tobillos trabados (compañero o barra fija)",
+   "Cuerpo recto de rodillas a cabeza",
+   "Déjate caer al frente lo más lento posible",
+   "Frena con las manos y empújate para regresar"
+  ],
+  "errores": [
+   "Doblar la cadera",
+   "Caer sin frenar",
+   "Hacerlo sin calentar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con liga de ayuda o rango corto",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Sin empujarse con las manos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Curl femoral en máquina",
+    "id": "curl_femoral_sentado_ej"
+   }
+  ],
+  "sustitutos": [
+   "curl_femoral_sentado_ej",
+   "curl_femoral_pelota"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "abduccion_maquina",
+  "nombre": "Abducción de cadera en máquina",
+  "musculo": "abductor",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "abductor_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cojines por fuera de las rodillas",
+   "Espalda apoyada",
+   "Abre empujando con las rodillas",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Rebotar",
+   "Mecerse",
+   "Rango mínimo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abierta",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Caminata lateral con liga",
+    "id": "caminata_lateral_banda"
+   }
+  ],
+  "sustitutos": [
+   "caminata_lateral_banda",
+   "patada_gluteo_polea"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "aduccion_maquina",
+  "nombre": "Aducción de cadera en máquina",
+  "musculo": "aductor",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "aductor_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Apertura de inicio cómoda",
+   "Cojines por dentro de las rodillas",
+   "Cierra apretando",
+   "Abre lento"
+  ],
+  "errores": [
+   "Apertura exagerada",
+   "Soltar",
+   "Encorvarse"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos apertura",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa cerrada",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Desplante lateral",
+    "id": "desplante_lateral"
+   }
+  ],
+  "sustitutos": [
+   "desplante_lateral",
+   "sentadilla_sumo_mancuerna"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "patada_gluteo_polea",
+  "nombre": "Patada de glúteo en polea",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Tobillera en polea baja, de frente a la torre y sujeto a ella",
+   "Tronco apenas inclinado",
+   "Lleva la pierna atrás sin arquear la espalda",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Girar la cadera",
+   "Patear con impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin peso en cuatro puntos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "patada_gluteo_maquina"
+   }
+  ],
+  "sustitutos": [
+   "patada_gluteo_maquina",
+   "puente_gluteo_una_pierna",
+   "hip_thrust_barra"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "patada_gluteo_maquina",
+  "nombre": "Patada de glúteo en máquina",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "gluteo_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Abdomen y antebrazos apoyados",
+   "Pie en la placa",
+   "Empuja atrás hasta donde la espalda no se arquee",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Arquear",
+   "Girar la cadera",
+   "Impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea",
+    "id": "patada_gluteo_polea"
+   }
+  ],
+  "sustitutos": [
+   "patada_gluteo_polea",
+   "puente_gluteo_una_pierna"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "caminata_lateral_banda",
+  "nombre": "Caminata lateral con liga",
+  "musculo": "abductor",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "bandas_elasticas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "casa_mancuernas",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Liga arriba de las rodillas o en los tobillos",
+   "Media sentadilla, pies al ancho de cadera",
+   "Pasos cortos hacia un lado sin juntar los pies",
+   "Rodillas siempre abiertas"
+  ],
+  "errores": [
+   "Juntar los pies",
+   "Mecer el tronco",
+   "Rodillas adentro"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Liga más ligera o arriba de las rodillas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Liga en los pies",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de abductores",
+    "id": "abduccion_maquina"
+   }
+  ],
+  "sustitutos": [
+   "abduccion_maquina",
+   "puente_gluteo_una_pierna"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "pantorrilla_de_pie",
+  "nombre": "Elevación de pantorrilla de pie en máquina",
+  "musculo": "pantorrilla",
+  "secundarios": [],
+  "patron": "pantorrilla",
+  "equipo": [
+   "pantorrilla_de_pie_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Puntas en el escalón, hombros bajo las hombreras",
+   "Baja los talones hasta el estirón y pausa: en un estudio, trabajar la parte baja del recorrido dio más crecimiento del gemelo",
+   "Sube de puntas",
+   "Rodillas casi estiradas"
+  ],
+  "errores": [
+   "Rebotar",
+   "Rango corto arriba solamente",
+   "Doblar rodillas"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin peso en un escalón",
+    "id": "pantorrilla_una_pierna"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En prensa",
+    "id": "pantorrilla_prensa"
+   }
+  ],
+  "sustitutos": [
+   "pantorrilla_prensa",
+   "pantorrilla_smith",
+   "pantorrilla_una_pierna"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "pantorrilla_sentado",
+  "nombre": "Elevación de pantorrilla sentado",
+  "musculo": "pantorrilla",
+  "secundarios": [],
+  "patron": "pantorrilla",
+  "equipo": [
+   "pantorrilla_sentado_maquina",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Cojines sobre las rodillas, puntas en el escalón (en casa: mancuernas sobre las rodillas)",
+   "Libera el seguro",
+   "Baja los talones y pausa",
+   "Sube y aprieta",
+   "Sentado trabaja sobre todo el sóleo; para el gemelo rindió más de pie en un estudio"
+  ],
+  "errores": [
+   "Rebotar",
+   "Rango corto",
+   "Cojín lejos de la rodilla"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa de dos segundos abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "De pie",
+    "id": "pantorrilla_de_pie"
+   }
+  ],
+  "sustitutos": [
+   "pantorrilla_de_pie",
+   "pantorrilla_una_pierna"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "pantorrilla_prensa",
+  "nombre": "Pantorrilla en prensa",
+  "musculo": "pantorrilla",
+  "secundarios": [],
+  "patron": "pantorrilla",
+  "equipo": [
+   "prensa_45",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Deja los seguros puestos o alcanzables",
+   "Puntas en el borde bajo de la plataforma, rodillas casi estiradas",
+   "Empuja con las puntas",
+   "Regresa hasta el estirón"
+  ],
+  "errores": [
+   "Quitar los seguros y que los pies resbalen",
+   "Doblar rodillas",
+   "Rebotar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "De pie en máquina",
+    "id": "pantorrilla_de_pie"
+   }
+  ],
+  "sustitutos": [
+   "pantorrilla_de_pie",
+   "pantorrilla_smith",
+   "pantorrilla_una_pierna"
+  ],
+  "fuente": "Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "pantorrilla_una_pierna",
+  "nombre": "Pantorrilla a una pierna en escalón",
+  "musculo": "pantorrilla",
+  "secundarios": [],
+  "patron": "pantorrilla",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Punta de un pie en un escalón, sujetándote de algo",
+   "Baja el talón hasta el estirón",
+   "Sube lo más alto posible",
+   "Agrega una mancuerna cuando sea fácil"
+  ],
+  "errores": [
+   "Rebotar",
+   "Rango corto",
+   "Soltarse y perder el equilibrio"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "A dos piernas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con mancuerna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina de pie",
+    "id": "pantorrilla_de_pie"
+   }
+  ],
+  "sustitutos": [
+   "pantorrilla_de_pie",
+   "pantorrilla_sentado"
+  ],
+  "fuente": "Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "pantorrilla_smith",
+  "nombre": "Pantorrilla de pie en Smith",
+  "musculo": "pantorrilla",
+  "secundarios": [],
+  "patron": "pantorrilla",
+  "equipo": [
+   "smith",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Step o disco bajo las puntas, barra en la espalda alta",
+   "Topes puestos",
+   "Baja los talones y sube de puntas",
+   "Rodillas casi estiradas"
+  ],
+  "errores": [
+   "Step que se mueve",
+   "Sin topes",
+   "Rebote"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin peso",
+    "id": "pantorrilla_una_pierna"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de pie",
+    "id": "pantorrilla_de_pie"
+   }
+  ],
+  "sustitutos": [
+   "pantorrilla_de_pie",
+   "pantorrilla_prensa"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "curl_barra",
+  "nombre": "Curl de bíceps con barra",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "barra_olimpica",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "muneca",
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "De pie, agarre con palmas arriba al ancho de hombros",
+   "Codos pegados a los costados",
+   "Sube la barra sin mover el tronco",
+   "Baja en dos o tres segundos hasta estirar"
+  ],
+  "errores": [
+   "Mecerse para subir",
+   "Codos que se van al frente",
+   "Bajada sin control"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con barra Z",
+    "id": "curl_barra_z"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Bajada de cuatro segundos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "curl_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "curl_barra_z",
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_barra_z",
+  "nombre": "Curl con barra Z",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "barra_z",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Toma la barra en las partes inclinadas",
+   "Codos fijos a los costados",
+   "Sube y aprieta",
+   "Baja completo"
+  ],
+  "errores": [
+   "Balanceo",
+   "Muñecas dobladas atrás",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "En banco predicador",
+    "id": "curl_predicador"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "curl_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "curl_barra",
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_mancuernas",
+  "nombre": "Curl con mancuernas",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "De pie o sentado, palmas al frente",
+   "Sube girando el meñique hacia afuera",
+   "Codos quietos",
+   "Baja lento hasta estirar"
+  ],
+  "errores": [
+   "Mecerse",
+   "Subir los codos",
+   "Media bajada"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Alternando brazos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "En banco inclinado",
+    "id": "curl_inclinado"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea",
+    "id": "curl_polea"
+   }
+  ],
+  "sustitutos": [
+   "curl_barra",
+   "curl_polea",
+   "curl_banda",
+   "curl_maquina"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_martillo",
+  "nombre": "Curl martillo",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Palmas enfrentadas todo el tiempo",
+   "Codos a los costados",
+   "Sube hasta el hombro",
+   "Baja lento"
+  ],
+  "errores": [
+   "Balanceo",
+   "Girar la muñeca",
+   "Codos al frente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Alternando",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Cruzado al pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con cuerda en polea baja",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_inclinado",
+  "nombre": "Curl inclinado con mancuernas",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Banco a unos 45° a 60°, brazos colgando detrás del tronco",
+   "Sube sin adelantar los codos",
+   "Baja completo y lento: aquí el bíceps trabaja estirado (un estudio en curl predicador, no en este, halló más crecimiento con la parte baja del recorrido)",
+   "Peso moderado"
+  ],
+  "errores": [
+   "Adelantar los codos",
+   "Despegar la cabeza y los hombros",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Curl normal de pie",
+    "id": "curl_mancuernas"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Curl en predicador",
+    "id": "curl_predicador"
+   }
+  ],
+  "sustitutos": [
+   "curl_predicador",
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "Pedrosa 2023, rango en curl de bíceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/36828324/"
+ },
+ {
+  "id": "curl_predicador",
+  "nombre": "Curl en banco predicador",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "banco_predicador",
+   "barra_z",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Axilas en el borde del cojín, brazos completos apoyados",
+   "Sube sin despegar los codos",
+   "Baja lento casi hasta estirar",
+   "No sueltes de golpe abajo"
+  ],
+  "errores": [
+   "Estirar de golpe con mucho peso",
+   "Levantarse del asiento",
+   "Rango corto arriba"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "En máquina",
+    "id": "curl_maquina"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Bajada de cuatro segundos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuerna a un brazo",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "curl_maquina",
+   "curl_inclinado",
+   "curl_barra_z"
+  ],
+  "fuente": "Pedrosa 2023, rango en curl de bíceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/36828324/"
+ },
+ {
+  "id": "curl_polea",
+  "nombre": "Curl en polea baja",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea abajo con barra recta o cuerda",
+   "Un paso atrás, codos a los costados",
+   "Sube y aprieta",
+   "Baja sin que las placas descansen"
+  ],
+  "errores": [
+   "Echarse atrás",
+   "Codos al frente",
+   "Soltar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De espaldas a la polea, brazo atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "curl_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "curl_mancuernas",
+   "curl_barra",
+   "curl_maquina"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_maquina",
+  "nombre": "Curl de bíceps en máquina",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "curl_biceps_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Codo alineado con el eje",
+   "Brazos apoyados en el cojín",
+   "Sube hacia los hombros",
+   "Baja lento casi hasta estirar"
+  ],
+  "errores": [
+   "Despegar codos",
+   "Estirar de golpe",
+   "Hombros al frente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En predicador",
+    "id": "curl_predicador"
+   }
+  ],
+  "sustitutos": [
+   "curl_predicador",
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "curl_concentrado",
+  "nombre": "Curl concentrado",
+  "musculo": "biceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Sentado, codo apoyado en la cara interna del muslo",
+   "Sube la mancuerna al hombro",
+   "Aprieta arriba",
+   "Baja completo"
+  ],
+  "errores": [
+   "Ayudarse con la pierna",
+   "Mover el hombro",
+   "Prisa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Curl en máquina",
+    "id": "curl_maquina"
+   }
+  ],
+  "sustitutos": [
+   "curl_mancuernas",
+   "curl_maquina"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_banda",
+  "nombre": "Curl con liga",
+  "musculo": "biceps",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "bandas_elasticas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "casa_mancuernas",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Pisa la liga con uno o dos pies",
+   "Codos a los costados",
+   "Sube contra la tensión",
+   "Baja lento"
+  ],
+  "errores": [
+   "Liga floja abajo",
+   "Codos al frente",
+   "Soltar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Un pie (menos tensión)",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Dos pies abiertos (más tensión)",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "curl_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "curl_mancuernas",
+   "curl_polea"
+  ],
+  "fuente": "ACE, s/f, Build Your Biceps Workout https://www.acefitness.org/resources/everyone/blog/5694/build-your-biceps-workout/ · Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA) https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf"
+ },
+ {
+  "id": "extension_triceps_polea",
+  "nombre": "Extensión de tríceps en polea con barra",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea alta, barra recta o en V",
+   "Codos pegados a los costados",
+   "Empuja hacia abajo hasta estirar",
+   "Regresa hasta que los antebrazos pasen la horizontal"
+  ],
+  "errores": [
+   "Abrir los codos",
+   "Echar el cuerpo encima",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con cuerda y menos peso",
+    "id": "extension_triceps_cuerda"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "extension_triceps_maquina_ej"
+   }
+  ],
+  "sustitutos": [
+   "extension_triceps_cuerda",
+   "extension_triceps_maquina_ej",
+   "fondos_banco"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "extension_triceps_cuerda",
+  "nombre": "Extensión de tríceps con cuerda",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea alta con cuerda",
+   "Codos a los costados",
+   "Empuja abajo y separa las manos al final",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Mover los hombros",
+   "Inclinarse de más",
+   "Soltar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Sobre la cabeza",
+    "id": "extension_triceps_sobre_cabeza"
+   }
+  ],
+  "sustitutos": [
+   "extension_triceps_polea",
+   "extension_triceps_sobre_cabeza",
+   "copa_triceps"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "extension_triceps_sobre_cabeza",
+  "nombre": "Extensión de tríceps sobre la cabeza en polea",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro",
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "De espaldas a la polea con cuerda, un pie adelante",
+   "Codos junto a la cabeza apuntando al frente",
+   "Estira los brazos",
+   "Regresa hasta sentir el estirón detrás del brazo",
+   "En un estudio de 12 semanas el tríceps creció más así que con el brazo a los costados (cabeza larga +28.5 % contra +19.6 %), con cargas menores"
+  ],
+  "errores": [
+   "Abrir los codos",
+   "Arquear la espalda baja",
+   "Mover los hombros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con cuerda a los costados",
+    "id": "extension_triceps_cuerda"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Copa con mancuerna",
+    "id": "copa_triceps"
+   }
+  ],
+  "sustitutos": [
+   "copa_triceps",
+   "press_frances",
+   "extension_triceps_cuerda"
+  ],
+  "fuente": "Maeo 2023, tríceps sobre la cabeza (resumen leído) https://pubmed.ncbi.nlm.nih.gov/35819335/"
+ },
+ {
+  "id": "copa_triceps",
+  "nombre": "Copa de tríceps con mancuerna",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro",
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Sentado o de pie, una mancuerna tomada con las dos manos sobre la cabeza",
+   "Codos apuntando al frente y arriba",
+   "Baja detrás de la cabeza hasta el estirón",
+   "Estira sin abrir los codos"
+  ],
+  "errores": [
+   "Codos abiertos",
+   "Arquear la espalda",
+   "Golpear la nuca por prisa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso, sentado con respaldo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea sobre la cabeza",
+    "id": "extension_triceps_sobre_cabeza"
+   }
+  ],
+  "sustitutos": [
+   "extension_triceps_sobre_cabeza",
+   "press_frances",
+   "extension_triceps_cuerda"
+  ],
+  "fuente": "Maeo 2023, tríceps sobre la cabeza (resumen leído) https://pubmed.ncbi.nlm.nih.gov/35819335/"
+ },
+ {
+  "id": "press_frances",
+  "nombre": "Press francés con barra Z",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "barra_z",
+   "banco_ajustable",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "codo"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Acostado, barra sobre los hombros con brazos estirados",
+   "Dobla sólo los codos y baja la barra hacia la frente o detrás de la cabeza",
+   "Codos apuntando al techo",
+   "Estira"
+  ],
+  "errores": [
+   "Abrir los codos",
+   "Mucho peso (riesgo para la cara)",
+   "Mover los hombros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con mancuernas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Bajando detrás de la cabeza",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Copa con mancuerna",
+    "id": "copa_triceps"
+   }
+  ],
+  "sustitutos": [
+   "copa_triceps",
+   "extension_triceps_sobre_cabeza",
+   "extension_triceps_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "press_banca_cerrado",
+  "nombre": "Press de banca con agarre cerrado",
+  "musculo": "triceps",
+  "secundarios": [
+   "pecho",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [
+   "barra_olimpica",
+   "banco_press_plano",
+   "discos",
+   "collarines"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca",
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Agarre al ancho de hombros, no más cerrado",
+   "Codos cerca del cuerpo",
+   "Baja la barra a donde caiga con los codos pegados",
+   "Empuja hasta estirar",
+   "Ayudante o seguros con peso alto"
+  ],
+  "errores": [
+   "Manos demasiado juntas",
+   "Codos abiertos",
+   "Rebote"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Lagartija diamante con rodillas",
+    "id": "lagartija_diamante"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con pausa",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Fondos en máquina",
+    "id": "fondos_maquina"
+   }
+  ],
+  "sustitutos": [
+   "fondos_maquina",
+   "lagartija_diamante",
+   "fondos_paralelas"
+  ],
+  "fuente": "Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "fondos_banco",
+  "nombre": "Fondos en banco",
+  "musculo": "triceps",
+  "secundarios": [
+   "pecho",
+   "hombro"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "muneca"
+  ],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Manos en el borde de un banco o silla firme, dedos al frente",
+   "Cadera cerca del banco",
+   "Baja doblando codos sólo hasta que el brazo quede paralelo al piso",
+   "Empuja hasta estirar",
+   "Este ejercicio lleva el hombro muy atrás: si te molesta el hombro, cámbialo por otro de tríceps"
+  ],
+  "errores": [
+   "Bajar de más",
+   "Cadera lejos del banco",
+   "Hombros encogidos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rodillas dobladas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pies sobre otro banco",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Fondos en máquina",
+    "id": "fondos_maquina"
+   }
+  ],
+  "sustitutos": [
+   "fondos_maquina",
+   "extension_triceps_polea",
+   "lagartija_diamante"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "fondos_maquina",
+  "nombre": "Fondos en máquina sentado",
+  "musculo": "triceps",
+  "secundarios": [
+   "pecho"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "fondos_sentado_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento para iniciar con codos a unos 90°",
+   "Empuja los manerales hacia abajo",
+   "Estira sin encoger hombros",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Subir demasiado",
+   "Despegarse del asiento",
+   "Hombros arriba"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Fondos en paralelas",
+    "id": "fondos_paralelas"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Extensión en polea",
+    "id": "extension_triceps_polea"
+   }
+  ],
+  "sustitutos": [
+   "fondos_banco",
+   "extension_triceps_polea",
+   "fondos_paralelas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "extension_triceps_maquina_ej",
+  "nombre": "Extensión de tríceps en máquina",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "extension_triceps_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Codos apoyados y alineados con el eje",
+   "Empuja hasta estirar",
+   "Regresa lento",
+   "Tronco quieto"
+  ],
+  "errores": [
+   "Despegar codos",
+   "Echar el cuerpo",
+   "Rango corto"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea",
+    "id": "extension_triceps_polea"
+   }
+  ],
+  "sustitutos": [
+   "extension_triceps_polea",
+   "extension_triceps_cuerda",
+   "copa_triceps"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "patada_triceps",
+  "nombre": "Patada de tríceps con mancuerna",
+  "musculo": "triceps",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Tronco inclinado con espalda recta, brazo pegado al costado y paralelo al piso",
+   "Estira el codo hacia atrás",
+   "Pausa",
+   "Regresa sin bajar el codo"
+  ],
+  "errores": [
+   "Balancear el brazo",
+   "Bajar el codo",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "En polea",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Extensión con cuerda",
+    "id": "extension_triceps_cuerda"
+   }
+  ],
+  "sustitutos": [
+   "extension_triceps_cuerda",
+   "copa_triceps"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "lagartija_diamante",
+  "nombre": "Lagartija diamante",
+  "musculo": "triceps",
+  "secundarios": [
+   "pecho",
+   "hombro"
+  ],
+  "patron": "empuje_horizontal",
+  "equipo": [],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca",
+   "codo"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Manos juntas bajo el pecho",
+   "Codos pegados al cuerpo",
+   "Baja el pecho a las manos",
+   "Empuja hasta estirar"
+  ],
+  "errores": [
+   "Codos abiertos",
+   "Cadera caída",
+   "Manos muy adelante"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con rodillas apoyadas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pies elevados",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press cerrado",
+    "id": "press_banca_cerrado"
+   }
+  ],
+  "sustitutos": [
+   "fondos_banco",
+   "press_banca_cerrado",
+   "lagartija"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_muneca",
+  "nombre": "Curl de muñeca",
+  "musculo": "antebrazo",
+  "secundarios": [],
+  "patron": "aislamiento",
+  "equipo": [
+   "mancuernas",
+   "banco_ajustable"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "muneca"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Antebrazos apoyados en los muslos o en un banco, palmas arriba",
+   "Mancuerna bien agarrada con toda la mano, sin dejarla rodar a los dedos",
+   "Sube doblando la muñeca",
+   "Baja lento"
+  ],
+  "errores": [
+   "Mover el antebrazo",
+   "Mucho peso",
+   "Prisa",
+   "Dejar rodar la mancuerna hacia los dedos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con palmas abajo (extensión)",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Paseo del granjero",
+    "id": "paseo_granjero"
+   }
+  ],
+  "sustitutos": [
+   "paseo_granjero",
+   "curl_martillo"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "paseo_granjero",
+  "nombre": "Paseo del granjero",
+  "musculo": "antebrazo",
+  "secundarios": [
+   "trapecio",
+   "abdomen"
+  ],
+  "patron": "core",
+  "equipo": [
+   "mancuernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Toma dos mancuernas pesadas doblando rodillas",
+   "Párate derecho, hombros atrás",
+   "Camina con pasos cortos 20 a 40 metros",
+   "Bájalas con control"
+  ],
+  "errores": [
+   "Inclinarse a un lado",
+   "Hombros caídos",
+   "Espalda redonda al recogerlas"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Una sola mancuerna (resistir la inclinación)",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con barra hexagonal",
+    "id": null
+   }
+  ],
+  "sustitutos": [
+   "encogimientos_mancuernas",
+   "plancha_lateral"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "press_landmine",
+  "nombre": "Press en landmine",
+  "musculo": "hombro",
+  "secundarios": [
+   "pecho",
+   "triceps",
+   "abdomen"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "landmine",
+   "barra_olimpica",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Extremo de la barra a la altura del hombro, un pie adelante o media rodilla",
+   "Empuja hacia arriba y al frente siguiendo el arco",
+   "Costillas abajo",
+   "Baja lento"
+  ],
+  "errores": [
+   "Arquear la espalda",
+   "Girar el tronco",
+   "Disco sin asegurar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "A dos manos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De rodillas a un brazo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press de hombro con mancuernas",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_mancuernas",
+   "press_hombro_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "plancha",
+  "nombre": "Plancha",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro",
+   "gluteo"
+  ],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Antebrazos en el piso, codos bajo los hombros",
+   "Cuerpo en línea de cabeza a talones",
+   "Aprieta abdomen y muslos",
+   "Respira",
+   "Termina cuando la forma se pierda",
+   "Si es tu primera vez, empieza con las rodillas apoyadas"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Cadera levantada",
+   "Aguantar la respiración"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con rodillas apoyadas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Levantando un pie o con rueda",
+    "id": "rueda_abdominal_ej"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicho muerto",
+    "id": "bicho_muerto"
+   }
+  ],
+  "sustitutos": [
+   "bicho_muerto",
+   "plancha_lateral",
+   "rueda_abdominal_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "plancha_lateral",
+  "nombre": "Plancha lateral",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro",
+   "abductor"
+  ],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "De lado, codo bajo el hombro",
+   "Sube la cadera hasta alinear el cuerpo",
+   "Mantén sin girar",
+   "Cambia de lado"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Girar el pecho al piso",
+   "Hombro encogido"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rodillas dobladas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pierna de arriba levantada",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Press Pallof",
+    "id": "press_pallof"
+   }
+  ],
+  "sustitutos": [
+   "press_pallof",
+   "plancha"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "crunch",
+  "nombre": "Crunch (abdominal corto)",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Boca arriba, rodillas dobladas",
+   "Manos cruzadas al pecho o junto a las sienes",
+   "Enrolla el tronco despegando los omóplatos",
+   "Baja lento"
+  ],
+  "errores": [
+   "Jalar el cuello",
+   "Subir con impulso",
+   "Despegar la espalda baja completa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos rango",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con disco al pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "crunch_maquina"
+   }
+  ],
+  "sustitutos": [
+   "crunch_maquina",
+   "bicho_muerto",
+   "crunch_polea"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "crunch_maquina",
+  "nombre": "Crunch en máquina",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "abdominal_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Muslos paralelos al piso y cadera pegada al cojín",
+   "Enrolla el tronco hacia adelante",
+   "No jales con los brazos",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Jalar con brazos",
+   "Doblar la cadera",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En polea",
+    "id": "crunch_polea"
+   }
+  ],
+  "sustitutos": [
+   "crunch_polea",
+   "crunch",
+   "abdominal_declinado"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "crunch_polea",
+  "nombre": "Crunch en polea alta",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "De rodillas frente a la polea alta, cuerda junto a las sienes",
+   "Enrolla el tronco llevando los codos a los muslos",
+   "La cadera no se mueve",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Sentarse sobre los talones (trabaja la cadera)",
+   "Jalar con brazos",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa abajo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "crunch_maquina"
+   }
+  ],
+  "sustitutos": [
+   "crunch_maquina",
+   "crunch",
+   "abdominal_declinado"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "abdominal_declinado",
+  "nombre": "Abdominales en banco declinado",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "banco_abdominales"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Poca inclinación al empezar",
+   "Pies trabados, brazos al pecho",
+   "Baja lento redondeando apenas",
+   "Sube enrollando",
+   "Trabajan el abdomen y los músculos que doblan la cadera"
+  ],
+  "errores": [
+   "Jalar el cuello",
+   "Dejarse caer",
+   "Arquear al bajar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Crunch en el piso",
+    "id": "crunch"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más inclinación o disco al pecho",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En máquina",
+    "id": "crunch_maquina"
+   }
+  ],
+  "sustitutos": [
+   "crunch_maquina",
+   "crunch_polea",
+   "crunch"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "elevacion_piernas_colgado",
+  "nombre": "Elevación de piernas colgado",
+  "musculo": "abdomen",
+  "secundarios": [
+   "antebrazo"
+  ],
+  "patron": "core",
+  "equipo": [
+   "barra_dominadas"
+  ],
+  "nivel": "avanzado",
+  "compuesto": false,
+  "evitar_si": [
+   "hombro",
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Colgado con hombros activos",
+   "Sube las piernas enrollando la pelvis",
+   "Sin balanceo",
+   "Baja lento",
+   "Sin enrollar la cadera trabaja sobre todo el músculo que la dobla; el abdomen sólo sostiene"
+  ],
+  "errores": [
+   "Columpiarse",
+   "Sólo doblar la cadera",
+   "Soltar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rodillas dobladas en la torre",
+    "id": "elevacion_rodillas_torre"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Piernas estiradas hasta la barra",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En el piso",
+    "id": "elevacion_piernas_suelo"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_rodillas_torre",
+   "elevacion_piernas_suelo"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "elevacion_rodillas_torre",
+  "nombre": "Elevación de rodillas en torre",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "torre_elevacion_piernas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Antebrazos y espalda apoyados",
+   "Sube las rodillas al pecho enrollando la cadera",
+   "Pausa",
+   "Baja lento sin columpiar",
+   "Sin enrollar la cadera trabaja sobre todo el músculo que la dobla; el abdomen sólo sostiene"
+  ],
+  "errores": [
+   "Balanceo",
+   "Arquear al bajar",
+   "Hombros encogidos"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Una rodilla a la vez",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Piernas estiradas",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En el piso",
+    "id": "elevacion_piernas_suelo"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_piernas_suelo",
+   "elevacion_piernas_colgado",
+   "crunch"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "elevacion_piernas_suelo",
+  "nombre": "Elevación de piernas en el piso",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Boca arriba, espalda baja pegada al piso",
+   "Sube las piernas juntas",
+   "Bájalas lento sólo hasta donde la espalda siga pegada",
+   "Manos a los lados",
+   "Sin enrollar la cadera trabaja sobre todo el músculo que la dobla; el abdomen sólo sostiene"
+  ],
+  "errores": [
+   "Despegar la espalda baja",
+   "Dejar caer las piernas",
+   "Impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rodillas dobladas",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Levantar la cadera arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "En torre",
+    "id": "elevacion_rodillas_torre"
+   }
+  ],
+  "sustitutos": [
+   "elevacion_rodillas_torre",
+   "bicho_muerto"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "rueda_abdominal_ej",
+  "nombre": "Rueda abdominal",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro",
+   "espalda"
+  ],
+  "patron": "core",
+  "equipo": [
+   "rueda_abdominal",
+   "tapete"
+  ],
+  "nivel": "avanzado",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja",
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "De rodillas, abdomen y glúteos apretados",
+   "Rueda al frente sólo hasta donde la espalda baja no se hunda",
+   "Regresa jalando con el abdomen",
+   "Pocas repeticiones bien hechas"
+  ],
+  "errores": [
+   "Hundir la espalda baja",
+   "Ir demasiado lejos",
+   "Cadera primero al regresar"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Rango corto o contra una pared",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más lejos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Plancha",
+    "id": "plancha"
+   }
+  ],
+  "sustitutos": [
+   "plancha",
+   "bicho_muerto"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "giro_ruso",
+  "nombre": "Giro ruso",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Sentado con rodillas dobladas y espalda recta: empieza con el tronco derecho e inclínalo atrás cuando lo domines",
+   "Gira el tronco a cada lado, las manos acompañan",
+   "Pies en el piso al empezar",
+   "Lento"
+  ],
+  "errores": [
+   "Mover sólo los brazos",
+   "Redondear la espalda",
+   "Ir rápido"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Pies apoyados y sin peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con balón o disco y pies arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Leñador en polea",
+    "id": "lenador_polea"
+   }
+  ],
+  "sustitutos": [
+   "lenador_polea",
+   "press_pallof",
+   "rotacion_torso_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "press_pallof",
+  "nombre": "Press Pallof",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "core",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "De lado a la polea a la altura del pecho",
+   "Manos juntas al esternón",
+   "Estira los brazos al frente sin dejar que el tronco gire",
+   "Regresa lento y cambia de lado"
+  ],
+  "errores": [
+   "Girar hacia la polea",
+   "Pies juntos",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Con liga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Media rodilla o pausa larga",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Plancha lateral",
+    "id": "plancha_lateral"
+   }
+  ],
+  "sustitutos": [
+   "plancha_lateral",
+   "lenador_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "lenador_polea",
+  "nombre": "Leñador en polea",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro"
+  ],
+  "patron": "core",
+  "equipo": [
+   "polea_ajustable",
+   "agarres_polea"
+  ],
+  "nivel": "intermedio",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Polea alta, de lado a la torre",
+   "Brazos casi estirados",
+   "Lleva el cable en diagonal hasta la cadera contraria girando tronco y pies",
+   "Regresa con control"
+  ],
+  "errores": [
+   "Jalar con los brazos",
+   "Girar sólo la espalda baja con pies fijos",
+   "Impulso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos peso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De abajo hacia arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de rotación",
+    "id": "rotacion_torso_ej"
+   }
+  ],
+  "sustitutos": [
+   "rotacion_torso_ej",
+   "press_pallof",
+   "giro_ruso"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "rotacion_torso_ej",
+  "nombre": "Rotación de torso en máquina",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "rotacion_torso_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cojines en la parte alta del pecho",
+   "Ángulo de inicio pequeño",
+   "Gira lento",
+   "Regresa con control y cambia de lado"
+  ],
+  "errores": [
+   "Impulso",
+   "Ángulo exagerado",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos ángulo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa al final",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Leñador en polea",
+    "id": "lenador_polea"
+   }
+  ],
+  "sustitutos": [
+   "lenador_polea",
+   "press_pallof",
+   "giro_ruso"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "bicho_muerto",
+  "nombre": "Bicho muerto (dead bug)",
+  "musculo": "abdomen",
+  "secundarios": [],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Boca arriba, brazos al techo, rodillas y cadera a 90°",
+   "Espalda baja pegada al piso",
+   "Baja el brazo y la pierna contrarios sin despegar la espalda",
+   "Regresa y alterna"
+  ],
+  "errores": [
+   "Despegar la espalda baja",
+   "Ir rápido",
+   "Aguantar la respiración"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Desde el piso, levanta brazo y pierna contrarios",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con liga o mancuerna ligera",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Plancha",
+    "id": "plancha"
+   }
+  ],
+  "sustitutos": [
+   "plancha",
+   "perro_pajaro",
+   "crunch"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "perro_pajaro",
+  "nombre": "Perro-pájaro (bird dog)",
+  "musculo": "espalda_baja",
+  "secundarios": [
+   "gluteo",
+   "abdomen"
+  ],
+  "patron": "core",
+  "equipo": [
+   "tapete"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "En cuatro puntos, manos bajo hombros y rodillas bajo cadera",
+   "Estira el brazo y la pierna contrarios",
+   "Cadera y hombros parejos",
+   "Pausa y cambia"
+  ],
+  "errores": [
+   "Arquear la espalda",
+   "Girar la cadera",
+   "Prisa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sólo pierna o sólo brazo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa de cinco segundos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Hiperextensiones",
+    "id": "hiperextension"
+   }
+  ],
+  "sustitutos": [
+   "hiperextension",
+   "bicho_muerto",
+   "extension_lumbar_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "extension_lumbar_maquina_ej",
+  "nombre": "Extensión lumbar en máquina",
+  "musculo": "espalda_baja",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "core",
+  "equipo": [
+   "extension_lumbar_maquina"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cadera pegada al cojín, muslos paralelos al piso",
+   "Empuja hacia atrás con la espalda hasta quedar en línea",
+   "Regresa lento",
+   "Peso ligero"
+  ],
+  "errores": [
+   "Extender de más",
+   "Jalones",
+   "Mucho peso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos rango",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Pausa atrás",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Hiperextensiones",
+    "id": "hiperextension"
+   }
+  ],
+  "sustitutos": [
+   "hiperextension",
+   "perro_pajaro"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "escaladores",
+  "nombre": "Escaladores (mountain climbers)",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro",
+   "cardio"
+  ],
+  "patron": "core",
+  "equipo": [],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca",
+   "hombro"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Posición de lagartija",
+   "Lleva una rodilla al pecho y alterna",
+   "Cadera baja y pareja",
+   "Ritmo que puedas sostener"
+  ],
+  "errores": [
+   "Cadera levantada",
+   "Rebotar",
+   "Manos muy adelante de los hombros"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Lento, paso a paso",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más rápido o más tiempo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta de aire",
+    "id": "bici_aire_ej"
+   }
+  ],
+  "sustitutos": [
+   "burpee",
+   "plancha",
+   "saltos_tijera"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "azote_balon",
+  "nombre": "Azote de balón medicinal",
+  "musculo": "abdomen",
+  "secundarios": [
+   "hombro",
+   "espalda"
+  ],
+  "patron": "core",
+  "equipo": [
+   "balon_medicinal"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro",
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Usa un balón que no rebote",
+   "Súbelo sobre la cabeza estirándote",
+   "Azótalo al piso frente a ti doblando cadera y rodillas",
+   "Recógelo con espalda recta"
+  ],
+  "errores": [
+   "Balón que rebota a la cara",
+   "Redondear la espalda al recoger",
+   "Hacerlo cerca de gente"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Balón ligero",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más pesado o más rápido",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Cuerdas de batalla",
+    "id": "cuerdas_batalla_ej"
+   }
+  ],
+  "sustitutos": [
+   "cuerdas_batalla_ej",
+   "lenador_polea"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "caminata_caminadora",
+  "nombre": "Caminata en caminadora",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps",
+   "pantorrilla",
+   "gluteo"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "caminadora"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Clip de seguridad puesto",
+   "Empieza despacio y sube la velocidad poco a poco",
+   "Camina erguido sin colgarte de los barandales",
+   "Sube la inclinación para más intensidad sin correr",
+   "Ritmo al que puedas hablar frases cortas"
+  ],
+  "errores": [
+   "Colgarse de los barandales",
+   "Mirar el celular",
+   "Bajarse con la banda andando"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Plano y lento",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con inclinación",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Elíptica",
+    "id": "eliptica_ej"
+   }
+  ],
+  "sustitutos": [
+   "eliptica_ej",
+   "bici_estatica_ej",
+   "escaladora_ej"
+  ],
+  "fuente": "ACSM 2009, modelos de progresión (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19204579/"
+ },
+ {
+  "id": "trote_caminadora",
+  "nombre": "Trote en caminadora",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps",
+   "pantorrilla",
+   "femoral"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "caminadora"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "sin_equipo"
+  ],
+  "tecnica": [
+   "Calienta caminando unos minutos",
+   "Pasos cortos y suaves, cayendo bajo el cuerpo",
+   "Mirada al frente",
+   "Baja la velocidad poco a poco para terminar"
+  ],
+  "errores": [
+   "Zancadas largas",
+   "Brincar a los bordes con la banda rápida",
+   "Empezar a tope"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Caminata inclinada",
+    "id": "caminata_caminadora"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Elíptica",
+    "id": "eliptica_ej"
+   }
+  ],
+  "sustitutos": [
+   "caminata_caminadora",
+   "eliptica_ej",
+   "bici_estatica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "eliptica_ej",
+  "nombre": "Elíptica",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps",
+   "gluteo"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "eliptica"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Sube sujetándote",
+   "Pedalea con el pie apoyado; el talón puede despegarse un poco",
+   "Erguido, empuja y jala los manerales",
+   "Resistencia que te haga respirar más sin perder la forma"
+  ],
+  "errores": [
+   "Recargarse en el tablero",
+   "Resistencia muy baja",
+   "Bajar en movimiento"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos resistencia",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta",
+    "id": "bici_estatica_ej"
+   }
+  ],
+  "sustitutos": [
+   "bici_estatica_ej",
+   "caminata_caminadora",
+   "remo_ergometro"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_estatica_ej",
+  "nombre": "Bicicleta estática",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "bici_estatica"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento a la altura de la cadera: rodilla apenas doblada con el pedal abajo",
+   "Correas ajustadas",
+   "Pedalea redondo y parejo",
+   "Sube la resistencia poco a poco"
+  ],
+  "errores": [
+   "Asiento bajo",
+   "Cadera que se mece (asiento alto)",
+   "Sin resistencia"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Bicicleta reclinada",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos",
+    "id": "bici_aire_ej"
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Elíptica",
+    "id": "eliptica_ej"
+   }
+  ],
+  "sustitutos": [
+   "eliptica_ej",
+   "caminata_caminadora",
+   "spinning_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "spinning_ej",
+  "nombre": "Bicicleta de spinning",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps",
+   "gluteo"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "bici_spinning"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Ajusta asiento y manubrio antes de subir",
+   "Siempre con algo de resistencia",
+   "Para frenar aprieta la perilla",
+   "No saques los pies con el volante girando"
+  ],
+  "errores": [
+   "Pedalear sin resistencia",
+   "Asiento mal ajustado",
+   "Parar de golpe"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Bicicleta estática",
+    "id": "bici_estatica_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "De pie con más resistencia",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta de aire",
+    "id": "bici_aire_ej"
+   }
+  ],
+  "sustitutos": [
+   "bici_estatica_ej",
+   "bici_aire_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "escaladora_ej",
+  "nombre": "Escaladora",
+  "musculo": "cardio",
+  "secundarios": [
+   "gluteo",
+   "cuadriceps",
+   "pantorrilla"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "escaladora"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Empieza en nivel bajo",
+   "Pisa con todo el pie",
+   "Erguido, manos sólo para equilibrio",
+   "Baja el nivel antes de parar"
+  ],
+  "errores": [
+   "Colgarse de los barandales",
+   "Pisar con puntas",
+   "Nivel alto de entrada"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Caminata inclinada",
+    "id": "caminata_caminadora"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más nivel o subir de dos en dos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Subidas a cajón",
+    "id": "subida_cajon"
+   }
+  ],
+  "sustitutos": [
+   "caminata_caminadora",
+   "subida_cajon",
+   "eliptica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_ergometro",
+  "nombre": "Remo en remadora",
+  "musculo": "cardio",
+  "secundarios": [
+   "espalda",
+   "cuadriceps",
+   "gluteo"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "remadora"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "espalda_baja"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Orden al jalar: piernas, tronco, brazos",
+   "Orden al regresar: brazos, tronco, piernas",
+   "Espalda larga, sin redondear",
+   "Resistencia media (palanca de 3 a 5) y ritmo tranquilo"
+  ],
+  "errores": [
+   "Jalar con los brazos primero",
+   "Redondear la espalda",
+   "Resistencia al máximo"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Ritmo lento, pocos minutos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Elíptica",
+    "id": "eliptica_ej"
+   }
+  ],
+  "sustitutos": [
+   "eliptica_ej",
+   "bici_aire_ej",
+   "bici_estatica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "saltar_cuerda",
+  "nombre": "Saltar la cuerda",
+  "musculo": "cardio",
+  "secundarios": [
+   "pantorrilla"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "cuerda_saltar"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Cuerda a tu medida",
+   "Saltos bajos: cae con la parte de adelante del pie y deja bajar el talón",
+   "Codos pegados, giran las muñecas",
+   "Bloques cortos con descanso"
+  ],
+  "errores": [
+   "Saltar alto",
+   "Girar con los hombros",
+   "Caer primero con el talón"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Saltos sin cuerda",
+    "id": "saltos_tijera"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más tiempo o saltos dobles",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Caminadora",
+    "id": "trote_caminadora"
+   }
+  ],
+  "sustitutos": [
+   "saltos_tijera",
+   "trote_caminadora",
+   "eliptica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "cuerdas_batalla_ej",
+  "nombre": "Cuerdas de batalla",
+  "musculo": "cardio",
+  "secundarios": [
+   "hombro",
+   "abdomen"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "cuerdas_batalla"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Cadera y rodillas un poco dobladas, espalda recta",
+   "Olas alternando los brazos",
+   "Intervalos cortos (15 a 30 segundos)",
+   "Cambia tu distancia al ancla para ajustar el esfuerzo"
+  ],
+  "errores": [
+   "Encorvarse",
+   "Sólo muñecas",
+   "Parado tieso"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Intervalos más cortos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Olas dobles o azotes",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta de aire",
+    "id": "bici_aire_ej"
+   }
+  ],
+  "sustitutos": [
+   "bici_aire_ej",
+   "azote_balon",
+   "burpee"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "bici_aire_ej",
+  "nombre": "Bicicleta de aire",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps",
+   "hombro"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "bici_aire"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento ajustado",
+   "Empuja y jala los manerales al pedalear",
+   "Calienta suave",
+   "Intervalos cortos con descanso"
+  ],
+  "errores": [
+   "Salir a tope en frío",
+   "Asiento bajo",
+   "Bajar con pedales girando"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Ritmo continuo suave",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos más largos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Remadora",
+    "id": "remo_ergometro"
+   }
+  ],
+  "sustitutos": [
+   "remo_ergometro",
+   "bici_estatica_ej",
+   "cuerdas_batalla_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "burpee",
+  "nombre": "Burpee",
+  "musculo": "cardio",
+  "secundarios": [
+   "pecho",
+   "cuadriceps",
+   "abdomen"
+  ],
+  "patron": "cardio",
+  "equipo": [],
+  "nivel": "avanzado",
+  "compuesto": true,
+  "evitar_si": [
+   "muneca",
+   "rodilla",
+   "espalda_baja",
+   "hombro"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Manos al piso, pies atrás a posición de lagartija",
+   "Baja el pecho (opcional)",
+   "Regresa los pies cerca de las manos",
+   "Párate y salta",
+   "Ritmo constante"
+  ],
+  "errores": [
+   "Cadera caída al echar los pies",
+   "Caer con rodillas tiesas",
+   "Empezar muy rápido"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin lagartija ni salto, caminando los pies",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Con lagartija y salto alto",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta de aire",
+    "id": "bici_aire_ej"
+   }
+  ],
+  "sustitutos": [
+   "escaladores",
+   "saltos_tijera",
+   "bici_aire_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "saltos_tijera",
+  "nombre": "Saltos de tijera (jumping jacks)",
+  "musculo": "cardio",
+  "secundarios": [
+   "pantorrilla",
+   "hombro"
+  ],
+  "patron": "cardio",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "rodilla"
+  ],
+  "lugar": [
+   "sin_equipo",
+   "gimnasio",
+   "casa_mancuernas"
+  ],
+  "tecnica": [
+   "Salta abriendo pies y subiendo brazos",
+   "Regresa juntando",
+   "Cae suave con rodillas flexibles",
+   "Ritmo parejo"
+  ],
+  "errores": [
+   "Caer duro",
+   "Brazos a medias",
+   "Aguantar la respiración"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin salto, paso lateral",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más rápido o más tiempo",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Saltar la cuerda",
+    "id": "saltar_cuerda"
+   }
+  ],
+  "sustitutos": [
+   "saltar_cuerda",
+   "caminata_caminadora",
+   "escaladores"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "empuje_trineo",
+  "nombre": "Empuje de trineo",
+  "musculo": "cuadriceps",
+  "secundarios": [
+   "gluteo",
+   "pantorrilla",
+   "cardio"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "trineo",
+   "discos"
+  ],
+  "nivel": "intermedio",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Carga ligera la primera vez",
+   "Brazos firmes, cuerpo inclinado, espalda recta",
+   "Pasos firmes, a tu ritmo",
+   "Tramos cortos con descanso"
+  ],
+  "errores": [
+   "Espalda redonda",
+   "Carril ocupado"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin discos",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Más carga",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Caminata inclinada",
+    "id": "caminata_caminadora"
+   }
+  ],
+  "sustitutos": [
+   "caminata_caminadora",
+   "desplante_caminando",
+   "escaladora_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "press_hombro_palanca",
+  "nombre": "Press de hombro de discos",
+  "musculo": "hombro",
+  "secundarios": [
+   "triceps"
+  ],
+  "patron": "empuje_vertical",
+  "equipo": [
+   "press_hombro_discos",
+   "discos"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [
+   "hombro"
+  ],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Carga igual en cada brazo",
+   "Asiento: manos apenas arriba de los hombros",
+   "Espalda apoyada, empuja hacia arriba",
+   "Baja hasta la altura de inicio"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Cargar disparejo",
+   "Bajar de más con hombro sensible"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Press de hombro de placas",
+    "id": "press_hombro_maquina_ej"
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Un brazo a la vez",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Con mancuernas",
+    "id": "press_hombro_mancuernas"
+   }
+  ],
+  "sustitutos": [
+   "press_hombro_maquina_ej",
+   "press_hombro_mancuernas",
+   "press_hombro_smith"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_reclinada_ej",
+  "nombre": "Bicicleta reclinada",
+  "musculo": "cardio",
+  "secundarios": [
+   "cuadriceps"
+  ],
+  "patron": "cardio",
+  "equipo": [
+   "bici_reclinada"
+  ],
+  "nivel": "principiante",
+  "compuesto": true,
+  "evitar_si": [],
+  "lugar": [
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Asiento a la distancia en que la pierna casi se estira",
+   "Espalda apoyada todo el tiempo",
+   "Pedaleo parejo",
+   "Sube la resistencia poco a poco"
+  ],
+  "errores": [
+   "Asiento muy cerca",
+   "Despegar la espalda",
+   "Sin resistencia"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Menos resistencia y menos tiempo",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Intervalos",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Bicicleta estática",
+    "id": "bici_estatica_ej"
+   }
+  ],
+  "sustitutos": [
+   "bici_estatica_ej",
+   "eliptica_ej",
+   "caminata_caminadora"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ }
+]

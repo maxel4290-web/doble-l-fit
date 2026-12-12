@@ -1,0 +1,5901 @@
+[
+ {
+  "id": "huevo_entero_crudo",
+  "nombre": "Huevo entero, crudo",
+  "alias": [
+   "huevo",
+   "blanquillo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 143.0,
+   "prot": 12.6,
+   "carb": 0.7,
+   "grasa": 9.5,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pieza grande",
+   "g": 50
+  },
+  "estado": "crudo",
+  "fdcId": 171287,
+  "descripcion_usda": "Egg, whole, raw, fresh",
+  "nota": ""
+ },
+ {
+  "id": "huevo_cocido",
+  "nombre": "Huevo duro (cocido)",
+  "alias": [
+   "huevo",
+   "huevo duro",
+   "huevo hervido"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 155.0,
+   "prot": 12.6,
+   "carb": 1.1,
+   "grasa": 10.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pieza grande",
+   "g": 50
+  },
+  "estado": "cocido",
+  "fdcId": 173424,
+  "descripcion_usda": "Egg, whole, cooked, hard-boiled",
+  "nota": ""
+ },
+ {
+  "id": "huevo_frito",
+  "nombre": "Huevo frito (estrellado)",
+  "alias": [
+   "huevo",
+   "estrellado"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 196.0,
+   "prot": 13.6,
+   "carb": 0.8,
+   "grasa": 14.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pieza grande",
+   "g": 46
+  },
+  "estado": "cocido",
+  "fdcId": 173423,
+  "descripcion_usda": "Egg, whole, cooked, fried",
+  "nota": ""
+ },
+ {
+  "id": "clara_huevo_cruda",
+  "nombre": "Clara de huevo, cruda",
+  "alias": [
+   "claras",
+   "clara"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 52.0,
+   "prot": 10.9,
+   "carb": 0.7,
+   "grasa": 0.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 clara grande",
+   "g": 33
+  },
+  "estado": "crudo",
+  "fdcId": 172183,
+  "descripcion_usda": "Egg, white, raw, fresh",
+  "nota": ""
+ },
+ {
+  "id": "yema_huevo_cruda",
+  "nombre": "Yema de huevo, cruda",
+  "alias": [
+   "yema"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 322.0,
+   "prot": 15.9,
+   "carb": 3.6,
+   "grasa": 26.5,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 yema grande",
+   "g": 17
+  },
+  "estado": "crudo",
+  "fdcId": 172184,
+  "descripcion_usda": "Egg, yolk, raw, fresh",
+  "nota": ""
+ },
+ {
+  "id": "pechuga_pollo_cruda",
+  "nombre": "Pechuga de pollo sin piel, cruda",
+  "alias": [
+   "pollo",
+   "pechuga"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 120.0,
+   "prot": 22.5,
+   "carb": 0.0,
+   "grasa": 2.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete mediano",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 171077,
+  "descripcion_usda": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+  "nota": ""
+ },
+ {
+  "id": "pechuga_pollo_cocida",
+  "nombre": "Pechuga de pollo sin piel, a la plancha",
+  "alias": [
+   "pollo",
+   "pechuga",
+   "pechuga asada"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 151.0,
+   "prot": 30.5,
+   "carb": 0.0,
+   "grasa": 3.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete mediano",
+   "g": 120
+  },
+  "estado": "cocido",
+  "fdcId": 171534,
+  "descripcion_usda": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+  "nota": ""
+ },
+ {
+  "id": "muslo_pollo_crudo",
+  "nombre": "Muslo de pollo sin piel, crudo",
+  "alias": [
+   "pollo",
+   "muslo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 121.0,
+   "prot": 19.7,
+   "carb": 0.0,
+   "grasa": 4.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 muslo sin hueso",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 173627,
+  "descripcion_usda": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+  "nota": ""
+ },
+ {
+  "id": "muslo_pollo_cocido",
+  "nombre": "Muslo de pollo sin piel, asado",
+  "alias": [
+   "pollo",
+   "muslo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 179.0,
+   "prot": 24.8,
+   "carb": 0.0,
+   "grasa": 8.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 muslo sin hueso",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 172388,
+  "descripcion_usda": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+  "nota": ""
+ },
+ {
+  "id": "pierna_pollo_cocida",
+  "nombre": "Pierna de pollo sin piel, cocida",
+  "alias": [
+   "pollo",
+   "pierna",
+   "pernil",
+   "pollo hervido"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 169.0,
+   "prot": 27.5,
+   "carb": 0.0,
+   "grasa": 5.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pierna sin hueso",
+   "g": 75
+  },
+  "estado": "cocido",
+  "fdcId": 172377,
+  "descripcion_usda": "Chicken, broilers or fryers, drumstick, meat only, cooked, stewed",
+  "nota": ""
+ },
+ {
+  "id": "pollo_rostizado_con_piel",
+  "nombre": "Pollo rostizado con piel (carne y piel)",
+  "alias": [
+   "pollo rostizado",
+   "pollo asado"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 239.0,
+   "prot": 27.3,
+   "carb": 0.0,
+   "grasa": 13.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 120
+  },
+  "estado": "cocido",
+  "fdcId": 171450,
+  "descripcion_usda": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+  "nota": ""
+ },
+ {
+  "id": "alitas_pollo_cocidas",
+  "nombre": "Alitas de pollo con piel, horneadas",
+  "alias": [
+   "alitas",
+   "alas"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 254.0,
+   "prot": 23.8,
+   "carb": 0.0,
+   "grasa": 16.9,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "3 alitas sin hueso",
+   "g": 90
+  },
+  "estado": "cocido",
+  "fdcId": 173630,
+  "descripcion_usda": "Chicken, broilers or fryers, wing, meat and skin, cooked, roasted",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_95_cruda",
+  "nombre": "Carne molida de res 95/5, cruda",
+  "alias": [
+   "molida",
+   "carne molida",
+   "molida magra"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 137.0,
+   "prot": 21.4,
+   "carb": 0.0,
+   "grasa": 5.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 171790,
+  "descripcion_usda": "Beef, ground, 95% lean meat / 5% fat, raw",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_90_cruda",
+  "nombre": "Carne molida de res 90/10, cruda",
+  "alias": [
+   "molida",
+   "carne molida"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 176.0,
+   "prot": 20.0,
+   "carb": 0.0,
+   "grasa": 10.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 174030,
+  "descripcion_usda": "Beef, ground, 90% lean meat / 10% fat, raw",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_80_cruda",
+  "nombre": "Carne molida de res 80/20, cruda",
+  "alias": [
+   "molida",
+   "carne molida",
+   "molida popular"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 254.0,
+   "prot": 17.2,
+   "carb": 0.0,
+   "grasa": 20.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 174036,
+  "descripcion_usda": "Beef, ground, 80% lean meat / 20% fat, raw",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_95_cocida",
+  "nombre": "Carne molida de res 95/5, cocida en sartén",
+  "alias": [
+   "molida",
+   "carne molida",
+   "picadillo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 193.0,
+   "prot": 29.2,
+   "carb": 0.0,
+   "grasa": 7.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 174028,
+  "descripcion_usda": "Beef, ground, 95% lean meat / 5% fat, crumbles, cooked, pan-browned",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_90_cocida",
+  "nombre": "Carne molida de res 90/10, cocida en sartén",
+  "alias": [
+   "molida",
+   "carne molida",
+   "picadillo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 230.0,
+   "prot": 28.4,
+   "carb": 0.0,
+   "grasa": 12.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 171794,
+  "descripcion_usda": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned",
+  "nota": ""
+ },
+ {
+  "id": "res_molida_80_cocida",
+  "nombre": "Carne molida de res 80/20, cocida en sartén",
+  "alias": [
+   "molida",
+   "carne molida",
+   "picadillo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 272.0,
+   "prot": 27.0,
+   "carb": 0.0,
+   "grasa": 17.4,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 171799,
+  "descripcion_usda": "Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned",
+  "nota": ""
+ },
+ {
+  "id": "bistec_res_crudo",
+  "nombre": "Bistec de res magro (pulpa), crudo",
+  "alias": [
+   "bistec",
+   "bistec de res",
+   "pulpa",
+   "milanesa de res"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 135.0,
+   "prot": 22.9,
+   "carb": 0.0,
+   "grasa": 4.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 bistec",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 171816,
+  "descripcion_usda": "Beef, round, top round, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+  "nota": "Corte USDA: top round (pulpa negra/bola), sólo magro."
+ },
+ {
+  "id": "bistec_res_cocido",
+  "nombre": "Bistec de res magro (pulpa), asado",
+  "alias": [
+   "bistec",
+   "bistec asado",
+   "carne asada"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 185.0,
+   "prot": 31.8,
+   "carb": 0.0,
+   "grasa": 5.5,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 bistec",
+   "g": 100
+  },
+  "estado": "cocido",
+  "fdcId": 171815,
+  "descripcion_usda": "Beef, round, top round, steak, separable lean only, trimmed to 1/8\" fat, all grades, cooked, broiled",
+  "nota": "Corte USDA: top round (pulpa), sólo magro, asado."
+ },
+ {
+  "id": "arrachera_res_cruda",
+  "nombre": "Arrachera de res, cruda",
+  "alias": [
+   "arrachera",
+   "fajita"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 171.0,
+   "prot": 20.9,
+   "carb": 0.0,
+   "grasa": 9.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 172137,
+  "descripcion_usda": "Beef, plate steak, boneless, inside skirt, separable lean only, trimmed to 0\" fat, choice, raw",
+  "nota": "Corte USDA: inside skirt (plate steak), sólo magro, sin marinar."
+ },
+ {
+  "id": "ribeye_res_crudo",
+  "nombre": "Rib eye de res, crudo",
+  "alias": [
+   "rib eye",
+   "ribeye",
+   "chuletón"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 228.0,
+   "prot": 19.3,
+   "carb": 0.1,
+   "grasa": 16.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 150
+  },
+  "estado": "crudo",
+  "fdcId": 173402,
+  "descripcion_usda": "Beef, rib eye steak, boneless, lip off, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+  "nota": ""
+ },
+ {
+  "id": "res_guisar_cocida",
+  "nombre": "Res para guisar en trozos, cocida",
+  "alias": [
+   "trozos de res",
+   "carne deshebrada",
+   "carne de caldo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 194.0,
+   "prot": 32.5,
+   "carb": 0.0,
+   "grasa": 7.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 171205,
+  "descripcion_usda": "Beef, chuck for stew, separable lean and fat, choice, cooked, braised",
+  "nota": ""
+ },
+ {
+  "id": "lomo_cerdo_crudo",
+  "nombre": "Lomo de cerdo magro, crudo",
+  "alias": [
+   "cerdo",
+   "lomo",
+   "puerco"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 143.0,
+   "prot": 21.4,
+   "carb": 0.0,
+   "grasa": 5.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 168230,
+  "descripcion_usda": "Pork, fresh, loin, whole, separable lean only, raw",
+  "nota": ""
+ },
+ {
+  "id": "lomo_cerdo_cocido",
+  "nombre": "Lomo de cerdo magro, horneado",
+  "alias": [
+   "cerdo",
+   "lomo",
+   "puerco"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 209.0,
+   "prot": 28.6,
+   "carb": 0.0,
+   "grasa": 9.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "cocido",
+  "fdcId": 168233,
+  "descripcion_usda": "Pork, fresh, loin, whole, separable lean only, cooked, roasted",
+  "nota": ""
+ },
+ {
+  "id": "chuleta_cerdo_cruda",
+  "nombre": "Chuleta de cerdo con grasa, cruda",
+  "alias": [
+   "chuleta",
+   "cerdo",
+   "puerco"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 170.0,
+   "prot": 20.7,
+   "carb": 0.0,
+   "grasa": 9.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 chuleta sin hueso",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 168238,
+  "descripcion_usda": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, raw",
+  "nota": ""
+ },
+ {
+  "id": "chuleta_cerdo_cocida",
+  "nombre": "Chuleta de cerdo con grasa, asada",
+  "alias": [
+   "chuleta",
+   "cerdo",
+   "puerco"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 209.0,
+   "prot": 25.6,
+   "carb": 0.0,
+   "grasa": 11.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 chuleta sin hueso",
+   "g": 100
+  },
+  "estado": "cocido",
+  "fdcId": 167827,
+  "descripcion_usda": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled",
+  "nota": ""
+ },
+ {
+  "id": "cerdo_molido_crudo",
+  "nombre": "Carne molida de cerdo, cruda",
+  "alias": [
+   "molida de cerdo",
+   "puerco"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 263.0,
+   "prot": 16.9,
+   "carb": 0.0,
+   "grasa": 21.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 167902,
+  "descripcion_usda": "Pork, fresh, ground, raw",
+  "nota": ""
+ },
+ {
+  "id": "costilla_cerdo_cocida",
+  "nombre": "Costilla de cerdo, cocida",
+  "alias": [
+   "costillas",
+   "costillitas"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 397.0,
+   "prot": 29.1,
+   "carb": 0.0,
+   "grasa": 30.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción sin hueso",
+   "g": 100
+  },
+  "estado": "cocido",
+  "fdcId": 167854,
+  "descripcion_usda": "Pork, fresh, spareribs, separable lean and fat, cooked, braised",
+  "nota": ""
+ },
+ {
+  "id": "chicharron_cerdo",
+  "nombre": "Chicharrón de cerdo",
+  "alias": [
+   "chicharrón",
+   "duritos de cerdo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 544.0,
+   "prot": 61.3,
+   "carb": 0.0,
+   "grasa": 31.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 puño",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 167961,
+  "descripcion_usda": "Snacks, pork skins, plain",
+  "nota": ""
+ },
+ {
+  "id": "tilapia_cruda",
+  "nombre": "Tilapia (mojarra), cruda",
+  "alias": [
+   "pescado",
+   "tilapia",
+   "mojarra",
+   "filete de pescado"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 96.0,
+   "prot": 20.1,
+   "carb": 0.0,
+   "grasa": 1.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete",
+   "g": 116
+  },
+  "estado": "crudo",
+  "fdcId": 175176,
+  "descripcion_usda": "Fish, tilapia, raw",
+  "nota": ""
+ },
+ {
+  "id": "tilapia_cocida",
+  "nombre": "Tilapia (mojarra), cocida",
+  "alias": [
+   "pescado",
+   "tilapia",
+   "mojarra",
+   "filete de pescado"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 128.0,
+   "prot": 26.1,
+   "carb": 0.0,
+   "grasa": 2.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete",
+   "g": 87
+  },
+  "estado": "cocido",
+  "fdcId": 175177,
+  "descripcion_usda": "Fish, tilapia, cooked, dry heat",
+  "nota": ""
+ },
+ {
+  "id": "atun_agua",
+  "nombre": "Atún en agua, escurrido",
+  "alias": [
+   "atún",
+   "atún de lata"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 86.0,
+   "prot": 19.4,
+   "carb": 0.0,
+   "grasa": 1.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata escurrida",
+   "g": 100
+  },
+  "estado": "listo",
+  "fdcId": 173709,
+  "descripcion_usda": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "atun_aceite",
+  "nombre": "Atún en aceite, escurrido",
+  "alias": [
+   "atún",
+   "atún de lata"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 198.0,
+   "prot": 29.1,
+   "carb": 0.0,
+   "grasa": 8.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata escurrida",
+   "g": 100
+  },
+  "estado": "listo",
+  "fdcId": 173708,
+  "descripcion_usda": "Fish, tuna, light, canned in oil, drained solids",
+  "nota": ""
+ },
+ {
+  "id": "salmon_crudo",
+  "nombre": "Salmón de granja, crudo",
+  "alias": [
+   "salmón"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 208.0,
+   "prot": 20.4,
+   "carb": 0.0,
+   "grasa": 13.4,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete",
+   "g": 150
+  },
+  "estado": "crudo",
+  "fdcId": 175167,
+  "descripcion_usda": "Fish, salmon, Atlantic, farmed, raw",
+  "nota": ""
+ },
+ {
+  "id": "salmon_cocido",
+  "nombre": "Salmón de granja, cocido",
+  "alias": [
+   "salmón"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 206.0,
+   "prot": 22.1,
+   "carb": 0.0,
+   "grasa": 12.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 filete",
+   "g": 125
+  },
+  "estado": "cocido",
+  "fdcId": 175168,
+  "descripcion_usda": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+  "nota": ""
+ },
+ {
+  "id": "sardina_aceite",
+  "nombre": "Sardina en aceite, escurrida",
+  "alias": [
+   "sardina",
+   "sardinas"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 208.0,
+   "prot": 24.6,
+   "carb": 0.0,
+   "grasa": 11.4,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata chica escurrida",
+   "g": 92
+  },
+  "estado": "listo",
+  "fdcId": 175139,
+  "descripcion_usda": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+  "nota": ""
+ },
+ {
+  "id": "sardina_tomate",
+  "nombre": "Sardina en salsa de tomate",
+  "alias": [
+   "sardina",
+   "sardinas"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 185.0,
+   "prot": 20.9,
+   "carb": 0.5,
+   "grasa": 10.4,
+   "fibra": 0.1
+  },
+  "porcion": {
+   "nombre": "1 sardina",
+   "g": 38
+  },
+  "estado": "listo",
+  "fdcId": 175140,
+  "descripcion_usda": "Fish, sardine, Pacific, canned in tomato sauce, drained solids with bone",
+  "nota": ""
+ },
+ {
+  "id": "camaron_crudo",
+  "nombre": "Camarón, crudo",
+  "alias": [
+   "camarón",
+   "camarones"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 85.0,
+   "prot": 20.1,
+   "carb": 0.0,
+   "grasa": 0.5,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 175179,
+  "descripcion_usda": "Crustaceans, shrimp, raw",
+  "nota": "USDA no reporta fibra para este registro; se deja 0."
+ },
+ {
+  "id": "camaron_cocido",
+  "nombre": "Camarón, cocido",
+  "alias": [
+   "camarón",
+   "camarones"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 99.0,
+   "prot": 24.0,
+   "carb": 0.2,
+   "grasa": 0.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 175180,
+  "descripcion_usda": "Crustaceans, shrimp, cooked",
+  "nota": "USDA no reporta fibra para este registro; se deja 0."
+ },
+ {
+  "id": "jamon_pavo",
+  "nombre": "Jamón de pavo, rebanado",
+  "alias": [
+   "jamón",
+   "jamón de pavo"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 134.0,
+   "prot": 19.6,
+   "carb": 0.9,
+   "grasa": 5.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "2 rebanadas",
+   "g": 40
+  },
+  "estado": "listo",
+  "fdcId": 168092,
+  "descripcion_usda": "Ham, turkey, sliced, extra lean, prepackaged or deli",
+  "nota": ""
+ },
+ {
+  "id": "jamon_cerdo",
+  "nombre": "Jamón de cerdo, rebanado",
+  "alias": [
+   "jamón",
+   "jamón de pierna"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 164.0,
+   "prot": 16.6,
+   "carb": 3.6,
+   "grasa": 8.8,
+   "fibra": 1.3
+  },
+  "porcion": {
+   "nombre": "2 rebanadas",
+   "g": 56
+  },
+  "estado": "listo",
+  "fdcId": 173864,
+  "descripcion_usda": "Ham, sliced, regular (approximately 11% fat)",
+  "nota": ""
+ },
+ {
+  "id": "salchicha_pavo",
+  "nombre": "Salchicha de pavo",
+  "alias": [
+   "salchicha"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 223.0,
+   "prot": 12.2,
+   "carb": 3.8,
+   "grasa": 17.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pieza",
+   "g": 45
+  },
+  "estado": "listo",
+  "fdcId": 171625,
+  "descripcion_usda": "Frankfurter, turkey",
+  "nota": ""
+ },
+ {
+  "id": "salchicha_res_cerdo",
+  "nombre": "Salchicha (res y cerdo)",
+  "alias": [
+   "salchicha",
+   "salchicha viena",
+   "hot dog"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 290.0,
+   "prot": 10.3,
+   "carb": 4.2,
+   "grasa": 25.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 pieza",
+   "g": 45
+  },
+  "estado": "listo",
+  "fdcId": 172968,
+  "descripcion_usda": "Frankfurter, meat",
+  "nota": ""
+ },
+ {
+  "id": "chorizo_cerdo_crudo",
+  "nombre": "Chorizo de cerdo, crudo",
+  "alias": [
+   "chorizo",
+   "longaniza"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 296.0,
+   "prot": 13.6,
+   "carb": 3.8,
+   "grasa": 25.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 60
+  },
+  "estado": "crudo",
+  "fdcId": 173859,
+  "descripcion_usda": "Sausage, pork, chorizo, link or ground, raw",
+  "nota": ""
+ },
+ {
+  "id": "tocino_crudo",
+  "nombre": "Tocino, crudo",
+  "alias": [
+   "tocino"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 393.0,
+   "prot": 13.7,
+   "carb": 0.0,
+   "grasa": 37.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "2 rebanadas",
+   "g": 56
+  },
+  "estado": "crudo",
+  "fdcId": 168277,
+  "descripcion_usda": "Pork, cured, bacon, unprepared",
+  "nota": ""
+ },
+ {
+  "id": "tocino_frito",
+  "nombre": "Tocino, frito",
+  "alias": [
+   "tocino"
+  ],
+  "grupo": "proteina_animal",
+  "por100": {
+   "kcal": 468.0,
+   "prot": 33.9,
+   "carb": 1.7,
+   "grasa": 35.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "2 rebanadas",
+   "g": 23
+  },
+  "estado": "cocido",
+  "fdcId": 168322,
+  "descripcion_usda": "Pork, cured, bacon, pre-sliced, cooked, pan-fried",
+  "nota": ""
+ },
+ {
+  "id": "leche_entera",
+  "nombre": "Leche entera",
+  "alias": [
+   "leche"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 61.0,
+   "prot": 3.1,
+   "carb": 4.8,
+   "grasa": 3.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 244
+  },
+  "estado": "listo",
+  "fdcId": 171265,
+  "descripcion_usda": "Milk, whole, 3.25% milkfat, with added vitamin D",
+  "nota": ""
+ },
+ {
+  "id": "leche_semidescremada",
+  "nombre": "Leche semidescremada (2 %)",
+  "alias": [
+   "leche",
+   "leche parcialmente descremada"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 50.0,
+   "prot": 3.3,
+   "carb": 4.8,
+   "grasa": 2.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 244
+  },
+  "estado": "listo",
+  "fdcId": 171267,
+  "descripcion_usda": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+  "nota": ""
+ },
+ {
+  "id": "leche_descremada",
+  "nombre": "Leche descremada",
+  "alias": [
+   "leche",
+   "leche sin grasa"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 34.0,
+   "prot": 3.4,
+   "carb": 5.0,
+   "grasa": 0.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 245
+  },
+  "estado": "listo",
+  "fdcId": 171269,
+  "descripcion_usda": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+  "nota": ""
+ },
+ {
+  "id": "leche_deslactosada",
+  "nombre": "Leche deslactosada semidescremada",
+  "alias": [
+   "leche",
+   "deslactosada",
+   "sin lactosa"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 50.0,
+   "prot": 3.3,
+   "carb": 4.8,
+   "grasa": 2.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 244
+  },
+  "estado": "listo",
+  "fdcId": 171267,
+  "descripcion_usda": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+  "nota": "Aproximación: SR Legacy no trae leche deslactosada; se usa leche 2 % normal. Revisar la etiqueta."
+ },
+ {
+  "id": "leche_evaporada",
+  "nombre": "Leche evaporada",
+  "alias": [
+   "leche evaporada",
+   "carnation"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 134.0,
+   "prot": 6.8,
+   "carb": 10.0,
+   "grasa": 7.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 31.5
+  },
+  "estado": "listo",
+  "fdcId": 172194,
+  "descripcion_usda": "Milk, canned, evaporated, with added vitamin A",
+  "nota": ""
+ },
+ {
+  "id": "leche_condensada",
+  "nombre": "Leche condensada azucarada",
+  "alias": [
+   "lechera",
+   "leche condensada"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 321.0,
+   "prot": 7.9,
+   "carb": 54.4,
+   "grasa": 8.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 20
+  },
+  "estado": "listo",
+  "fdcId": 171275,
+  "descripcion_usda": "Milk, canned, condensed, sweetened",
+  "nota": ""
+ },
+ {
+  "id": "leche_chocolate",
+  "nombre": "Leche con chocolate (envasada)",
+  "alias": [
+   "chocomilk",
+   "leche de chocolate"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 83.0,
+   "prot": 3.2,
+   "carb": 10.3,
+   "grasa": 3.4,
+   "fibra": 0.8
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 250
+  },
+  "estado": "listo",
+  "fdcId": 170879,
+  "descripcion_usda": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+  "nota": ""
+ },
+ {
+  "id": "yogur_natural_entero",
+  "nombre": "Yogur natural entero",
+  "alias": [
+   "yogur",
+   "yogurt",
+   "yoghurt"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 61.0,
+   "prot": 3.5,
+   "carb": 4.7,
+   "grasa": 3.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 171284,
+  "descripcion_usda": "Yogurt, plain, whole milk",
+  "nota": ""
+ },
+ {
+  "id": "yogur_natural_bajo_grasa",
+  "nombre": "Yogur natural bajo en grasa",
+  "alias": [
+   "yogur",
+   "yogurt",
+   "yoghurt"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 63.0,
+   "prot": 5.2,
+   "carb": 7.0,
+   "grasa": 1.6,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 170886,
+  "descripcion_usda": "Yogurt, plain, low fat",
+  "nota": ""
+ },
+ {
+  "id": "yogur_griego_entero",
+  "nombre": "Yogur griego natural, entero",
+  "alias": [
+   "yogur griego",
+   "griego"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 97.0,
+   "prot": 9.0,
+   "carb": 4.0,
+   "grasa": 5.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 171304,
+  "descripcion_usda": "Yogurt, Greek, plain, whole milk",
+  "nota": ""
+ },
+ {
+  "id": "yogur_griego_bajo_grasa",
+  "nombre": "Yogur griego natural, bajo en grasa",
+  "alias": [
+   "yogur griego",
+   "griego"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 73.0,
+   "prot": 9.9,
+   "carb": 3.9,
+   "grasa": 1.9,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 170903,
+  "descripcion_usda": "Yogurt, Greek, plain, lowfat",
+  "nota": ""
+ },
+ {
+  "id": "yogur_griego_sin_grasa",
+  "nombre": "Yogur griego natural, sin grasa",
+  "alias": [
+   "yogur griego",
+   "griego 0%"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 54.0,
+   "prot": 9.5,
+   "carb": 3.4,
+   "grasa": 0.2,
+   "fibra": 0.2
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 171312,
+  "descripcion_usda": "Yogurt, Greek, nonfat, plain, CHOBANI",
+  "nota": "Registro USDA de marca (Chobani)."
+ },
+ {
+  "id": "yogur_frutas",
+  "nombre": "Yogur con fruta, bajo en grasa",
+  "alias": [
+   "yogur de sabor",
+   "yogurt de fresa"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 99.0,
+   "prot": 4.0,
+   "carb": 18.6,
+   "grasa": 1.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vasito",
+   "g": 150
+  },
+  "estado": "listo",
+  "fdcId": 170889,
+  "descripcion_usda": "Yogurt, fruit, low fat,9 g protein/8 oz",
+  "nota": ""
+ },
+ {
+  "id": "queso_fresco",
+  "nombre": "Queso fresco",
+  "alias": [
+   "queso",
+   "queso ranchero"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 299.0,
+   "prot": 18.1,
+   "carb": 3.0,
+   "grasa": 23.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 172223,
+  "descripcion_usda": "Cheese, fresh, queso fresco",
+  "nota": ""
+ },
+ {
+  "id": "queso_panela",
+  "nombre": "Queso panela (aprox.: queso blanco)",
+  "alias": [
+   "panela",
+   "queso",
+   "canasto"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 310.0,
+   "prot": 20.4,
+   "carb": 2.5,
+   "grasa": 24.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 40
+  },
+  "estado": "listo",
+  "fdcId": 172224,
+  "descripcion_usda": "Cheese, white, queso blanco",
+  "nota": "Aproximación: USDA no trae panela; se usa «queso blanco». El panela comercial suele traer menos grasa: revisar etiqueta. USDA no reporta fibra para este registro; se deja 0."
+ },
+ {
+  "id": "queso_oaxaca",
+  "nombre": "Queso Oaxaca (aprox.: asadero)",
+  "alias": [
+   "oaxaca",
+   "quesillo",
+   "queso de hebra",
+   "asadero"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 356.0,
+   "prot": 22.6,
+   "carb": 4.1,
+   "grasa": 25.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 173437,
+  "descripcion_usda": "Cheese, mexican, queso asadero",
+  "nota": "Aproximación: USDA no trae Oaxaca; se usa «queso asadero», también de pasta hilada."
+ },
+ {
+  "id": "queso_chihuahua",
+  "nombre": "Queso Chihuahua / manchego mexicano",
+  "alias": [
+   "chihuahua",
+   "manchego",
+   "menonita",
+   "queso para gratinar"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 374.0,
+   "prot": 21.6,
+   "carb": 5.6,
+   "grasa": 29.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 173438,
+  "descripcion_usda": "Cheese, mexican, queso chihuahua",
+  "nota": "El manchego mexicano no está en USDA; el Chihuahua es el más cercano."
+ },
+ {
+  "id": "queso_cheddar",
+  "nombre": "Queso cheddar",
+  "alias": [
+   "cheddar",
+   "queso amarillo"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 403.0,
+   "prot": 22.9,
+   "carb": 3.4,
+   "grasa": 33.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 28
+  },
+  "estado": "listo",
+  "fdcId": 173414,
+  "descripcion_usda": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "queso_americano",
+  "nombre": "Queso amarillo tipo americano (procesado)",
+  "alias": [
+   "queso amarillo",
+   "queso americano",
+   "rebanadas"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 371.0,
+   "prot": 18.1,
+   "carb": 3.7,
+   "grasa": 31.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 21
+  },
+  "estado": "listo",
+  "fdcId": 171290,
+  "descripcion_usda": "Cheese, pasteurized process, American, without added vitamin D",
+  "nota": ""
+ },
+ {
+  "id": "queso_mozzarella",
+  "nombre": "Queso mozzarella",
+  "alias": [
+   "mozzarella"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 299.0,
+   "prot": 22.2,
+   "carb": 2.4,
+   "grasa": 22.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 170845,
+  "descripcion_usda": "Cheese, mozzarella, whole milk",
+  "nota": ""
+ },
+ {
+  "id": "queso_cottage",
+  "nombre": "Queso cottage bajo en grasa (2 %)",
+  "alias": [
+   "cottage"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 81.0,
+   "prot": 10.4,
+   "carb": 4.8,
+   "grasa": 2.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 113
+  },
+  "estado": "listo",
+  "fdcId": 172182,
+  "descripcion_usda": "Cheese, cottage, lowfat, 2% milkfat",
+  "nota": ""
+ },
+ {
+  "id": "requeson",
+  "nombre": "Requesón (aprox.: ricotta semidescremado)",
+  "alias": [
+   "requesón",
+   "ricotta"
+  ],
+  "grupo": "lacteo",
+  "por100": {
+   "kcal": 138.0,
+   "prot": 11.4,
+   "carb": 5.1,
+   "grasa": 7.9,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 62
+  },
+  "estado": "listo",
+  "fdcId": 171248,
+  "descripcion_usda": "Cheese, ricotta, part skim milk",
+  "nota": "Aproximación: se usa ricotta semidescremado, el equivalente más cercano en USDA."
+ },
+ {
+  "id": "frijol_negro_crudo",
+  "nombre": "Frijol negro, crudo (seco)",
+  "alias": [
+   "frijol",
+   "frijoles"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 341.0,
+   "prot": 21.6,
+   "carb": 62.4,
+   "grasa": 1.4,
+   "fibra": 15.5
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 48.5
+  },
+  "estado": "crudo",
+  "fdcId": 173734,
+  "descripcion_usda": "Beans, black, mature seeds, raw",
+  "nota": ""
+ },
+ {
+  "id": "frijol_negro_cocido",
+  "nombre": "Frijol negro, cocido (de la olla)",
+  "alias": [
+   "frijol",
+   "frijoles",
+   "frijoles de la olla"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 132.0,
+   "prot": 8.9,
+   "carb": 23.7,
+   "grasa": 0.5,
+   "fibra": 8.7
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 86
+  },
+  "estado": "cocido",
+  "fdcId": 173735,
+  "descripcion_usda": "Beans, black, mature seeds, cooked, boiled, without salt",
+  "nota": ""
+ },
+ {
+  "id": "frijol_pinto_crudo",
+  "nombre": "Frijol pinto, crudo (seco)",
+  "alias": [
+   "frijol",
+   "frijoles",
+   "bayo",
+   "flor de mayo"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 347.0,
+   "prot": 21.4,
+   "carb": 62.5,
+   "grasa": 1.2,
+   "fibra": 15.5
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 48.2
+  },
+  "estado": "crudo",
+  "fdcId": 175199,
+  "descripcion_usda": "Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "frijol_pinto_cocido",
+  "nombre": "Frijol pinto, cocido (de la olla)",
+  "alias": [
+   "frijol",
+   "frijoles",
+   "bayo",
+   "flor de mayo",
+   "frijoles de la olla"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 143.0,
+   "prot": 9.0,
+   "carb": 26.2,
+   "grasa": 0.7,
+   "fibra": 9.0
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 85.5
+  },
+  "estado": "cocido",
+  "fdcId": 175200,
+  "descripcion_usda": "Beans, pinto, mature seeds, cooked, boiled, without salt",
+  "nota": ""
+ },
+ {
+  "id": "frijoles_refritos",
+  "nombre": "Frijoles refritos (de lata)",
+  "alias": [
+   "frijol",
+   "frijoles",
+   "refritos"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 90.0,
+   "prot": 5.0,
+   "carb": 13.6,
+   "grasa": 2.0,
+   "fibra": 3.7
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 119
+  },
+  "estado": "listo",
+  "fdcId": 172438,
+  "descripcion_usda": "Refried beans, canned, traditional style",
+  "nota": ""
+ },
+ {
+  "id": "lenteja_cruda",
+  "nombre": "Lenteja, cruda (seca)",
+  "alias": [
+   "lentejas"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 352.0,
+   "prot": 24.6,
+   "carb": 63.4,
+   "grasa": 1.1,
+   "fibra": 10.7
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 48
+  },
+  "estado": "crudo",
+  "fdcId": 172420,
+  "descripcion_usda": "Lentils, raw",
+  "nota": ""
+ },
+ {
+  "id": "lenteja_cocida",
+  "nombre": "Lenteja, cocida",
+  "alias": [
+   "lentejas"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 116.0,
+   "prot": 9.0,
+   "carb": 20.1,
+   "grasa": 0.4,
+   "fibra": 7.9
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 99
+  },
+  "estado": "cocido",
+  "fdcId": 172421,
+  "descripcion_usda": "Lentils, mature seeds, cooked, boiled, without salt",
+  "nota": ""
+ },
+ {
+  "id": "garbanzo_crudo",
+  "nombre": "Garbanzo, crudo (seco)",
+  "alias": [
+   "garbanzos"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 378.0,
+   "prot": 20.5,
+   "carb": 63.0,
+   "grasa": 6.0,
+   "fibra": 12.2
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 50
+  },
+  "estado": "crudo",
+  "fdcId": 173756,
+  "descripcion_usda": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "nota": ""
+ },
+ {
+  "id": "garbanzo_cocido",
+  "nombre": "Garbanzo, cocido",
+  "alias": [
+   "garbanzos"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 164.0,
+   "prot": 8.9,
+   "carb": 27.4,
+   "grasa": 2.6,
+   "fibra": 7.6
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 82
+  },
+  "estado": "cocido",
+  "fdcId": 173799,
+  "descripcion_usda": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+  "nota": ""
+ },
+ {
+  "id": "haba_seca_cruda",
+  "nombre": "Haba seca, cruda",
+  "alias": [
+   "habas"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 341.0,
+   "prot": 26.1,
+   "carb": 58.3,
+   "grasa": 1.5,
+   "fibra": 25.0
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 37.5
+  },
+  "estado": "crudo",
+  "fdcId": 175205,
+  "descripcion_usda": "Broadbeans (fava beans), mature seeds, raw",
+  "nota": ""
+ },
+ {
+  "id": "haba_cocida",
+  "nombre": "Haba seca, cocida",
+  "alias": [
+   "habas"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 110.0,
+   "prot": 7.6,
+   "carb": 19.6,
+   "grasa": 0.4,
+   "fibra": 5.4
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 85
+  },
+  "estado": "cocido",
+  "fdcId": 173798,
+  "descripcion_usda": "Broadbeans (fava beans), mature seeds, cooked, boiled, with salt",
+  "nota": ""
+ },
+ {
+  "id": "tofu_firme",
+  "nombre": "Tofu firme",
+  "alias": [
+   "tofu",
+   "queso de soya"
+  ],
+  "grupo": "leguminosa",
+  "por100": {
+   "kcal": 144.0,
+   "prot": 17.3,
+   "carb": 2.8,
+   "grasa": 8.7,
+   "fibra": 2.3
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 100
+  },
+  "estado": "listo",
+  "fdcId": 172475,
+  "descripcion_usda": "Tofu, raw, firm, prepared with calcium sulfate",
+  "nota": ""
+ },
+ {
+  "id": "arroz_blanco_crudo",
+  "nombre": "Arroz blanco, crudo",
+  "alias": [
+   "arroz"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 365.0,
+   "prot": 7.1,
+   "carb": 80.0,
+   "grasa": 0.7,
+   "fibra": 1.3
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 46.2
+  },
+  "estado": "crudo",
+  "fdcId": 168877,
+  "descripcion_usda": "Rice, white, long-grain, regular, raw, enriched",
+  "nota": ""
+ },
+ {
+  "id": "arroz_blanco_cocido",
+  "nombre": "Arroz blanco, cocido",
+  "alias": [
+   "arroz",
+   "arroz al vapor"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 130.0,
+   "prot": 2.7,
+   "carb": 28.2,
+   "grasa": 0.3,
+   "fibra": 0.4
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 158
+  },
+  "estado": "cocido",
+  "fdcId": 168878,
+  "descripcion_usda": "Rice, white, long-grain, regular, enriched, cooked",
+  "nota": ""
+ },
+ {
+  "id": "arroz_integral_crudo",
+  "nombre": "Arroz integral, crudo",
+  "alias": [
+   "arroz"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 367.0,
+   "prot": 7.5,
+   "carb": 76.2,
+   "grasa": 3.2,
+   "fibra": 3.6
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 46.2
+  },
+  "estado": "crudo",
+  "fdcId": 169703,
+  "descripcion_usda": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "arroz_integral_cocido",
+  "nombre": "Arroz integral, cocido",
+  "alias": [
+   "arroz"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 123.0,
+   "prot": 2.7,
+   "carb": 25.6,
+   "grasa": 1.0,
+   "fibra": 1.6
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 202
+  },
+  "estado": "cocido",
+  "fdcId": 169704,
+  "descripcion_usda": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "avena_cruda",
+  "nombre": "Avena en hojuelas, cruda",
+  "alias": [
+   "avena"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 379.0,
+   "prot": 13.2,
+   "carb": 67.7,
+   "grasa": 6.5,
+   "fibra": 10.1
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 40.5
+  },
+  "estado": "crudo",
+  "fdcId": 173904,
+  "descripcion_usda": "Cereals, oats, regular and quick, not fortified, dry",
+  "nota": ""
+ },
+ {
+  "id": "avena_cocida",
+  "nombre": "Avena cocida con agua",
+  "alias": [
+   "avena"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 71.0,
+   "prot": 2.5,
+   "carb": 12.0,
+   "grasa": 1.5,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 234
+  },
+  "estado": "cocido",
+  "fdcId": 173905,
+  "descripcion_usda": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+  "nota": ""
+ },
+ {
+  "id": "tortilla_maiz",
+  "nombre": "Tortilla de maíz",
+  "alias": [
+   "tortilla",
+   "tortillas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 218.0,
+   "prot": 5.7,
+   "carb": 44.6,
+   "grasa": 2.9,
+   "fibra": 6.3
+  },
+  "porcion": {
+   "nombre": "1 tortilla",
+   "g": 24
+  },
+  "estado": "listo",
+  "fdcId": 175036,
+  "descripcion_usda": "Tortillas, ready-to-bake or -fry, corn",
+  "nota": ""
+ },
+ {
+  "id": "tortilla_harina",
+  "nombre": "Tortilla de harina",
+  "alias": [
+   "tortilla",
+   "tortillas",
+   "burrita"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 297.0,
+   "prot": 8.0,
+   "carb": 49.3,
+   "grasa": 7.6,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1 tortilla",
+   "g": 49
+  },
+  "estado": "listo",
+  "fdcId": 167535,
+  "descripcion_usda": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+  "nota": ""
+ },
+ {
+  "id": "pan_blanco",
+  "nombre": "Pan de caja blanco",
+  "alias": [
+   "pan",
+   "pan bimbo",
+   "pan de barra"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 266.0,
+   "prot": 8.8,
+   "carb": 49.4,
+   "grasa": 3.3,
+   "fibra": 2.7
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 29
+  },
+  "estado": "listo",
+  "fdcId": 174924,
+  "descripcion_usda": "Bread, white, commercially prepared (includes soft bread crumbs)",
+  "nota": ""
+ },
+ {
+  "id": "pan_integral",
+  "nombre": "Pan de caja integral",
+  "alias": [
+   "pan",
+   "pan integral"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 252.0,
+   "prot": 12.4,
+   "carb": 42.7,
+   "grasa": 3.5,
+   "fibra": 6.0
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 32
+  },
+  "estado": "listo",
+  "fdcId": 172688,
+  "descripcion_usda": "Bread, whole-wheat, commercially prepared",
+  "nota": ""
+ },
+ {
+  "id": "bolillo",
+  "nombre": "Bolillo / telera (pan francés)",
+  "alias": [
+   "bolillo",
+   "telera",
+   "pan francés",
+   "birote"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 272.0,
+   "prot": 10.8,
+   "carb": 51.9,
+   "grasa": 2.4,
+   "fibra": 2.2
+  },
+  "porcion": {
+   "nombre": "1 bolillo",
+   "g": 60
+  },
+  "estado": "listo",
+  "fdcId": 172675,
+  "descripcion_usda": "Bread, french or vienna (includes sourdough)",
+  "nota": "USDA: «french or vienna bread», el pan más cercano al bolillo."
+ },
+ {
+  "id": "pan_hamburguesa",
+  "nombre": "Pan para hamburguesa o hot dog",
+  "alias": [
+   "bollo",
+   "medias noches"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 279.0,
+   "prot": 9.8,
+   "carb": 50.1,
+   "grasa": 3.9,
+   "fibra": 1.8
+  },
+  "porcion": {
+   "nombre": "1 pieza",
+   "g": 44
+  },
+  "estado": "listo",
+  "fdcId": 172796,
+  "descripcion_usda": "Rolls, hamburger or hotdog, plain",
+  "nota": ""
+ },
+ {
+  "id": "pasta_cruda",
+  "nombre": "Pasta (espagueti, coditos), cruda",
+  "alias": [
+   "pasta",
+   "espagueti",
+   "sopa de pasta",
+   "fideo"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 371.0,
+   "prot": 13.0,
+   "carb": 74.7,
+   "grasa": 1.5,
+   "fibra": 3.2
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 60
+  },
+  "estado": "crudo",
+  "fdcId": 169736,
+  "descripcion_usda": "Pasta, dry, enriched",
+  "nota": ""
+ },
+ {
+  "id": "pasta_cocida",
+  "nombre": "Pasta, cocida",
+  "alias": [
+   "pasta",
+   "espagueti"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 158.0,
+   "prot": 5.8,
+   "carb": 30.9,
+   "grasa": 0.9,
+   "fibra": 1.8
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 124
+  },
+  "estado": "cocido",
+  "fdcId": 169737,
+  "descripcion_usda": "Pasta, cooked, enriched, without added salt",
+  "nota": ""
+ },
+ {
+  "id": "pasta_integral_cocida",
+  "nombre": "Pasta integral, cocida",
+  "alias": [
+   "pasta",
+   "espagueti integral"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 149.0,
+   "prot": 6.0,
+   "carb": 30.1,
+   "grasa": 1.7,
+   "fibra": 3.9
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 117
+  },
+  "estado": "cocido",
+  "fdcId": 168910,
+  "descripcion_usda": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "papa_cruda",
+  "nombre": "Papa con cáscara, cruda",
+  "alias": [
+   "papa",
+   "papas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 77.0,
+   "prot": 2.0,
+   "carb": 17.5,
+   "grasa": 0.1,
+   "fibra": 2.1
+  },
+  "porcion": {
+   "nombre": "1 papa mediana",
+   "g": 213
+  },
+  "estado": "crudo",
+  "fdcId": 170026,
+  "descripcion_usda": "Potatoes, flesh and skin, raw",
+  "nota": ""
+ },
+ {
+  "id": "papa_cocida",
+  "nombre": "Papa cocida (hervida), sin cáscara",
+  "alias": [
+   "papa",
+   "papas",
+   "papa hervida"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 87.0,
+   "prot": 1.9,
+   "carb": 20.1,
+   "grasa": 0.1,
+   "fibra": 1.8
+  },
+  "porcion": {
+   "nombre": "1 papa mediana",
+   "g": 136
+  },
+  "estado": "cocido",
+  "fdcId": 170438,
+  "descripcion_usda": "Potatoes, boiled, cooked in skin, flesh, without salt",
+  "nota": ""
+ },
+ {
+  "id": "camote_crudo",
+  "nombre": "Camote, crudo",
+  "alias": [
+   "camote"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 86.0,
+   "prot": 1.6,
+   "carb": 20.1,
+   "grasa": 0.1,
+   "fibra": 3.0
+  },
+  "porcion": {
+   "nombre": "1 camote mediano",
+   "g": 130
+  },
+  "estado": "crudo",
+  "fdcId": 168482,
+  "descripcion_usda": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "camote_cocido",
+  "nombre": "Camote cocido (hervido), sin cáscara",
+  "alias": [
+   "camote"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 76.0,
+   "prot": 1.4,
+   "carb": 17.7,
+   "grasa": 0.1,
+   "fibra": 2.5
+  },
+  "porcion": {
+   "nombre": "1 camote mediano",
+   "g": 151
+  },
+  "estado": "cocido",
+  "fdcId": 168484,
+  "descripcion_usda": "Sweet potato, cooked, boiled, without skin",
+  "nota": ""
+ },
+ {
+  "id": "elote_crudo",
+  "nombre": "Elote amarillo (granos), crudo",
+  "alias": [
+   "elote",
+   "maíz"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 86.0,
+   "prot": 3.3,
+   "carb": 18.7,
+   "grasa": 1.4,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "1 elote mediano",
+   "g": 102
+  },
+  "estado": "crudo",
+  "fdcId": 169998,
+  "descripcion_usda": "Corn, sweet, yellow, raw",
+  "nota": ""
+ },
+ {
+  "id": "elote_cocido",
+  "nombre": "Elote amarillo (granos), cocido",
+  "alias": [
+   "elote",
+   "esquites",
+   "maíz"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 96.0,
+   "prot": 3.4,
+   "carb": 21.0,
+   "grasa": 1.5,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1/2 taza de granos",
+   "g": 82
+  },
+  "estado": "cocido",
+  "fdcId": 169999,
+  "descripcion_usda": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "tostadas",
+  "nombre": "Tostadas de maíz",
+  "alias": [
+   "tostada",
+   "tostadas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 474.0,
+   "prot": 6.2,
+   "carb": 64.4,
+   "grasa": 23.4,
+   "fibra": 5.8
+  },
+  "porcion": {
+   "nombre": "1 tostada",
+   "g": 12
+  },
+  "estado": "listo",
+  "fdcId": 167525,
+  "descripcion_usda": "Tostada shells, corn",
+  "nota": ""
+ },
+ {
+  "id": "totopos",
+  "nombre": "Totopos de maíz con sal",
+  "alias": [
+   "totopos",
+   "nachos",
+   "chips de tortilla"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 497.0,
+   "prot": 6.6,
+   "carb": 67.4,
+   "grasa": 22.3,
+   "fibra": 4.7
+  },
+  "porcion": {
+   "nombre": "1 puño",
+   "g": 28
+  },
+  "estado": "listo",
+  "fdcId": 173143,
+  "descripcion_usda": "Tortilla chips, yellow, plain, salted",
+  "nota": ""
+ },
+ {
+  "id": "corn_flakes",
+  "nombre": "Hojuelas de maíz (corn flakes)",
+  "alias": [
+   "cereal",
+   "zucaritas sin azúcar"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 384.0,
+   "prot": 5.9,
+   "carb": 88.0,
+   "grasa": 0.9,
+   "fibra": 2.7
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 28
+  },
+  "estado": "listo",
+  "fdcId": 174648,
+  "descripcion_usda": "Cereals ready-to-eat, RALSTON Corn Flakes",
+  "nota": "Registro USDA de marca Ralston; SR Legacy 2018 ya no trae Kellogg's."
+ },
+ {
+  "id": "cereal_azucarado",
+  "nombre": "Hojuelas de maíz azucaradas",
+  "alias": [
+   "cereal",
+   "zucaritas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 389.0,
+   "prot": 4.2,
+   "carb": 90.2,
+   "grasa": 0.9,
+   "fibra": 1.2
+  },
+  "porcion": {
+   "nombre": "3/4 taza",
+   "g": 31
+  },
+  "estado": "listo",
+  "fdcId": 172990,
+  "descripcion_usda": "Cereals ready-to-eat, MALT-O-MEAL, Frosted Flakes",
+  "nota": "Registro USDA de marca Malt-O-Meal (Frosted Flakes)."
+ },
+ {
+  "id": "granola",
+  "nombre": "Granola casera",
+  "alias": [
+   "granola"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 489.0,
+   "prot": 13.7,
+   "carb": 53.9,
+   "grasa": 24.3,
+   "fibra": 8.9
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 30.5
+  },
+  "estado": "listo",
+  "fdcId": 171646,
+  "descripcion_usda": "Cereals ready-to-eat, granola, homemade",
+  "nota": ""
+ },
+ {
+  "id": "galletas_saladas",
+  "nombre": "Galletas saladas",
+  "alias": [
+   "saladitas",
+   "galletas de soda"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 418.0,
+   "prot": 9.5,
+   "carb": 74.0,
+   "grasa": 8.6,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "5 galletas",
+   "g": 15
+  },
+  "estado": "listo",
+  "fdcId": 172746,
+  "descripcion_usda": "Crackers, saltines (includes oyster, soda, soup)",
+  "nota": ""
+ },
+ {
+  "id": "galletas_tipo_ritz",
+  "nombre": "Galletas de mantequilla tipo snack",
+  "alias": [
+   "ritz",
+   "galletas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 510.0,
+   "prot": 6.6,
+   "carb": 61.3,
+   "grasa": 26.4,
+   "fibra": 2.3
+  },
+  "porcion": {
+   "nombre": "5 galletas",
+   "g": 16
+  },
+  "estado": "listo",
+  "fdcId": 174982,
+  "descripcion_usda": "Crackers, standard snack-type, regular",
+  "nota": ""
+ },
+ {
+  "id": "quinoa_cocida",
+  "nombre": "Quinoa, cocida",
+  "alias": [
+   "quinoa",
+   "quinua"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 120.0,
+   "prot": 4.4,
+   "carb": 21.3,
+   "grasa": 1.9,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 185
+  },
+  "estado": "cocido",
+  "fdcId": 168917,
+  "descripcion_usda": "Quinoa, cooked",
+  "nota": ""
+ },
+ {
+  "id": "harina_maiz",
+  "nombre": "Harina de maíz nixtamalizado (masa)",
+  "alias": [
+   "maseca",
+   "masa"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 363.0,
+   "prot": 8.5,
+   "carb": 76.6,
+   "grasa": 3.7,
+   "fibra": 6.4
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 28.5
+  },
+  "estado": "crudo",
+  "fdcId": 169694,
+  "descripcion_usda": "Corn flour, masa, enriched, white",
+  "nota": ""
+ },
+ {
+  "id": "palomitas_naturales",
+  "nombre": "Palomitas naturales (sin aceite)",
+  "alias": [
+   "palomitas"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 387.0,
+   "prot": 12.9,
+   "carb": 77.8,
+   "grasa": 4.5,
+   "fibra": 14.5
+  },
+  "porcion": {
+   "nombre": "3 tazas",
+   "g": 24
+  },
+  "estado": "listo",
+  "fdcId": 167959,
+  "descripcion_usda": "Snacks, popcorn, air-popped",
+  "nota": ""
+ },
+ {
+  "id": "hot_cakes",
+  "nombre": "Hot cakes (listos para calentar)",
+  "alias": [
+   "hotcakes",
+   "panqueques",
+   "pancakes"
+  ],
+  "grupo": "cereal",
+  "por100": {
+   "kcal": 233.0,
+   "prot": 5.2,
+   "carb": 37.8,
+   "grasa": 6.8,
+   "fibra": 1.0
+  },
+  "porcion": {
+   "nombre": "1 hot cake",
+   "g": 41
+  },
+  "estado": "listo",
+  "fdcId": 172771,
+  "descripcion_usda": "Pancakes plain, frozen, ready-to-heat (includes buttermilk)",
+  "nota": ""
+ },
+ {
+  "id": "platano",
+  "nombre": "Plátano",
+  "alias": [
+   "plátano",
+   "banana"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 89.0,
+   "prot": 1.1,
+   "carb": 22.8,
+   "grasa": 0.3,
+   "fibra": 2.6
+  },
+  "porcion": {
+   "nombre": "1 plátano mediano",
+   "g": 118
+  },
+  "estado": "crudo",
+  "fdcId": 173944,
+  "descripcion_usda": "Bananas, raw",
+  "nota": ""
+ },
+ {
+  "id": "manzana",
+  "nombre": "Manzana con cáscara",
+  "alias": [
+   "manzana"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 52.0,
+   "prot": 0.3,
+   "carb": 13.8,
+   "grasa": 0.2,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1 manzana mediana",
+   "g": 182
+  },
+  "estado": "crudo",
+  "fdcId": 171688,
+  "descripcion_usda": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "naranja",
+  "nombre": "Naranja",
+  "alias": [
+   "naranja"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 47.0,
+   "prot": 0.9,
+   "carb": 11.8,
+   "grasa": 0.1,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1 naranja",
+   "g": 131
+  },
+  "estado": "crudo",
+  "fdcId": 169097,
+  "descripcion_usda": "Oranges, raw, all commercial varieties",
+  "nota": ""
+ },
+ {
+  "id": "mandarina",
+  "nombre": "Mandarina",
+  "alias": [
+   "mandarina"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 53.0,
+   "prot": 0.8,
+   "carb": 13.3,
+   "grasa": 0.3,
+   "fibra": 1.8
+  },
+  "porcion": {
+   "nombre": "1 mandarina mediana",
+   "g": 88
+  },
+  "estado": "crudo",
+  "fdcId": 169105,
+  "descripcion_usda": "Tangerines, (mandarin oranges), raw",
+  "nota": ""
+ },
+ {
+  "id": "papaya",
+  "nombre": "Papaya",
+  "alias": [
+   "papaya"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 43.0,
+   "prot": 0.5,
+   "carb": 10.8,
+   "grasa": 0.3,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1 taza en cubos",
+   "g": 145
+  },
+  "estado": "crudo",
+  "fdcId": 169926,
+  "descripcion_usda": "Papayas, raw",
+  "nota": ""
+ },
+ {
+  "id": "melon",
+  "nombre": "Melón chino",
+  "alias": [
+   "melón"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 34.0,
+   "prot": 0.8,
+   "carb": 8.2,
+   "grasa": 0.2,
+   "fibra": 0.9
+  },
+  "porcion": {
+   "nombre": "1 taza en cubos",
+   "g": 160
+  },
+  "estado": "crudo",
+  "fdcId": 169092,
+  "descripcion_usda": "Melons, cantaloupe, raw",
+  "nota": ""
+ },
+ {
+  "id": "sandia",
+  "nombre": "Sandía",
+  "alias": [
+   "sandía"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 30.0,
+   "prot": 0.6,
+   "carb": 7.5,
+   "grasa": 0.1,
+   "fibra": 0.4
+  },
+  "porcion": {
+   "nombre": "1 taza en cubos",
+   "g": 152
+  },
+  "estado": "crudo",
+  "fdcId": 167765,
+  "descripcion_usda": "Watermelon, raw",
+  "nota": ""
+ },
+ {
+  "id": "pina",
+  "nombre": "Piña",
+  "alias": [
+   "piña"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 50.0,
+   "prot": 0.5,
+   "carb": 13.1,
+   "grasa": 0.1,
+   "fibra": 1.4
+  },
+  "porcion": {
+   "nombre": "1 taza en trozos",
+   "g": 165
+  },
+  "estado": "crudo",
+  "fdcId": 169124,
+  "descripcion_usda": "Pineapple, raw, all varieties",
+  "nota": ""
+ },
+ {
+  "id": "mango",
+  "nombre": "Mango",
+  "alias": [
+   "mango"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 60.0,
+   "prot": 0.8,
+   "carb": 15.0,
+   "grasa": 0.4,
+   "fibra": 1.6
+  },
+  "porcion": {
+   "nombre": "1 taza en trozos",
+   "g": 165
+  },
+  "estado": "crudo",
+  "fdcId": 169910,
+  "descripcion_usda": "Mangos, raw",
+  "nota": ""
+ },
+ {
+  "id": "fresa",
+  "nombre": "Fresa",
+  "alias": [
+   "fresas"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 32.0,
+   "prot": 0.7,
+   "carb": 7.7,
+   "grasa": 0.3,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 152
+  },
+  "estado": "crudo",
+  "fdcId": 167762,
+  "descripcion_usda": "Strawberries, raw",
+  "nota": ""
+ },
+ {
+  "id": "uva",
+  "nombre": "Uva",
+  "alias": [
+   "uvas"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 69.0,
+   "prot": 0.7,
+   "carb": 18.1,
+   "grasa": 0.2,
+   "fibra": 0.9
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 151
+  },
+  "estado": "crudo",
+  "fdcId": 174683,
+  "descripcion_usda": "Grapes, red or green (European type, such as Thompson seedless), raw",
+  "nota": ""
+ },
+ {
+  "id": "guayaba",
+  "nombre": "Guayaba",
+  "alias": [
+   "guayaba"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 68.0,
+   "prot": 2.5,
+   "carb": 14.3,
+   "grasa": 0.9,
+   "fibra": 5.4
+  },
+  "porcion": {
+   "nombre": "1 guayaba",
+   "g": 55
+  },
+  "estado": "crudo",
+  "fdcId": 173044,
+  "descripcion_usda": "Guavas, common, raw",
+  "nota": ""
+ },
+ {
+  "id": "limon",
+  "nombre": "Limón (verde)",
+  "alias": [
+   "limón"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 30.0,
+   "prot": 0.7,
+   "carb": 10.5,
+   "grasa": 0.2,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 limón",
+   "g": 67
+  },
+  "estado": "crudo",
+  "fdcId": 168155,
+  "descripcion_usda": "Limes, raw",
+  "nota": ""
+ },
+ {
+  "id": "pera",
+  "nombre": "Pera",
+  "alias": [
+   "pera"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 57.0,
+   "prot": 0.4,
+   "carb": 15.2,
+   "grasa": 0.1,
+   "fibra": 3.1
+  },
+  "porcion": {
+   "nombre": "1 pera mediana",
+   "g": 178
+  },
+  "estado": "crudo",
+  "fdcId": 169118,
+  "descripcion_usda": "Pears, raw",
+  "nota": ""
+ },
+ {
+  "id": "durazno",
+  "nombre": "Durazno",
+  "alias": [
+   "durazno",
+   "melocotón"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 39.0,
+   "prot": 0.9,
+   "carb": 9.5,
+   "grasa": 0.2,
+   "fibra": 1.5
+  },
+  "porcion": {
+   "nombre": "1 durazno mediano",
+   "g": 150
+  },
+  "estado": "crudo",
+  "fdcId": 169928,
+  "descripcion_usda": "Peaches, yellow, raw",
+  "nota": ""
+ },
+ {
+  "id": "toronja",
+  "nombre": "Toronja rosa",
+  "alias": [
+   "toronja"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 42.0,
+   "prot": 0.8,
+   "carb": 10.7,
+   "grasa": 0.1,
+   "fibra": 1.6
+  },
+  "porcion": {
+   "nombre": "1/2 toronja",
+   "g": 123
+  },
+  "estado": "crudo",
+  "fdcId": 174673,
+  "descripcion_usda": "Grapefruit, raw, pink and red, all areas",
+  "nota": ""
+ },
+ {
+  "id": "kiwi",
+  "nombre": "Kiwi",
+  "alias": [
+   "kiwi"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 61.0,
+   "prot": 1.1,
+   "carb": 14.7,
+   "grasa": 0.5,
+   "fibra": 3.0
+  },
+  "porcion": {
+   "nombre": "1 kiwi",
+   "g": 69
+  },
+  "estado": "crudo",
+  "fdcId": 168153,
+  "descripcion_usda": "Kiwifruit, green, raw",
+  "nota": ""
+ },
+ {
+  "id": "mora_azul",
+  "nombre": "Mora azul (blueberry)",
+  "alias": [
+   "blueberries",
+   "arándano azul"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 57.0,
+   "prot": 0.7,
+   "carb": 14.5,
+   "grasa": 0.3,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 74
+  },
+  "estado": "crudo",
+  "fdcId": 171711,
+  "descripcion_usda": "Blueberries, raw",
+  "nota": ""
+ },
+ {
+  "id": "ciruela",
+  "nombre": "Ciruela",
+  "alias": [
+   "ciruela"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 46.0,
+   "prot": 0.7,
+   "carb": 11.4,
+   "grasa": 0.3,
+   "fibra": 1.4
+  },
+  "porcion": {
+   "nombre": "1 ciruela",
+   "g": 66
+  },
+  "estado": "crudo",
+  "fdcId": 169949,
+  "descripcion_usda": "Plums, raw",
+  "nota": ""
+ },
+ {
+  "id": "tuna_fruta",
+  "nombre": "Tuna (fruta del nopal)",
+  "alias": [
+   "tuna"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 41.0,
+   "prot": 0.7,
+   "carb": 9.6,
+   "grasa": 0.5,
+   "fibra": 3.6
+  },
+  "porcion": {
+   "nombre": "1 tuna",
+   "g": 103
+  },
+  "estado": "crudo",
+  "fdcId": 167750,
+  "descripcion_usda": "Prickly pears, raw",
+  "nota": ""
+ },
+ {
+  "id": "pasas",
+  "nombre": "Pasas",
+  "alias": [
+   "pasitas",
+   "uva pasa"
+  ],
+  "grupo": "fruta",
+  "por100": {
+   "kcal": 299.0,
+   "prot": 3.3,
+   "carb": 79.3,
+   "grasa": 0.2,
+   "fibra": 4.5
+  },
+  "porcion": {
+   "nombre": "1 cajita",
+   "g": 14
+  },
+  "estado": "listo",
+  "fdcId": 168165,
+  "descripcion_usda": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "jitomate",
+  "nombre": "Jitomate",
+  "alias": [
+   "tomate",
+   "jitomate",
+   "tomate rojo"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 18.0,
+   "prot": 0.9,
+   "carb": 3.9,
+   "grasa": 0.2,
+   "fibra": 1.2
+  },
+  "porcion": {
+   "nombre": "1 jitomate mediano",
+   "g": 123
+  },
+  "estado": "crudo",
+  "fdcId": 170457,
+  "descripcion_usda": "Tomatoes, red, ripe, raw, year round average",
+  "nota": ""
+ },
+ {
+  "id": "tomate_verde",
+  "nombre": "Tomate verde (tomatillo)",
+  "alias": [
+   "tomatillo",
+   "tomate de cáscara"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 32.0,
+   "prot": 1.0,
+   "carb": 5.8,
+   "grasa": 1.0,
+   "fibra": 1.9
+  },
+  "porcion": {
+   "nombre": "2 piezas",
+   "g": 68
+  },
+  "estado": "crudo",
+  "fdcId": 168566,
+  "descripcion_usda": "Tomatillos, raw",
+  "nota": ""
+ },
+ {
+  "id": "cebolla",
+  "nombre": "Cebolla",
+  "alias": [
+   "cebolla"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 40.0,
+   "prot": 1.1,
+   "carb": 9.3,
+   "grasa": 0.1,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1/4 de cebolla",
+   "g": 30
+  },
+  "estado": "crudo",
+  "fdcId": 170000,
+  "descripcion_usda": "Onions, raw",
+  "nota": ""
+ },
+ {
+  "id": "chile_jalapeno",
+  "nombre": "Chile jalapeño",
+  "alias": [
+   "jalapeño",
+   "chile"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 29.0,
+   "prot": 0.9,
+   "carb": 6.5,
+   "grasa": 0.4,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 chile",
+   "g": 14
+  },
+  "estado": "crudo",
+  "fdcId": 168576,
+  "descripcion_usda": "Peppers, jalapeno, raw",
+  "nota": ""
+ },
+ {
+  "id": "chile_serrano",
+  "nombre": "Chile serrano",
+  "alias": [
+   "serrano",
+   "chile verde"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 32.0,
+   "prot": 1.7,
+   "carb": 6.7,
+   "grasa": 0.4,
+   "fibra": 3.7
+  },
+  "porcion": {
+   "nombre": "1 chile",
+   "g": 6.1
+  },
+  "estado": "crudo",
+  "fdcId": 169395,
+  "descripcion_usda": "Peppers, serrano, raw",
+  "nota": ""
+ },
+ {
+  "id": "pimiento_verde",
+  "nombre": "Pimiento morrón verde",
+  "alias": [
+   "pimiento",
+   "morrón"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 20.0,
+   "prot": 0.9,
+   "carb": 4.6,
+   "grasa": 0.2,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1/2 pimiento",
+   "g": 60
+  },
+  "estado": "crudo",
+  "fdcId": 170427,
+  "descripcion_usda": "Peppers, sweet, green, raw",
+  "nota": ""
+ },
+ {
+  "id": "lechuga_romana",
+  "nombre": "Lechuga romana (orejona)",
+  "alias": [
+   "lechuga"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 17.0,
+   "prot": 1.2,
+   "carb": 3.3,
+   "grasa": 0.3,
+   "fibra": 2.1
+  },
+  "porcion": {
+   "nombre": "1 taza picada",
+   "g": 47
+  },
+  "estado": "crudo",
+  "fdcId": 169247,
+  "descripcion_usda": "Lettuce, cos or romaine, raw",
+  "nota": ""
+ },
+ {
+  "id": "lechuga_iceberg",
+  "nombre": "Lechuga iceberg (bola)",
+  "alias": [
+   "lechuga"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 14.0,
+   "prot": 0.9,
+   "carb": 3.0,
+   "grasa": 0.1,
+   "fibra": 1.2
+  },
+  "porcion": {
+   "nombre": "1 taza picada",
+   "g": 72
+  },
+  "estado": "crudo",
+  "fdcId": 169248,
+  "descripcion_usda": "Lettuce, iceberg (includes crisphead types), raw",
+  "nota": ""
+ },
+ {
+  "id": "espinaca_cruda",
+  "nombre": "Espinaca, cruda",
+  "alias": [
+   "espinacas"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 23.0,
+   "prot": 2.9,
+   "carb": 3.6,
+   "grasa": 0.4,
+   "fibra": 2.2
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 30
+  },
+  "estado": "crudo",
+  "fdcId": 168462,
+  "descripcion_usda": "Spinach, raw",
+  "nota": ""
+ },
+ {
+  "id": "espinaca_cocida",
+  "nombre": "Espinaca, cocida",
+  "alias": [
+   "espinacas"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 23.0,
+   "prot": 3.0,
+   "carb": 3.8,
+   "grasa": 0.3,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 90
+  },
+  "estado": "cocido",
+  "fdcId": 168463,
+  "descripcion_usda": "Spinach, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "nopal_crudo",
+  "nombre": "Nopal, crudo",
+  "alias": [
+   "nopal",
+   "nopales"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 16.0,
+   "prot": 1.3,
+   "carb": 3.3,
+   "grasa": 0.1,
+   "fibra": 2.2
+  },
+  "porcion": {
+   "nombre": "1 taza picado",
+   "g": 86
+  },
+  "estado": "crudo",
+  "fdcId": 168571,
+  "descripcion_usda": "Nopales, raw",
+  "nota": ""
+ },
+ {
+  "id": "nopal_cocido",
+  "nombre": "Nopal, cocido",
+  "alias": [
+   "nopal",
+   "nopales"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 15.0,
+   "prot": 1.4,
+   "carb": 3.3,
+   "grasa": 0.1,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 149
+  },
+  "estado": "cocido",
+  "fdcId": 169388,
+  "descripcion_usda": "Nopales, cooked, without salt",
+  "nota": ""
+ },
+ {
+  "id": "calabacita_cruda",
+  "nombre": "Calabacita, cruda",
+  "alias": [
+   "calabaza",
+   "calabacita"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 17.0,
+   "prot": 1.2,
+   "carb": 3.1,
+   "grasa": 0.3,
+   "fibra": 1.0
+  },
+  "porcion": {
+   "nombre": "1 calabacita mediana",
+   "g": 196
+  },
+  "estado": "crudo",
+  "fdcId": 169291,
+  "descripcion_usda": "Squash, summer, zucchini, includes skin, raw",
+  "nota": ""
+ },
+ {
+  "id": "calabacita_cocida",
+  "nombre": "Calabacita, cocida",
+  "alias": [
+   "calabaza",
+   "calabacita"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 15.0,
+   "prot": 1.1,
+   "carb": 2.7,
+   "grasa": 0.4,
+   "fibra": 1.0
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 90
+  },
+  "estado": "cocido",
+  "fdcId": 169292,
+  "descripcion_usda": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "zanahoria_cruda",
+  "nombre": "Zanahoria, cruda",
+  "alias": [
+   "zanahoria"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 41.0,
+   "prot": 0.9,
+   "carb": 9.6,
+   "grasa": 0.2,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 zanahoria mediana",
+   "g": 61
+  },
+  "estado": "crudo",
+  "fdcId": 170393,
+  "descripcion_usda": "Carrots, raw",
+  "nota": ""
+ },
+ {
+  "id": "zanahoria_cocida",
+  "nombre": "Zanahoria, cocida",
+  "alias": [
+   "zanahoria"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 35.0,
+   "prot": 0.8,
+   "carb": 8.2,
+   "grasa": 0.2,
+   "fibra": 3.0
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 78
+  },
+  "estado": "cocido",
+  "fdcId": 170394,
+  "descripcion_usda": "Carrots, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "brocoli_crudo",
+  "nombre": "Brócoli, crudo",
+  "alias": [
+   "brócoli"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 34.0,
+   "prot": 2.8,
+   "carb": 6.6,
+   "grasa": 0.4,
+   "fibra": 2.6
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 91
+  },
+  "estado": "crudo",
+  "fdcId": 170379,
+  "descripcion_usda": "Broccoli, raw",
+  "nota": ""
+ },
+ {
+  "id": "brocoli_cocido",
+  "nombre": "Brócoli, cocido",
+  "alias": [
+   "brócoli"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 35.0,
+   "prot": 2.4,
+   "carb": 7.2,
+   "grasa": 0.4,
+   "fibra": 3.3
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 78
+  },
+  "estado": "cocido",
+  "fdcId": 169967,
+  "descripcion_usda": "Broccoli, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "coliflor",
+  "nombre": "Coliflor, cruda",
+  "alias": [
+   "coliflor"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 25.0,
+   "prot": 1.9,
+   "carb": 5.0,
+   "grasa": 0.3,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 107
+  },
+  "estado": "crudo",
+  "fdcId": 169986,
+  "descripcion_usda": "Cauliflower, raw",
+  "nota": ""
+ },
+ {
+  "id": "pepino",
+  "nombre": "Pepino con cáscara",
+  "alias": [
+   "pepino"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 15.0,
+   "prot": 0.7,
+   "carb": 3.6,
+   "grasa": 0.1,
+   "fibra": 0.5
+  },
+  "porcion": {
+   "nombre": "1/2 pepino",
+   "g": 150
+  },
+  "estado": "crudo",
+  "fdcId": 168409,
+  "descripcion_usda": "Cucumber, with peel, raw",
+  "nota": ""
+ },
+ {
+  "id": "champinon",
+  "nombre": "Champiñón, crudo",
+  "alias": [
+   "champiñones",
+   "hongos"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 22.0,
+   "prot": 3.1,
+   "carb": 3.3,
+   "grasa": 0.3,
+   "fibra": 1.0
+  },
+  "porcion": {
+   "nombre": "1 taza rebanado",
+   "g": 70
+  },
+  "estado": "crudo",
+  "fdcId": 169251,
+  "descripcion_usda": "Mushrooms, white, raw",
+  "nota": ""
+ },
+ {
+  "id": "ejote_crudo",
+  "nombre": "Ejote, crudo",
+  "alias": [
+   "ejotes"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 31.0,
+   "prot": 1.8,
+   "carb": 7.0,
+   "grasa": 0.2,
+   "fibra": 2.7
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 169961,
+  "descripcion_usda": "Beans, snap, green, raw",
+  "nota": ""
+ },
+ {
+  "id": "ejote_cocido",
+  "nombre": "Ejote, cocido",
+  "alias": [
+   "ejotes"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 35.0,
+   "prot": 1.9,
+   "carb": 7.9,
+   "grasa": 0.3,
+   "fibra": 3.2
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 125
+  },
+  "estado": "cocido",
+  "fdcId": 169141,
+  "descripcion_usda": "Beans, snap, green, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "chayote_crudo",
+  "nombre": "Chayote, crudo",
+  "alias": [
+   "chayote"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 19.0,
+   "prot": 0.8,
+   "carb": 4.5,
+   "grasa": 0.1,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1/2 chayote",
+   "g": 100
+  },
+  "estado": "crudo",
+  "fdcId": 170402,
+  "descripcion_usda": "Chayote, fruit, raw",
+  "nota": ""
+ },
+ {
+  "id": "chayote_cocido",
+  "nombre": "Chayote, cocido",
+  "alias": [
+   "chayote"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 24.0,
+   "prot": 0.6,
+   "carb": 5.1,
+   "grasa": 0.5,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 160
+  },
+  "estado": "cocido",
+  "fdcId": 170403,
+  "descripcion_usda": "Chayote, fruit, cooked, boiled, drained, without salt",
+  "nota": ""
+ },
+ {
+  "id": "col",
+  "nombre": "Col (repollo), cruda",
+  "alias": [
+   "col",
+   "repollo"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 25.0,
+   "prot": 1.3,
+   "carb": 5.8,
+   "grasa": 0.1,
+   "fibra": 2.5
+  },
+  "porcion": {
+   "nombre": "1 taza picada",
+   "g": 89
+  },
+  "estado": "crudo",
+  "fdcId": 169975,
+  "descripcion_usda": "Cabbage, raw",
+  "nota": ""
+ },
+ {
+  "id": "betabel",
+  "nombre": "Betabel, crudo",
+  "alias": [
+   "betabel",
+   "remolacha"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 43.0,
+   "prot": 1.6,
+   "carb": 9.6,
+   "grasa": 0.2,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1 betabel",
+   "g": 82
+  },
+  "estado": "crudo",
+  "fdcId": 169145,
+  "descripcion_usda": "Beets, raw",
+  "nota": ""
+ },
+ {
+  "id": "ajo",
+  "nombre": "Ajo",
+  "alias": [
+   "ajo"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 149.0,
+   "prot": 6.4,
+   "carb": 33.1,
+   "grasa": 0.5,
+   "fibra": 2.1
+  },
+  "porcion": {
+   "nombre": "1 diente",
+   "g": 3
+  },
+  "estado": "crudo",
+  "fdcId": 169230,
+  "descripcion_usda": "Garlic, raw",
+  "nota": ""
+ },
+ {
+  "id": "cilantro",
+  "nombre": "Cilantro",
+  "alias": [
+   "cilantro"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 23.0,
+   "prot": 2.1,
+   "carb": 3.7,
+   "grasa": 0.5,
+   "fibra": 2.8
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 4
+  },
+  "estado": "crudo",
+  "fdcId": 169997,
+  "descripcion_usda": "Coriander (cilantro) leaves, raw",
+  "nota": ""
+ },
+ {
+  "id": "apio",
+  "nombre": "Apio",
+  "alias": [
+   "apio"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 14.0,
+   "prot": 0.7,
+   "carb": 3.0,
+   "grasa": 0.2,
+   "fibra": 1.6
+  },
+  "porcion": {
+   "nombre": "1 tallo",
+   "g": 40
+  },
+  "estado": "crudo",
+  "fdcId": 169988,
+  "descripcion_usda": "Celery, raw",
+  "nota": ""
+ },
+ {
+  "id": "jicama",
+  "nombre": "Jícama",
+  "alias": [
+   "jícama"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 38.0,
+   "prot": 0.7,
+   "carb": 8.8,
+   "grasa": 0.1,
+   "fibra": 4.9
+  },
+  "porcion": {
+   "nombre": "1 taza en tiras",
+   "g": 120
+  },
+  "estado": "crudo",
+  "fdcId": 170073,
+  "descripcion_usda": "Yambean (jicama), raw",
+  "nota": ""
+ },
+ {
+  "id": "pure_tomate",
+  "nombre": "Puré de tomate (de lata)",
+  "alias": [
+   "puré de tomate"
+  ],
+  "grupo": "verdura",
+  "por100": {
+   "kcal": 38.0,
+   "prot": 1.6,
+   "carb": 9.0,
+   "grasa": 0.2,
+   "fibra": 1.9
+  },
+  "porcion": {
+   "nombre": "1/4 taza",
+   "g": 62.5
+  },
+  "estado": "listo",
+  "fdcId": 170460,
+  "descripcion_usda": "Tomato products, canned, puree, without salt added",
+  "nota": ""
+ },
+ {
+  "id": "aguacate",
+  "nombre": "Aguacate",
+  "alias": [
+   "aguacate",
+   "palta"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 160.0,
+   "prot": 2.0,
+   "carb": 8.5,
+   "grasa": 14.7,
+   "fibra": 6.7
+  },
+  "porcion": {
+   "nombre": "1/2 aguacate",
+   "g": 100.5
+  },
+  "estado": "crudo",
+  "fdcId": 171705,
+  "descripcion_usda": "Avocados, raw, all commercial varieties",
+  "nota": ""
+ },
+ {
+  "id": "aceite_oliva",
+  "nombre": "Aceite de oliva",
+  "alias": [
+   "aceite"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 884.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 100.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 13.5
+  },
+  "estado": "listo",
+  "fdcId": 171413,
+  "descripcion_usda": "Oil, olive, salad or cooking",
+  "nota": ""
+ },
+ {
+  "id": "aceite_canola",
+  "nombre": "Aceite de canola",
+  "alias": [
+   "aceite",
+   "aceite vegetal"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 884.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 100.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 14
+  },
+  "estado": "listo",
+  "fdcId": 172336,
+  "descripcion_usda": "Oil, canola",
+  "nota": ""
+ },
+ {
+  "id": "aceite_maiz",
+  "nombre": "Aceite de maíz",
+  "alias": [
+   "aceite",
+   "aceite vegetal"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 900.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 100.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 13.6
+  },
+  "estado": "listo",
+  "fdcId": 171029,
+  "descripcion_usda": "Oil, corn, industrial and retail, all purpose salad or cooking",
+  "nota": ""
+ },
+ {
+  "id": "aceite_soya",
+  "nombre": "Aceite vegetal de soya",
+  "alias": [
+   "aceite",
+   "aceite vegetal",
+   "nutrioli"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 884.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 100.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 13.6
+  },
+  "estado": "listo",
+  "fdcId": 171411,
+  "descripcion_usda": "Oil, soybean, salad or cooking",
+  "nota": ""
+ },
+ {
+  "id": "manteca_cerdo",
+  "nombre": "Manteca de cerdo",
+  "alias": [
+   "manteca"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 902.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 100.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 12.8
+  },
+  "estado": "listo",
+  "fdcId": 171401,
+  "descripcion_usda": "Lard",
+  "nota": ""
+ },
+ {
+  "id": "mantequilla",
+  "nombre": "Mantequilla con sal",
+  "alias": [
+   "mantequilla"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 717.0,
+   "prot": 0.8,
+   "carb": 0.1,
+   "grasa": 81.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharadita",
+   "g": 5
+  },
+  "estado": "listo",
+  "fdcId": 173410,
+  "descripcion_usda": "Butter, salted",
+  "nota": ""
+ },
+ {
+  "id": "margarina",
+  "nombre": "Margarina en barra",
+  "alias": [
+   "margarina"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 717.0,
+   "prot": 0.2,
+   "carb": 0.7,
+   "grasa": 80.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharadita",
+   "g": 4.7
+  },
+  "estado": "listo",
+  "fdcId": 172346,
+  "descripcion_usda": "Margarine, regular, 80% fat, composite, stick, with salt",
+  "nota": ""
+ },
+ {
+  "id": "crema_acida",
+  "nombre": "Crema ácida",
+  "alias": [
+   "crema",
+   "crema de vaca"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 198.0,
+   "prot": 2.4,
+   "carb": 4.6,
+   "grasa": 19.4,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 12
+  },
+  "estado": "listo",
+  "fdcId": 171257,
+  "descripcion_usda": "Cream, sour, cultured",
+  "nota": "USDA: «sour cream». La crema mexicana de mesa varía en grasa: revisar etiqueta."
+ },
+ {
+  "id": "media_crema",
+  "nombre": "Media crema (aprox.: crema ligera)",
+  "alias": [
+   "media crema",
+   "crema para café"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 195.0,
+   "prot": 3.0,
+   "carb": 3.7,
+   "grasa": 19.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 15
+  },
+  "estado": "listo",
+  "fdcId": 170857,
+  "descripcion_usda": "Cream, fluid, light (coffee cream or table cream)",
+  "nota": "Aproximación: USDA «light cream» (≈19 % grasa); la media crema de lata ronda 20–25 %."
+ },
+ {
+  "id": "queso_crema",
+  "nombre": "Queso crema",
+  "alias": [
+   "queso crema",
+   "philadelphia"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 350.0,
+   "prot": 6.2,
+   "carb": 5.5,
+   "grasa": 34.4,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 14.5
+  },
+  "estado": "listo",
+  "fdcId": 173418,
+  "descripcion_usda": "Cheese, cream",
+  "nota": ""
+ },
+ {
+  "id": "nuez_castilla",
+  "nombre": "Nuez de Castilla",
+  "alias": [
+   "nuez",
+   "nueces"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 654.0,
+   "prot": 15.2,
+   "carb": 13.7,
+   "grasa": 65.2,
+   "fibra": 6.7
+  },
+  "porcion": {
+   "nombre": "1 puño",
+   "g": 28.4
+  },
+  "estado": "listo",
+  "fdcId": 170187,
+  "descripcion_usda": "Nuts, walnuts, english",
+  "nota": ""
+ },
+ {
+  "id": "almendra",
+  "nombre": "Almendra",
+  "alias": [
+   "almendras"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 579.0,
+   "prot": 21.1,
+   "carb": 21.6,
+   "grasa": 49.9,
+   "fibra": 12.5
+  },
+  "porcion": {
+   "nombre": "1 puño (23 piezas)",
+   "g": 28.4
+  },
+  "estado": "listo",
+  "fdcId": 170567,
+  "descripcion_usda": "Nuts, almonds",
+  "nota": ""
+ },
+ {
+  "id": "nuez_india",
+  "nombre": "Nuez de la India",
+  "alias": [
+   "nuez de la india",
+   "anacardo"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 553.0,
+   "prot": 18.2,
+   "carb": 30.2,
+   "grasa": 43.9,
+   "fibra": 3.3
+  },
+  "porcion": {
+   "nombre": "1 puño",
+   "g": 28.4
+  },
+  "estado": "listo",
+  "fdcId": 170162,
+  "descripcion_usda": "Nuts, cashew nuts, raw",
+  "nota": ""
+ },
+ {
+  "id": "cacahuate_tostado",
+  "nombre": "Cacahuate tostado con sal",
+  "alias": [
+   "cacahuate",
+   "cacahuates",
+   "maní"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 587.0,
+   "prot": 24.4,
+   "carb": 21.3,
+   "grasa": 49.7,
+   "fibra": 8.4
+  },
+  "porcion": {
+   "nombre": "1 puño",
+   "g": 28.4
+  },
+  "estado": "listo",
+  "fdcId": 174262,
+  "descripcion_usda": "Peanuts, all types, dry-roasted, with salt",
+  "nota": ""
+ },
+ {
+  "id": "crema_cacahuate",
+  "nombre": "Crema de cacahuate",
+  "alias": [
+   "mantequilla de maní",
+   "peanut butter"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 598.0,
+   "prot": 22.2,
+   "carb": 22.3,
+   "grasa": 51.4,
+   "fibra": 5.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 16
+  },
+  "estado": "listo",
+  "fdcId": 174266,
+  "descripcion_usda": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "chia",
+  "nombre": "Chía",
+  "alias": [
+   "chía",
+   "semillas de chía"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 486.0,
+   "prot": 16.5,
+   "carb": 42.1,
+   "grasa": 30.7,
+   "fibra": 34.4
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 12
+  },
+  "estado": "listo",
+  "fdcId": 170554,
+  "descripcion_usda": "Seeds, chia seeds, dried",
+  "nota": ""
+ },
+ {
+  "id": "semilla_girasol",
+  "nombre": "Semilla de girasol pelada",
+  "alias": [
+   "girasol",
+   "pepitas de girasol"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 584.0,
+   "prot": 20.8,
+   "carb": 20.0,
+   "grasa": 51.5,
+   "fibra": 8.6
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 18
+  },
+  "estado": "listo",
+  "fdcId": 170562,
+  "descripcion_usda": "Seeds, sunflower seed kernels, dried",
+  "nota": ""
+ },
+ {
+  "id": "pepita_calabaza",
+  "nombre": "Pepita de calabaza pelada",
+  "alias": [
+   "pepitas",
+   "pepita"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 559.0,
+   "prot": 30.2,
+   "carb": 10.7,
+   "grasa": 49.0,
+   "fibra": 6.0
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 16
+  },
+  "estado": "listo",
+  "fdcId": 170556,
+  "descripcion_usda": "Seeds, pumpkin and squash seed kernels, dried",
+  "nota": ""
+ },
+ {
+  "id": "mayonesa",
+  "nombre": "Mayonesa",
+  "alias": [
+   "mayonesa"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 680.0,
+   "prot": 1.0,
+   "carb": 0.6,
+   "grasa": 74.8,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 13.8
+  },
+  "estado": "listo",
+  "fdcId": 171009,
+  "descripcion_usda": "Salad dressing, mayonnaise, regular",
+  "nota": ""
+ },
+ {
+  "id": "mayonesa_light",
+  "nombre": "Mayonesa light",
+  "alias": [
+   "mayonesa"
+  ],
+  "grupo": "grasa",
+  "por100": {
+   "kcal": 238.0,
+   "prot": 0.4,
+   "carb": 9.2,
+   "grasa": 22.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 15
+  },
+  "estado": "listo",
+  "fdcId": 173594,
+  "descripcion_usda": "Salad dressing, mayonnaise, light",
+  "nota": ""
+ },
+ {
+  "id": "azucar",
+  "nombre": "Azúcar",
+  "alias": [
+   "azúcar"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 387.0,
+   "prot": 0.0,
+   "carb": 100.0,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharadita",
+   "g": 4.2
+  },
+  "estado": "listo",
+  "fdcId": 169655,
+  "descripcion_usda": "Sugars, granulated",
+  "nota": ""
+ },
+ {
+  "id": "miel",
+  "nombre": "Miel de abeja",
+  "alias": [
+   "miel"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 304.0,
+   "prot": 0.3,
+   "carb": 82.4,
+   "grasa": 0.0,
+   "fibra": 0.2
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 21
+  },
+  "estado": "listo",
+  "fdcId": 169640,
+  "descripcion_usda": "Honey",
+  "nota": ""
+ },
+ {
+  "id": "mermelada",
+  "nombre": "Mermelada",
+  "alias": [
+   "mermelada"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 278.0,
+   "prot": 0.4,
+   "carb": 68.9,
+   "grasa": 0.1,
+   "fibra": 1.1
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 20
+  },
+  "estado": "listo",
+  "fdcId": 169641,
+  "descripcion_usda": "Jams and preserves",
+  "nota": ""
+ },
+ {
+  "id": "jarabe_hot_cakes",
+  "nombre": "Jarabe para hot cakes",
+  "alias": [
+   "miel de maíz",
+   "jarabe"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 234.0,
+   "prot": 0.0,
+   "carb": 61.5,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 20
+  },
+  "estado": "listo",
+  "fdcId": 169578,
+  "descripcion_usda": "Syrups, table blends, pancake",
+  "nota": ""
+ },
+ {
+  "id": "cajeta",
+  "nombre": "Cajeta (aprox.: dulce de leche)",
+  "alias": [
+   "cajeta",
+   "dulce de leche"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 315.0,
+   "prot": 6.8,
+   "carb": 55.4,
+   "grasa": 7.3,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 19
+  },
+  "estado": "listo",
+  "fdcId": 173461,
+  "descripcion_usda": "Dulce de Leche",
+  "nota": "Aproximación: USDA «dulce de leche» (leche de vaca); la cajeta es de cabra."
+ },
+ {
+  "id": "catsup",
+  "nombre": "Cátsup",
+  "alias": [
+   "cátsup",
+   "ketchup",
+   "salsa de tomate"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 101.0,
+   "prot": 1.0,
+   "carb": 27.4,
+   "grasa": 0.1,
+   "fibra": 0.3
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 17
+  },
+  "estado": "listo",
+  "fdcId": 168556,
+  "descripcion_usda": "Catsup",
+  "nota": ""
+ },
+ {
+  "id": "chocolate_leche",
+  "nombre": "Chocolate con leche",
+  "alias": [
+   "chocolate"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 535.0,
+   "prot": 7.7,
+   "carb": 59.4,
+   "grasa": 29.7,
+   "fibra": 3.4
+  },
+  "porcion": {
+   "nombre": "1 barra",
+   "g": 44
+  },
+  "estado": "listo",
+  "fdcId": 167587,
+  "descripcion_usda": "Candies, milk chocolate",
+  "nota": ""
+ },
+ {
+  "id": "chocolate_amargo",
+  "nombre": "Chocolate amargo 70–85 % cacao",
+  "alias": [
+   "chocolate",
+   "chocolate oscuro"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 598.0,
+   "prot": 7.8,
+   "carb": 45.9,
+   "grasa": 42.6,
+   "fibra": 10.9
+  },
+  "porcion": {
+   "nombre": "3 cuadritos",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 170273,
+  "descripcion_usda": "Chocolate, dark, 70-85% cacao solids",
+  "nota": ""
+ },
+ {
+  "id": "chocolate_polvo",
+  "nombre": "Chocolate en polvo para leche",
+  "alias": [
+   "chocomilk",
+   "nesquik",
+   "chocolate en polvo"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 400.0,
+   "prot": 4.5,
+   "carb": 90.3,
+   "grasa": 2.3,
+   "fibra": 4.5
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 20
+  },
+  "estado": "listo",
+  "fdcId": 174159,
+  "descripcion_usda": "Beverages, chocolate-flavor beverage mix for milk, powder, with added nutrients",
+  "nota": ""
+ },
+ {
+  "id": "gomitas",
+  "nombre": "Gomitas",
+  "alias": [
+   "gomitas",
+   "panditas"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 396.0,
+   "prot": 0.0,
+   "carb": 98.9,
+   "grasa": 0.0,
+   "fibra": 0.1
+  },
+  "porcion": {
+   "nombre": "10 piezas",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 167989,
+  "descripcion_usda": "Candies, gumdrops, starch jelly pieces",
+  "nota": ""
+ },
+ {
+  "id": "helado_vainilla",
+  "nombre": "Helado de vainilla",
+  "alias": [
+   "helado",
+   "nieve"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 207.0,
+   "prot": 3.5,
+   "carb": 23.6,
+   "grasa": 11.0,
+   "fibra": 0.7
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 66
+  },
+  "estado": "listo",
+  "fdcId": 167575,
+  "descripcion_usda": "Ice creams, vanilla",
+  "nota": ""
+ },
+ {
+  "id": "gelatina",
+  "nombre": "Gelatina de sabor (de agua)",
+  "alias": [
+   "gelatina"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 60.0,
+   "prot": 1.2,
+   "carb": 14.2,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1/2 taza",
+   "g": 135
+  },
+  "estado": "listo",
+  "fdcId": 169596,
+  "descripcion_usda": "Gelatin desserts, dry mix, prepared with water",
+  "nota": ""
+ },
+ {
+  "id": "pan_dulce",
+  "nombre": "Pan dulce (concha y similares)",
+  "alias": [
+   "concha",
+   "pan dulce"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 367.0,
+   "prot": 9.4,
+   "carb": 56.4,
+   "grasa": 11.6,
+   "fibra": 2.3
+  },
+  "porcion": {
+   "nombre": "1 pieza",
+   "g": 63
+  },
+  "estado": "listo",
+  "fdcId": 167935,
+  "descripcion_usda": "Bread, pan dulce, sweet yeast bread",
+  "nota": ""
+ },
+ {
+  "id": "dona_glaseada",
+  "nombre": "Dona glaseada",
+  "alias": [
+   "dona"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 421.0,
+   "prot": 6.1,
+   "carb": 47.9,
+   "grasa": 22.7,
+   "fibra": 2.1
+  },
+  "porcion": {
+   "nombre": "1 dona mediana",
+   "g": 64
+  },
+  "estado": "listo",
+  "fdcId": 172758,
+  "descripcion_usda": "Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)",
+  "nota": ""
+ },
+ {
+  "id": "galletas_marias",
+  "nombre": "Galletas tipo María / animalitos",
+  "alias": [
+   "marías",
+   "galletas de animalitos"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 446.0,
+   "prot": 6.9,
+   "carb": 74.1,
+   "grasa": 13.8,
+   "fibra": 1.1
+  },
+  "porcion": {
+   "nombre": "5 galletas",
+   "g": 25
+  },
+  "estado": "listo",
+  "fdcId": 168014,
+  "descripcion_usda": "Cookies, animal crackers (includes arrowroot, tea biscuits)",
+  "nota": "Aproximación: USDA «animal crackers (incluye tea biscuits)»."
+ },
+ {
+  "id": "galletas_chispas",
+  "nombre": "Galletas con chispas de chocolate",
+  "alias": [
+   "chokis",
+   "galletas"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 492.0,
+   "prot": 5.1,
+   "carb": 65.4,
+   "grasa": 24.7,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "2 galletas",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 172716,
+  "descripcion_usda": "Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",
+  "nota": ""
+ },
+ {
+  "id": "galletas_sandwich_chocolate",
+  "nombre": "Galletas sándwich de chocolate con crema",
+  "alias": [
+   "oreo",
+   "galletas"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 464.0,
+   "prot": 5.2,
+   "carb": 71.0,
+   "grasa": 19.1,
+   "fibra": 2.9
+  },
+  "porcion": {
+   "nombre": "3 galletas",
+   "g": 36
+  },
+  "estado": "listo",
+  "fdcId": 172718,
+  "descripcion_usda": "Cookies, chocolate sandwich, with creme filling, regular",
+  "nota": ""
+ },
+ {
+  "id": "pastel_chocolate",
+  "nombre": "Pastel de chocolate con betún",
+  "alias": [
+   "pastel",
+   "pay"
+  ],
+  "grupo": "azucar",
+  "por100": {
+   "kcal": 389.0,
+   "prot": 3.5,
+   "carb": 52.8,
+   "grasa": 20.1,
+   "fibra": 2.2
+  },
+  "porcion": {
+   "nombre": "1 rebanada (1/12 de pastel)",
+   "g": 138
+  },
+  "estado": "listo",
+  "fdcId": 174934,
+  "descripcion_usda": "Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery",
+  "nota": ""
+ },
+ {
+  "id": "refresco_cola",
+  "nombre": "Refresco de cola",
+  "alias": [
+   "coca",
+   "refresco"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 42.0,
+   "prot": 0.0,
+   "carb": 10.4,
+   "grasa": 0.2,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata (355 ml)",
+   "g": 370
+  },
+  "estado": "listo",
+  "fdcId": 174852,
+  "descripcion_usda": "Beverages, carbonated, cola, regular",
+  "nota": ""
+ },
+ {
+  "id": "refresco_lima_limon",
+  "nombre": "Refresco de lima-limón",
+  "alias": [
+   "sprite",
+   "7up",
+   "refresco"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 41.0,
+   "prot": 0.1,
+   "carb": 10.4,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata (355 ml)",
+   "g": 368
+  },
+  "estado": "listo",
+  "fdcId": 173205,
+  "descripcion_usda": "Beverages, carbonated, lemon-lime soda, no caffeine",
+  "nota": ""
+ },
+ {
+  "id": "refresco_cola_light",
+  "nombre": "Refresco de cola sin azúcar",
+  "alias": [
+   "coca light",
+   "coca zero",
+   "refresco"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 2.0,
+   "prot": 0.1,
+   "carb": 0.3,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata (355 ml)",
+   "g": 355
+  },
+  "estado": "listo",
+  "fdcId": 175099,
+  "descripcion_usda": "Beverages, carbonated, low calorie, cola or pepper-type, with aspartame, contains caffeine",
+  "nota": ""
+ },
+ {
+  "id": "jugo_naranja_natural",
+  "nombre": "Jugo de naranja natural",
+  "alias": [
+   "jugo"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 45.0,
+   "prot": 0.7,
+   "carb": 10.4,
+   "grasa": 0.2,
+   "fibra": 0.2
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 248
+  },
+  "estado": "listo",
+  "fdcId": 169098,
+  "descripcion_usda": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+  "nota": ""
+ },
+ {
+  "id": "jugo_naranja_envasado",
+  "nombre": "Jugo de naranja envasado",
+  "alias": [
+   "jugo",
+   "jumex"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 49.0,
+   "prot": 0.7,
+   "carb": 11.5,
+   "grasa": 0.1,
+   "fibra": 0.3
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 249
+  },
+  "estado": "listo",
+  "fdcId": 169100,
+  "descripcion_usda": "Orange juice, chilled, includes from concentrate",
+  "nota": ""
+ },
+ {
+  "id": "jugo_manzana",
+  "nombre": "Jugo de manzana",
+  "alias": [
+   "jugo"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 46.0,
+   "prot": 0.1,
+   "carb": 11.3,
+   "grasa": 0.1,
+   "fibra": 0.2
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 248
+  },
+  "estado": "listo",
+  "fdcId": 173933,
+  "descripcion_usda": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
+  "nota": ""
+ },
+ {
+  "id": "cerveza",
+  "nombre": "Cerveza",
+  "alias": [
+   "cerveza",
+   "chela"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 43.0,
+   "prot": 0.5,
+   "carb": 3.5,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata o botella (355 ml)",
+   "g": 356
+  },
+  "estado": "listo",
+  "fdcId": 168746,
+  "descripcion_usda": "Alcoholic beverage, beer, regular, all",
+  "nota": ""
+ },
+ {
+  "id": "cerveza_light",
+  "nombre": "Cerveza light",
+  "alias": [
+   "cerveza",
+   "chela"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 29.0,
+   "prot": 0.2,
+   "carb": 1.6,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata o botella (355 ml)",
+   "g": 354
+  },
+  "estado": "listo",
+  "fdcId": 168749,
+  "descripcion_usda": "Alcoholic beverage, beer, light",
+  "nota": ""
+ },
+ {
+  "id": "vino_tinto",
+  "nombre": "Vino tinto",
+  "alias": [
+   "vino"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 85.0,
+   "prot": 0.1,
+   "carb": 2.6,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 copa (150 ml)",
+   "g": 147
+  },
+  "estado": "listo",
+  "fdcId": 173190,
+  "descripcion_usda": "Alcoholic beverage, wine, table, red",
+  "nota": ""
+ },
+ {
+  "id": "destilado",
+  "nombre": "Destilado 40 % (tequila, ron, vodka, whisky)",
+  "alias": [
+   "tequila",
+   "ron",
+   "vodka",
+   "whisky",
+   "mezcal"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 231.0,
+   "prot": 0.0,
+   "carb": 0.0,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 caballito (44 ml)",
+   "g": 42
+  },
+  "estado": "listo",
+  "fdcId": 174815,
+  "descripcion_usda": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+  "nota": "USDA no trae tequila solo; se usa «destilados, todos, 80 proof»."
+ },
+ {
+  "id": "cafe",
+  "nombre": "Café negro",
+  "alias": [
+   "café",
+   "americano"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 1.0,
+   "prot": 0.1,
+   "carb": 0.0,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 taza (240 ml)",
+   "g": 237
+  },
+  "estado": "listo",
+  "fdcId": 171890,
+  "descripcion_usda": "Beverages, coffee, brewed, prepared with tap water",
+  "nota": ""
+ },
+ {
+  "id": "bebida_deportiva",
+  "nombre": "Bebida deportiva",
+  "alias": [
+   "powerade",
+   "gatorade",
+   "suero deportivo"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 32.0,
+   "prot": 0.0,
+   "carb": 7.8,
+   "grasa": 0.1,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 botella (600 ml)",
+   "g": 620
+  },
+  "estado": "listo",
+  "fdcId": 175108,
+  "descripcion_usda": "Beverages, COCA-COLA, POWERADE, lemon-lime flavored, ready-to-drink",
+  "nota": "Registro USDA de marca (Powerade lima-limón)."
+ },
+ {
+  "id": "bebida_energetica",
+  "nombre": "Bebida energética",
+  "alias": [
+   "energética",
+   "monster",
+   "red bull"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 45.0,
+   "prot": 0.0,
+   "carb": 11.3,
+   "grasa": 0.0,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 lata chica (240 ml)",
+   "g": 240
+  },
+  "estado": "listo",
+  "fdcId": 174108,
+  "descripcion_usda": "Beverages,  Energy drink, Citrus",
+  "nota": ""
+ },
+ {
+  "id": "horchata",
+  "nombre": "Agua de horchata",
+  "alias": [
+   "horchata",
+   "agua fresca"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 54.0,
+   "prot": 0.5,
+   "carb": 11.5,
+   "grasa": 0.7,
+   "fibra": 0.0
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 228
+  },
+  "estado": "listo",
+  "fdcId": 171941,
+  "descripcion_usda": "Beverages, Horchata, as served in restaurant",
+  "nota": ""
+ },
+ {
+  "id": "bebida_soya",
+  "nombre": "Bebida de soya natural",
+  "alias": [
+   "leche de soya"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 41.0,
+   "prot": 2.9,
+   "carb": 3.3,
+   "grasa": 1.6,
+   "fibra": 0.4
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 243
+  },
+  "estado": "listo",
+  "fdcId": 175218,
+  "descripcion_usda": "SILK Plain, soymilk",
+  "nota": "Registro USDA de marca (Silk)."
+ },
+ {
+  "id": "bebida_almendra",
+  "nombre": "Bebida de almendra sin azúcar",
+  "alias": [
+   "leche de almendra"
+  ],
+  "grupo": "bebida",
+  "por100": {
+   "kcal": 15.0,
+   "prot": 0.4,
+   "carb": 1.3,
+   "grasa": 1.0,
+   "fibra": 0.2
+  },
+  "porcion": {
+   "nombre": "1 vaso (240 ml)",
+   "g": 262
+  },
+  "estado": "listo",
+  "fdcId": 174832,
+  "descripcion_usda": "Beverages, almond milk, unsweetened, shelf stable",
+  "nota": ""
+ },
+ {
+  "id": "pizza_queso",
+  "nombre": "Pizza de queso",
+  "alias": [
+   "pizza"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 266.0,
+   "prot": 11.4,
+   "carb": 33.3,
+   "grasa": 9.7,
+   "fibra": 2.3
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 107
+  },
+  "estado": "listo",
+  "fdcId": 173292,
+  "descripcion_usda": "Fast Food, Pizza Chain, 14\" pizza, cheese topping, regular crust",
+  "nota": ""
+ },
+ {
+  "id": "pizza_pepperoni",
+  "nombre": "Pizza de pepperoni",
+  "alias": [
+   "pizza"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 282.0,
+   "prot": 11.7,
+   "carb": 32.0,
+   "grasa": 11.9,
+   "fibra": 2.3
+  },
+  "porcion": {
+   "nombre": "1 rebanada",
+   "g": 111
+  },
+  "estado": "listo",
+  "fdcId": 173295,
+  "descripcion_usda": "Fast Food, Pizza Chain, 14\" pizza, pepperoni topping, regular crust",
+  "nota": ""
+ },
+ {
+  "id": "hamburguesa_sencilla",
+  "nombre": "Hamburguesa sencilla con condimentos",
+  "alias": [
+   "hamburguesa"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 263.0,
+   "prot": 13.3,
+   "carb": 29.6,
+   "grasa": 10.2,
+   "fibra": 1.8
+  },
+  "porcion": {
+   "nombre": "1 hamburguesa",
+   "g": 97
+  },
+  "estado": "listo",
+  "fdcId": 170694,
+  "descripcion_usda": "Fast foods, hamburger; single, regular patty; with condiments",
+  "nota": ""
+ },
+ {
+  "id": "hamburguesa_queso",
+  "nombre": "Hamburguesa con queso, sencilla",
+  "alias": [
+   "hamburguesa"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 308.0,
+   "prot": 16.5,
+   "carb": 28.0,
+   "grasa": 14.7,
+   "fibra": 2.0
+  },
+  "porcion": {
+   "nombre": "1 hamburguesa",
+   "g": 91
+  },
+  "estado": "listo",
+  "fdcId": 170690,
+  "descripcion_usda": "Fast foods, cheeseburger; single, regular patty; plain",
+  "nota": ""
+ },
+ {
+  "id": "taco_res",
+  "nombre": "Taco suave de res con queso y lechuga",
+  "alias": [
+   "taco"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 206.0,
+   "prot": 9.2,
+   "carb": 20.2,
+   "grasa": 9.8,
+   "fibra": 2.9
+  },
+  "porcion": {
+   "nombre": "1 taco",
+   "g": 102
+  },
+  "estado": "listo",
+  "fdcId": 170763,
+  "descripcion_usda": "Fast foods, taco with beef, cheese and lettuce, soft",
+  "nota": ""
+ },
+ {
+  "id": "burrito_frijol_res",
+  "nombre": "Burrito de res y frijol",
+  "alias": [
+   "burrito"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 239.0,
+   "prot": 7.3,
+   "carb": 30.8,
+   "grasa": 9.6,
+   "fibra": 4.2
+  },
+  "porcion": {
+   "nombre": "1 burrito",
+   "g": 139
+  },
+  "estado": "listo",
+  "fdcId": 173335,
+  "descripcion_usda": "Burrito, beef and bean, frozen",
+  "nota": ""
+ },
+ {
+  "id": "quesadilla_queso",
+  "nombre": "Quesadilla de queso (restaurante)",
+  "alias": [
+   "quesadilla"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 368.0,
+   "prot": 15.9,
+   "carb": 24.1,
+   "grasa": 23.1,
+   "fibra": 1.7
+  },
+  "porcion": {
+   "nombre": "1 quesadilla",
+   "g": 194
+  },
+  "estado": "listo",
+  "fdcId": 169035,
+  "descripcion_usda": "Restaurant, Mexican, cheese quesadilla",
+  "nota": ""
+ },
+ {
+  "id": "enchilada_queso",
+  "nombre": "Enchilada de queso (restaurante)",
+  "alias": [
+   "enchiladas"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 273.0,
+   "prot": 11.2,
+   "carb": 15.4,
+   "grasa": 18.5,
+   "fibra": 1.9
+  },
+  "porcion": {
+   "nombre": "1 enchilada",
+   "g": 137
+  },
+  "estado": "listo",
+  "fdcId": 169855,
+  "descripcion_usda": "Restaurant, Mexican, cheese enchilada",
+  "nota": ""
+ },
+ {
+  "id": "tamal_cerdo",
+  "nombre": "Tamal de cerdo",
+  "alias": [
+   "tamal",
+   "tamales"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 174.0,
+   "prot": 7.3,
+   "carb": 15.8,
+   "grasa": 9.0,
+   "fibra": 2.4
+  },
+  "porcion": {
+   "nombre": "1 tamal",
+   "g": 142
+  },
+  "estado": "listo",
+  "fdcId": 168067,
+  "descripcion_usda": "Restaurant, Latino, tamale, pork",
+  "nota": ""
+ },
+ {
+  "id": "arroz_rojo",
+  "nombre": "Arroz rojo a la mexicana (restaurante)",
+  "alias": [
+   "arroz",
+   "arroz rojo"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 185.0,
+   "prot": 3.3,
+   "carb": 31.2,
+   "grasa": 5.3,
+   "fibra": 1.2
+  },
+  "porcion": {
+   "nombre": "1 taza",
+   "g": 116
+  },
+  "estado": "listo",
+  "fdcId": 167665,
+  "descripcion_usda": "Restaurant, Mexican, spanish rice",
+  "nota": ""
+ },
+ {
+  "id": "nachos_queso",
+  "nombre": "Nachos con queso",
+  "alias": [
+   "nachos"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 343.0,
+   "prot": 4.3,
+   "carb": 34.9,
+   "grasa": 21.5,
+   "fibra": 3.2
+  },
+  "porcion": {
+   "nombre": "1 porción",
+   "g": 80
+  },
+  "estado": "listo",
+  "fdcId": 170291,
+  "descripcion_usda": "Fast foods, nachos, with cheese",
+  "nota": ""
+ },
+ {
+  "id": "papas_francesa",
+  "nombre": "Papas a la francesa",
+  "alias": [
+   "papas fritas",
+   "papas a la francesa"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 312.0,
+   "prot": 3.4,
+   "carb": 41.4,
+   "grasa": 14.7,
+   "fibra": 3.8
+  },
+  "porcion": {
+   "nombre": "1 porción mediana",
+   "g": 117
+  },
+  "estado": "listo",
+  "fdcId": 170698,
+  "descripcion_usda": "Fast foods, potato, french fried in vegetable oil",
+  "nota": ""
+ },
+ {
+  "id": "papas_fritas_bolsa",
+  "nombre": "Papas fritas de bolsa",
+  "alias": [
+   "sabritas",
+   "papitas"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 532.0,
+   "prot": 6.4,
+   "carb": 53.8,
+   "grasa": 34.0,
+   "fibra": 3.1
+  },
+  "porcion": {
+   "nombre": "1 bolsita",
+   "g": 28
+  },
+  "estado": "listo",
+  "fdcId": 169677,
+  "descripcion_usda": "Snacks, potato chips, plain, salted",
+  "nota": ""
+ },
+ {
+  "id": "frituras_maiz_queso",
+  "nombre": "Frituras de maíz con queso",
+  "alias": [
+   "cheetos",
+   "frituras"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 567.0,
+   "prot": 5.5,
+   "carb": 54.5,
+   "grasa": 36.5,
+   "fibra": 0.8
+  },
+  "porcion": {
+   "nombre": "1 bolsita",
+   "g": 28.4
+  },
+  "estado": "listo",
+  "fdcId": 167949,
+  "descripcion_usda": "Snacks, corn-based, extruded, puffs or twists, cheese-flavor",
+  "nota": ""
+ },
+ {
+  "id": "nuggets_pollo",
+  "nombre": "Nuggets de pollo",
+  "alias": [
+   "nuggets",
+   "pollo empanizado"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 307.0,
+   "prot": 15.9,
+   "carb": 14.9,
+   "grasa": 20.4,
+   "fibra": 0.9
+  },
+  "porcion": {
+   "nombre": "6 piezas",
+   "g": 96
+  },
+  "estado": "listo",
+  "fdcId": 170718,
+  "descripcion_usda": "Fast foods, chicken, breaded and fried, boneless pieces, plain",
+  "nota": ""
+ },
+ {
+  "id": "sopa_instantanea",
+  "nombre": "Sopa instantánea tipo ramen (seca)",
+  "alias": [
+   "maruchan",
+   "sopa instantánea"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 440.0,
+   "prot": 10.2,
+   "carb": 60.3,
+   "grasa": 17.6,
+   "fibra": 2.9
+  },
+  "porcion": {
+   "nombre": "1 paquete",
+   "g": 81
+  },
+  "estado": "crudo",
+  "fdcId": 171177,
+  "descripcion_usda": "Soup, ramen noodle, any flavor, dry",
+  "nota": ""
+ },
+ {
+  "id": "salsa_roja",
+  "nombre": "Salsa roja (mexicana, de frasco)",
+  "alias": [
+   "salsa",
+   "pico de gallo"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 29.0,
+   "prot": 1.5,
+   "carb": 6.6,
+   "grasa": 0.2,
+   "fibra": 1.9
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 36
+  },
+  "estado": "listo",
+  "fdcId": 174524,
+  "descripcion_usda": "Sauce, salsa, ready-to-serve",
+  "nota": ""
+ },
+ {
+  "id": "salsa_verde",
+  "nombre": "Salsa verde",
+  "alias": [
+   "salsa"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 38.0,
+   "prot": 1.1,
+   "carb": 6.4,
+   "grasa": 0.9,
+   "fibra": 1.9
+  },
+  "porcion": {
+   "nombre": "2 cucharadas",
+   "g": 30
+  },
+  "estado": "listo",
+  "fdcId": 171824,
+  "descripcion_usda": "Sauce, salsa, verde, ready-to-serve",
+  "nota": ""
+ },
+ {
+  "id": "salsa_picante",
+  "nombre": "Salsa picante embotellada",
+  "alias": [
+   "valentina",
+   "tabasco",
+   "salsa"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 11.0,
+   "prot": 0.5,
+   "carb": 1.8,
+   "grasa": 0.4,
+   "fibra": 0.3
+  },
+  "porcion": {
+   "nombre": "1 cucharadita",
+   "g": 4.7
+  },
+  "estado": "listo",
+  "fdcId": 174527,
+  "descripcion_usda": "Sauce, ready-to-serve, pepper or hot",
+  "nota": ""
+ },
+ {
+  "id": "salsa_soya",
+  "nombre": "Salsa de soya",
+  "alias": [
+   "soya"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 53.0,
+   "prot": 8.1,
+   "carb": 4.9,
+   "grasa": 0.6,
+   "fibra": 0.8
+  },
+  "porcion": {
+   "nombre": "1 cucharada",
+   "g": 16
+  },
+  "estado": "listo",
+  "fdcId": 174277,
+  "descripcion_usda": "Soy sauce made from soy and wheat (shoyu)",
+  "nota": ""
+ },
+ {
+  "id": "mostaza",
+  "nombre": "Mostaza",
+  "alias": [
+   "mostaza"
+  ],
+  "grupo": "preparado",
+  "por100": {
+   "kcal": 60.0,
+   "prot": 3.7,
+   "carb": 5.8,
+   "grasa": 3.3,
+   "fibra": 4.0
+  },
+  "porcion": {
+   "nombre": "1 cucharadita",
+   "g": 5
+  },
+  "estado": "listo",
+  "fdcId": 172234,
+  "descripcion_usda": "Mustard, prepared, yellow",
+  "nota": ""
+ },
+ {
+  "id": "proteina_suero",
+  "nombre": "Proteína de suero en polvo (whey)",
+  "alias": [
+   "whey",
+   "proteína",
+   "proteína en polvo"
+  ],
+  "grupo": "suplemento",
+  "por100": {
+   "kcal": 352.0,
+   "prot": 78.1,
+   "carb": 6.2,
+   "grasa": 1.6,
+   "fibra": 3.1
+  },
+  "porcion": {
+   "nombre": "1 scoop (1/3 taza)",
+   "g": 32
+  },
+  "estado": "listo",
+  "fdcId": 173180,
+  "descripcion_usda": "Beverages, Protein powder whey based",
+  "nota": "Registro genérico de USDA; cada marca cambia: revisar etiqueta."
+ },
+ {
+  "id": "proteina_soya",
+  "nombre": "Proteína de soya en polvo",
+  "alias": [
+   "proteína vegetal"
+  ],
+  "grupo": "suplemento",
+  "por100": {
+   "kcal": 388.0,
+   "prot": 55.6,
+   "carb": 28.9,
+   "grasa": 5.6,
+   "fibra": 6.7
+  },
+  "porcion": {
+   "nombre": "1 scoop",
+   "g": 45
+  },
+  "estado": "listo",
+  "fdcId": 173181,
+  "descripcion_usda": "Beverages, Protein powder soy based",
+  "nota": ""
+ },
+ {
+  "id": "barra_proteina",
+  "nombre": "Barra de proteína",
+  "alias": [
+   "barra",
+   "barrita"
+  ],
+  "grupo": "suplemento",
+  "por100": {
+   "kcal": 412.0,
+   "prot": 30.3,
+   "carb": 38.4,
+   "grasa": 15.2,
+   "fibra": 7.3
+  },
+  "porcion": {
+   "nombre": "1 barra",
+   "g": 53
+  },
+  "estado": "listo",
+  "fdcId": 173158,
+  "descripcion_usda": "Formulated Bar, SOUTH BEACH protein bar",
+  "nota": "Registro USDA de marca (South Beach)."
+ },
+ {
+  "id": "barra_energetica",
+  "nombre": "Barra energética",
+  "alias": [
+   "barra",
+   "power bar"
+  ],
+  "grupo": "suplemento",
+  "por100": {
+   "kcal": 363.0,
+   "prot": 14.2,
+   "carb": 69.6,
+   "grasa": 3.1,
+   "fibra": 5.7
+  },
+  "porcion": {
+   "nombre": "1 barra",
+   "g": 68
+  },
+  "estado": "listo",
+  "fdcId": 173137,
+  "descripcion_usda": "Formulated bar, POWER BAR, chocolate",
+  "nota": "Registro USDA de marca (PowerBar)."
+ },
+ {
+  "id": "barra_granola",
+  "nombre": "Barra de granola suave",
+  "alias": [
+   "barra",
+   "barrita de cereal"
+  ],
+  "grupo": "suplemento",
+  "por100": {
+   "kcal": 443.0,
+   "prot": 7.4,
+   "carb": 67.3,
+   "grasa": 17.2,
+   "fibra": 4.6
+  },
+  "porcion": {
+   "nombre": "1 barra",
+   "g": 28
+  },
+  "estado": "listo",
+  "fdcId": 167954,
+  "descripcion_usda": "Snacks, granola bars, soft, uncoated, plain",
+  "nota": ""
+ }
+]

@@ -1,0 +1,2642 @@
+{
+ "sentadilla_barra": {
+  "ajuste": [
+   "Ganchos entre medio pecho y un poco debajo del hombro: sacas la barra estirando las piernas, sin pararte de puntas.",
+   "Pon los seguros del rack antes de cargar; si tu rack no tiene, pide un ayudante (NASM).",
+   "Seguros un poco abajo de donde queda la barra en tu punto más bajo. Compruébalo con la barra sola.",
+   "Discos parejos en los dos lados y collarines puestos."
+  ],
+  "agarre": [
+   "Agarre cerrado (pulgar rodeando la barra), palmas al frente, manos un poco más abiertas que los hombros.",
+   "Barra alta: sobre los trapecios, en la base del cuello. Barra baja: sobre los deltoides traseros, manos más abiertas.",
+   "Sube los codos para formar una repisa con la espalda alta y los hombros.",
+   "Para empezar usa barra alta: tronco más erguido y más cuádriceps. La baja inclina más y carga cadera y espalda."
+  ],
+  "postura": [
+   "Pecho arriba, omóplatos juntos, vista al frente o apenas arriba.",
+   "Sal con uno o dos pasos atrás. Pies parejos al ancho de hombros o un poco más.",
+   "Puntas apenas afuera, de 0 a unos 20°. Evita pies muy abiertos con puntas rectas, o juntos con puntas muy abiertas.",
+   "Talones siempre en el piso; rodillas en la línea del segundo dedo del pie, sin irse adentro."
+  ],
+  "recorrido": [
+   "Empieza llevando la cadera atrás; cadera y rodillas se doblan al mismo ritmo. Baja lento.",
+   "Baja al menos hasta muslos paralelos al piso; más abajo (cadera bajo la rodilla) sólo si la espalda sigue recta.",
+   "Las rodillas pueden pasar un poco la punta del pie; frenarlas manda la carga a cadera y espalda baja.",
+   "Sube con cadera y hombros al mismo tiempo. Al terminar camina al frente y baja la barra a los ganchos."
+  ],
+  "respiracion": "Toma aire y aprieta el abdomen antes de bajar; suelta al subir. ACE pide no aguantar el aire; NASM y Myer sí lo sostienen con carga.",
+  "claves": [
+   "Pecho arriba, codos arriba.",
+   "Rodillas hacia las puntas.",
+   "Empuja el piso con todo el pie."
+  ],
+  "seguridad": [
+   "Con peso exigente usa seguros o ayudante, y avisa si no vas a completar la repetición.",
+   "Si se despegan los talones o se redondea la espalda baja, hasta ahí llega tu profundidad de hoy.",
+   "No rebotes ni aflojes el tronco en el fondo."
+  ],
+  "foto": {
+   "pos1": "Standing upright inside a power rack, barbell resting on upper trapezius at base of neck, hands just outside shoulders, elbows under the bar, feet shoulder-width, toes turned out slightly, chest up",
+   "pos2": "Bottom of squat: thighs parallel to floor or hip crease just below top of knee, heels flat, knees tracking over second toe, torso roughly parallel to shins, flat back, safety pins just below bar",
+   "musculos": "quadriceps, gluteus maximus, adductors, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Back Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, 2020, 1-RM Squat Assessment Protocol (PDF leído 2026-12-11)",
+    "url": "https://contentcdn.eacefitness.com/assets/certification/ace-answers/forms/pt/39_1-RM_Squat_Assessment_Protocol.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Myer et al., 2014, The back squat: a proposed assessment of functional deficits and technical factors, Strength Cond J (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lorenzetti et al., 2018, How to squat? Stance widths and foot placement angles, BMC Sports Sci Med Rehabil (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050697/",
+    "marca": "L"
+   },
+   {
+    "cita": "Glassbrook et al., 2017, High-bar vs low-bar back-squat review, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28570490/",
+    "marca": "R"
+   },
+   {
+    "cita": "Fry, Smith y Schilling, 2003, Effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14636100/",
+    "marca": "R"
+   },
+   {
+    "cita": "Kubo, Ikebukuro y Yata, 2019, Squat training with different depths on lower limb muscle volumes, Eur J Appl Physiol (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+    "marca": "R"
+   },
+   {
+    "cita": "Hartmann, Wirth y Klusemann, 2013, Load on the knee joint and vertebral column with changes in squatting depth, Sports Med (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23821469/",
+    "marca": "R"
+   },
+   {
+    "cita": "Rogue Fitness, How to Use a Rogue Rack Safely & Effectively (sólo resultado de buscador; el sitio no abrió)",
+    "url": "https://www.roguefitness.com/ca/theindex/gear-how-tos/how-to-use-a-rogue-rack-safely-effectively",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta de los seguros: sólo la vi en resultados de buscador (guía de Rogue, no abrió). NASM sólo dice «altura apropiada».",
+   "Ancho exacto de manos según la movilidad de tus hombros."
+  ],
+  "corregir": [
+   "«Seguros apenas abajo de tu punto más bajo»: práctica común, pero sin fuente leída; conviene añadir «pruébalo con la barra sola»."
+  ]
+ },
+ "sentadilla_frontal": {
+  "ajuste": [
+   "Ganchos entre medio pecho y un poco debajo del hombro; seguros puestos igual que en la sentadilla.",
+   "Entra bajo la barra con los pies parejos, sácala estirando las piernas y da uno o dos pasos atrás."
+  ],
+  "agarre": [
+   "Brazos paralelos: manos al ancho de hombros, barra sobre el frente de los hombros, codos doblados apuntando al frente.",
+   "Brazos cruzados: barra sobre el frente de hombros y clavículas, manos encima, brazos paralelos al piso.",
+   "En las dos formas los codos van altos todo el tiempo; si caen, la barra rueda al frente."
+  ],
+  "postura": [
+   "Pecho arriba, omóplatos juntos, cabeza apenas arriba.",
+   "Pies al ancho de hombros o un poco más, puntas apenas afuera.",
+   "Talones en el piso y rodillas alineadas sobre los pies."
+  ],
+  "recorrido": [
+   "Baja doblando cadera y rodillas, con la espalda plana en el mismo ángulo, hasta muslos paralelos al piso.",
+   "Sube con cadera y rodillas al mismo ritmo, codos altos.",
+   "Al terminar camina al frente y baja la barra a los ganchos."
+  ],
+  "respiracion": "Toma aire y aprieta el abdomen antes de bajar; suelta el aire al subir.",
+  "claves": [
+   "Codos arriba.",
+   "Pecho alto.",
+   "Talones pegados al piso."
+  ],
+  "seguridad": [
+   "No rebotes ni aflojes el tronco en el fondo.",
+   "Con peso exigente usa seguros o un ayudante en cada extremo de la barra."
+  ],
+  "foto": {
+   "pos1": "Standing with barbell racked across front deltoids and clavicles, elbows high, upper arms parallel to floor, fingertips under bar at shoulder width, feet shoulder-width, toes slightly out",
+   "pos2": "Bottom of front squat: thighs parallel to floor, torso upright, elbows still high, heels flat, knees over toes",
+   "musculos": "quadriceps, gluteus maximus, upper back erectors",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Front Squat (versión con mancuernas) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE, 2020, 1-RM Squat Assessment Protocol (PDF leído 2026-12-11)",
+    "url": "https://contentcdn.eacefitness.com/assets/certification/ace-answers/forms/pt/39_1-RM_Squat_Assessment_Protocol.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Variantes de agarre por falta de movilidad de muñeca (dos dedos, correas)."
+  ],
+  "corregir": []
+ },
+ "sentadilla_goblet": {
+  "ajuste": [
+   "Elige una mancuerna o pesa rusa que puedas subir al pecho sin jalón."
+  ],
+  "agarre": [
+   "Mancuerna vertical frente al pecho; las dos manos sostienen el disco de arriba, como una copa.",
+   "Codos pegados a las costillas."
+  ],
+  "postura": [
+   "Pies al ancho de cadera a hombros.",
+   "Espalda recta, pecho arriba, peso hacia los talones."
+  ],
+  "recorrido": [
+   "Baja hasta muslos paralelos al piso; más abajo (cadera bajo las rodillas) si tu movilidad lo permite.",
+   "Sube empujando el piso con los dos pies; el peso no se separa del pecho."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Peso pegado al pecho.",
+   "Pecho alto.",
+   "Rodillas hacia las puntas."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing, one dumbbell held vertically against the chest with both hands cupping the top head, elbows tucked to ribs, feet hip-to-shoulder width",
+   "pos2": "Deep squat with thighs at or below parallel, torso upright, dumbbell still touching chest, heels flat, knees out over toes",
+   "musculos": "quadriceps, gluteus maximus, core",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Goblet Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Goblet Squat (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/goblet-squat",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Codos por dentro de las rodillas» en el fondo: sólo lo vi en un resumen de buscador de un blog de ACE."
+  ],
+  "corregir": []
+ },
+ "sentadilla_peso_corporal": {
+  "ajuste": [],
+  "agarre": [
+   "Brazos a los lados, o al frente si te ayuda al equilibrio."
+  ],
+  "postura": [
+   "Pies un poco más abiertos que la cadera, puntas apenas afuera.",
+   "Omóplatos abajo y atrás, pecho abierto, abdomen firme.",
+   "Peso hacia los talones; pies planos, tobillos sin vencerse hacia adentro."
+  ],
+  "recorrido": [
+   "Cadera atrás y luego abajo; cadera y rodillas se doblan juntas.",
+   "Baja hasta muslos paralelos o casi. Detente si se despega el talón o se redondea el tronco.",
+   "Abajo: rodillas sobre el segundo dedo del pie; espinillas y tronco más o menos paralelos.",
+   "Sube empujando con los talones; cadera y tronco suben juntos."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Siéntate hacia atrás.",
+   "Rodillas hacia las puntas.",
+   "Talones pegados."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing tall, feet slightly wider than hips, toes slightly out, arms extended forward at shoulder height",
+   "pos2": "Squat with thighs parallel to floor, hips back, heels flat, knees over second toes, torso parallel to shins, arms forward",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Bodyweight Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "Myer et al., 2014, The back squat: a proposed assessment of functional deficits and technical factors, Strength Cond J (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "sentadilla_caja": {
+  "ajuste": [
+   "Banco o silla firme detrás de ti, que no se recorra (de preferencia contra la pared)."
+  ],
+  "agarre": [
+   "Brazos al frente para equilibrar."
+  ],
+  "postura": [
+   "Pies un poco más abiertos que la cadera, puntas apenas afuera.",
+   "Pecho arriba, abdomen firme, peso hacia los talones."
+  ],
+  "recorrido": [
+   "Cadera atrás y abajo, con control, hasta tocar el asiento. No te dejes caer.",
+   "Rodillas sobre el segundo dedo del pie al bajar y al subir.",
+   "Sube empujando con todo el pie; cadera y tronco suben juntos."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Toca y sube.",
+   "Baja lento.",
+   "Rodillas hacia las puntas."
+  ],
+  "seguridad": [
+   "Con molestia de rodilla, un asiento más alto (recorrido parcial) es una opción válida según NASM."
+  ],
+  "foto": {
+   "pos1": "Standing in front of a flat bench, feet slightly wider than hips, arms forward",
+   "pos2": "Hips lightly touching the bench, thighs near parallel, torso leaning slightly forward with flat back, heels flat, arms forward",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Bodyweight Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura del asiento para empezar y cómo bajarla.",
+   "Tocar apenas contra sentarse por completo: no hallé fuente que lo compare."
+  ],
+  "corregir": []
+ },
+ "sentadilla_smith": {
+  "ajuste": [
+   "Engancha la barra a una altura de la que salgas estirando las piernas: entre medio pecho y hombro.",
+   "Topes de seguridad a la misma altura en los dos lados, puestos antes de cargar.",
+   "Carga discos parejos. La barra sola pesa poco (unos 7 kg en Cybex); cambia según la marca."
+  ],
+  "agarre": [
+   "Agarre cerrado, manos un poco más abiertas que los hombros.",
+   "Para soltar: sube un poco la barra y gírala con las muñecas.",
+   "Para enganchar: gira hasta que el gancho abrace el perno por completo; hasta entonces suelta las manos."
+  ],
+  "postura": [
+   "Barra sobre los trapecios, pecho arriba, omóplatos juntos.",
+   "Pies al ancho de hombros o un poco más, puntas apenas afuera, talones planos."
+  ],
+  "recorrido": [
+   "Baja con control hasta muslos paralelos al piso, si la espalda sigue recta.",
+   "Sube suave; rodillas en la línea de los pies."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Topes primero.",
+   "Gira para soltar, gira para enganchar.",
+   "Talones pegados."
+  ],
+  "seguridad": [
+   "No empieces sin los topes puestos.",
+   "Comprueba el enganche antes de salir de debajo de la barra."
+  ],
+  "foto": {
+   "pos1": "Standing in a Smith machine, bar on upper trapezius, hands just outside shoulders, feet shoulder-width under or slightly ahead of the bar, safety stops set",
+   "pos2": "Squat with thighs parallel to floor, heels flat, back flat against the guided bar path, knees over toes",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, Plate Loaded Smith Press 16121 Owner's Manual (PDF leído 2026-12-11)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Strength/16121-999-4.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Qué tan adelante poner los pies respecto a la barra.",
+   "Altura exacta de los topes: el manual sólo dice «apropiada para el ejercicio»."
+  ],
+  "corregir": [
+   "«Pies un poco al frente de la barra» y «pies demasiado adelante carga la espalda baja»: sin fuente leída; marcar como no comprobado."
+  ]
+ },
+ "sentadilla_hack": {
+  "ajuste": [
+   "Carga discos parejos en los dos lados.",
+   "Antes de entrar, ubica las palancas de los topes del carro."
+  ],
+  "agarre": [
+   "Toma las agarraderas suave: sirven para estabilizarte y para girar los topes."
+  ],
+  "postura": [
+   "Espalda plana en el respaldo y hombros bajo las hombreras.",
+   "Pies firmes y completos sobre la plataforma."
+  ],
+  "recorrido": [
+   "Empuja para subir el carro y gira los topes a «libre».",
+   "Baja y sube suave, con hombros y espalda pegados a los cojines.",
+   "No trabes las rodillas al llegar arriba.",
+   "Con las piernas estiradas gira los topes a «trabado» y baja el carro sobre ellos."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Espalda pegada.",
+   "Todo el pie empuja.",
+   "Rodillas suaves arriba."
+  ],
+  "seguridad": [
+   "Nunca salgas de la máquina sin trabar los topes."
+  ],
+  "foto": {
+   "pos1": "In a hack squat machine, back and head against the pad, shoulders under shoulder pads, legs nearly straight, feet flat on the platform",
+   "pos2": "Knees bent to about 90 degrees or deeper, back still flat on the pad, heels flat on the platform",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, 2009, Plate Loaded Owner's Manual 55399 E: Hack Squat (página leída 2026-12-11)",
+    "url": "https://www.manualsdir.com/manuals/762632/cybex-5000-series-pl.html?page=69",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ancho y altura de los pies en la plataforma.",
+   "Profundidad recomendada en hack."
+  ],
+  "corregir": [
+   "«Pies al ancho de hombros a media plataforma» y «baja profundo»: el manual leído no lo especifica."
+  ]
+ },
+ "prensa_piernas": {
+  "ajuste": [
+   "Respaldo en la posición donde espalda baja y cadera queden pegadas al cojín con las rodillas dobladas.",
+   "Discos parejos en los dos lados.",
+   "Ubica las palancas de los seguros antes de sentarte. Algunas prensas traen además un tope de fondo ajustable."
+  ],
+  "agarre": [
+   "Manos en las agarraderas o en los lados del asiento todo el tiempo; no las sueltes al bajar.",
+   "Con las piernas estiradas gira los seguros para liberar el carro.",
+   "Al terminar: estira, gira los seguros a «trabado» y apoya el carro sobre ellos."
+  ],
+  "postura": [
+   "Pies planos al ancho de cadera a hombros, puntas apenas afuera, piernas paralelas.",
+   "Espalda baja, cadera y glúteos pegados a sus cojines de principio a fin.",
+   "Talones siempre en la plataforma; rodillas sin irse adentro ni afuera.",
+   "Pies más arriba o más abajo no cambió la fuerza en la rodilla en un estudio; elige lo cómodo."
+  ],
+  "recorrido": [
+   "Baja lento hasta muslos paralelos a la plataforma (rodilla cerca de 90°), o antes si el glúteo se despega.",
+   "Empuja hasta casi estirar; no trabes de golpe las rodillas.",
+   "No dejes que los muslos te aplasten las costillas."
+  ],
+  "respiracion": "Suelta el aire al empujar y toma aire al bajar.",
+  "claves": [
+   "Glúteo pegado.",
+   "Todo el pie empuja.",
+   "Rodillas suaves arriba."
+  ],
+  "seguridad": [
+   "Pon los seguros antes de quitar los pies.",
+   "Si la cadera se enrolla en el fondo, acorta el recorrido o sube el tope.",
+   "No bajes rápido el carro."
+  ],
+  "foto": {
+   "pos1": "Seated in a 45-degree leg press, back and hips flat on the pad, feet flat hip-to-shoulder width at mid platform, knees almost straight but not locked, hands on handles",
+   "pos2": "Knees bent about 90 degrees, thighs parallel to the platform, hips and lower back still in contact with the pad, heels flat",
+   "musculos": "quadriceps, gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Cybex, 2009, Plate Loaded Owner's Manual 55399 E: Leg Press (página leída 2026-12-11)",
+    "url": "https://www.manualsdir.com/manuals/762632/cybex-5000-series-pl.html?page=67",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Leg Press (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/leg-press",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Seated Leg Press (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Escamilla et al., 2001, Technique variations on knee biomechanics during the squat and leg press, Med Sci Sports Exerc (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11528346/",
+    "marca": "R"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Pies altos = glúteo, bajos = cuádriceps»: Escamilla 2001 no vio diferencia en fuerzas de rodilla; el efecto muscular no lo comprobé."
+  ],
+  "corregir": []
+ },
+ "prensa_horizontal_ej": {
+  "ajuste": [
+   "Asiento: que al iniciar las rodillas queden a unos 90° con los pies planos en la placa.",
+   "Respaldo en posición cómoda.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Toma las agarraderas suave, sólo para no moverte."
+  ],
+  "postura": [
+   "Espalda y cóccix planos contra el respaldo.",
+   "Pies planos al ancho de hombros, puntas al frente o apenas afuera.",
+   "Abdomen firme; la espalda baja no se mueve."
+  ],
+  "recorrido": [
+   "Empuja hasta estirar sin trabar las rodillas ni despegar el glúteo.",
+   "Regresa lento; que los muslos no aprieten las costillas."
+  ],
+  "respiracion": "Suelta el aire al empujar y toma aire al regresar.",
+  "claves": [
+   "Talones en la placa.",
+   "Rodillas suaves.",
+   "Espalda quieta."
+  ],
+  "seguridad": [
+   "No trabes las rodillas: los manuales de Cybex lo marcan como advertencia."
+  ],
+  "foto": {
+   "pos1": "Seated in a horizontal selectorized leg press, back flat on the pad, feet flat shoulder-width on the foot plate, knees bent 90 degrees, hands on side handles",
+   "pos2": "Legs extended with knees slightly soft, heels on the plate, back and hips still on the pad",
+   "musculos": "quadriceps, gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Seated Leg Press (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Cybex, VR1 Leg Press 13040 Owner's Manual (PDF leído 2026-12-11)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Strength/13040-999-4.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Regresa sin que choquen las placas»: práctica común; no aparece en las fuentes leídas."
+  ],
+  "corregir": []
+ },
+ "sentadilla_sumo_mancuerna": {
+  "ajuste": [
+   "Una mancuerna que puedas sostener con los brazos estirados sin encorvarte."
+  ],
+  "agarre": [
+   "Mancuerna vertical tomada con las dos manos, colgando entre las piernas con los brazos estirados."
+  ],
+  "postura": [
+   "Pies bien abiertos con puntas afuera unos 20°. Abierto con puntas rectas tiende a meter las rodillas.",
+   "Rodillas en la línea de las puntas; pies planos.",
+   "Espalda recta, pecho arriba."
+  ],
+  "recorrido": [
+   "Baja hasta muslos paralelos, o hasta donde la espalda siga recta.",
+   "Sube empujando el piso con todo el pie."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Rodillas afuera.",
+   "Pecho alto.",
+   "Talones pegados."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Wide stance about twice hip width, toes turned out 20-30 degrees, one dumbbell held vertically with both hands hanging between the legs, torso upright",
+   "pos2": "Wide squat with thighs parallel to floor, knees tracking over toes, dumbbell hanging straight down near the floor, chest up",
+   "musculos": "adductors, gluteus maximus, quadriceps",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "Lorenzetti et al., 2018, How to squat? Stance widths and foot placement angles, BMC Sports Sci Med Rehabil (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050697/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Goblet Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Bodyweight Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "No hallé una ficha de fuente seria para este ejercicio: se armó con la sentadilla (ACE) y el estudio de ancho de pies.",
+   "Forma de tomar la mancuerna."
+  ],
+  "corregir": []
+ },
+ "sentadilla_pared": {
+  "ajuste": [],
+  "agarre": [
+   "Brazos sueltos a los lados o cruzados al pecho."
+  ],
+  "postura": [
+   "Espalda plana contra la pared; camina los pies unos 60 cm al frente.",
+   "Pies al ancho de cadera a hombros.",
+   "Rodillas en la línea de las puntas, sin irse adentro. Abdomen firme."
+  ],
+  "recorrido": [
+   "Deslízate hasta que cadera, rodillas y tobillos queden cerca de 90°. Si empiezas, deja la cadera un poco más alta.",
+   "Empieza con 20 a 30 segundos; suma 5 a 10 s cuando puedas, hasta llegar a 1 minuto.",
+   "Para salir, empuja con los pies y sube."
+  ],
+  "respiracion": "Respira parejo todo el tiempo; no aguantes el aire.",
+  "claves": [
+   "Espalda pegada.",
+   "Respira.",
+   "Rodillas sobre los pies."
+  ],
+  "seguridad": [
+   "Con presión alta: no pujes ni aguantes el aire, y pide visto bueno médico para isométricos intensos.",
+   "Con dolor de rodilla quédate más arriba o cambia de ejercicio."
+  ],
+  "foto": {
+   "pos1": "Standing with back flat against a wall, feet about 60 cm in front of the wall, hip-to-shoulder width",
+   "pos2": "Wall sit: hips, knees and ankles at 90 degrees, thighs parallel to floor, back and head against the wall, arms relaxed at sides",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NASM (H. Cherry), 2022, Wall Sits: How Trainers Can Program This Isometric Staple (leído 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/blog/training/wall-sits",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Stability Ball Wall Squats (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/69/stability-ball-wall-squats/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Dónde poner las manos: NASM no lo dice; ACE (versión con pelota) las apoya en los muslos."
+  ],
+  "corregir": [
+   "«Mantén 20 a 40 segundos»: NASM sugiere iniciar con 20–30 s y progresar hasta 1 min.",
+   "Error «manos en los muslos»: no lo respaldan las fuentes leídas."
+  ]
+ },
+ "desplante_mancuernas": {
+  "ajuste": [],
+  "agarre": [
+   "Una mancuerna en cada mano, brazos colgando a los lados, palmas hacia el cuerpo.",
+   "Omóplatos abajo y atrás; no encojas los hombros."
+  ],
+  "postura": [
+   "De pie, pies al ancho de cadera.",
+   "Tronco erguido. ACE acepta una inclinación ligera desde la cadera con la espalda recta."
+  ],
+  "recorrido": [
+   "Paso largo al frente; el pie cae plano apuntando al frente y la rodilla queda sobre el pie.",
+   "Baja la cadera derecho hasta que la rodilla de atrás quede a 3–5 cm del piso.",
+   "El muslo de adelante queda cerca de paralelo al piso.",
+   "Empuja con la pierna de adelante y regresa en un solo paso."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al empujar de regreso.",
+  "claves": [
+   "Baja, no te avientes al frente.",
+   "Rodilla sobre el pie.",
+   "Un solo paso de regreso."
+  ],
+  "seguridad": [
+   "No golpees la rodilla de atrás contra el piso."
+  ],
+  "foto": {
+   "pos1": "Standing with feet hip-width, a dumbbell in each hand at the sides, palms facing the body",
+   "pos2": "Forward lunge: front thigh parallel to floor, front knee over front foot, rear knee 3-5 cm above floor, torso upright, dumbbells hanging at sides",
+   "musculos": "quadriceps, gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Lunge (mancuernas) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/363/lunge/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Forward Lunge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/94/forward-lunge/",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "desplante_caminando": {
+  "ajuste": [
+   "Elige un tramo recto, parejo y libre para caminar."
+  ],
+  "agarre": [
+   "Mancuernas colgando a los lados; ACE también las propone con codos a 90° pegados al cuerpo."
+  ],
+  "postura": [
+   "Pies al ancho de cadera; hombros abajo y atrás, abdomen firme.",
+   "El tronco no se mece a los lados."
+  ],
+  "recorrido": [
+   "Paso al frente apoyando primero el talón; baja la cadera derecho, no la empujes al frente.",
+   "Muslo de adelante cerca de paralelo; la rodilla de atrás baja hacia el talón de adelante sin golpear el piso.",
+   "Sube empujando con el pie de adelante y lleva la pierna de atrás directo al siguiente paso.",
+   "Si te tambaleas, haz una pausa de pie entre pasos."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir al siguiente paso.",
+  "claves": [
+   "Cadera abajo, no adelante.",
+   "Pasos parejos.",
+   "Sin prisa."
+  ],
+  "seguridad": [
+   "No golpees la rodilla de atrás contra el piso."
+  ],
+  "foto": {
+   "pos1": "Mid-stride standing tall on one leg, dumbbells at sides, trailing leg swinging forward",
+   "pos2": "Walking lunge bottom: front thigh parallel to floor, shin leaning slightly forward, rear knee just above floor, torso upright",
+   "musculos": "quadriceps, gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Walking Lunges with Twists (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/139/walking-lunges-with-twists/",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Lunge (mancuernas) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/363/lunge/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "desplante_atras": {
+  "ajuste": [],
+  "agarre": [
+   "Manos en la cintura o al frente para equilibrar."
+  ],
+  "postura": [
+   "Pies al ancho de cadera, pecho arriba."
+  ],
+  "recorrido": [
+   "Da un paso lento hacia atrás con una pierna.",
+   "Al apoyar ese pie, lleva la cadera atrás sobre la pierna de adelante y baja la rodilla de atrás hacia el piso.",
+   "Empuja con el pie de adelante y trae la pierna de atrás al frente para pararte."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Paso atrás, peso adelante.",
+   "Pecho arriba.",
+   "Baja con control."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing tall, feet hip-width, hands on hips",
+   "pos2": "Reverse lunge: rear foot stepped back on the ball of the foot, rear knee just above floor, front shin near vertical, front thigh parallel to floor, chest up",
+   "musculos": "gluteus maximus, quadriceps, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Reverse Lunge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Largo exacto del paso hacia atrás."
+  ],
+  "corregir": []
+ },
+ "sentadilla_bulgara": {
+  "ajuste": [
+   "Banco o cajón más o menos a la altura de tu rodilla, que no se mueva."
+  ],
+  "agarre": [
+   "Mancuernas colgando a los lados, o una sola vertical frente al pecho con los codos pegados a las costillas."
+  ],
+  "postura": [
+   "Empeine del pie de atrás sobre el banco, agujetas hacia abajo.",
+   "Pies separados al ancho de cadera (no en una sola línea) para no perder el equilibrio.",
+   "Tronco erguido y abdomen firme; el trabajo va en la pierna de adelante."
+  ],
+  "recorrido": [
+   "Baja la rodilla de atrás hacia el piso hasta que el muslo de adelante quede cerca de paralelo.",
+   "Antes de tocar el piso, empuja con el pie de adelante y sube.",
+   "Termina todas las repeticiones de un lado antes de cambiar."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Trabaja la de adelante.",
+   "Baja derecho.",
+   "Rodilla hacia la punta."
+  ],
+  "seguridad": [
+   "Rodilla de adelante sin irse hacia adentro."
+  ],
+  "foto": {
+   "pos1": "Split stance, top of rear foot resting on a knee-height bench behind, front foot flat, dumbbells at sides, torso upright",
+   "pos2": "Front thigh parallel to floor, rear knee just above floor, front knee over front foot, torso upright, dumbbells hanging",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Bulgarian Split Squat (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Bulgarian Split Squat (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Distancia exacta del pie de adelante al banco: las fichas leídas no la dan."
+  ],
+  "corregir": []
+ },
+ "subida_cajon": {
+  "ajuste": [
+   "Cajón de 30 a 46 cm, o de la altura que deje tu rodilla a 90° con el pie arriba.",
+   "Que no se resbale ni se mueva."
+  ],
+  "agarre": [
+   "Sin peso: manos libres. Con mancuernas: a los lados, palmas hacia adentro, hombros sin encoger."
+  ],
+  "postura": [
+   "Pies al ancho de cadera frente al cajón.",
+   "Todo el pie sobre el cajón; rodilla en línea con el segundo dedo.",
+   "Tronco erguido; una inclinación ligera al frente es normal."
+  ],
+  "recorrido": [
+   "Sube estirando cadera y rodilla de la pierna de arriba hasta pararte derecho; pausa.",
+   "Baja cargando el peso en esa misma pierna; apoya el otro pie a 30–46 cm del cajón.",
+   "NSCA: no te impulses con la pierna de abajo. ACE sí lo permite: es la versión más fácil."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Pie completo arriba.",
+   "Sube con la de arriba.",
+   "Baja lento."
+  ],
+  "seguridad": [
+   "Vigila que tobillo y rodilla no se venzan hacia adentro."
+  ],
+  "foto": {
+   "pos1": "Standing facing a 30-45 cm box, one whole foot planted on top, knee bent about 90 degrees, torso upright",
+   "pos2": "Standing fully upright on top of the box on the lead leg, hips and knee extended, trailing foot beside it",
+   "musculos": "gluteus maximus, quadriceps",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Step-up (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "desplante_smith": {
+  "ajuste": [
+   "Barra enganchada entre medio pecho y hombro.",
+   "Topes de seguridad a la misma altura en los dos lados, puestos antes de cargar."
+  ],
+  "agarre": [
+   "Manos un poco más abiertas que los hombros.",
+   "Sube y gira para soltar; gira hasta enganchar por completo antes de soltar las manos."
+  ],
+  "postura": [
+   "Barra sobre los trapecios, tronco erguido.",
+   "Un pie adelante, plano; el otro atrás, apoyado en la punta. Separados al ancho de cadera."
+  ],
+  "recorrido": [
+   "Baja derecho hasta que la rodilla de atrás quede a 3–5 cm del piso.",
+   "Rodilla de adelante sobre el pie, sin irse adentro.",
+   "Sube con la pierna de adelante. Engancha la barra antes de cambiar de pierna."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Topes primero.",
+   "Baja derecho.",
+   "Engancha y cambia."
+  ],
+  "seguridad": [
+   "No empieces sin los topes puestos."
+  ],
+  "foto": {
+   "pos1": "Split stance in a Smith machine, bar on upper trapezius, front foot flat, rear foot on the ball of the foot, torso upright",
+   "pos2": "Rear knee just above floor, front thigh parallel to floor, front knee over front foot, torso upright under the bar",
+   "musculos": "quadriceps, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, Plate Loaded Smith Press 16121 Owner's Manual (PDF leído 2026-12-11)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Strength/16121-999-4.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Reverse Lunge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/319/reverse-lunge/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Dónde poner los pies respecto a la barra en el Smith."
+  ],
+  "corregir": []
+ },
+ "desplante_lateral": {
+  "ajuste": [],
+  "agarre": [
+   "Manos donde te ayuden al equilibrio (al frente o en la cintura)."
+  ],
+  "postura": [
+   "Pies paralelos al ancho de cadera, apuntando al frente.",
+   "Abdomen firme, cabeza apenas arriba, peso hacia los talones."
+  ],
+  "recorrido": [
+   "Da un paso a un lado; los dos pies siguen apuntando al frente.",
+   "Al apoyar, lleva la cadera atrás y el peso sobre esa pierna hasta que la espinilla quede vertical.",
+   "Rodilla sobre el segundo dedo; la otra pierna casi estirada; los dos talones en el piso.",
+   "Empuja fuerte con esa pierna para regresar."
+  ],
+  "respiracion": "Toma aire al dar el paso y suéltalo al regresar.",
+  "claves": [
+   "Cadera atrás.",
+   "Espinilla vertical.",
+   "Talones en el piso."
+  ],
+  "seguridad": [
+   "Si el paso es demasiado ancho la rodilla se mete: acórtalo."
+  ],
+  "foto": {
+   "pos1": "Standing tall, feet hip-width and parallel, hands clasped in front of chest",
+   "pos2": "Side lunge: one leg stepped wide with knee bent, hips pushed back, shin vertical, knee over second toe, other leg straight, both feet flat and pointing forward",
+   "musculos": "gluteus maximus, adductors, quadriceps",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Side Lunge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "peso_muerto_hexagonal": {
+  "ajuste": [
+   "Discos parejos y collarines puestos."
+  ],
+  "agarre": [
+   "Manerales a los lados del cuerpo, palmas hacia adentro, brazos estirados."
+  ],
+  "postura": [
+   "Párate dentro del marco, al centro, pies entre ancho de cadera y de hombros.",
+   "Cadera atrás y abajo; espalda plana, pecho arriba, cabeza en línea con la columna."
+  ],
+  "recorrido": [
+   "Empuja el piso estirando cadera y rodillas a la vez; la cadera no sube antes que los hombros.",
+   "Termina de pie derecho, sin echarte atrás.",
+   "Baja con control doblando cadera y rodillas, con la espalda plana."
+  ],
+  "respiracion": "Toma aire y aprieta el abdomen antes de levantar; suelta el aire al subir.",
+  "claves": [
+   "Empuja el piso.",
+   "Pecho arriba.",
+   "Brazos como ganchos."
+  ],
+  "seguridad": [
+   "Carga menos la espalda baja y la cadera, y más la rodilla, que la barra recta (Swinton 2011).",
+   "Si la espalda se redondea, baja el peso."
+  ],
+  "foto": {
+   "pos1": "Standing inside a hexagonal trap bar, hips back and down, flat back, chest up, arms straight gripping the side handles, shins nearly vertical",
+   "pos2": "Standing fully upright inside the bar, hips and knees extended, arms straight at sides, shoulders back",
+   "musculos": "quadriceps, gluteus maximus, hamstrings, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Swinton et al., 2011, Straight and hexagonal barbell deadlifts, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21659894/",
+    "marca": "R"
+   },
+   {
+    "cita": "Camara et al., 2016, Deadlift with straight and hexagonal barbells: EMG and power, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26840440/",
+    "marca": "R"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Detalles propios de la hexagonal (manerales altos o bajos, altura de cadera): no hallé ficha técnica; usé la del peso muerto."
+  ],
+  "corregir": []
+ },
+ "extension_cuadriceps_ej": {
+  "ajuste": [
+   "Respaldo: muévelo hasta que el centro de tu rodilla quede alineado con el eje de giro (suele ir marcado).",
+   "Rodillo de la espinilla: justo arriba del tobillo.",
+   "Rango de inicio: que las rodillas queden dobladas cómodas, sin forzar.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Toma las agarraderas suave, sólo para no levantarte del asiento."
+  ],
+  "postura": [
+   "Espalda apoyada en el respaldo y cadera pegada al asiento."
+  ],
+  "recorrido": [
+   "Estira con movimiento suave hasta dejar las piernas rectas.",
+   "Baja lento y completo: en un estudio, la mitad de abajo del recorrido dio más crecimiento en zonas del muslo."
+  ],
+  "respiracion": "Suelta el aire al estirar y toma aire al bajar.",
+  "claves": [
+   "Rodilla en el eje.",
+   "Sube suave, baja lento.",
+   "Cadera pegada."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a leg extension machine, back against the pad, knee joint aligned with the machine pivot, shin pad just above the ankles, knees bent about 90-100 degrees, hands on handles",
+   "pos2": "Legs fully extended and horizontal, shin pad still just above the ankles, hips down on the seat",
+   "musculos": "quadriceps",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, 2009, Plate Loaded Owner's Manual 55399 E: Leg Extension (página leída 2026-12-11)",
+    "url": "https://www.manualsdir.com/manuals/762632/cybex-5000-series-pl.html?page=71",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Pedrosa et al., 2022, Partial range of motion training at long muscle lengths (knee extension), Eur J Sport Sci (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33977835/",
+    "marca": "R"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Respaldo reclinado trabaja más el recto femoral»: hoy no pude abrir la fuente.",
+   "«Corva al borde del asiento»: los manuales leídos sólo piden alinear la rodilla con el eje.",
+   "Señal práctica para saber si la rodilla quedó mal alineada (rodillo que se recorre): no viene en los manuales."
+  ],
+  "corregir": [
+   "«Rodillo sobre el tobillo» → justo arriba del tobillo (Cybex)."
+  ]
+ },
+ "empuje_trineo": {
+  "ajuste": [
+   "Carga ligera la primera vez.",
+   "Revisa que el carril esté libre de gente y objetos."
+  ],
+  "agarre": [
+   "Manos en los postes, brazos firmes."
+  ],
+  "postura": [
+   "Cuerpo inclinado al frente con la espalda recta. Entre más carga, más te inclinas."
+  ],
+  "recorrido": [
+   "Empuja con pasos seguidos hasta el final del tramo y descansa."
+  ],
+  "respiracion": "Respira seguido; no aguantes el aire durante todo el tramo.",
+  "claves": [
+   "Espalda recta.",
+   "Empuja el piso hacia atrás.",
+   "Pasos firmes."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Hands on the vertical posts of a loaded sled, arms firm, body leaning forward about 45 degrees in a straight line from head to rear heel, one knee driven forward",
+   "pos2": "Same forward lean mid-stride with the opposite leg driving, back flat, sled moving",
+   "musculos": "quadriceps, gluteus maximus, calves",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA Coach, Ice Hockey S&C Considerations: Sled Resisted Sprint Training (sólo resultado de buscador; el sitio no abrió)",
+    "url": "https://www.nsca.com/education/articles/nsca-coach/ice-hockey-strength-and-conditioning-considerations/",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Casi todo: ángulo del cuerpo («30 a 45°»), brazos estirados o doblados, largo de paso y metros por tramo sólo salen en blogs comerciales.",
+   "Respiración."
+  ],
+  "corregir": [
+   "«Pasos cortos y fuertes» y «tramos de 10 a 20 metros»: sin fuente leída; marcar como no comprobado."
+  ]
+ },
+ "peso_muerto": {
+  "ajuste": [
+   "Barra en el piso con discos parejos y collarines puestos."
+  ],
+  "agarre": [
+   "Manos un poco más abiertas que los hombros, por fuera de las rodillas, brazos estirados.",
+   "Agarre cerrado. Para empezar: las dos palmas hacia ti.",
+   "Mixto (una palma hacia ti y otra al frente) evita que ruede con peso alto; alterna la mano para no cargar disparejo."
+  ],
+  "postura": [
+   "Pies entre ancho de cadera y de hombros, puntas apenas afuera.",
+   "Barra sobre la mitad del pie, cerca de las espinillas (NASM, ACE). NSCA: a unos 3 cm, sobre la bola del pie.",
+   "Dobla cadera y rodillas hasta que las espinillas toquen la barra; hombros sobre la barra o apenas adelante.",
+   "Espalda plana, pecho arriba; cadera más baja que los hombros y más alta que las rodillas."
+  ],
+  "recorrido": [
+   "Quita la holgura: aprieta los dorsales como si quisieras doblar la barra hacia las espinillas.",
+   "Empuja el piso; cadera y hombros suben juntos y la barra sube pegada a espinillas y muslos.",
+   "Al pasar las rodillas lleva la cadera al frente; termina derecho, sin echarte atrás.",
+   "Baja por el mismo camino doblando cadera y rodillas, con la espalda plana."
+  ],
+  "respiracion": "Toma aire profundo y aprieta el abdomen antes de jalar; suelta el aire al subir.",
+  "claves": [
+   "Barra pegada.",
+   "Empuja el piso.",
+   "Pecho arriba."
+  ],
+  "seguridad": [
+   "Si la espalda baja se redondea, baja el peso.",
+   "Sin tirones: tensa primero, levanta después.",
+   "La cadera no debe subir antes que los hombros."
+  ],
+  "foto": {
+   "pos1": "Barbell on the floor over the mid-foot, shins touching the bar, feet hip-width, hands just outside the knees with arms straight, shoulders over or slightly ahead of the bar, flat back, hips above knees and below shoulders",
+   "pos2": "Standing fully upright with the bar against the upper thighs, hips and knees extended, shoulders back, no backward lean",
+   "musculos": "gluteus maximus, hamstrings, erector spinae, quadriceps, grip",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Barbell Deadlift (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/barbell-deadlift",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Deadlift (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Certified, dic 2024, Do It Better Series: The Deadlift (leído 2026-12-11)",
+    "url": "https://www.acefitness.org/continuing-education/certified/december-2024/8762/the-ace-do-it-better-series-the-deadlift/",
+    "marca": "L"
+   },
+   {
+    "cita": "Escamilla et al., 2000, 3-D analysis of sumo and conventional style deadlifts, Med Sci Sports Exerc (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Agarre de gancho y uso de correas: NASM sólo los menciona.",
+   "Altura de la barra con discos chicos."
+  ],
+  "corregir": []
+ },
+ "peso_muerto_rumano": {
+  "ajuste": [
+   "Toma la barra de un rack a la altura del muslo o la cintura; es mejor que levantarla del piso."
+  ],
+  "agarre": [
+   "Palmas hacia ti, manos al ancho de hombros o un poco más.",
+   "Brazos estirados; la barra descansa en el frente de los muslos."
+  ],
+  "postura": [
+   "Pies al ancho de cadera, puntas al frente.",
+   "Rodillas apenas dobladas y quietas durante todo el movimiento.",
+   "Pecho arriba, omóplatos abajo, cuello largo: mira al piso, no al espejo."
+  ],
+  "recorrido": [
+   "Empuja la cadera atrás y desliza la barra pegada a los muslos.",
+   "Baja hasta el estirón atrás del muslo: para la mayoría, a la rodilla; con más flexibilidad, a media espinilla.",
+   "Detente antes si la espalda empieza a redondearse.",
+   "Sube empujando los talones y llevando la cadera al frente, barra pegada."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Cadera atrás.",
+   "Barra pegada.",
+   "Rodillas quietas."
+  ],
+  "seguridad": [
+   "Manda la espalda recta, no la profundidad."
+  ],
+  "foto": {
+   "pos1": "Standing upright, barbell held at the front of the thighs with overhand shoulder-width grip, feet hip-width, knees slightly bent",
+   "pos2": "Hips pushed far back, torso hinged forward with flat back, bar just below the knees touching the shins, knees still slightly bent, neck neutral looking at the floor",
+   "musculos": "hamstrings, gluteus maximus, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Certified, may 2025, Do It Better Series: The Romanian Deadlift (leído 2026-12-11)",
+    "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, Romanian Deadlift (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Romanian Deadlift Barbell (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/romanian-deadlift-barbell",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "peso_muerto_rumano_mancuernas": {
+  "ajuste": [],
+  "agarre": [
+   "Una mancuerna en cada mano, brazos estirados, a los lados o al frente de los muslos.",
+   "Hombros atrás y abajo."
+  ],
+  "postura": [
+   "Pies al ancho de cadera.",
+   "Rodillas apenas dobladas; espalda neutra y abdomen firme."
+  ],
+  "recorrido": [
+   "Empuja la cadera atrás y baja las mancuernas pegadas a las piernas.",
+   "Baja hasta el estirón del femoral: de la rodilla a media espinilla, según tu flexibilidad.",
+   "Sube llevando la cadera al frente; NASM sugiere parar apenas antes de estirar del todo."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Cadera atrás.",
+   "Espalda recta.",
+   "Pesas pegadas."
+  ],
+  "seguridad": [
+   "Manda la espalda recta, no la profundidad."
+  ],
+  "foto": {
+   "pos1": "Standing upright, a dumbbell in each hand in front of the thighs, feet hip-width, knees slightly bent",
+   "pos2": "Hips pushed back, flat back hinged forward, dumbbells at mid-shin close to the legs, knees slightly bent, neck neutral",
+   "musculos": "hamstrings, gluteus maximus, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NASM Exercise Library, Dumbbell Romanian Deadlift (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Certified, may 2025, Do It Better Series: The Romanian Deadlift (leído 2026-12-11)",
+    "url": "https://www.acefitness.org/continuing-education/certified/may-2025/8865/the-ace-do-it-better-series-the-romanian-deadlift/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "peso_muerto_una_pierna": {
+  "ajuste": [],
+  "agarre": [
+   "Mancuerna en la mano contraria a la pierna de apoyo; brazo estirado, cuelga frente a esa pierna."
+  ],
+  "postura": [
+   "Rodilla de apoyo apenas doblada.",
+   "Espalda recta."
+  ],
+  "recorrido": [
+   "Inclínate desde la cadera de apoyo mientras la otra pierna se estira hacia atrás.",
+   "Apuntar hacia abajo la punta del pie de atrás ayuda al equilibrio.",
+   "Regresa empujando el piso y bajando la pierna de atrás.",
+   "Haz una pausa de equilibrio antes de la siguiente repetición."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Bisagra, no sentadilla.",
+   "Espalda recta.",
+   "Sin prisa."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing on the left leg with knee slightly bent, dumbbell in the right hand hanging in front of the left thigh",
+   "pos2": "Torso hinged forward near parallel to the floor, right leg extended straight behind in line with the torso, dumbbell hanging in front of the left shin, hips level, flat back",
+   "musculos": "hamstrings, gluteus maximus, gluteus medius",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Single-arm, Single-leg Romanian Dead Lift (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/127/single-arm-single-leg-romanian-dead-lift/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Cadera pareja, sin abrirla» y empezar sin peso o con apoyo: claves comunes; la ficha de ACE no las menciona."
+  ],
+  "corregir": []
+ },
+ "buenos_dias": {
+  "ajuste": [
+   "Ganchos del rack como en sentadilla (entre medio pecho y hombro).",
+   "Empieza con la barra sola o muy poco peso."
+  ],
+  "agarre": [
+   "Manos un poco más abiertas que los hombros; barra firme sobre la espalda alta y los hombros."
+  ],
+  "postura": [
+   "Pies al ancho de cadera.",
+   "Rodillas apenas dobladas; con más carga tienden a doblarse más.",
+   "Espalda neutra y abdomen firme."
+  ],
+  "recorrido": [
+   "Cadera atrás e inclina el tronco hasta el estirón del femoral: entre 45° y paralelo al piso.",
+   "Sube llevando la cadera al frente; NASM sugiere parar apenas antes de estirar del todo."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Cadera atrás.",
+   "Espalda neutra.",
+   "Poco peso."
+  ],
+  "seguridad": [
+   "Usa un peso con el que la espalda no cambie de forma."
+  ],
+  "foto": {
+   "pos1": "Standing upright with a barbell across the upper back, hands just outside shoulders, feet hip-width, knees slightly bent",
+   "pos2": "Hips pushed back, torso hinged forward 45-90 degrees with neutral spine, bar still on the upper back, knees slightly bent",
+   "musculos": "hamstrings, gluteus maximus, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "NASM Exercise Library, Good Mornings (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/good-mornings",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Vigotsky et al., 2015, Effects of load on good morning kinematics and EMG, PeerJ (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25653899/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE Exercise Library, Hip Hinge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/33/hip-hinge/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura de los seguros del rack para este ejercicio."
+  ],
+  "corregir": []
+ },
+ "curl_femoral_sentado_ej": {
+  "ajuste": [
+   "Respaldo: muévelo hasta que la rodilla quede en línea con el eje de giro (marca amarilla en Cybex).",
+   "Rodillo de la pierna: por detrás, justo arriba de los tobillos.",
+   "Cojín de muslos: bájalo hasta que descanse suave sobre los muslos.",
+   "Rango de inicio cómodo. Perno del peso hasta el fondo."
+  ],
+  "agarre": [
+   "Sujeta las agarraderas para no moverte."
+  ],
+  "postura": [
+   "Espalda pegada al respaldo.",
+   "Cadera quieta: no se levanta ni gira."
+  ],
+  "recorrido": [
+   "Dobla las rodillas llevando los talones hacia el glúteo, hasta unos 90° o más.",
+   "Regresa lento hasta casi estirar, sin soltar la tensión.",
+   "Sentado creció más el femoral que acostado en 12 semanas (+14 % contra +9 %)."
+  ],
+  "respiracion": "Suelta el aire al doblar y toma aire al regresar.",
+  "claves": [
+   "Rodilla en el eje.",
+   "Regresa lento.",
+   "Cadera quieta."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a leg curl machine, back against the pad, knees aligned with the machine pivot, thigh pad resting on the thighs, lower pad behind the legs just above the ankles, legs nearly straight",
+   "pos2": "Knees flexed past 90 degrees, heels pulled under the seat toward the glutes, thighs still held by the pad, back on the pad",
+   "musculos": "hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Seated Leg Curl (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/seated-leg-curl",
+    "marca": "L"
+   },
+   {
+    "cita": "Maeo et al., 2021, Greater hamstrings hypertrophy after training at long vs short muscle lengths, Med Sci Sports Exerc (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Lugar exacto del cojín sobre el muslo (qué tan cerca de la rodilla)."
+  ],
+  "corregir": [
+   "«Cojín firme sobre los muslos»: el manual Cybex dice que descanse suave."
+  ]
+ },
+ "curl_femoral_acostado_ej": {
+  "ajuste": [
+   "Acuéstate boca abajo con el centro de la rodilla alineado con el eje de giro de la palanca.",
+   "Rodillo en el tercio bajo de la pierna, arriba del tobillo; no sobre el talón.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Toma las agarraderas suave."
+  ],
+  "postura": [
+   "Cadera pegada al banco todo el tiempo.",
+   "Abdomen firme; la espalda baja no se arquea."
+  ],
+  "recorrido": [
+   "Sube los talones hacia el glúteo con control: pasa de 90° o hasta casi tocar.",
+   "Pausa breve y baja lento. NASM sugiere no estirar del todo para mantener la tensión."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Cadera pegada.",
+   "Talones al glúteo.",
+   "Baja lento."
+  ],
+  "seguridad": [
+   "Si la cadera se levanta o la espalda se arquea, el peso es demasiado."
+  ],
+  "foto": {
+   "pos1": "Lying face down on a leg curl machine, knees just off the pad edge aligned with the pivot, roller on the lower calves above the ankles, legs straight, hands on handles",
+   "pos2": "Knees flexed beyond 90 degrees with the roller near the glutes, hips flat on the bench, lower back not arched",
+   "musculos": "hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Lying Hamstrings Curl (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/153/lying-hamstrings-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Lying Leg Curl (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/lying-leg-curl",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Rodillas apenas fuera del banco»: las fuentes sólo piden alinear la rodilla con el eje."
+  ],
+  "corregir": [
+   "«Rodillo detrás del tobillo» → en el tercio bajo de la pierna, arriba del tobillo y sin pisar el talón (ACE, NASM)."
+  ]
+ },
+ "curl_femoral_pelota": {
+  "ajuste": [
+   "Pelota bien inflada sobre un tapete."
+  ],
+  "agarre": [
+   "Brazos abiertos a los lados, palmas hacia abajo, para equilibrio."
+  ],
+  "postura": [
+   "Boca arriba; pantorrillas y talones sobre la pelota, pies al ancho de cadera, puntas al techo.",
+   "Abdomen apretado, espalda baja hacia el piso."
+  ],
+  "recorrido": [
+   "Sube la cadera hasta alinear cadera, piernas y tronco; no más alto.",
+   "Jala los talones hacia la cadera: las plantas terminan sobre la pelota y la cadera sube un poco más.",
+   "Regresa lento a la posición inicial."
+  ],
+  "respiracion": "Suelta el aire al subir la cadera y al jalar; toma aire al regresar.",
+  "claves": [
+   "Cadera arriba.",
+   "Jala con los talones.",
+   "Abdomen firme."
+  ],
+  "seguridad": [
+   "No arquees la espalda baja al subir la cadera."
+  ],
+  "foto": {
+   "pos1": "Lying on back, heels and lower calves on top of a stability ball, legs straight, hips lifted so body is a straight line from shoulders to heels, arms out to the sides palms down",
+   "pos2": "Knees bent with soles of the feet on the ball pulled toward the hips, hips raised higher, torso in line with thighs",
+   "musculos": "hamstrings, gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Stability Ball Hamstring Curl (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/59/stability-ball-hamstring-curl/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Versión en casa con toalla en piso liso: no la respalda la fuente leída."
+  ],
+  "corregir": []
+ },
+ "curl_nordico": {
+  "ajuste": [
+   "Tapete bajo las rodillas.",
+   "Tobillos sujetos por un compañero o por un anclaje fijo que no se mueva."
+  ],
+  "agarre": [
+   "Brazos cruzados al pecho, o manos listas al frente para amortiguar."
+  ],
+  "postura": [
+   "De rodillas, cuerpo recto de rodillas a cabeza.",
+   "La cadera no se dobla."
+  ],
+  "recorrido": [
+   "Inclínate al frente lento, frenando con el femoral todo lo que puedas.",
+   "Cuando ya no aguantes, amortigua con las manos y empújate para regresar.",
+   "Poco basta: 2 series de 4 dieron la misma fuerza que mucho más volumen en 8 semanas."
+  ],
+  "respiracion": "Respira normal; no aguantes el aire durante la bajada.",
+  "claves": [
+   "Cuerpo como tabla.",
+   "Frena la caída.",
+   "Pocas y bien hechas."
+  ],
+  "seguridad": [
+   "Empieza con pocas repeticiones y sube poco a poco, como hicieron los estudios."
+  ],
+  "foto": {
+   "pos1": "Kneeling upright on a mat, body straight from knees to head, arms crossed on chest, ankles held down by a partner",
+   "pos2": "Body leaning forward about 45 degrees in a straight line from knees to head, hips not bent, hands ready in front of the chest to catch the floor",
+   "musculos": "hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Amundsen et al., 2022, High and Low Training Volume with the Nordic Hamstring Exercise, Transl Sports Med (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11022781/",
+    "marca": "L"
+   },
+   {
+    "cita": "Mjølsnes et al., 2004, Eccentric vs concentric hamstring strength training (Nordic), Scand J Med Sci Sports (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15387805/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Respiración y calentamiento previo: las fuentes leídas no los detallan."
+  ],
+  "corregir": []
+ },
+ "peso_muerto_sumo": {
+  "ajuste": [
+   "Barra en el piso con discos parejos y collarines."
+  ],
+  "agarre": [
+   "Manos por dentro de las piernas, más juntas que en el convencional, brazos estirados."
+  ],
+  "postura": [
+   "Pies muy abiertos con puntas afuera unos 40° (competidores medidos: unos 70 cm entre pies).",
+   "Tronco más vertical que en el convencional; espalda plana, pecho arriba.",
+   "Rodillas en la línea de las puntas."
+  ],
+  "recorrido": [
+   "Empuja el piso; cadera y hombros suben juntos y la barra sube pegada.",
+   "Termina de pie derecho, sin echarte atrás; baja con control.",
+   "La barra recorre 25 a 40 % menos que en el convencional."
+  ],
+  "respiracion": "Toma aire profundo y aprieta el abdomen antes de jalar; suelta el aire al subir.",
+  "claves": [
+   "Rodillas afuera.",
+   "Pecho arriba.",
+   "Barra pegada."
+  ],
+  "seguridad": [
+   "Si la espalda baja se redondea, baja el peso."
+  ],
+  "foto": {
+   "pos1": "Very wide stance with toes turned out about 40 degrees, shins near vertical, hands gripping the bar inside the knees at shoulder width, torso fairly upright, flat back, hips low",
+   "pos2": "Standing fully upright with wide stance, bar against upper thighs, hips and knees extended",
+   "musculos": "gluteus maximus, adductors, quadriceps, erector spinae",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "Escamilla et al., 2000, 3-D analysis of sumo and conventional style deadlifts, Med Sci Sports Exerc (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10912892/",
+    "marca": "R"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM (J. Mike), Guide to Squats and Deadlifts: Master the Fundamentals (PDF leído 2026-12-11)",
+    "url": "https://trainer.nasm.org/hubfs/NASM_Free%20Guide_Squats%20and%20Deadlifts.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ancho de pies ideal según tu cadera: el estudio sólo describe a competidores.",
+   "Posición de la barra respecto al pie en sumo."
+  ],
+  "corregir": []
+ },
+ "hip_thrust_barra": {
+  "ajuste": [
+   "Banco, step o cajón firme y acojinado de 30 a 40 cm de alto, recargado para que no se recorra.",
+   "Protector grueso en la barra, con la ranura hacia arriba para que no se salga.",
+   "Siéntate en el piso con las piernas estiradas y rueda la barra hasta el pliegue de la cadera."
+  ],
+  "agarre": [
+   "Manos sobre la barra, a los lados de la cadera, para que no ruede."
+  ],
+  "postura": [
+   "Apoya la espalda media-alta en el borde: un poco más abajo de donde iría la barra baja de sentadilla.",
+   "Barra centrada en el pliegue de la cadera, apenas arriba del hueso de la pelvis.",
+   "Pies planos al ancho de cadera a hombros; arriba, rodilla a 90° y espinilla vertical.",
+   "Cabeza en línea con la columna (Contreras); Brown sugiere meter la barbilla al llegar arriba."
+  ],
+  "recorrido": [
+   "Sube la cadera hasta que el tronco quede paralelo al piso; pausa de 1 segundo apretando glúteos.",
+   "La espalda gira sobre el borde del banco; no te deslices arriba y abajo.",
+   "Baja con control hasta que los discos toquen suave el piso.",
+   "Pies más lejos = más femoral; pies más abiertos o girados afuera = más glúteo (EMG)."
+  ],
+  "respiracion": "Toma aire grande y aprieta el abdomen antes de subir; suelta el aire arriba o al bajar.",
+  "claves": [
+   "Empuja con todo el pie.",
+   "Mueve la cadera, no la espalda.",
+   "Pausa arriba."
+  ],
+  "seguridad": [
+   "Domina primero la versión sin peso.",
+   "Un arco ligero es normal; no arquees de más la espalda baja al subir.",
+   "Rodillas sobre las puntas, sin cerrarse. Sube el peso poco a poco (saltos de unos 10 kg)."
+  ],
+  "foto": {
+   "pos1": "Seated on the floor, mid-upper back against the edge of a 30-40 cm bench, padded barbell across the hip crease, knees bent, feet flat hip-to-shoulder width, hands on the bar",
+   "pos2": "Hips fully extended, torso and thighs in one line parallel to the floor, knees at 90 degrees with vertical shins, upper back hinged on the bench edge, head in line with the spine",
+   "musculos": "gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Contreras, Cronin y Schoenfeld, 2011, Barbell Hip Thrust, Strength Cond J 33(5):58-61, columna de técnica NSCA (PDF leído 2026-12-11)",
+    "url": "https://www.lookgreatnaked.com/articles/barbell_hip_thrust.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Brown J., Lower Body Training (Human Kinetics), extracto «Barbell glute hip thrust» (leído 2026-12-11)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/barbell-glute-hip-thrust",
+    "marca": "L"
+   },
+   {
+    "cita": "Neto, Vieira y Gama, 2019, Barbell Hip Thrust, Muscular Activation and Performance: A Systematic Review, J Sports Sci Med (texto completo leído 2026-12-11)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544005/",
+    "marca": "L"
+   },
+   {
+    "cita": "Collazo García et al., 2020, EMG of lower-body muscles in hip thrust variations, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30335717/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Referencia «justo bajo los omóplatos»: común en gimnasios; las fuentes dicen «espalda media» o «bajo la posición de barra baja»."
+  ],
+  "corregir": [
+   "«Barbilla al pecho»: Contreras pide cabeza alineada con la columna y Brown meter la barbilla; conviene decir que ambas valen."
+  ]
+ },
+ "hip_thrust_maquina_ej": {
+  "ajuste": [
+   "Lee el letrero de tu máquina: los ajustes cambian mucho entre marcas.",
+   "Cinturón o cojín sobre el pliegue de la cadera, apenas arriba del hueso de la pelvis."
+  ],
+  "agarre": [
+   "Manos en las agarraderas o sobre el cinturón."
+  ],
+  "postura": [
+   "Espalda media-alta apoyada en el respaldo.",
+   "Pies planos al ancho de cadera a hombros; arriba, rodilla a 90° y espinilla vertical.",
+   "Cabeza en línea con la columna."
+  ],
+  "recorrido": [
+   "Sube la cadera hasta que tronco y muslos queden en línea; pausa de 1 segundo.",
+   "Baja con control."
+  ],
+  "respiracion": "Toma aire y aprieta el abdomen antes de subir; suelta el aire arriba o al bajar.",
+  "claves": [
+   "Empuja con todo el pie.",
+   "Mueve la cadera, no la espalda.",
+   "Pausa arriba."
+  ],
+  "seguridad": [
+   "No arquees de más la espalda baja al subir."
+  ],
+  "foto": {
+   "pos1": "Seated in a hip thrust machine, upper back on the back pad, belt across the hip crease, knees bent, feet flat on the platform",
+   "pos2": "Hips fully extended, torso and thighs in one line, knees at 90 degrees with vertical shins, head in line with the spine",
+   "musculos": "gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Contreras, Cronin y Schoenfeld, 2011, Barbell Hip Thrust, Strength Cond J 33(5):58-61, columna de técnica NSCA (PDF leído 2026-12-11)",
+    "url": "https://www.lookgreatnaked.com/articles/barbell_hip_thrust.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Brown J., Lower Body Training (Human Kinetics), extracto «Barbell glute hip thrust» (leído 2026-12-11)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/barbell-glute-hip-thrust",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ajustes propios de la máquina (cinturón, respaldo, seguro): no hallé manual de fabricante; la postura se tomó del hip thrust con barra."
+  ],
+  "corregir": [
+   "«Libera el seguro» y «traba»: depende de la marca; no lo pude comprobar."
+  ]
+ },
+ "puente_gluteo": {
+  "ajuste": [],
+  "agarre": [
+   "Brazos a los lados, palmas hacia abajo."
+  ],
+  "postura": [
+   "Boca arriba, rodillas dobladas, pies planos al ancho de cadera, puntas al frente.",
+   "Pies debajo de las rodillas.",
+   "Aprieta suave el abdomen para pegar la espalda baja al piso y mantenlo así."
+  ],
+  "recorrido": [
+   "Sube la cadera apretando glúteos y empujando con los talones.",
+   "Llega a la línea rodillas-cadera-hombros; no más alto, porque se arquea la espalda baja.",
+   "Baja lento, sin soltar del todo el glúteo abajo."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Aprieta glúteos.",
+   "Empuja con talones.",
+   "Costillas abajo."
+  ],
+  "seguridad": [
+   "Si lo sientes en la espalda baja, sube menos y aprieta más el abdomen."
+  ],
+  "foto": {
+   "pos1": "Lying on back, knees bent, feet flat hip-width directly under the knees, arms at sides palms down",
+   "pos2": "Hips lifted so knees, hips and shoulders form a straight line, shoulders on the floor, heels pressing down",
+   "musculos": "gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Glute Bridge (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Floor Bridge (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/floor-bridge",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "puente_gluteo_una_pierna": {
+  "ajuste": [],
+  "agarre": [
+   "Abraza con las dos manos el muslo de la pierna libre, llevando la rodilla al pecho."
+  ],
+  "postura": [
+   "Boca arriba; el pie de apoyo plano y un poco más cerca del cuerpo.",
+   "Abdomen apretado, espalda baja hacia el piso."
+  ],
+  "recorrido": [
+   "Sube la cadera apretando el glúteo de apoyo y empujando con el talón.",
+   "No subas de más: se arquea la espalda baja.",
+   "Baja lento y repite; luego cambia de pierna."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Talón al piso.",
+   "Abdomen firme.",
+   "Baja lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Lying on back, one foot flat on the floor close to the hips, other knee hugged to the chest with both hands",
+   "pos2": "Hips lifted on the single support leg, straight line from support knee to shoulders, other knee still held at the chest",
+   "musculos": "gluteus maximus, hamstrings",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Glute Bridge Single Leg Progression (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/145/glute-bridge-single-leg-progression/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Versión con la pierna libre estirada y «cadera pareja»: ACE sólo describe la de rodilla al pecho."
+  ],
+  "corregir": []
+ },
+ "swing_pesa_rusa": {
+  "ajuste": [
+   "Empieza con una pesa ligera y espacio libre al frente y atrás."
+  ],
+  "agarre": [
+   "Las dos manos en el asa, palmas hacia abajo, apretando firme.",
+   "Los brazos sólo acompañan: la fuerza sale de piernas y cadera, no de los hombros."
+  ],
+  "postura": [
+   "Pies al ancho de hombros, rodillas apenas dobladas.",
+   "Espalda recta todo el tiempo."
+  ],
+  "recorrido": [
+   "Lleva la cadera atrás y pasa la pesa entre las piernas, por debajo de la cadera.",
+   "Sube el pecho y empuja la cadera al frente de golpe: eso avienta la pesa.",
+   "Sube sólo hasta la altura del pecho y guíala de regreso entre las piernas."
+  ],
+  "respiracion": "Sin dato en las fuentes leídas; lo usual es soltar el aire al empujar la cadera.",
+  "claves": [
+   "Cadera, no hombros.",
+   "Bisagra, no sentadilla.",
+   "Hasta el pecho."
+  ],
+  "seguridad": [
+   "Si te molesta la espalda baja, detente: a algunas personas el swing les irrita (McGill 2012)."
+  ],
+  "foto": {
+   "pos1": "Hip hinge with flat back, knees slightly bent, kettlebell swung back between the legs below the hips, both hands on the handle, forearms against inner thighs",
+   "pos2": "Standing tall with hips fully extended, arms straight, kettlebell at chest height in front of the body",
+   "musculos": "gluteus maximus, hamstrings, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Swing (pesa rusa) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/391/swing/",
+    "marca": "L"
+   },
+   {
+    "cita": "McGill y Marshall, 2012, Kettlebell swing, snatch and bottoms-up carry: low back loads, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21997449/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Iniciar con la pesa adelante en el piso.",
+   "Respiración."
+  ],
+  "corregir": []
+ },
+ "pull_through": {
+  "ajuste": [
+   "Polea en la posición más baja, con la cuerda."
+  ],
+  "agarre": [
+   "De espaldas a la torre, toma la cuerda con las dos manos entre las piernas; brazos estirados."
+  ],
+  "postura": [
+   "Da un par de pasos al frente para tensar el cable.",
+   "Pies un poco más abiertos que los hombros, peso parejo en los dos.",
+   "Abdomen firme, rodillas apenas dobladas."
+  ],
+  "recorrido": [
+   "Cadera atrás, dejando que la cuerda pase entre las piernas.",
+   "Empuja la cadera al frente hasta quedar derecho."
+  ],
+  "respiracion": "Sin dato en la fuente leída; lo usual es soltar el aire al empujar la cadera.",
+  "claves": [
+   "Cadera atrás, cadera al frente.",
+   "Brazos como cuerdas.",
+   "Rodillas quietas."
+  ],
+  "seguridad": [
+   "Rodillas sin juntarse ni abrirse; no cargues el peso a un solo lado."
+  ],
+  "foto": {
+   "pos1": "Facing away from a low cable pulley, rope held with both hands between the legs, hips hinged back, flat back, knees slightly bent, feet slightly wider than shoulders",
+   "pos2": "Standing fully upright with hips extended, rope held in front of the hips, arms straight, cable running back between the legs",
+   "musculos": "gluteus maximus, hamstrings, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "University of Sussex Sport, hoja «Cable Pull Through» (PDF leído 2026-12-11)",
+    "url": "https://www.sussex.ac.uk/sport/documents/cable-pull-throughs.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Sólo hallé una hoja de la Universidad de Sussex; profundidad, respiración y «no arquear arriba» quedan sin fuente NSCA/ACE."
+  ],
+  "corregir": []
+ },
+ "patada_gluteo_polea": {
+  "ajuste": [
+   "Polea en la posición más baja, con tobillera."
+  ],
+  "agarre": [
+   "Sujétate de la torre con las dos manos."
+  ],
+  "postura": [
+   "De frente a la torre, tronco apenas inclinado.",
+   "Abdomen firme para que la espalda baja y la cadera no se muevan."
+  ],
+  "recorrido": [
+   "Lleva la pierna atrás sólo hasta donde la espalda no se arquee.",
+   "Regresa lento."
+  ],
+  "respiracion": "Suelta el aire al llevar la pierna atrás y toma aire al regresar.",
+  "claves": [
+   "Mueve la pierna, no la espalda.",
+   "Abdomen firme.",
+   "Regresa lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing facing a low cable pulley, ankle cuff on one leg, hands holding the tower, torso leaning slightly forward, working leg under the hip",
+   "pos2": "Working leg extended straight behind about 20-30 degrees past the hip, pelvis square, lower back not arched, support knee slightly bent",
+   "musculos": "gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Prone Hamstrings Curl (tobillera y cable) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/131/prone-lying-hamstrings-curl/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Casi todo: no hallé ficha en ACE, NASM ni NSCA. La única clave con fuente es apretar el abdomen (ACE, curl con tobillera).",
+   "Ángulo del tronco y altura final de la pierna."
+  ],
+  "corregir": []
+ },
+ "patada_gluteo_maquina": {
+  "ajuste": [
+   "Cojín del abdomen a una altura cómoda.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Antebrazos apoyados en sus cojines."
+  ],
+  "postura": [
+   "Rodilla de la pierna que no trabaja sobre su cojín.",
+   "Pie de la pierna que trabaja en la barra o placa."
+  ],
+  "recorrido": [
+   "Empuja hacia atrás hasta donde sea cómodo.",
+   "Regresa con control y cambia de pierna."
+  ],
+  "respiracion": "Suelta el aire al empujar y toma aire al regresar.",
+  "claves": [
+   "Empuja con el talón.",
+   "Abdomen apoyado.",
+   "Regresa lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "On a glute kickback machine, abdomen on the pad, forearms on the arm pads, one knee on the knee pad, other foot on the foot plate with knee bent under the hip",
+   "pos2": "Working leg pushed back until hip is extended, pelvis square, lower back flat on the support",
+   "musculos": "gluteus maximus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«No arquear la espalda» y «no girar la cadera»: claves comunes; el manual leído no las menciona."
+  ],
+  "corregir": []
+ },
+ "hiperextension": {
+  "ajuste": [
+   "Jala la perilla y sube o baja los cojines: el borde de arriba queda en el pliegue de la cadera.",
+   "Muy alto no te deja doblar la cadera; muy bajo tampoco sirve."
+  ],
+  "agarre": [
+   "Brazos cruzados al pecho."
+  ],
+  "postura": [
+   "Columna neutra, costillas abajo.",
+   "Vista al piso."
+  ],
+  "recorrido": [
+   "Baja doblando sólo la cadera.",
+   "Sube apretando glúteos y muslos hasta quedar en línea; no pases de ahí."
+  ],
+  "respiracion": "Toma aire al bajar y suéltalo al subir.",
+  "claves": [
+   "Dobla la cadera, no la espalda.",
+   "Aprieta glúteos.",
+   "Para en línea recta."
+  ],
+  "seguridad": [
+   "Arquear de más arriba pasa el trabajo a la espalda baja."
+  ],
+  "foto": {
+   "pos1": "On a 45-degree back extension bench, top of the pad at the hip crease, ankles hooked under the rollers, arms crossed on chest, torso hinged down at the hips with neutral spine",
+   "pos2": "Body raised to one straight line from ankles to head, glutes squeezed, no hyperextension of the lower back, eyes toward the floor",
+   "musculos": "gluteus maximus, hamstrings, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "University of Nebraska Medical Center, transcripción de video «Back extensions» (sin autor; leída 2026-12-11)",
+    "url": "https://www.unmc.edu/cfhl/_documents/back_extensions_transcript.txt",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Posición de los pies y uso de peso extra.",
+   "Respiración."
+  ],
+  "corregir": [
+   "«Cojín justo debajo del pliegue»: la fuente leída dice «en el pliegue»; otras (sólo buscador), unos cm abajo. Mejor dar ese rango."
+  ]
+ },
+ "perro_pajaro": {
+  "ajuste": [
+   "Tapete en piso firme."
+  ],
+  "agarre": [
+   "Manos bajo los hombros, al ancho de hombros, dedos al frente."
+  ],
+  "postura": [
+   "En cuatro puntos: rodillas bajo la cadera, al ancho de cadera.",
+   "Abdomen firme y columna neutra: que la espalda baja no se cuelgue ni se arquee.",
+   "Cabeza en línea con la columna."
+  ],
+  "recorrido": [
+   "Estira una pierna atrás hasta quedar paralela al piso o casi, sin girar la cadera.",
+   "Al mismo tiempo estira el brazo contrario al frente, hombros parejos.",
+   "Sube sólo hasta donde controles la espalda baja; regresa lento y cambia de lado."
+  ],
+  "respiracion": "Respira normal; no aguantes el aire.",
+  "claves": [
+   "Cadera pareja.",
+   "Espalda quieta.",
+   "Lento."
+  ],
+  "seguridad": [
+   "Nunca subas más de lo que tu espalda baja puede controlar."
+  ],
+  "foto": {
+   "pos1": "On hands and knees, hands under shoulders, knees under hips, neutral spine, head in line",
+   "pos2": "Right arm extended forward and left leg extended back, both parallel to the floor, hips and shoulders level, neutral spine",
+   "musculos": "erector spinae, gluteus maximus, deep core",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Bird-dog (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Respiración y duración de la pausa: ACE no las indica."
+  ],
+  "corregir": []
+ },
+ "extension_lumbar_maquina_ej": {
+  "ajuste": [
+   "Respaldo en posición vertical para empezar.",
+   "Barra de pies: ajústala hasta que los muslos queden paralelos al piso.",
+   "Peso ligero; perno hasta el fondo."
+  ],
+  "agarre": [
+   "Estírate al frente y toma las agarraderas."
+  ],
+  "postura": [
+   "Cadera pegada al cojín del respaldo."
+  ],
+  "recorrido": [
+   "Empujando la barra de pies, lleva la espalda atrás hasta donde sea cómodo.",
+   "Regresa lento."
+  ],
+  "respiracion": "Suelta el aire al ir atrás y toma aire al regresar.",
+  "claves": [
+   "Cadera pegada.",
+   "Lento.",
+   "Hasta donde sea cómodo."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a back extension machine, hips against the back pad, feet on the foot bar with thighs parallel to the floor, torso leaning forward",
+   "pos2": "Torso extended back to an upright or slightly reclined line, hips still against the pad",
+   "musculos": "erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Hasta quedar en línea, sin pasarte»: el manual sólo dice «hasta donde sea cómodo»."
+  ],
+  "corregir": []
+ },
+ "abduccion_maquina": {
+  "ajuste": [
+   "Ajusta la apertura de inicio (palanca de rango) a algo cómodo.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Manos en las agarraderas."
+  ],
+  "postura": [
+   "Espalda en el respaldo.",
+   "Rodillas contra los cojines, por fuera."
+  ],
+  "recorrido": [
+   "Empuja con las rodillas hacia afuera.",
+   "Regresa con control, sin dejar caer las placas."
+  ],
+  "respiracion": "Suelta el aire al abrir y toma aire al cerrar.",
+  "claves": [
+   "Empuja con las rodillas.",
+   "Regresa lento.",
+   "Espalda quieta."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a hip abduction machine, back against the pad, pads on the outside of the knees, legs together",
+   "pos2": "Legs pushed apart to a comfortable wide angle, back still on the pad",
+   "musculos": "gluteus medius, gluteus minimus",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Inclinar el tronco al frente para cambiar el énfasis.",
+   "Respiración."
+  ],
+  "corregir": []
+ },
+ "caminata_lateral_banda": {
+  "ajuste": [
+   "Liga en las rodillas: lo más fácil. En los tobillos: más glúteo medio.",
+   "Liga en la parte delantera de los pies: la que más activó el glúteo frente al tensor de la cadera."
+  ],
+  "agarre": [
+   "Manos en la cintura o al frente."
+  ],
+  "postura": [
+   "Abdomen firme, tronco quieto.",
+   "Pies separados lo suficiente para que la liga ya esté tensa."
+  ],
+  "recorrido": [
+   "Da pasos hacia un lado manteniendo la liga tensa.",
+   "Regresa hacia el otro lado los mismos pasos."
+  ],
+  "respiracion": "Respira normal.",
+  "claves": [
+   "Liga siempre tensa.",
+   "Tronco quieto.",
+   "Pasos controlados."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing with a mini band around the ankles, feet hip-width so the band is taut, slight knee and hip bend, hands on hips",
+   "pos2": "One foot stepped out to the side widening the stance, band stretched, knees over feet, torso upright and level",
+   "musculos": "gluteus medius, gluteus maximus",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "Cambridge et al., 2012, Resistance band placement on gluteal activation (monster/sumo walks), Clin Biomech (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22464817/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE Exercise Library, Walking Abduction (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/290/walking-abduction/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Qué tanto doblar rodillas (media sentadilla) y largo de paso: el resumen del estudio no lo describe.",
+   "«Sin juntar los pies»: clave común sin fuente leída."
+  ],
+  "corregir": []
+ },
+ "aduccion_maquina": {
+  "ajuste": [
+   "Ajusta la apertura de inicio (palanca de rango) a algo cómodo, sin forzar la ingle.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Manos en las agarraderas."
+  ],
+  "postura": [
+   "Espalda en el respaldo.",
+   "Rodillas contra los cojines, por dentro."
+  ],
+  "recorrido": [
+   "Cierra las piernas apretando.",
+   "Abre con control hasta el inicio."
+  ],
+  "respiracion": "Suelta el aire al cerrar y toma aire al abrir.",
+  "claves": [
+   "Aprieta al cerrar.",
+   "Abre lento.",
+   "Espalda quieta."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in a hip adduction machine, back against the pad, pads on the inside of the knees, legs apart at a comfortable angle",
+   "pos2": "Legs squeezed together, back still on the pad",
+   "musculos": "adductors",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Cuánta apertura es «demasiada».",
+   "Respiración."
+  ],
+  "corregir": []
+ },
+ "pantorrilla_de_pie": {
+  "ajuste": [
+   "Hombreras ajustadas a tu estatura.",
+   "Perno del peso metido hasta el fondo."
+  ],
+  "agarre": [
+   "Manos en las agarraderas de las hombreras."
+  ],
+  "postura": [
+   "Bolas de los pies en la plataforma curva, talones al aire.",
+   "Pies al ancho de cadera, puntas al frente. Afuera creció más el gemelo interno; adentro, el externo.",
+   "De pie derecho: rodillas estiradas sin trabarlas hacia atrás, cadera sin doblar."
+  ],
+  "recorrido": [
+   "Baja los talones hasta el estirón y pausa; luego sube de puntas lo más alto que puedas.",
+   "La mitad de abajo del recorrido dio más crecimiento del gemelo que la de arriba (15 % contra 3 %).",
+   "Velocidad pareja, sin rebotar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Talones bien abajo.",
+   "Pausa en el estirón.",
+   "Sin rebote."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing in a calf raise machine, shoulders under the pads, balls of the feet on the curved platform, heels dropped below the platform level, knees straight",
+   "pos2": "Risen onto the balls of the feet with heels as high as possible, knees straight, body vertical",
+   "musculos": "gastrocnemius, soleus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Munson Healthcare, Cybex Weight Machine Manual (PDF leído 2026-12-11)",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Kassiano et al., 2023, Greater gastrocnemius hypertrophy after partial ROM at long muscle lengths, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "marca": "R"
+   },
+   {
+    "cita": "Nunes et al., 2020, Different foot positioning during calf training, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32735428/",
+    "marca": "R"
+   },
+   {
+    "cita": "Kinoshita et al., 2023, Triceps surae hypertrophy is greater after standing vs seated calf-raise, Front Physiol (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+    "marca": "R"
+   },
+   {
+    "cita": "Life Fitness, Hammer Strength Linear Leg Press Owner's Manual 8344901 (PDF leído 2026-12-11)",
+    "url": "https://archive.org/download/manualsonline-id-f8a8837f-38fe-4fcd-b47e-32be193ffdbf/f8a8837f-38fe-4fcd-b47e-32be193ffdbf.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "pantorrilla_sentado": {
+  "ajuste": [
+   "Discos parejos en los dos brazos.",
+   "Pies firmes en los apoyos y cojines de rodilla ajustados a una posición cómoda.",
+   "Sube un poco y gira la perilla del seguro un cuarto de vuelta para liberar."
+  ],
+  "agarre": [
+   "Manos en las agarraderas o sobre los cojines."
+  ],
+  "postura": [
+   "Bolas de los pies en el apoyo, talones al aire.",
+   "Rodillas a unos 90°."
+  ],
+  "recorrido": [
+   "Sube y baja suave, en un rango cómodo, con pausa abajo en el estirón.",
+   "Al terminar, arriba, regresa la perilla a su posición de apoyo.",
+   "Sentado trabaja sobre todo el sóleo: el gemelo casi no creció así (2 % contra 12 % de pie)."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Talones abajo.",
+   "Sin rebote.",
+   "Seguro al terminar."
+  ],
+  "seguridad": [
+   "No quites los pies sin regresar el seguro."
+  ],
+  "foto": {
+   "pos1": "Seated in a calf raise machine, knee pads resting on the lower thighs, balls of the feet on the foot plate, heels dropped low, knees at 90 degrees",
+   "pos2": "Heels raised as high as possible, knees still at 90 degrees under the pads",
+   "musculos": "soleus, gastrocnemius",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, 2009, Plate Loaded Owner's Manual 55399 E: Seated Calf (página leída 2026-12-11)",
+    "url": "https://www.manualsdir.com/manuals/762632/cybex-5000-series-pl.html?page=79",
+    "marca": "L"
+   },
+   {
+    "cita": "Kinoshita et al., 2023, Triceps surae hypertrophy is greater after standing vs seated calf-raise, Front Physiol (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+    "marca": "R"
+   },
+   {
+    "cita": "Kassiano et al., 2023, Greater gastrocnemius hypertrophy after partial ROM at long muscle lengths, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE Exercise Library, Calf Raise (máquina) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/294/calf-raise/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Lugar exacto del cojín sobre el muslo.",
+   "Versión en casa con mancuernas sobre las rodillas."
+  ],
+  "corregir": [
+   "Conviene avisar que sentado es para sóleo; para gemelo rinde más de pie (Kinoshita 2023)."
+  ]
+ },
+ "pantorrilla_prensa": {
+  "ajuste": [
+   "El manual de la prensa Cybex pide dejar los topes del carro TRABADOS para pantorrilla.",
+   "NASM describe soltarlos; si los sueltas, que la palanca te quede al alcance de la mano."
+  ],
+  "agarre": [
+   "Manos en las agarraderas todo el tiempo."
+  ],
+  "postura": [
+   "Sólo la parte delantera de los pies en el borde bajo de la plataforma, talones al aire.",
+   "Pies al ancho de cadera.",
+   "Espalda y cabeza en el respaldo; rodillas casi estiradas y quietas."
+  ],
+  "recorrido": [
+   "Empuja con las puntas hasta arriba.",
+   "Baja los talones con control hasta el estirón, sin rebotar."
+  ],
+  "respiracion": "Suelta el aire al empujar y toma aire al bajar.",
+  "claves": [
+   "Rodillas quietas.",
+   "Talones abajo.",
+   "Sin rebote."
+  ],
+  "seguridad": [
+   "Con los topes sueltos, un resbalón deja caer el carro: por eso Cybex los deja trabados.",
+   "Suela seca y sin prisa."
+  ],
+  "foto": {
+   "pos1": "Seated in a 45-degree leg press, legs almost straight, only the balls of the feet on the lower edge of the platform, heels dropped below the edge, hands on handles",
+   "pos2": "Ankles fully plantarflexed pushing the platform with the toes, knees still almost straight and unmoved",
+   "musculos": "gastrocnemius, soleus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Cybex, 2009, Plate Loaded Owner's Manual 55399 E: Leg Press (página leída 2026-12-11)",
+    "url": "https://www.manualsdir.com/manuals/762632/cybex-5000-series-pl.html?page=67",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, Leg Press Calf Raise (leída 2026-12-11)",
+    "url": "https://www.nasm.org/resource-center/exercise-library/leg-press-calf-raise",
+    "marca": "L"
+   },
+   {
+    "cita": "Kassiano et al., 2023, Greater gastrocnemius hypertrophy after partial ROM at long muscle lengths, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Si el rango completo es posible con los topes trabados depende de la máquina."
+  ],
+  "corregir": []
+ },
+ "pantorrilla_una_pierna": {
+  "ajuste": [
+   "Escalón firme junto a una pared o barandal."
+  ],
+  "agarre": [
+   "Una o las dos manos apoyadas en la pared a la altura del pecho, sólo para equilibrio."
+  ],
+  "postura": [
+   "Punta de un pie en el borde del escalón, el otro pie levantado.",
+   "Rodilla estirada, pie apuntando al frente sin girar."
+  ],
+  "recorrido": [
+   "Baja el talón hasta el estirón y pausa.",
+   "Sube lento lo más alto que puedas; pausa breve arriba.",
+   "Termina un lado y cambia de pierna."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Talón bien abajo.",
+   "Sube derecho.",
+   "Sin rebote."
+  ],
+  "seguridad": [
+   "No te sueltes del apoyo."
+  ],
+  "foto": {
+   "pos1": "Standing on one leg with the ball of the foot on the edge of a step, heel dropped below the step, knee straight, one hand on a wall for balance",
+   "pos2": "Risen as high as possible onto the ball of the foot, knee straight, body vertical, hand still on the wall",
+   "musculos": "gastrocnemius, soleus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Standing Calf Raises - Wall (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+    "marca": "L"
+   },
+   {
+    "cita": "Kassiano et al., 2023, Greater gastrocnemius hypertrophy after partial ROM at long muscle lengths, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "marca": "R"
+   },
+   {
+    "cita": "NSCA, Lifting Proficiencies for Various Strength Movements (hoja 2005 alojada por Western Illinois University; PDF leído 2026-12-11)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Usar escalón: ACE describe la versión en el piso; el estirón bajo el escalón se apoya en Kassiano 2023 (hecho en prensa)."
+  ],
+  "corregir": []
+ },
+ "pantorrilla_smith": {
+  "ajuste": [
+   "Step o disco firme bajo las puntas, que no se mueva.",
+   "Barra enganchada a la altura del hombro; topes iguales en los dos lados."
+  ],
+  "agarre": [
+   "Manos justo por fuera de los hombros.",
+   "Sube y gira para soltar; gira hasta enganchar por completo antes de soltar."
+  ],
+  "postura": [
+   "Barra sobre trapecios y espalda alta; pecho arriba, espalda recta.",
+   "Pies al ancho de cadera, puntas al frente.",
+   "Rodillas casi estiradas (ACE: apenas dobladas), sin trabarlas."
+  ],
+  "recorrido": [
+   "Sube los talones lo más alto posible y pausa.",
+   "Baja lento hasta el estirón, pausa y repite sin rebotar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Talones abajo.",
+   "Pausa arriba y abajo.",
+   "Sin rebote."
+  ],
+  "seguridad": [
+   "No empieces sin los topes puestos."
+  ],
+  "foto": {
+   "pos1": "Standing in a Smith machine, bar on upper trapezius, balls of the feet on a low step, heels dropped below the step, knees nearly straight",
+   "pos2": "Risen onto the balls of the feet with heels as high as possible, body vertical under the bar",
+   "musculos": "gastrocnemius, soleus",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, Calf Raises (barra) (leída 2026-12-11)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/51/calf-raises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Cybex, Plate Loaded Smith Press 16121 Owner's Manual (PDF leído 2026-12-11)",
+    "url": "https://kb.cybexintl.com/Owners_Manuals/Strength/16121-999-4.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Kassiano et al., 2023, Greater gastrocnemius hypertrophy after partial ROM at long muscle lengths, J Strength Cond Res (sólo resumen de PubMed, leído 2026-12-11)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura del step."
+  ],
+  "corregir": []
+ }
+}

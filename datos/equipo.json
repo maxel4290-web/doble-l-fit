@@ -1,0 +1,4315 @@
+[
+ {
+  "id": "prensa_pecho_maquina",
+  "nombre": "Prensa de pecho en máquina",
+  "apodos": [
+   "press de pecho sentado",
+   "chest press"
+  ],
+  "nombre_en": "Chest press (selectorized)",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con respaldo vertical y dos manerales que salen a la altura del pecho y se empujan hacia el frente; torre de placas con perno a un lado. Se distingue del press de hombro porque los manerales van al frente, no hacia arriba, y del pec deck porque los brazos empujan en vez de cerrarse en arco.",
+  "musculos": [
+   "pecho",
+   "triceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: manerales a media altura del pecho",
+   "Respaldo o palanca de inicio: que los codos no queden muy atrás de los hombros",
+   "Perno en la placa del peso elegido, metido hasta el fondo"
+  ],
+  "uso": [
+   "Ajusta el asiento hasta que los manerales queden a medio pecho",
+   "Apoya cabeza, espalda alta y glúteos en el respaldo, pies planos",
+   "Toma los manerales con los codos un poco debajo de los hombros",
+   "Empuja al frente hasta casi estirar los brazos, sin despegar la espalda",
+   "Regresa despacio sin dejar caer las placas"
+  ],
+  "errores": [
+   "Asiento muy bajo: los manerales quedan a la altura del cuello y carga el hombro",
+   "Despegar la espalda o encoger los hombros para ayudar",
+   "Soltar las placas de golpe al regresar"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press de pecho de discos",
+    "porque": "mismo empuje horizontal, cada brazo por separado",
+    "equipo_id": "press_pecho_discos",
+    "ejercicio_id": "press_pecho_palanca"
+   },
+   {
+    "texto": "Press con mancuernas en banco",
+    "porque": "mismo patrón y mismo músculo con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_mancuernas"
+   },
+   {
+    "texto": "Lagartijas",
+    "porque": "empuje horizontal sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija"
+   }
+  ],
+  "ejercicios": [
+   "press_pecho_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "pec_deck",
+  "nombre": "Pec deck (aperturas en máquina)",
+  "apodos": [
+   "peck deck",
+   "mariposa",
+   "peck fly",
+   "contractor de pecho"
+  ],
+  "nombre_en": "Pec fly / rear delt",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con dos brazos largos que giran en arco a los lados del cuerpo, con manerales verticales o cojines para antebrazo. Muchas son dobles: de frente al respaldo sirve para deltoides posterior. No hay movimiento de empuje recto.",
+  "musculos": [
+   "pecho",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: brazos a la altura de los hombros o un poco abajo",
+   "Tope de rango (perno arriba de cada brazo): dónde empieza la apertura",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento para que las manos queden a la altura del hombro o apenas abajo",
+   "Fija el rango de inicio sin que los codos pasen muy atrás de los hombros",
+   "Espalda pegada al respaldo, codos apenas doblados",
+   "Junta los brazos al frente en arco y aprieta el pecho",
+   "Abre despacio hasta sentir el estirón sin dolor en el hombro"
+  ],
+  "errores": [
+   "Rango de inicio muy atrás: estira de más el frente del hombro",
+   "Doblar y estirar los codos convirtiéndolo en press",
+   "Echar la cabeza y los hombros al frente"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Cruce de poleas",
+    "porque": "mismo movimiento de cerrar los brazos, con tensión constante",
+    "equipo_id": "cruce_poleas",
+    "ejercicio_id": "cruce_de_poleas"
+   },
+   {
+    "texto": "Aperturas con mancuernas",
+    "porque": "mismo aislamiento del pecho con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "aperturas_mancuernas"
+   },
+   {
+    "texto": "Lagartijas abiertas",
+    "porque": "sin equipo trabajan el pecho, aunque con ayuda del tríceps",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija"
+   }
+  ],
+  "ejercicios": [
+   "aperturas_maquina",
+   "pec_deck_inverso"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "press_hombro_maquina",
+  "nombre": "Press de hombro en máquina",
+  "apodos": [
+   "press militar en máquina",
+   "shoulder press"
+  ],
+  "nombre_en": "Shoulder press (selectorized)",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con respaldo alto y manerales que arrancan a los lados de la cabeza y suben. Se distingue de la prensa de pecho porque el recorrido es vertical.",
+  "musculos": [
+   "hombro",
+   "triceps"
+  ],
+  "ajustes": [
+   "Altura del asiento: manos apenas arriba de los hombros al inicio",
+   "Perno de peso",
+   "En algunas, agarre neutro o abierto"
+  ],
+  "uso": [
+   "Ajusta el asiento para que las manos empiecen justo arriba de los hombros",
+   "Espalda y cabeza apoyadas, pies firmes",
+   "Empuja hacia arriba hasta casi estirar los brazos",
+   "Baja controlado hasta la altura de inicio"
+  ],
+  "errores": [
+   "Arquear la espalda baja para empujar",
+   "Asiento muy bajo, que obliga a empezar con los codos muy abajo",
+   "Bloquear los codos de golpe"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press de hombro de discos",
+    "porque": "mismo empuje vertical",
+    "equipo_id": "press_hombro_discos",
+    "ejercicio_id": "press_hombro_maquina_ej"
+   },
+   {
+    "texto": "Press de hombro con mancuernas",
+    "porque": "mismo patrón con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_hombro_mancuernas"
+   },
+   {
+    "texto": "Lagartija en pica",
+    "porque": "empuje casi vertical con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija_pica"
+   }
+  ],
+  "ejercicios": [
+   "press_hombro_maquina_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "elevacion_lateral_maquina",
+  "nombre": "Máquina de elevaciones laterales",
+  "apodos": [
+   "laterales en máquina",
+   "deltoides"
+  ],
+  "nombre_en": "Lateral raise machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con dos cojines que quedan por fuera de los brazos o antebrazos; los brazos de la máquina giran hacia los lados y arriba. No tiene manerales para empujar.",
+  "musculos": [
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: el eje de giro de la máquina a la altura del hombro",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento hasta que el eje de giro quede a la altura de tu hombro",
+   "Coloca los brazos bajo los cojines, pecho apoyado si lo tiene",
+   "Sube los codos hacia los lados hasta la altura del hombro",
+   "Baja despacio sin soltar"
+  ],
+  "errores": [
+   "Encoger los hombros hacia las orejas",
+   "Impulsarse con el tronco",
+   "Subir mucho más arriba del hombro"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Elevación lateral en polea",
+    "porque": "mismo músculo; un estudio no halló diferencia de crecimiento entre polea y mancuerna",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "elevacion_lateral_polea"
+   },
+   {
+    "texto": "Elevación lateral con mancuernas",
+    "porque": "mismo aislamiento del deltoides lateral",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "elevacion_lateral_mancuernas"
+   },
+   {
+    "texto": "Elevación lateral con liga",
+    "porque": "mismo gesto con una banda pisada",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "elevacion_lateral_mancuernas"
+   }
+  ],
+  "ejercicios": [
+   "elevacion_lateral_maquina_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Larsen 2025, elevación lateral mancuerna vs polea (resumen leído) https://pubmed.ncbi.nlm.nih.gov/40692697/"
+ },
+ {
+  "id": "remo_sentado_maquina",
+  "nombre": "Remo sentado en máquina",
+  "apodos": [
+   "remo con apoyo de pecho",
+   "seated row"
+  ],
+  "nombre_en": "Seated row machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con un cojín vertical para apoyar el pecho y manerales al frente que se jalan hacia el cuerpo. A diferencia del remo en polea baja, no tiene plataforma para los pies ni cable a la vista al frente.",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: manerales en línea con los hombros o un poco abajo",
+   "Cojín del pecho: que alcances los manerales con un ligero estirón",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta asiento y cojín: brazos casi estirados al tomar los manerales",
+   "Pecho apoyado, espalda larga",
+   "Jala llevando los codos hacia atrás y junta los omóplatos",
+   "Regresa despacio hasta estirar los brazos sin despegar el pecho"
+  ],
+  "errores": [
+   "Despegar el pecho y echarse atrás",
+   "Encoger los hombros",
+   "Recorrido a medias"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remo en polea baja",
+    "porque": "mismo jalón horizontal",
+    "equipo_id": "remo_polea_baja",
+    "ejercicio_id": "remo_sentado_polea"
+   },
+   {
+    "texto": "Remo con mancuerna",
+    "porque": "mismo patrón, un brazo a la vez",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "remo_mancuerna"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "jalón horizontal con el peso del cuerpo",
+    "equipo_id": "smith",
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "remo_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "extension_cuadriceps",
+  "nombre": "Extensión de cuádriceps",
+  "apodos": [
+   "extensiones de pierna",
+   "leg extension",
+   "sillón de cuádriceps"
+  ],
+  "nombre_en": "Leg extension",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con respaldo y un rodillo acolchado que queda al frente de los tobillos; las piernas suben hasta estirarse. Se confunde con el curl femoral sentado: aquí el rodillo va delante de la espinilla y no hay cojín encima de los muslos.",
+  "musculos": [
+   "cuadriceps"
+  ],
+  "ajustes": [
+   "Respaldo: la rodilla en línea con el eje de giro (suele estar marcado) y la corva al borde del asiento",
+   "Rodillo: sobre el tobillo, no en el empeine",
+   "Tope de rango: qué tan doblada empieza la rodilla",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Mueve el respaldo hasta que la rodilla quede alineada con el eje de la máquina",
+   "Coloca el rodillo justo arriba del tobillo",
+   "Sujétate de los manerales y estira las piernas sin azotar la rodilla",
+   "Baja despacio hasta el punto de inicio"
+  ],
+  "errores": [
+   "Rodilla adelante o atrás del eje: el rodillo se resbala y la rodilla sufre",
+   "Patear con impulso y dejar caer",
+   "Despegar la cadera del asiento"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Prensa de piernas",
+    "porque": "trabaja cuádriceps junto con glúteo; no aísla igual",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "prensa_piernas"
+   },
+   {
+    "texto": "Sentadilla goblet",
+    "porque": "el cuádriceps trabaja en patrón de sentadilla",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Sentadilla contra la pared",
+    "porque": "cuádriceps sin equipo, en isométrico",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_pared"
+   }
+  ],
+  "ejercicios": [
+   "extension_cuadriceps_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Hoist HD-3400, instrucciones del fabricante (leído 2026-12-11) https://www.hoistfitness.com/pages/hd-3400-leg-extension-leg-curl · Pedrosa 2022, rango parcial en extensión de rodilla (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33977835/ · Larsen 2025, ángulo de cadera en extensión de cuádriceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/39699974/"
+ },
+ {
+  "id": "curl_femoral_sentado",
+  "nombre": "Curl femoral sentado",
+  "apodos": [
+   "femoral sentado",
+   "leg curl sentado"
+  ],
+  "nombre_en": "Seated leg curl",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con respaldo, un cojín que baja sobre los muslos y un rodillo que queda detrás de los tobillos; las piernas se doblan hacia abajo y atrás. El cojín sobre los muslos es la seña que lo separa de la extensión.",
+  "musculos": [
+   "femoral"
+  ],
+  "ajustes": [
+   "Respaldo: rodilla alineada con el eje de giro",
+   "Rodillo: detrás del tobillo, sobre el tendón no",
+   "Cojín de muslos: firme, sin aplastar",
+   "Tope de rango: piernas casi estiradas al inicio",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el respaldo para alinear la rodilla con el eje",
+   "Baja el cojín hasta fijar los muslos",
+   "Dobla las rodillas llevando los talones abajo y atrás",
+   "Regresa despacio hasta casi estirar"
+  ],
+  "errores": [
+   "Cojín de muslos flojo: la cadera se levanta",
+   "Soltar el regreso",
+   "Rango muy corto por exceso de peso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Curl femoral acostado",
+    "porque": "mismo movimiento; en un estudio el sentado dio más crecimiento (+14 % contra +9 %)",
+    "equipo_id": "curl_femoral_acostado",
+    "ejercicio_id": "curl_femoral_acostado_ej"
+   },
+   {
+    "texto": "Peso muerto rumano",
+    "porque": "femoral estirado en bisagra de cadera",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "peso_muerto_rumano"
+   },
+   {
+    "texto": "Curl femoral con pelota",
+    "porque": "flexión de rodilla sin máquina",
+    "equipo_id": "pelota_suiza",
+    "ejercicio_id": "curl_femoral_pelota"
+   }
+  ],
+  "ejercicios": [
+   "curl_femoral_sentado_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Hoist HD-3400, instrucciones del fabricante (leído 2026-12-11) https://www.hoistfitness.com/pages/hd-3400-leg-extension-leg-curl · Maeo 2021, curl femoral sentado vs acostado (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33009197/"
+ },
+ {
+  "id": "curl_femoral_acostado",
+  "nombre": "Curl femoral acostado",
+  "apodos": [
+   "femoral acostado",
+   "femoral boca abajo"
+  ],
+  "nombre_en": "Lying (prone) leg curl",
+  "categoria": "selectorizada",
+  "como_reconocer": "Banco largo, a veces quebrado en ángulo, donde te acuestas boca abajo; rodillo detrás de los tobillos que sube hacia los glúteos. Tiene manerales al frente para sujetarse.",
+  "musculos": [
+   "femoral",
+   "pantorrilla"
+  ],
+  "ajustes": [
+   "Largo del brazo o rodillo: que quede sobre el tobillo",
+   "Posición del cuerpo: rodillas justo fuera del borde y alineadas con el eje",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Acuéstate boca abajo con las rodillas apenas fuera del banco y alineadas con el eje",
+   "Rodillo detrás de los tobillos",
+   "Dobla las rodillas acercando los talones al glúteo sin levantar la cadera",
+   "Baja despacio hasta casi estirar"
+  ],
+  "errores": [
+   "Levantar la cadera para ayudarse",
+   "Arquear la espalda baja",
+   "Dejar caer el peso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Curl femoral sentado",
+    "porque": "mismo movimiento, con el femoral más estirado",
+    "equipo_id": "curl_femoral_sentado",
+    "ejercicio_id": "curl_femoral_sentado_ej"
+   },
+   {
+    "texto": "Peso muerto rumano con mancuernas",
+    "porque": "mismo músculo en bisagra",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "peso_muerto_rumano_mancuernas"
+   },
+   {
+    "texto": "Curl nórdico",
+    "porque": "flexión de rodilla con el peso del cuerpo (difícil)",
+    "equipo_id": null,
+    "ejercicio_id": "curl_nordico"
+   }
+  ],
+  "ejercicios": [
+   "curl_femoral_acostado_ej"
+  ],
+  "fuente": "Maeo 2021, curl femoral sentado vs acostado (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33009197/ · Hoist HD-3400, instrucciones del fabricante (leído 2026-12-11) https://www.hoistfitness.com/pages/hd-3400-leg-extension-leg-curl"
+ },
+ {
+  "id": "prensa_horizontal",
+  "nombre": "Prensa de piernas horizontal",
+  "apodos": [
+   "prensa sentada",
+   "prensa de placas"
+  ],
+  "nombre_en": "Seated (horizontal) leg press",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento reclinado sobre un riel y una plataforma grande para los pies al frente; lleva torre de placas con perno, no discos. El asiento o la plataforma se desliza en horizontal.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "femoral"
+  ],
+  "ajustes": [
+   "Distancia del asiento: rodillas cerca de 90° al inicio",
+   "Inclinación del respaldo",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento para iniciar con las rodillas a unos 90° y pies planos",
+   "Pies al ancho de hombros en la plataforma",
+   "Empuja con toda la planta hasta casi estirar, sin trabar las rodillas",
+   "Regresa despacio sin que las placas choquen"
+  ],
+  "errores": [
+   "Trabar las rodillas al final",
+   "Despegar los glúteos o redondear la espalda baja al bajar de más",
+   "Juntar las rodillas hacia adentro"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Prensa a 45°",
+    "porque": "mismo empuje de piernas",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "prensa_piernas"
+   },
+   {
+    "texto": "Sentadilla goblet",
+    "porque": "mismo patrón con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Sentadilla con peso corporal",
+    "porque": "mismo patrón sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_peso_corporal"
+   }
+  ],
+  "ejercicios": [
+   "prensa_horizontal_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "abductor_maquina",
+  "nombre": "Máquina de abductores",
+  "apodos": [
+   "abductor",
+   "abrir piernas",
+   "glúteo medio"
+  ],
+  "nombre_en": "Hip abduction",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con dos cojines que quedan por FUERA de las rodillas; las piernas empujan hacia afuera. Muchas veces es la misma máquina que el aductor girando los cojines.",
+  "musculos": [
+   "abductor",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Tope de rango: qué tan juntas empiezan las piernas",
+   "Posición de los cojines (fuera de la rodilla)",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Fija el rango de inicio en un punto cómodo",
+   "Siéntate con la espalda apoyada y los cojines por fuera de las rodillas",
+   "Abre las piernas empujando con las rodillas",
+   "Regresa despacio sin dejar que las placas golpeen"
+  ],
+  "errores": [
+   "Rebotar",
+   "Echarse al frente o atrás para ganar impulso",
+   "Rango mínimo por exceso de peso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Abducción con polea y tobillera",
+    "porque": "mismo músculo de pie",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "patada_gluteo_polea"
+   },
+   {
+    "texto": "Caminata lateral con liga",
+    "porque": "glúteo medio con banda",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "caminata_lateral_banda"
+   },
+   {
+    "texto": "Puente de glúteo a una pierna",
+    "porque": "glúteo sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo_una_pierna"
+   }
+  ],
+  "ejercicios": [
+   "abduccion_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "aductor_maquina",
+  "nombre": "Máquina de aductores",
+  "apodos": [
+   "aductor",
+   "cerrar piernas"
+  ],
+  "nombre_en": "Hip adduction",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con dos cojines que quedan por DENTRO de las rodillas; las piernas arrancan abiertas y se cierran.",
+  "musculos": [
+   "aductor"
+  ],
+  "ajustes": [
+   "Tope de rango: qué tan abiertas empiezan las piernas (empieza conservador)",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Elige una apertura de inicio cómoda, sin dolor en la ingle",
+   "Espalda apoyada, cojines por dentro de las rodillas",
+   "Cierra las piernas apretando",
+   "Abre despacio y con control"
+  ],
+  "errores": [
+   "Empezar con apertura exagerada",
+   "Dejar que el peso abra las piernas de golpe",
+   "Encorvarse"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Sentadilla sumo con mancuerna",
+    "porque": "los aductores trabajan en sentadilla profunda y abierta",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_sumo_mancuerna"
+   },
+   {
+    "texto": "Desplante lateral",
+    "porque": "aductor estirado con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "desplante_lateral"
+   },
+   {
+    "texto": "Sentadilla profunda con barra",
+    "porque": "la sentadilla completa hizo crecer más los aductores que la media",
+    "equipo_id": "rack",
+    "ejercicio_id": "sentadilla_barra"
+   }
+  ],
+  "ejercicios": [
+   "aduccion_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Kubo 2019, sentadilla completa vs media (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31230110/"
+ },
+ {
+  "id": "gluteo_maquina",
+  "nombre": "Máquina de patada de glúteo",
+  "apodos": [
+   "patada de burro",
+   "glúteo en máquina",
+   "kickback"
+  ],
+  "nombre_en": "Glute kickback machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Cojín para apoyar el abdomen o los antebrazos y una placa o barra para un pie que se empuja hacia atrás. Se usa una pierna a la vez, de pie o en cuatro puntos.",
+  "musculos": [
+   "gluteo",
+   "femoral"
+  ],
+  "ajustes": [
+   "Altura del cojín del abdomen",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el cojín y apoya antebrazos y la rodilla que no trabaja",
+   "Pon el pie en la placa",
+   "Empuja hacia atrás hasta donde la espalda baja no se arquee",
+   "Regresa lento y cambia de pierna"
+  ],
+  "errores": [
+   "Arquear la espalda baja para subir más",
+   "Girar la cadera",
+   "Patear con impulso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Patada de glúteo en polea",
+    "porque": "mismo movimiento con tobillera",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "patada_gluteo_polea"
+   },
+   {
+    "texto": "Hip thrust con barra",
+    "porque": "extensión de cadera con mucha activación de glúteo",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "hip_thrust_barra"
+   },
+   {
+    "texto": "Puente de glúteo",
+    "porque": "extensión de cadera sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "patada_gluteo_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Contreras 2015, hip thrust vs sentadilla EMG (resumen leído) https://pubmed.ncbi.nlm.nih.gov/26214739/"
+ },
+ {
+  "id": "pantorrilla_de_pie_maquina",
+  "nombre": "Máquina de pantorrilla de pie",
+  "apodos": [
+   "pantorrillera",
+   "chamorro de pie"
+  ],
+  "nombre_en": "Standing calf raise",
+  "categoria": "selectorizada",
+  "como_reconocer": "Dos hombreras acolchadas bajo las que te paras y un escalón curvo para la punta de los pies. No tiene asiento.",
+  "musculos": [
+   "pantorrilla"
+  ],
+  "ajustes": [
+   "Altura de las hombreras según tu estatura",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta las hombreras para entrar con las rodillas apenas dobladas",
+   "Apoya la punta de los pies en el escalón y párate derecho",
+   "Baja los talones hasta sentir el estirón",
+   "Sube de puntas y pausa arriba"
+  ],
+  "errores": [
+   "Rebotar abajo",
+   "Doblar las rodillas para ayudarse",
+   "Recorrido corto sin estirar"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Pantorrilla en prensa",
+    "porque": "mismo empuje de tobillo con rodilla estirada",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "pantorrilla_prensa"
+   },
+   {
+    "texto": "Pantorrilla a una pierna con mancuerna",
+    "porque": "mismo músculo en un escalón",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "pantorrilla_una_pierna"
+   },
+   {
+    "texto": "Pantorrilla en escalón sin peso",
+    "porque": "mismo gesto sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "pantorrilla_una_pierna"
+   }
+  ],
+  "ejercicios": [
+   "pantorrilla_de_pie"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "curl_biceps_maquina",
+  "nombre": "Máquina de curl de bíceps",
+  "apodos": [
+   "predicador en máquina",
+   "bíceps en máquina"
+  ],
+  "nombre_en": "Arm curl machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con un cojín inclinado para apoyar los brazos y manerales que giran hacia los hombros.",
+  "musculos": [
+   "biceps",
+   "antebrazo"
+  ],
+  "ajustes": [
+   "Altura del asiento: axila pegada al borde del cojín y codo en línea con el eje",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento para que el codo coincida con el eje de giro",
+   "Apoya la parte de atrás de los brazos en el cojín",
+   "Sube las manos hacia los hombros",
+   "Baja lento hasta casi estirar"
+  ],
+  "errores": [
+   "Despegar los codos del cojín",
+   "Estirar de golpe al bajar",
+   "Mover los hombros al frente"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Curl en banco predicador",
+    "porque": "mismo apoyo y mismo músculo",
+    "equipo_id": "banco_predicador",
+    "ejercicio_id": "curl_predicador"
+   },
+   {
+    "texto": "Curl con mancuernas",
+    "porque": "flexión de codo con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "curl_mancuernas"
+   },
+   {
+    "texto": "Curl con liga",
+    "porque": "mismo gesto con banda",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "curl_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Pedrosa 2023, rango en curl de bíceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/36828324/"
+ },
+ {
+  "id": "extension_triceps_maquina",
+  "nombre": "Máquina de extensión de tríceps",
+  "apodos": [
+   "tríceps en máquina"
+  ],
+  "nombre_en": "Arm extension machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Parecida a la de bíceps, pero los manerales arrancan arriba, cerca de los hombros, y se empujan hacia abajo y al frente.",
+  "musculos": [
+   "triceps"
+  ],
+  "ajustes": [
+   "Altura del asiento: codos apoyados y en línea con el eje",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Siéntate y apoya los codos en el cojín",
+   "Toma los manerales con las manos cerca de los hombros",
+   "Empuja hasta estirar los brazos",
+   "Regresa despacio"
+  ],
+  "errores": [
+   "Despegar los codos",
+   "Echar el cuerpo encima",
+   "Rango incompleto"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Extensión de tríceps en polea",
+    "porque": "misma extensión de codo",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "extension_triceps_cuerda"
+   },
+   {
+    "texto": "Copa con mancuerna",
+    "porque": "tríceps con el brazo sobre la cabeza",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "copa_triceps"
+   },
+   {
+    "texto": "Fondos en banco",
+    "porque": "tríceps con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "fondos_banco"
+   }
+  ],
+  "ejercicios": [
+   "extension_triceps_maquina_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Maeo 2023, tríceps sobre la cabeza (resumen leído) https://pubmed.ncbi.nlm.nih.gov/35819335/"
+ },
+ {
+  "id": "asistida_dominadas_fondos",
+  "nombre": "Máquina asistida de dominadas y fondos",
+  "apodos": [
+   "gravitón",
+   "dominadas asistidas"
+  ],
+  "nombre_en": "Assisted chin/dip",
+  "categoria": "selectorizada",
+  "como_reconocer": "Torre alta con barras de dominada arriba, barras paralelas a media altura y una plataforma o cojín para rodillas o pies que sube y baja.",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "pecho",
+   "triceps"
+  ],
+  "ajustes": [
+   "Perno de peso: aquí MÁS placas = más ayuda = más fácil",
+   "Ancho de las paralelas en algunas"
+  ],
+  "uso": [
+   "Elige la ayuda (más placas, más fácil)",
+   "Sube por los escalones y toma la barra antes de apoyarte",
+   "Apoya rodillas o pies en la plataforma con control",
+   "Haz dominadas o fondos completos",
+   "Al terminar, baja un pie al escalón antes de soltar la plataforma"
+  ],
+  "errores": [
+   "Bajarse de golpe: la plataforma sube rápido",
+   "Elegir tanta ayuda que no cueste",
+   "Balancearse"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Jalón al pecho",
+    "porque": "mismo jalón vertical con peso ajustable",
+    "equipo_id": "jalon_polea_alta",
+    "ejercicio_id": "jalon_al_pecho"
+   },
+   {
+    "texto": "Dominada con liga",
+    "porque": "misma ayuda con una banda",
+    "equipo_id": "barra_dominadas",
+    "ejercicio_id": "dominada_asistida"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "jalón con el peso del cuerpo, más fácil",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "dominada_asistida"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "abdominal_maquina",
+  "nombre": "Máquina de abdominales",
+  "apodos": [
+   "crunch en máquina"
+  ],
+  "nombre_en": "Abdominal crunch machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con cojín o manerales a la altura del pecho o por encima de los hombros y un rodillo para trabar los pies; el tronco se enrolla hacia adelante.",
+  "musculos": [
+   "abdomen"
+  ],
+  "ajustes": [
+   "Barra o rodillo de pies: muslos paralelos al piso",
+   "Altura del asiento",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta los pies hasta dejar los muslos paralelos al piso y la cadera pegada al cojín",
+   "Toma los manerales",
+   "Enrolla el tronco llevando las costillas a la cadera",
+   "Regresa despacio"
+  ],
+  "errores": [
+   "Jalar con los brazos",
+   "Doblar la cadera en vez del tronco",
+   "Demasiado peso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Crunch en polea alta",
+    "porque": "mismo enrollamiento con carga",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "crunch_polea"
+   },
+   {
+    "texto": "Abdominales en banco declinado",
+    "porque": "flexión de tronco con peso libre opcional",
+    "equipo_id": "banco_abdominales",
+    "ejercicio_id": "abdominal_declinado"
+   },
+   {
+    "texto": "Crunch en el piso",
+    "porque": "mismo gesto sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "crunch"
+   }
+  ],
+  "ejercicios": [
+   "crunch_maquina"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "extension_lumbar_maquina",
+  "nombre": "Máquina de extensión lumbar",
+  "apodos": [
+   "lumbares en máquina"
+  ],
+  "nombre_en": "Back extension machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con un rodillo o cojín detrás de la espalda alta y apoyo para los pies; el tronco empuja hacia atrás.",
+  "musculos": [
+   "espalda_baja",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Apoyo de pies: muslos paralelos al piso",
+   "Cojín de espalda: empieza erguido",
+   "Tope de rango",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Elige un peso ligero y fija un rango corto la primera vez",
+   "Siéntate con la cadera pegada al cojín y ajusta los pies",
+   "Empuja hacia atrás con la espalda hasta quedar en línea, sin exagerar",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Extender de más al final",
+   "Jalones bruscos",
+   "Mucho peso desde el inicio"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Hiperextensiones en banco",
+    "porque": "misma extensión de tronco y cadera",
+    "equipo_id": "banco_hiperextension",
+    "ejercicio_id": "hiperextension"
+   },
+   {
+    "texto": "Peso muerto rumano con mancuernas",
+    "porque": "la espalda baja trabaja sosteniendo",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "peso_muerto_rumano_mancuernas"
+   },
+   {
+    "texto": "Perro-pájaro",
+    "porque": "espalda baja sin carga",
+    "equipo_id": null,
+    "ejercicio_id": "perro_pajaro"
+   }
+  ],
+  "ejercicios": [
+   "extension_lumbar_maquina_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "rotacion_torso_maquina",
+  "nombre": "Máquina de rotación de torso",
+  "apodos": [
+   "giros",
+   "oblicuos en máquina"
+  ],
+  "nombre_en": "Torso rotation",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento que gira (o cojines de pecho fijos con asiento giratorio); un selector cambia el lado de inicio.",
+  "musculos": [
+   "abdomen"
+  ],
+  "ajustes": [
+   "Altura del asiento: cojines en la parte alta del pecho",
+   "Ángulo de inicio (empieza corto)",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento y pon los pies en los apoyos",
+   "Elige un ángulo de inicio pequeño",
+   "Gira lento con el tronco quieto arriba",
+   "Regresa con control y cambia de lado"
+  ],
+  "errores": [
+   "Girar con impulso",
+   "Ángulo de inicio muy amplio",
+   "Cargar pesado: es un ejercicio de control"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Leñador en polea",
+    "porque": "misma rotación con cable",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "lenador_polea"
+   },
+   {
+    "texto": "Press Pallof",
+    "porque": "trabaja resistir la rotación, más amable",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "press_pallof"
+   },
+   {
+    "texto": "Giro ruso",
+    "porque": "rotación sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "giro_ruso"
+   }
+  ],
+  "ejercicios": [
+   "rotacion_torso_ej"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "pullover_maquina",
+  "nombre": "Máquina de pullover",
+  "apodos": [
+   "pullover"
+  ],
+  "nombre_en": "Pullover machine",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con cinturón y una barra o cojines para los codos que arrancan por encima y detrás de la cabeza y bajan en arco hasta el abdomen.",
+  "musculos": [
+   "espalda"
+  ],
+  "ajustes": [
+   "Altura del asiento: hombro alineado con el eje de giro",
+   "Pedal de ayuda para tomar la barra",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento con el hombro en el eje",
+   "Usa el pedal para acercar la barra y apoya los codos",
+   "Baja en arco hasta el abdomen",
+   "Regresa lento hasta donde el hombro esté cómodo",
+   "Pisa el pedal para soltar"
+  ],
+  "errores": [
+   "Ir muy atrás con hombros sensibles",
+   "Soltar sin usar el pedal",
+   "Arquear la espalda"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Jalón con brazos rectos",
+    "porque": "mismo arco del brazo para el dorsal",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "jalon_brazos_rectos"
+   },
+   {
+    "texto": "Pullover con mancuerna",
+    "porque": "mismo arco acostado en banco",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "pullover_mancuerna"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "dorsal con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "pullover_maquina_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "fondos_sentado_maquina",
+  "nombre": "Máquina de fondos sentado",
+  "apodos": [
+   "fondos en máquina",
+   "tríceps sentado"
+  ],
+  "nombre_en": "Seated dip",
+  "categoria": "selectorizada",
+  "como_reconocer": "Asiento con cinturón o cojín sobre los muslos y dos manerales a los lados de la cadera que se empujan hacia abajo.",
+  "musculos": [
+   "triceps",
+   "pecho"
+  ],
+  "ajustes": [
+   "Altura del asiento: codos cerca de 90° al inicio",
+   "Ancho de manerales",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el asiento y sujétate con el cinturón o el cojín",
+   "Toma los manerales con los codos cerca de 90°",
+   "Empuja los manerales hacia abajo hasta estirar los brazos",
+   "Regresa despacio hasta unos 90° de codo"
+  ],
+  "errores": [
+   "Subir tanto que el hombro ruede al frente",
+   "Despegarse del asiento",
+   "Encoger hombros"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Extensión de tríceps en polea",
+    "porque": "tríceps con cable",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "extension_triceps_polea"
+   },
+   {
+    "texto": "Fondos en paralelas",
+    "porque": "mismo empuje, con el peso del cuerpo",
+    "equipo_id": "paralelas",
+    "ejercicio_id": "fondos_paralelas"
+   },
+   {
+    "texto": "Fondos en banco",
+    "porque": "versión sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "fondos_banco"
+   }
+  ],
+  "ejercicios": [
+   "fondos_maquina"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "prensa_45",
+  "nombre": "Prensa de piernas a 45°",
+  "apodos": [
+   "prensa",
+   "prensa inclinada",
+   "leg press"
+  ],
+  "nombre_en": "45° leg press (plate-loaded)",
+  "categoria": "discos",
+  "como_reconocer": "Asiento muy reclinado casi al piso y una plataforma grande que corre en rieles diagonales hacia arriba; discos a los lados de la plataforma y palancas de seguro junto a la cadera.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "femoral",
+   "aductor"
+  ],
+  "ajustes": [
+   "Respaldo: ángulo cómodo para la cadera",
+   "Seguros laterales: se giran para liberar y para trabar",
+   "Topes de seguridad si los trae",
+   "Discos iguales en ambos lados"
+  ],
+  "uso": [
+   "Carga igual de discos en cada lado",
+   "Siéntate con espalda y glúteos pegados, pies al ancho de hombros",
+   "Empuja un poco y gira los seguros para liberar",
+   "Baja hasta donde la cadera no se despegue del asiento",
+   "Empuja sin trabar las rodillas",
+   "Al terminar, estira y vuelve a poner los seguros antes de quitar los pies"
+  ],
+  "errores": [
+   "Bajar tanto que el glúteo se despega y la espalda baja se redondea",
+   "Trabar las rodillas",
+   "Olvidar poner los seguros",
+   "Empujarse las rodillas con las manos"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Sentadilla hack",
+    "porque": "mismo empuje de piernas guiado",
+    "equipo_id": "hack",
+    "ejercicio_id": "sentadilla_hack"
+   },
+   {
+    "texto": "Sentadilla goblet",
+    "porque": "mismo patrón con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Sentadilla con peso corporal",
+    "porque": "mismo patrón sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_peso_corporal"
+   }
+  ],
+  "ejercicios": [
+   "prensa_piernas",
+   "pantorrilla_prensa"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information"
+ },
+ {
+  "id": "hack",
+  "nombre": "Sentadilla hack",
+  "apodos": [
+   "hack",
+   "hack squat"
+  ],
+  "nombre_en": "Hack squat",
+  "categoria": "discos",
+  "como_reconocer": "Respaldo inclinado con hombreras que sube y baja en rieles, y plataforma fija abajo para los pies. A diferencia de la prensa, aquí se mueve tu cuerpo y la plataforma no.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Seguros a la altura de las manos: se giran para liberar",
+   "Tope de profundidad si lo trae",
+   "Discos iguales en ambos lados"
+  ],
+  "uso": [
+   "Carga igual ambos lados",
+   "Espalda en el respaldo y hombros bajo las hombreras, pies al ancho de hombros",
+   "Estira las piernas y libera los seguros",
+   "Baja controlado manteniendo los talones apoyados",
+   "Sube sin trabar las rodillas",
+   "Traba los seguros antes de salir"
+  ],
+  "errores": [
+   "Levantar los talones",
+   "Rodillas hacia adentro",
+   "Salir sin trabar los seguros"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Prensa a 45°",
+    "porque": "mismo empuje de piernas",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "prensa_piernas"
+   },
+   {
+    "texto": "Sentadilla en Smith",
+    "porque": "sentadilla guiada",
+    "equipo_id": "smith",
+    "ejercicio_id": "sentadilla_smith"
+   },
+   {
+    "texto": "Sentadilla búlgara sin peso",
+    "porque": "cuádriceps y glúteo sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_bulgara"
+   }
+  ],
+  "ejercicios": [
+   "sentadilla_hack"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · Kubo 2019, sentadilla completa vs media (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31230110/"
+ },
+ {
+  "id": "smith",
+  "nombre": "Máquina Smith",
+  "apodos": [
+   "Smith",
+   "multipower",
+   "barra guiada"
+  ],
+  "nombre_en": "Smith machine",
+  "categoria": "discos",
+  "como_reconocer": "Barra que sólo sube y baja sobre dos rieles verticales (o apenas inclinados), con ganchos que se enganchan girando la muñeca en una fila de ranuras, y dos topes de seguridad deslizables.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "pecho",
+   "hombro"
+  ],
+  "ajustes": [
+   "Topes de seguridad: SIEMPRE puestos, los dos a la misma altura, justo debajo del punto más bajo del ejercicio",
+   "Altura de inicio de la barra",
+   "Discos iguales y con seguro"
+  ],
+  "uso": [
+   "Coloca ambos topes a la misma altura, un poco abajo de tu punto más bajo",
+   "Carga discos iguales",
+   "Colócate bajo la barra, levántala y gira las muñecas para desenganchar",
+   "Haz el ejercicio con recorrido controlado",
+   "Al terminar gira para enganchar y revisa con la vista que ambos ganchos entraron antes de soltar"
+  ],
+  "errores": [
+   "Entrenar sin topes",
+   "Topes a distinta altura",
+   "Soltar sin comprobar que enganchó",
+   "Colocar los pies sin probar antes con la barra sola"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Rack con barra libre",
+    "porque": "mismos ejercicios con barra libre y seguros; activa más los músculos estabilizadores",
+    "equipo_id": "rack",
+    "ejercicio_id": "sentadilla_barra"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "sentadilla y press sin riel",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Sentadilla con peso corporal",
+    "porque": "mismo patrón sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_peso_corporal"
+   }
+  ],
+  "ejercicios": [
+   "press_smith",
+   "press_inclinado_smith",
+   "press_hombro_smith",
+   "remo_invertido",
+   "sentadilla_smith",
+   "desplante_smith",
+   "pantorrilla_smith"
+  ],
+  "fuente": "Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · Schwanbeck 2009, sentadilla libre vs Smith (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19855308/ · Schick 2010, press libre vs Smith (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20093960/"
+ },
+ {
+  "id": "press_pecho_discos",
+  "nombre": "Press de pecho de discos (palanca)",
+  "apodos": [
+   "Hammer de pecho",
+   "press convergente"
+  ],
+  "nombre_en": "Plate-loaded (iso-lateral) chest press",
+  "categoria": "discos",
+  "como_reconocer": "Asiento con dos brazos de palanca independientes, cada uno con su perno para discos; no tiene torre de placas. Los manerales suelen cerrarse hacia el centro al empujar.",
+  "musculos": [
+   "pecho",
+   "triceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: manerales a medio pecho",
+   "Discos iguales en cada brazo"
+  ],
+  "uso": [
+   "Carga cada brazo con lo mismo",
+   "Ajusta el asiento con los manerales a medio pecho",
+   "Espalda apoyada, empuja al frente",
+   "Regresa despacio",
+   "Descarga los discos al terminar"
+  ],
+  "errores": [
+   "Cargar distinto cada lado sin querer",
+   "Asiento muy bajo",
+   "Dejar los discos puestos"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Prensa de pecho de placas",
+    "porque": "mismo empuje horizontal",
+    "equipo_id": "prensa_pecho_maquina",
+    "ejercicio_id": "press_pecho_maquina"
+   },
+   {
+    "texto": "Press con mancuernas",
+    "porque": "mismo patrón, cada brazo por separado",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_mancuernas"
+   },
+   {
+    "texto": "Lagartijas",
+    "porque": "empuje horizontal sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija"
+   }
+  ],
+  "ejercicios": [
+   "press_pecho_palanca"
+  ],
+  "fuente": "Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/ · Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf"
+ },
+ {
+  "id": "press_inclinado_discos",
+  "nombre": "Press inclinado de discos",
+  "apodos": [
+   "Hammer inclinado",
+   "pecho superior en máquina"
+  ],
+  "nombre_en": "Plate-loaded incline press",
+  "categoria": "discos",
+  "como_reconocer": "Como el press de pecho de discos, pero el respaldo está más reclinado y los manerales suben en diagonal hacia arriba y al frente.",
+  "musculos": [
+   "pecho",
+   "hombro",
+   "triceps"
+  ],
+  "ajustes": [
+   "Altura del asiento: manerales a la altura de la parte alta del pecho",
+   "Discos iguales"
+  ],
+  "uso": [
+   "Carga parejo",
+   "Ajusta el asiento",
+   "Empuja en diagonal hacia arriba sin despegar la espalda",
+   "Regresa con control"
+  ],
+  "errores": [
+   "Arquear la espalda hasta convertirlo en press plano",
+   "Codos muy abiertos",
+   "Rebotar abajo"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press inclinado con mancuernas",
+    "porque": "misma inclinación; cerca de 30° activó más el pecho superior",
+    "equipo_id": "banco_ajustable",
+    "ejercicio_id": "press_inclinado_mancuernas"
+   },
+   {
+    "texto": "Press inclinado en Smith",
+    "porque": "mismo ángulo guiado",
+    "equipo_id": "smith",
+    "ejercicio_id": "press_inclinado_smith"
+   },
+   {
+    "texto": "Lagartija con pies elevados",
+    "porque": "carga más la parte alta del pecho y el hombro",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija_pies_elevados"
+   }
+  ],
+  "ejercicios": [
+   "press_inclinado_palanca"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/ · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "press_hombro_discos",
+  "nombre": "Press de hombro de discos",
+  "apodos": [
+   "Hammer de hombro"
+  ],
+  "nombre_en": "Plate-loaded shoulder press",
+  "categoria": "discos",
+  "como_reconocer": "Asiento con respaldo casi vertical y dos palancas con discos que suben por encima de la cabeza.",
+  "musculos": [
+   "hombro",
+   "triceps"
+  ],
+  "ajustes": [
+   "Altura del asiento: manos apenas arriba de los hombros",
+   "Discos iguales"
+  ],
+  "uso": [
+   "Carga parejo y ajusta el asiento",
+   "Espalda apoyada",
+   "Empuja hacia arriba sin arquear",
+   "Baja hasta la altura de inicio"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Bajar de más con hombro sensible",
+   "Cargar disparejo"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press de hombro de placas",
+    "porque": "mismo empuje vertical",
+    "equipo_id": "press_hombro_maquina",
+    "ejercicio_id": "press_hombro_maquina_ej"
+   },
+   {
+    "texto": "Press de hombro con mancuernas",
+    "porque": "mismo patrón libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_hombro_mancuernas"
+   },
+   {
+    "texto": "Lagartija en pica",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija_pica"
+   }
+  ],
+  "ejercicios": [
+   "press_hombro_palanca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "jalon_discos",
+  "nombre": "Jalón de discos (palanca)",
+  "apodos": [
+   "Hammer de dorsal",
+   "jalón iso-lateral"
+  ],
+  "nombre_en": "Plate-loaded pulldown / high row",
+  "categoria": "discos",
+  "como_reconocer": "Asiento con cojín para los muslos (o para el pecho) y dos palancas altas con discos que se jalan hacia abajo; no hay cable.",
+  "musculos": [
+   "espalda",
+   "biceps"
+  ],
+  "ajustes": [
+   "Altura del asiento",
+   "Cojín de muslos firme",
+   "Discos iguales"
+  ],
+  "uso": [
+   "Carga parejo",
+   "Siéntate y traba los muslos",
+   "Toma los manerales de pie o con ayuda y jala los codos hacia las costillas",
+   "Regresa hasta estirar los brazos con control"
+  ],
+  "errores": [
+   "Echarse atrás",
+   "Soltar de golpe",
+   "Medio recorrido"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Jalón al pecho en polea",
+    "porque": "mismo jalón vertical",
+    "equipo_id": "jalon_polea_alta",
+    "ejercicio_id": "jalon_al_pecho"
+   },
+   {
+    "texto": "Dominadas",
+    "porque": "jalón vertical con el peso del cuerpo",
+    "equipo_id": "barra_dominadas",
+    "ejercicio_id": "dominada"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "opción más fácil sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "jalon_palanca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_discos",
+  "nombre": "Remo de discos (palanca)",
+  "apodos": [
+   "Hammer de remo",
+   "remo iso-lateral"
+  ],
+  "nombre_en": "Plate-loaded row",
+  "categoria": "discos",
+  "como_reconocer": "Asiento con cojín de pecho y dos palancas con discos que se jalan hacia atrás.",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento: manerales a la altura del pecho bajo",
+   "Cojín de pecho: alcanzar con ligero estirón",
+   "Discos iguales"
+  ],
+  "uso": [
+   "Carga parejo",
+   "Pecho apoyado",
+   "Jala los codos atrás y junta omóplatos",
+   "Regresa lento"
+  ],
+  "errores": [
+   "Despegar el pecho",
+   "Encoger hombros",
+   "Jalones"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remo sentado en máquina",
+    "porque": "mismo jalón horizontal",
+    "equipo_id": "remo_sentado_maquina",
+    "ejercicio_id": "remo_maquina"
+   },
+   {
+    "texto": "Remo con mancuerna",
+    "porque": "mismo patrón libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "remo_mancuerna"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "remo_palanca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remo_t",
+  "nombre": "Remo en T",
+  "apodos": [
+   "remo T",
+   "barra T"
+  ],
+  "nombre_en": "T-bar row",
+  "categoria": "discos",
+  "como_reconocer": "Barra larga fija por un extremo al piso que pivotea, con discos en el otro extremo y un maneral corto; puede tener plataforma para los pies o cojín de pecho.",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "espalda_baja"
+  ],
+  "ajustes": [
+   "Cojín de pecho si lo trae",
+   "Discos (mejor chicos para más recorrido)",
+   "Seguro en el extremo"
+  ],
+  "uso": [
+   "Carga y asegura el disco",
+   "Pies firmes, cadera atrás y espalda recta (o pecho en el cojín)",
+   "Jala el maneral hacia el abdomen",
+   "Baja controlado"
+  ],
+  "errores": [
+   "Redondear la espalda baja",
+   "Jalar con el tronco",
+   "Discos tan grandes que topan con el pecho"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remo de discos",
+    "porque": "mismo jalón con apoyo de pecho",
+    "equipo_id": "remo_discos",
+    "ejercicio_id": "remo_palanca"
+   },
+   {
+    "texto": "Remo con barra",
+    "porque": "mismo patrón inclinado",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "remo_con_barra"
+   },
+   {
+    "texto": "Remo invertido",
+    "porque": "sin carga en la espalda baja",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "remo_en_t"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "hip_thrust_maquina",
+  "nombre": "Máquina de hip thrust",
+  "apodos": [
+   "empuje de cadera",
+   "glúteo con cinturón"
+  ],
+  "nombre_en": "Hip thrust machine",
+  "categoria": "discos",
+  "como_reconocer": "Banco bajo para apoyar la espalda alta, plataforma para los pies y un cinturón o cojín sobre la cadera unido a una palanca con discos.",
+  "musculos": [
+   "gluteo",
+   "femoral"
+  ],
+  "ajustes": [
+   "Cinturón o cojín ajustado sobre el pliegue de la cadera",
+   "Distancia de pies: espinillas verticales arriba",
+   "Seguro de la palanca"
+  ],
+  "uso": [
+   "Carga parejo",
+   "Apoya la espalda alta y ajusta el cinturón",
+   "Libera el seguro",
+   "Sube la cadera hasta alinear rodilla, cadera y hombro",
+   "Baja controlado y vuelve a trabar"
+  ],
+  "errores": [
+   "Arquear la espalda baja arriba",
+   "Empujar con las puntas",
+   "Rango corto"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Hip thrust con barra",
+    "porque": "mismo movimiento",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "hip_thrust_barra"
+   },
+   {
+    "texto": "Hip thrust en Smith",
+    "porque": "misma extensión de cadera guiada",
+    "equipo_id": "smith",
+    "ejercicio_id": "hip_thrust_barra"
+   },
+   {
+    "texto": "Puente de glúteo",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "hip_thrust_maquina_ej"
+  ],
+  "fuente": "Contreras 2015, hip thrust vs sentadilla EMG (resumen leído) https://pubmed.ncbi.nlm.nih.gov/26214739/ · Plotkin 2023, hip thrust vs sentadilla 9 semanas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37877099/"
+ },
+ {
+  "id": "pantorrilla_sentado_maquina",
+  "nombre": "Máquina de pantorrilla sentado",
+  "apodos": [
+   "costurera",
+   "sóleo sentado"
+  ],
+  "nombre_en": "Seated calf raise",
+  "categoria": "discos",
+  "como_reconocer": "Asiento bajo con cojines que se apoyan sobre las rodillas, escalón para las puntas y un perno para discos al frente; trae una palanca de seguro.",
+  "musculos": [
+   "pantorrilla"
+  ],
+  "ajustes": [
+   "Altura de los cojines sobre el muslo, cerca de la rodilla",
+   "Seguro lateral",
+   "Discos"
+  ],
+  "uso": [
+   "Puntas en el escalón y cojines sobre las rodillas",
+   "Sube un poco y libera el seguro",
+   "Baja los talones hasta el estirón",
+   "Sube y pausa",
+   "Vuelve a poner el seguro"
+  ],
+  "errores": [
+   "Rebotar",
+   "Cojín lejos de la rodilla",
+   "Recorrido corto"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Pantorrilla de pie",
+    "porque": "mismo empuje de tobillo; de pie carga más el gemelo",
+    "equipo_id": "pantorrilla_de_pie_maquina",
+    "ejercicio_id": "pantorrilla_de_pie"
+   },
+   {
+    "texto": "Pantorrilla sentado con mancuernas en las rodillas",
+    "porque": "mismo gesto con peso libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "pantorrilla_sentado"
+   },
+   {
+    "texto": "Pantorrilla en escalón",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "pantorrilla_una_pierna"
+   }
+  ],
+  "ejercicios": [
+   "pantorrilla_sentado"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante) · Kassiano 2023, pantorrilla y rango (resumen leído) https://pubmed.ncbi.nlm.nih.gov/37015016/"
+ },
+ {
+  "id": "jalon_polea_alta",
+  "nombre": "Jalón en polea alta",
+  "apodos": [
+   "jalón",
+   "polea al pecho",
+   "lat pulldown"
+  ],
+  "nombre_en": "Lat pulldown",
+  "categoria": "poleas",
+  "como_reconocer": "Asiento con rodillos para trabar los muslos y una barra larga colgada de un cable arriba. Se distingue del remo en polea baja porque el cable viene de arriba.",
+  "musculos": [
+   "espalda",
+   "biceps"
+  ],
+  "ajustes": [
+   "Cojín de muslos: ajustado para que no te levante",
+   "Barra o agarre",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Ajusta el cojín sobre los muslos",
+   "Toma la barra de pie y siéntate con ella",
+   "Inclínate apenas atrás y baja los omóplatos",
+   "Jala la barra a la parte alta del pecho llevando los codos abajo",
+   "Regresa hasta estirar los brazos sin soltar"
+  ],
+  "errores": [
+   "Jalar detrás de la nuca",
+   "Mecerse hacia atrás para ayudarse",
+   "Parar el recorrido a medias"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Dominadas asistidas",
+    "porque": "mismo jalón vertical",
+    "equipo_id": "asistida_dominadas_fondos",
+    "ejercicio_id": "dominada_asistida"
+   },
+   {
+    "texto": "Jalón de discos",
+    "porque": "mismo patrón en palanca",
+    "equipo_id": "jalon_discos",
+    "ejercicio_id": "jalon_palanca"
+   },
+   {
+    "texto": "Dominada o remo invertido",
+    "porque": "jalón con el peso del cuerpo",
+    "equipo_id": "barra_dominadas",
+    "ejercicio_id": "dominada"
+   }
+  ],
+  "ejercicios": [
+   "jalon_al_pecho",
+   "jalon_agarre_cerrado",
+   "jalon_supino"
+  ],
+  "fuente": "Guía de máquinas Cybex de Munson Healthcare (PDF leído 2026-12-11) https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf · ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/ · Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/ · Andersen 2014, ancho de agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/24662157/ · Sperandei 2009, jalón tras nuca (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19855327/"
+ },
+ {
+  "id": "remo_polea_baja",
+  "nombre": "Remo en polea baja",
+  "apodos": [
+   "remo sentado en polea",
+   "remo con triángulo"
+  ],
+  "nombre_en": "Seated cable row",
+  "categoria": "poleas",
+  "como_reconocer": "Banco largo y bajo con una plataforma para los pies al frente y un cable que sale a ras de piso, casi siempre con maneral en V (triángulo).",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Agarre (triángulo, barra)",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Pies en la plataforma, rodillas apenas dobladas",
+   "Toma el maneral y siéntate erguido",
+   "Jala hacia el abdomen llevando codos atrás",
+   "Regresa estirando los brazos sin redondear la espalda"
+  ],
+  "errores": [
+   "Mecerse con el tronco",
+   "Redondear la espalda al regresar",
+   "Encoger hombros"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remo sentado en máquina",
+    "porque": "mismo jalón horizontal con pecho apoyado",
+    "equipo_id": "remo_sentado_maquina",
+    "ejercicio_id": "remo_maquina"
+   },
+   {
+    "texto": "Remo con mancuerna",
+    "porque": "mismo patrón libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "remo_mancuerna"
+   },
+   {
+    "texto": "Remo con liga",
+    "porque": "mismo gesto en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "remo_banda"
+   }
+  ],
+  "ejercicios": [
+   "remo_sentado_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "cruce_poleas",
+  "nombre": "Cruce de poleas",
+  "apodos": [
+   "crossover",
+   "poleas dobles",
+   "cruces"
+  ],
+  "nombre_en": "Cable crossover / dual adjustable pulley",
+  "categoria": "poleas",
+  "como_reconocer": "Dos torres con placas unidas por un travesaño (suele tener barra de dominadas); cada torre tiene una polea que sube y baja por una columna con agujeros.",
+  "musculos": [
+   "pecho",
+   "hombro",
+   "triceps",
+   "biceps",
+   "espalda"
+  ],
+  "ajustes": [
+   "Altura de cada polea (perno de resorte): las dos iguales",
+   "Agarre (estribo, cuerda, barra)",
+   "Perno de peso en ambas torres"
+  ],
+  "uso": [
+   "Pon las dos poleas a la misma altura y con el mismo peso",
+   "Engancha los agarres con el mosquetón",
+   "Da un paso al frente con un pie adelante",
+   "Haz el movimiento con control",
+   "Regresa las placas sin soltarlas"
+  ],
+  "errores": [
+   "Soltar el cable",
+   "Poleas a distinta altura",
+   "Ocupar las dos torres para un ejercicio de una sola"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Pec deck",
+    "porque": "para aperturas de pecho",
+    "equipo_id": "pec_deck",
+    "ejercicio_id": "aperturas_maquina"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "casi todos los ejercicios de polea tienen versión con mancuerna",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "aperturas_mancuernas"
+   },
+   {
+    "texto": "Ligas ancladas",
+    "porque": "mismo tipo de tensión en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "remo_banda"
+   }
+  ],
+  "ejercicios": [
+   "cruce_de_poleas",
+   "cruce_polea_baja"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "polea_ajustable",
+  "nombre": "Polea ajustable (torre sencilla)",
+  "apodos": [
+   "polea",
+   "polea alta y baja"
+  ],
+  "nombre_en": "Adjustable cable column",
+  "categoria": "poleas",
+  "como_reconocer": "Una sola columna con placas y una polea que se sube o baja; a veces sólo tiene polea alta y polea baja fijas.",
+  "musculos": [
+   "triceps",
+   "biceps",
+   "hombro",
+   "gluteo",
+   "abdomen",
+   "espalda"
+  ],
+  "ajustes": [
+   "Altura de la polea",
+   "Agarre: cuerda, barra recta, barra V, estribo, tobillera",
+   "Perno de peso"
+  ],
+  "uso": [
+   "Coloca la polea a la altura del ejercicio y asegura el perno",
+   "Cambia el agarre con el mosquetón bien cerrado",
+   "Colócate estable",
+   "Mueve sólo la articulación que toca",
+   "Regresa sin azotar"
+  ],
+  "errores": [
+   "Perno de altura a medias",
+   "Usar impulso del cuerpo",
+   "Dejar el agarre tirado"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Cruce de poleas",
+    "porque": "es lo mismo con dos torres",
+    "equipo_id": "cruce_poleas",
+    "ejercicio_id": "extension_triceps_cuerda"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "versión libre de curls, extensiones y elevaciones",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "curl_mancuernas"
+   },
+   {
+    "texto": "Ligas",
+    "porque": "misma tensión elástica",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "elevacion_lateral_polea",
+   "face_pull",
+   "jalon_brazos_rectos",
+   "pull_through",
+   "patada_gluteo_polea",
+   "curl_polea",
+   "extension_triceps_polea",
+   "extension_triceps_cuerda",
+   "extension_triceps_sobre_cabeza",
+   "crunch_polea",
+   "press_pallof",
+   "lenador_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante) · Maeo 2023, tríceps sobre la cabeza (resumen leído) https://pubmed.ncbi.nlm.nih.gov/35819335/"
+ },
+ {
+  "id": "barra_olimpica",
+  "nombre": "Barra olímpica",
+  "apodos": [
+   "barra",
+   "barra de 20 kg"
+  ],
+  "nombre_en": "Olympic barbell",
+  "categoria": "peso_libre",
+  "como_reconocer": "Barra recta de unos 2.2 m con extremos gruesos que giran (mangas) y zona rugosa en el centro. La estándar pesa 20 kg; hay de 15 kg más delgadas. Se distingue de la barra del Smith porque no va en rieles.",
+  "musculos": [
+   "pecho",
+   "espalda",
+   "cuadriceps",
+   "gluteo",
+   "femoral",
+   "hombro"
+  ],
+  "ajustes": [
+   "Discos iguales en ambos lados",
+   "Collarines (seguros) puestos",
+   "Altura de los soportes del rack o banco"
+  ],
+  "uso": [
+   "Coloca la barra en soportes a la altura correcta",
+   "Carga el mismo peso en cada lado, alternando lados para que no se voltee",
+   "Pon collarines",
+   "Usa agarre cerrado (pulgar rodeando la barra)",
+   "Descarga alternando lados y regresa los discos"
+  ],
+  "errores": [
+   "Cargar o descargar un lado completo primero: la barra se voltea",
+   "Entrenar sin collarines",
+   "Hacer press pesado sin ayudante ni seguros"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Mancuernas",
+    "porque": "mismos patrones con cada brazo libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_mancuernas"
+   },
+   {
+    "texto": "Máquina Smith",
+    "porque": "barra guiada con topes",
+    "equipo_id": "smith",
+    "ejercicio_id": "sentadilla_smith"
+   },
+   {
+    "texto": "Peso corporal",
+    "porque": "lagartija y sentadilla cubren los patrones básicos",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_peso_corporal"
+   }
+  ],
+  "ejercicios": [
+   "press_banca",
+   "press_banca_inclinado",
+   "press_banca_declinado",
+   "press_militar",
+   "encogimientos_barra",
+   "remo_con_barra",
+   "sentadilla_barra",
+   "sentadilla_frontal",
+   "peso_muerto",
+   "peso_muerto_rumano",
+   "peso_muerto_sumo",
+   "buenos_dias",
+   "hip_thrust_barra",
+   "curl_barra",
+   "press_banca_cerrado",
+   "press_landmine"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11) · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/ · American Family Physician 2003, seguridad en pesas (leído 2026-12-11) https://www.aafp.org/pubs/afp/issues/2003/0115/p371.html"
+ },
+ {
+  "id": "barra_z",
+  "nombre": "Barra Z",
+  "apodos": [
+   "barra EZ",
+   "barra W",
+   "barra romana"
+  ],
+  "nombre_en": "EZ curl bar",
+  "categoria": "peso_libre",
+  "como_reconocer": "Barra corta con el centro doblado en zigzag, que deja las muñecas medio giradas.",
+  "musculos": [
+   "biceps",
+   "triceps",
+   "antebrazo"
+  ],
+  "ajustes": [
+   "Discos iguales",
+   "Collarines"
+  ],
+  "uso": [
+   "Carga parejo y asegura",
+   "Toma la barra en las partes inclinadas",
+   "Haz curl o extensión moviendo sólo el codo",
+   "Bájala con control al piso o al soporte"
+  ],
+  "errores": [
+   "Sin collarines",
+   "Balancear el tronco",
+   "Muñecas dobladas hacia atrás"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Barra recta",
+    "porque": "mismo curl, exige más a la muñeca",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "curl_barra"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "muñeca libre",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "curl_mancuernas"
+   },
+   {
+    "texto": "Liga",
+    "porque": "curl en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "remo_al_menton",
+   "curl_barra_z",
+   "curl_predicador",
+   "press_frances"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "barra_hexagonal",
+  "nombre": "Barra hexagonal",
+  "apodos": [
+   "trap bar",
+   "barra hex"
+  ],
+  "nombre_en": "Trap (hex) bar",
+  "categoria": "peso_libre",
+  "como_reconocer": "Marco en forma de hexágono dentro del que te paras, con dos manerales a los lados y mangas para discos.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "femoral",
+   "trapecio",
+   "espalda_baja"
+  ],
+  "ajustes": [
+   "Manerales altos o bajos (girando la barra)",
+   "Discos iguales",
+   "Collarines"
+  ],
+  "uso": [
+   "Párate al centro del marco",
+   "Cadera atrás, espalda recta, toma los manerales",
+   "Empuja el piso y párate",
+   "Baja con control"
+  ],
+  "errores": [
+   "Redondear la espalda",
+   "Jalar con los brazos",
+   "Rebotar los discos"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Peso muerto con barra",
+    "porque": "misma bisagra, más carga a la espalda baja",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "peso_muerto"
+   },
+   {
+    "texto": "Peso muerto con mancuernas",
+    "porque": "mismo patrón",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "peso_muerto_rumano_mancuernas"
+   },
+   {
+    "texto": "Puente de glúteo",
+    "porque": "bisagra sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "peso_muerto_hexagonal"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "mancuernas",
+  "nombre": "Mancuernas",
+  "apodos": [
+   "pesas",
+   "mancuernas hexagonales"
+  ],
+  "nombre_en": "Dumbbells",
+  "categoria": "peso_libre",
+  "como_reconocer": "Pesas cortas de una mano con dos cabezas (redondas o hexagonales), guardadas en un rack por pares con el peso marcado en kg o lb.",
+  "musculos": [
+   "pecho",
+   "espalda",
+   "hombro",
+   "biceps",
+   "triceps",
+   "cuadriceps",
+   "gluteo",
+   "femoral"
+  ],
+  "ajustes": [
+   "Elegir el par",
+   "revisar si el rack marca kilos o libras",
+   "En las ajustables, seguros bien cerrados"
+  ],
+  "uso": [
+   "Toma el par doblando rodillas, no la espalda",
+   "Llévalas a la posición apoyándolas en los muslos",
+   "Haz el ejercicio con control",
+   "Bájalas al piso sin aventarlas",
+   "Regrésalas a su lugar en el rack"
+  ],
+  "errores": [
+   "Aventarlas al terminar",
+   "Confundir libras con kilos",
+   "Estorbar frente al rack"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Polea ajustable",
+    "porque": "misma variedad de ejercicios con cable",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "curl_polea"
+   },
+   {
+    "texto": "Pesa rusa",
+    "porque": "sirve para sentadilla goblet, remo y press",
+    "equipo_id": "pesa_rusa",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Ligas o peso corporal",
+    "porque": "versión en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "press_mancuernas",
+   "press_inclinado_mancuernas",
+   "aperturas_mancuernas",
+   "pullover_mancuerna",
+   "press_hombro_mancuernas",
+   "press_arnold",
+   "elevacion_lateral_mancuernas",
+   "elevacion_frontal",
+   "pajaros_mancuernas",
+   "encogimientos_mancuernas",
+   "remo_mancuerna",
+   "remo_pecho_apoyado",
+   "sentadilla_goblet",
+   "sentadilla_sumo_mancuerna",
+   "desplante_mancuernas",
+   "desplante_caminando",
+   "sentadilla_bulgara",
+   "peso_muerto_rumano_mancuernas",
+   "peso_muerto_una_pierna",
+   "curl_mancuernas",
+   "curl_martillo",
+   "curl_inclinado",
+   "curl_concentrado",
+   "copa_triceps",
+   "patada_triceps",
+   "curl_muneca",
+   "paseo_granjero"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11) · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/ · van den Tillaar 2012, press con barra, Smith y mancuernas (resumen leído) https://pubmed.ncbi.nlm.nih.gov/22158100/"
+ },
+ {
+  "id": "pesa_rusa",
+  "nombre": "Pesa rusa",
+  "apodos": [
+   "kettlebell",
+   "pesa de bola"
+  ],
+  "nombre_en": "Kettlebell",
+  "categoria": "peso_libre",
+  "como_reconocer": "Bola de hierro con un asa arriba; peso marcado en kg.",
+  "musculos": [
+   "gluteo",
+   "femoral",
+   "hombro",
+   "abdomen",
+   "cuadriceps"
+  ],
+  "ajustes": [
+   "Elegir el peso",
+   "espacio libre al frente y atrás"
+  ],
+  "uso": [
+   "Pies un poco más abiertos que la cadera",
+   "Bisagra de cadera con espalda recta para tomarla",
+   "En el swing la fuerza sale de la cadera, no de los brazos",
+   "Déjala en el piso con control"
+  ],
+  "errores": [
+   "Convertir el swing en sentadilla con levantada de brazos",
+   "Redondear la espalda",
+   "Hacerlo cerca de otras personas"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Mancuerna",
+    "porque": "sirve igual para goblet y swing tomándola de una cabeza",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Polea baja con cuerda",
+    "porque": "jalón entre piernas, misma bisagra",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "pull_through"
+   },
+   {
+    "texto": "Puente de glúteo",
+    "porque": "bisagra sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "swing_pesa_rusa"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "discos",
+  "nombre": "Discos",
+  "apodos": [
+   "platos",
+   "discos olímpicos",
+   "bumpers"
+  ],
+  "nombre_en": "Weight plates",
+  "categoria": "peso_libre",
+  "como_reconocer": "Discos redondos con agujero de 5 cm, de hierro o de hule, marcados en kg o lb, guardados en árboles o en las mismas máquinas.",
+  "musculos": [
+   "antebrazo",
+   "abdomen"
+  ],
+  "ajustes": [
+   "Revisar unidad (kg o lb)",
+   "Mismo peso por lado"
+  ],
+  "uso": [
+   "Carga primero los discos grandes, pegados al tope",
+   "Alterna un lado y otro",
+   "Asegura con collarín",
+   "Al terminar descarga y regresa cada disco a su lugar"
+  ],
+  "errores": [
+   "Dejar la barra o la máquina cargada",
+   "Mezclar libras y kilos",
+   "Cargarlos lejos del cuerpo con la espalda doblada"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Mancuernas",
+    "porque": "mismo peso extra para sentadillas o abdominales",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Pesa rusa",
+    "porque": "carga sostenida al pecho",
+    "equipo_id": "pesa_rusa",
+    "ejercicio_id": "sentadilla_goblet"
+   },
+   {
+    "texto": "Mochila con libros",
+    "porque": "carga casera",
+    "equipo_id": null,
+    "ejercicio_id": "sentadilla_peso_corporal"
+   }
+  ],
+  "ejercicios": [
+   "press_banca",
+   "press_banca_inclinado",
+   "press_banca_declinado",
+   "press_pecho_palanca",
+   "press_inclinado_palanca",
+   "press_smith",
+   "press_inclinado_smith",
+   "press_militar",
+   "press_hombro_smith",
+   "encogimientos_barra",
+   "jalon_palanca",
+   "remo_con_barra",
+   "remo_palanca",
+   "remo_en_t",
+   "sentadilla_barra",
+   "sentadilla_frontal",
+   "sentadilla_smith",
+   "sentadilla_hack",
+   "prensa_piernas",
+   "desplante_smith",
+   "peso_muerto",
+   "peso_muerto_rumano",
+   "peso_muerto_sumo",
+   "peso_muerto_hexagonal",
+   "buenos_dias",
+   "hip_thrust_barra",
+   "hip_thrust_maquina_ej",
+   "pantorrilla_sentado",
+   "pantorrilla_prensa",
+   "pantorrilla_smith",
+   "curl_barra",
+   "curl_barra_z",
+   "curl_predicador",
+   "press_frances",
+   "press_banca_cerrado",
+   "press_landmine",
+   "empuje_trineo",
+   "press_hombro_palanca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante) · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/"
+ },
+ {
+  "id": "rack",
+  "nombre": "Rack o jaula de sentadilla",
+  "apodos": [
+   "jaula",
+   "rack",
+   "power rack",
+   "media jaula"
+  ],
+  "nombre_en": "Power rack / squat rack",
+  "categoria": "peso_libre",
+  "como_reconocer": "Marco de cuatro postes (jaula) o dos postes (media jaula) con agujeros numerados, ganchos tipo J para la barra y dos barras o brazos de seguridad horizontales; la barra es libre.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "femoral",
+   "pecho",
+   "hombro",
+   "espalda"
+  ],
+  "ajustes": [
+   "Ganchos J: un poco debajo de los hombros para sentadilla",
+   "a brazo casi estirado para press",
+   "Barras de seguridad: las dos a la misma altura, apenas debajo del punto más bajo del movimiento",
+   "Collarines"
+  ],
+  "uso": [
+   "Pon los ganchos a la altura del pecho alto (no de puntitas para sacar la barra)",
+   "Coloca los seguros justo debajo de tu punto más bajo y pruébalo con la barra sola",
+   "Carga parejo y pon collarines",
+   "Saca la barra, da uno o dos pasos atrás",
+   "Al terminar camina al frente hasta tocar los postes y baja la barra a los ganchos"
+  ],
+  "errores": [
+   "Seguros muy bajos o a distinta altura",
+   "Ganchos muy altos",
+   "Regresar la barra «buscando» el gancho de espaldas",
+   "Hacer curls dentro del rack cuando hay fila"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Máquina Smith",
+    "porque": "sentadilla y press guiados con topes",
+    "equipo_id": "smith",
+    "ejercicio_id": "sentadilla_smith"
+   },
+   {
+    "texto": "Prensa o hack",
+    "porque": "mismo empuje de piernas sin barra en la espalda",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "prensa_piernas"
+   },
+   {
+    "texto": "Sentadilla goblet o con peso corporal",
+    "porque": "mismo patrón sin rack",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "sentadilla_goblet"
+   }
+  ],
+  "ejercicios": [
+   "press_militar",
+   "encogimientos_barra",
+   "sentadilla_barra",
+   "sentadilla_frontal",
+   "buenos_dias"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11) · Reglas de seguridad de Smith y topes (Matrix, publicadas por Basic-Fit; leído 2026-12-11) https://www.basic-fit.com/en-fr/smith-machine-safety-information · Hartmann 2013, profundidad de sentadilla y carga articular (resumen leído) https://pubmed.ncbi.nlm.nih.gov/23821469/ · ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "banco_press_plano",
+  "nombre": "Banco de press plano",
+  "apodos": [
+   "banco de pecho",
+   "press de banca",
+   "bench"
+  ],
+  "nombre_en": "Flat bench press station",
+  "categoria": "peso_libre",
+  "como_reconocer": "Banco horizontal fijo con dos postes y ganchos para una barra olímpica; a veces con plataforma para un ayudante detrás y brazos de seguridad.",
+  "musculos": [
+   "pecho",
+   "triceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura de los ganchos si es ajustable: alcanzar la barra con los codos apenas doblados",
+   "Brazos de seguridad si los tiene",
+   "Collarines"
+  ],
+  "uso": [
+   "Acuéstate con los ojos debajo de la barra",
+   "Cinco apoyos: cabeza, espalda alta y glúteos en el banco, los dos pies en el piso",
+   "Agarre cerrado, un poco más ancho que los hombros",
+   "Con peso exigente pide un ayudante o usa seguros",
+   "Baja al pecho medio y sube",
+   "Regresa la barra hasta tocar los postes y bájala a los ganchos"
+  ],
+  "errores": [
+   "Hacerlo pesado a solas y sin seguros",
+   "Agarre sin pulgar",
+   "Rebotar la barra en el pecho",
+   "Despegar los glúteos"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Prensa de pecho en máquina",
+    "porque": "mismo empuje sin riesgo de quedar atrapado",
+    "equipo_id": "prensa_pecho_maquina",
+    "ejercicio_id": "press_pecho_maquina"
+   },
+   {
+    "texto": "Press con mancuernas",
+    "porque": "mismo patrón; si fallas las bajas a los lados",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_mancuernas"
+   },
+   {
+    "texto": "Lagartijas",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija"
+   }
+  ],
+  "ejercicios": [
+   "press_banca",
+   "press_banca_cerrado"
+  ],
+  "fuente": "NSCA, técnica y ayudantes (sólo resumen de terceros: guía CSCS de Achievable, leída 2026-12-11) · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/ · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "banco_press_inclinado",
+  "nombre": "Banco de press inclinado",
+  "apodos": [
+   "banco inclinado",
+   "pecho superior"
+  ],
+  "nombre_en": "Incline bench press station",
+  "categoria": "peso_libre",
+  "como_reconocer": "Banco fijo con respaldo inclinado (unos 30° a 45°) y asiento, con postes para la barra.",
+  "musculos": [
+   "pecho",
+   "hombro",
+   "triceps"
+  ],
+  "ajustes": [
+   "Altura del asiento",
+   "Ganchos",
+   "Collarines"
+  ],
+  "uso": [
+   "Ajusta el asiento para alcanzar la barra sin estirarte de más",
+   "Espalda y cabeza apoyadas",
+   "Baja la barra a la parte alta del pecho",
+   "Sube en línea recta",
+   "Con peso exigente usa ayudante"
+  ],
+  "errores": [
+   "Bajar la barra al cuello",
+   "Arquear hasta dejarlo plano",
+   "A solas con peso alto"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press inclinado de discos",
+    "porque": "mismo ángulo en máquina",
+    "equipo_id": "press_inclinado_discos",
+    "ejercicio_id": "press_inclinado_palanca"
+   },
+   {
+    "texto": "Press inclinado con mancuernas",
+    "porque": "mismo ángulo con banco ajustable",
+    "equipo_id": "banco_ajustable",
+    "ejercicio_id": "press_inclinado_mancuernas"
+   },
+   {
+    "texto": "Lagartija con pies elevados",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija_pies_elevados"
+   }
+  ],
+  "ejercicios": [
+   "press_banca_inclinado"
+  ],
+  "fuente": "Rodríguez-Ridao 2020, inclinación del banco (resumen leído) https://pubmed.ncbi.nlm.nih.gov/33049982/ · Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "banco_press_declinado",
+  "nombre": "Banco de press declinado",
+  "apodos": [
+   "banco declinado"
+  ],
+  "nombre_en": "Decline bench press station",
+  "categoria": "peso_libre",
+  "como_reconocer": "Banco fijo con la cabeza más baja que la cadera y rodillos para trabar las piernas, con postes para la barra.",
+  "musculos": [
+   "pecho",
+   "triceps"
+  ],
+  "ajustes": [
+   "Rodillos de piernas",
+   "Collarines"
+  ],
+  "uso": [
+   "Traba las piernas antes de acostarte",
+   "Pide que te pasen la barra si pesa",
+   "Baja al pecho bajo y sube",
+   "Regresa a los ganchos antes de destrabar las piernas"
+  ],
+  "errores": [
+   "Hacerlo a solas con peso alto",
+   "Barra hacia el cuello",
+   "Levantarse rápido (mareo)"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Press plano",
+    "porque": "pecho medio y bajo trabajan más en plano o declinado",
+    "equipo_id": "banco_press_plano",
+    "ejercicio_id": "press_banca"
+   },
+   {
+    "texto": "Fondos en paralelas",
+    "porque": "empuje hacia abajo",
+    "equipo_id": "paralelas",
+    "ejercicio_id": "fondos_paralelas"
+   },
+   {
+    "texto": "Lagartija con manos elevadas",
+    "porque": "ángulo parecido sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija_rodillas"
+   }
+  ],
+  "ejercicios": [
+   "press_banca_declinado"
+  ],
+  "fuente": "Coratella 2020, variantes de press y máquina (resumen leído) https://pubmed.ncbi.nlm.nih.gov/31397215/"
+ },
+ {
+  "id": "banco_ajustable",
+  "nombre": "Banco ajustable",
+  "apodos": [
+   "banco inclinable",
+   "banco multiposición"
+  ],
+  "nombre_en": "Adjustable bench",
+  "categoria": "accesorio",
+  "como_reconocer": "Banco suelto con respaldo y asiento que cambian de ángulo con un perno o una escalera dentada; suele tener ruedas y un asa.",
+  "musculos": [
+   "pecho",
+   "hombro",
+   "biceps",
+   "triceps",
+   "espalda"
+  ],
+  "ajustes": [
+   "Ángulo del respaldo (0° a casi 90°)",
+   "Ángulo del asiento para no resbalar",
+   "Comprobar que el perno trabó"
+  ],
+  "uso": [
+   "Elige el ángulo y comprueba que quedó trabado",
+   "Colócalo sobre piso plano y con espacio",
+   "Apoya cabeza, espalda y glúteos",
+   "Al terminar regrésalo a su lugar y límpialo"
+  ],
+  "errores": [
+   "Perno a medias",
+   "Usarlo dentro de un pasillo",
+   "Pararse sobre el banco"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Banco plano",
+    "porque": "para press y remo con mancuerna",
+    "equipo_id": "banco_press_plano",
+    "ejercicio_id": "press_mancuernas"
+   },
+   {
+    "texto": "Máquinas de pecho u hombro",
+    "porque": "mismo empuje con respaldo fijo",
+    "equipo_id": "prensa_pecho_maquina",
+    "ejercicio_id": "press_pecho_maquina"
+   },
+   {
+    "texto": "Piso",
+    "porque": "press en el piso o lagartijas",
+    "equipo_id": null,
+    "ejercicio_id": "lagartija"
+   }
+  ],
+  "ejercicios": [
+   "press_mancuernas",
+   "press_inclinado_mancuernas",
+   "press_smith",
+   "press_inclinado_smith",
+   "aperturas_mancuernas",
+   "pullover_mancuerna",
+   "press_hombro_mancuernas",
+   "press_hombro_smith",
+   "press_arnold",
+   "remo_mancuerna",
+   "remo_pecho_apoyado",
+   "sentadilla_bulgara",
+   "hip_thrust_barra",
+   "curl_inclinado",
+   "curl_concentrado",
+   "press_frances",
+   "fondos_banco",
+   "curl_muneca"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "banco_predicador",
+  "nombre": "Banco predicador",
+  "apodos": [
+   "predicador",
+   "banco Scott"
+  ],
+  "nombre_en": "Preacher curl bench",
+  "categoria": "accesorio",
+  "como_reconocer": "Asiento con un cojín inclinado para apoyar los brazos y un soporte bajo al frente para la barra Z.",
+  "musculos": [
+   "biceps",
+   "antebrazo"
+  ],
+  "ajustes": [
+   "Altura del asiento: axilas pegadas al borde alto del cojín",
+   "Carga y collarines"
+  ],
+  "uso": [
+   "Ajusta el asiento",
+   "Apoya todo el brazo en el cojín",
+   "Sube la barra sin despegar los codos",
+   "Baja lento casi hasta estirar, sin soltar de golpe"
+  ],
+  "errores": [
+   "Estirar de golpe abajo con mucho peso",
+   "Levantarse del asiento",
+   "Codos abiertos"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Máquina de curl de bíceps",
+    "porque": "mismo apoyo",
+    "equipo_id": "curl_biceps_maquina",
+    "ejercicio_id": "curl_maquina"
+   },
+   {
+    "texto": "Curl inclinado con mancuernas",
+    "porque": "bíceps trabajando estirado",
+    "equipo_id": "banco_ajustable",
+    "ejercicio_id": "curl_inclinado"
+   },
+   {
+    "texto": "Curl con liga",
+    "porque": "en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "curl_predicador"
+  ],
+  "fuente": "Pedrosa 2023, rango en curl de bíceps (resumen leído) https://pubmed.ncbi.nlm.nih.gov/36828324/"
+ },
+ {
+  "id": "landmine",
+  "nombre": "Landmine (barra anclada)",
+  "apodos": [
+   "mina",
+   "barra en esquina"
+  ],
+  "nombre_en": "Landmine",
+  "categoria": "accesorio",
+  "como_reconocer": "Tubo corto con bisagra fijado al piso o al rack donde entra un extremo de la barra olímpica; el otro extremo se carga y se mueve en arco.",
+  "musculos": [
+   "hombro",
+   "espalda",
+   "abdomen",
+   "cuadriceps"
+  ],
+  "ajustes": [
+   "Barra metida hasta el fondo",
+   "Disco y collarín en el extremo libre"
+  ],
+  "uso": [
+   "Mete la barra al tubo",
+   "Carga el extremo libre y asegura",
+   "Levanta el extremo con las piernas",
+   "Haz press, remo o giros en arco controlado"
+  ],
+  "errores": [
+   "No asegurar el disco",
+   "Redondear la espalda al levantar el extremo",
+   "Usarlo en zona de paso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remo en T",
+    "porque": "mismo arco para remo",
+    "equipo_id": "remo_t",
+    "ejercicio_id": "remo_en_t"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "press y remo unilateral",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "remo_mancuerna"
+   },
+   {
+    "texto": "Liga anclada",
+    "porque": "en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "remo_banda"
+   }
+  ],
+  "ejercicios": [
+   "press_landmine"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "barra_dominadas",
+  "nombre": "Barra de dominadas",
+  "apodos": [
+   "barra fija",
+   "barras"
+  ],
+  "nombre_en": "Pull-up bar",
+  "categoria": "accesorio",
+  "como_reconocer": "Barra horizontal alta, sola o como parte del rack o del cruce de poleas; a veces con agarres neutros.",
+  "musculos": [
+   "espalda",
+   "biceps",
+   "abdomen",
+   "antebrazo"
+  ],
+  "ajustes": [
+   "Escalón o cajón para alcanzarla",
+   "Liga de ayuda si hace falta"
+  ],
+  "uso": [
+   "Sube con un escalón, no saltando a ciegas",
+   "Agarre cerrado, un poco más ancho que los hombros",
+   "Baja los omóplatos y jala hasta pasar la barbilla",
+   "Baja completo y con control",
+   "Baja al escalón, no te dejes caer"
+  ],
+  "errores": [
+   "Balancearse",
+   "Medio recorrido",
+   "Dejarse caer de golpe"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Dominadas asistidas",
+    "porque": "mismo movimiento con ayuda",
+    "equipo_id": "asistida_dominadas_fondos",
+    "ejercicio_id": "dominada_asistida"
+   },
+   {
+    "texto": "Jalón en polea alta",
+    "porque": "mismo jalón vertical",
+    "equipo_id": "jalon_polea_alta",
+    "ejercicio_id": "jalon_al_pecho"
+   },
+   {
+    "texto": "Remo invertido bajo una mesa firme",
+    "porque": "jalón con el peso del cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "dominada",
+   "dominada_supina",
+   "elevacion_piernas_colgado"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "paralelas",
+  "nombre": "Paralelas (barras de fondos)",
+  "apodos": [
+   "fondos",
+   "dips"
+  ],
+  "nombre_en": "Dip bars",
+  "categoria": "accesorio",
+  "como_reconocer": "Dos barras paralelas a la altura de la cintura o más, solas o en la torre de elevación de piernas.",
+  "musculos": [
+   "pecho",
+   "triceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Ancho si son ajustables",
+   "Escalón"
+  ],
+  "uso": [
+   "Sube con el escalón y estira los brazos",
+   "Baja doblando codos hasta donde el hombro esté cómodo (cerca de 90°)",
+   "Empuja hasta arriba",
+   "Baja al escalón"
+  ],
+  "errores": [
+   "Bajar de más con hombro sensible",
+   "Encoger hombros",
+   "Balanceo"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Fondos asistidos",
+    "porque": "mismo movimiento con ayuda",
+    "equipo_id": "asistida_dominadas_fondos",
+    "ejercicio_id": "fondos_paralelas"
+   },
+   {
+    "texto": "Máquina de fondos sentado",
+    "porque": "mismo empuje",
+    "equipo_id": "fondos_sentado_maquina",
+    "ejercicio_id": "fondos_maquina"
+   },
+   {
+    "texto": "Fondos en banco o lagartija diamante",
+    "porque": "sin barras",
+    "equipo_id": null,
+    "ejercicio_id": "fondos_banco"
+   }
+  ],
+  "ejercicios": [
+   "fondos_paralelas"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "torre_elevacion_piernas",
+  "nombre": "Torre de elevación de piernas",
+  "apodos": [
+   "silla del capitán",
+   "torre de abdominales",
+   "paralelas con respaldo"
+  ],
+  "nombre_en": "Captain's chair / power tower",
+  "categoria": "accesorio",
+  "como_reconocer": "Torre con respaldo acolchado vertical, dos cojines para los antebrazos con manerales y, casi siempre, paralelas y barra de dominadas.",
+  "musculos": [
+   "abdomen"
+  ],
+  "ajustes": [
+   "Ninguno",
+   "escalones para subir"
+  ],
+  "uso": [
+   "Sube por los escalones y apoya antebrazos y espalda",
+   "Deja colgar las piernas",
+   "Sube las rodillas enrollando la cadera",
+   "Baja lento sin balancear"
+  ],
+  "errores": [
+   "Balancear las piernas",
+   "Arquear la espalda al bajar",
+   "Sólo doblar cadera sin enrollar la pelvis"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Barra de dominadas",
+    "porque": "elevación de piernas colgado",
+    "equipo_id": "barra_dominadas",
+    "ejercicio_id": "elevacion_piernas_colgado"
+   },
+   {
+    "texto": "Máquina de abdominales",
+    "porque": "flexión de tronco con carga",
+    "equipo_id": "abdominal_maquina",
+    "ejercicio_id": "crunch_maquina"
+   },
+   {
+    "texto": "Elevación de piernas en el piso",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "elevacion_piernas_suelo"
+   }
+  ],
+  "ejercicios": [
+   "elevacion_rodillas_torre"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "banco_hiperextension",
+  "nombre": "Banco de hiperextensiones",
+  "apodos": [
+   "banco romano",
+   "silla romana",
+   "lumbares"
+  ],
+  "nombre_en": "45° back extension / Roman chair",
+  "categoria": "accesorio",
+  "como_reconocer": "Banco inclinado a 45° (u horizontal) con un cojín para la parte alta de los muslos y rodillos o placa para trabar los tobillos.",
+  "musculos": [
+   "espalda_baja",
+   "gluteo",
+   "femoral"
+  ],
+  "ajustes": [
+   "Altura del cojín: el borde justo debajo del pliegue de la cadera, para poder doblarte"
+  ],
+  "uso": [
+   "Ajusta el cojín debajo del pliegue de la cadera",
+   "Traba los talones",
+   "Baja doblando la cadera con la espalda recta",
+   "Sube hasta quedar en línea, sin arquear de más"
+  ],
+  "errores": [
+   "Cojín muy alto (dobla la espalda en vez de la cadera)",
+   "Subir de más",
+   "Jalones"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Máquina de extensión lumbar",
+    "porque": "misma extensión",
+    "equipo_id": "extension_lumbar_maquina",
+    "ejercicio_id": "extension_lumbar_maquina_ej"
+   },
+   {
+    "texto": "Peso muerto rumano",
+    "porque": "misma bisagra con carga",
+    "equipo_id": "barra_olimpica",
+    "ejercicio_id": "peso_muerto_rumano"
+   },
+   {
+    "texto": "Puente de glúteo",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "hiperextension"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "banco_abdominales",
+  "nombre": "Banco de abdominales declinado",
+  "apodos": [
+   "banco declinado de abdominales",
+   "tabla de abdominales"
+  ],
+  "nombre_en": "Decline sit-up bench",
+  "categoria": "accesorio",
+  "como_reconocer": "Tabla acolchada inclinada con rodillos arriba para trabar las piernas.",
+  "musculos": [
+   "abdomen"
+  ],
+  "ajustes": [
+   "Inclinación (más inclinado, más difícil)",
+   "Rodillos"
+  ],
+  "uso": [
+   "Empieza con poca inclinación",
+   "Traba los pies",
+   "Baja lento con la espalda redondeada apenas",
+   "Sube enrollando el tronco, sin jalar el cuello"
+  ],
+  "errores": [
+   "Jalar la cabeza con las manos",
+   "Dejarse caer",
+   "Mucha inclinación de inicio"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Máquina de abdominales",
+    "porque": "flexión de tronco con carga ajustable",
+    "equipo_id": "abdominal_maquina",
+    "ejercicio_id": "crunch_maquina"
+   },
+   {
+    "texto": "Crunch en polea",
+    "porque": "mismo gesto de rodillas",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "crunch_polea"
+   },
+   {
+    "texto": "Crunch en el piso",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "crunch"
+   }
+  ],
+  "ejercicios": [
+   "abdominal_declinado"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "rueda_abdominal",
+  "nombre": "Rueda abdominal",
+  "apodos": [
+   "ab wheel",
+   "rodillo abdominal"
+  ],
+  "nombre_en": "Ab wheel",
+  "categoria": "accesorio",
+  "como_reconocer": "Rueda pequeña con un maneral a cada lado.",
+  "musculos": [
+   "abdomen",
+   "hombro"
+  ],
+  "ajustes": [
+   "Tapete para las rodillas"
+  ],
+  "uso": [
+   "De rodillas sobre tapete, manos en la rueda",
+   "Aprieta abdomen y glúteos",
+   "Rueda al frente sólo hasta donde la espalda baja no se hunda",
+   "Regresa jalando con el abdomen"
+  ],
+  "errores": [
+   "Hundir la espalda baja",
+   "Ir demasiado lejos",
+   "Regresar con la cadera primero"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Plancha",
+    "porque": "misma tarea de resistir la extensión",
+    "equipo_id": "tapete",
+    "ejercicio_id": "plancha"
+   },
+   {
+    "texto": "Pelota suiza",
+    "porque": "rodamiento con antebrazos, más fácil",
+    "equipo_id": "pelota_suiza",
+    "ejercicio_id": "plancha"
+   },
+   {
+    "texto": "Bicho muerto",
+    "porque": "sin equipo y más suave",
+    "equipo_id": null,
+    "ejercicio_id": "bicho_muerto"
+   }
+  ],
+  "ejercicios": [
+   "rueda_abdominal_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bandas_elasticas",
+  "nombre": "Ligas (bandas elásticas)",
+  "apodos": [
+   "ligas",
+   "bandas",
+   "minibandas"
+  ],
+  "nombre_en": "Resistance bands",
+  "categoria": "accesorio",
+  "como_reconocer": "Tiras o aros de látex o tela de colores (cada color una resistencia); también tubos con manerales.",
+  "musculos": [
+   "gluteo",
+   "abductor",
+   "espalda",
+   "hombro",
+   "biceps",
+   "triceps"
+  ],
+  "ajustes": [
+   "Elegir resistencia",
+   "Punto de anclaje firme",
+   "Revisar que no tenga grietas"
+  ],
+  "uso": [
+   "Revisa que la liga no esté cuarteada",
+   "Ánclala en algo fijo o písala",
+   "Empieza con tensión ligera",
+   "Controla el regreso, no la sueltes"
+  ],
+  "errores": [
+   "Liga dañada",
+   "Anclarla a algo que se mueve",
+   "Soltarla estirada"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Polea ajustable",
+    "porque": "misma línea de fuerza con peso exacto",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "face_pull"
+   },
+   {
+    "texto": "Mancuernas ligeras",
+    "porque": "mismos aislamientos",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "elevacion_lateral_mancuernas"
+   },
+   {
+    "texto": "Peso corporal",
+    "porque": "puentes y planchas",
+    "equipo_id": null,
+    "ejercicio_id": "puente_gluteo"
+   }
+  ],
+  "ejercicios": [
+   "remo_banda",
+   "caminata_lateral_banda",
+   "curl_banda"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "trx",
+  "nombre": "TRX (entrenador en suspensión)",
+  "apodos": [
+   "TRX",
+   "correas de suspensión"
+  ],
+  "nombre_en": "Suspension trainer",
+  "categoria": "accesorio",
+  "como_reconocer": "Dos correas amarillas y negras con manerales, colgadas de un punto alto.",
+  "musculos": [
+   "espalda",
+   "pecho",
+   "abdomen",
+   "biceps"
+  ],
+  "ajustes": [
+   "Largo de las correas",
+   "Tu inclinación: más acostado, más difícil"
+  ],
+  "uso": [
+   "Comprueba el anclaje jalando",
+   "Ajusta el largo",
+   "Camina los pies para elegir la dificultad",
+   "Mantén el cuerpo en tabla",
+   "Regresa con control"
+  ],
+  "errores": [
+   "Cadera caída",
+   "Correas flojas a medio movimiento",
+   "Pies resbalando"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Smith o barra baja en rack",
+    "porque": "remo invertido",
+    "equipo_id": "smith",
+    "ejercicio_id": "remo_invertido"
+   },
+   {
+    "texto": "Polea",
+    "porque": "remos con carga exacta",
+    "equipo_id": "remo_polea_baja",
+    "ejercicio_id": "remo_sentado_polea"
+   },
+   {
+    "texto": "Mesa firme",
+    "porque": "remo invertido casero",
+    "equipo_id": null,
+    "ejercicio_id": "remo_invertido"
+   }
+  ],
+  "ejercicios": [
+   "remo_trx"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "balon_medicinal",
+  "nombre": "Balón medicinal",
+  "apodos": [
+   "pelota medicinal",
+   "med ball",
+   "slam ball"
+  ],
+  "nombre_en": "Medicine ball",
+  "categoria": "accesorio",
+  "como_reconocer": "Pelota pesada del tamaño de un balón, con el peso marcado; la «slam ball» no rebota.",
+  "musculos": [
+   "abdomen",
+   "hombro"
+  ],
+  "ajustes": [
+   "Elegir peso",
+   "espacio libre"
+  ],
+  "uso": [
+   "Tómalo con las dos manos cerca del cuerpo",
+   "Para giros mueve el tronco, no sólo los brazos",
+   "Para azotes usa balón que no rebote",
+   "Guárdalo al terminar"
+  ],
+  "errores": [
+   "Azotar un balón que rebota",
+   "Lanzarlo cerca de gente",
+   "Redondear la espalda al recogerlo"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Disco o mancuerna",
+    "porque": "mismo peso para giros rusos",
+    "equipo_id": "discos",
+    "ejercicio_id": "giro_ruso"
+   },
+   {
+    "texto": "Polea",
+    "porque": "leñador con cable",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "lenador_polea"
+   },
+   {
+    "texto": "Sin peso",
+    "porque": "giro ruso sólo con el cuerpo",
+    "equipo_id": null,
+    "ejercicio_id": "giro_ruso"
+   }
+  ],
+  "ejercicios": [
+   "azote_balon"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "pelota_suiza",
+  "nombre": "Pelota suiza",
+  "apodos": [
+   "fitball",
+   "pelota de pilates",
+   "balón de estabilidad"
+  ],
+  "nombre_en": "Stability ball",
+  "categoria": "accesorio",
+  "como_reconocer": "Pelota inflable grande (55 a 75 cm).",
+  "musculos": [
+   "abdomen",
+   "femoral",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Tamaño: sentado, rodillas a 90°",
+   "Bien inflada"
+  ],
+  "uso": [
+   "Úsala sobre piso que no resbale",
+   "Empieza cerca de una pared",
+   "Movimientos lentos",
+   "Guárdala para que no ruede"
+  ],
+  "errores": [
+   "Pelota desinflada",
+   "Cargar pesado sobre ella",
+   "Superficie resbalosa"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Curl femoral en máquina",
+    "porque": "misma flexión de rodilla",
+    "equipo_id": "curl_femoral_sentado",
+    "ejercicio_id": "curl_femoral_sentado_ej"
+   },
+   {
+    "texto": "Tapete",
+    "porque": "crunch y plancha en el piso",
+    "equipo_id": "tapete",
+    "ejercicio_id": "plancha"
+   },
+   {
+    "texto": "Toalla en piso liso",
+    "porque": "curl femoral deslizando",
+    "equipo_id": null,
+    "ejercicio_id": "curl_femoral_pelota"
+   }
+  ],
+  "ejercicios": [
+   "curl_femoral_pelota"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "cajon_pliometrico",
+  "nombre": "Cajón",
+  "apodos": [
+   "cajón de saltos",
+   "plyo box"
+  ],
+  "nombre_en": "Plyo box",
+  "categoria": "accesorio",
+  "como_reconocer": "Caja de madera o espuma con tres alturas según el lado, o plataformas apilables.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "pantorrilla"
+  ],
+  "ajustes": [
+   "Altura: empieza por la más baja",
+   "Sobre piso firme"
+  ],
+  "uso": [
+   "Comprueba que no se mueva",
+   "Sube pisando con todo el pie",
+   "Empuja con la pierna de arriba",
+   "Baja controlado, un pie a la vez"
+  ],
+  "errores": [
+   "Pisar con medio pie",
+   "Cajón muy alto",
+   "Bajar brincando hacia atrás"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Banco firme",
+    "porque": "misma subida",
+    "equipo_id": "banco_press_plano",
+    "ejercicio_id": "subida_cajon"
+   },
+   {
+    "texto": "Escaladora",
+    "porque": "mismo gesto en continuo",
+    "equipo_id": "escaladora",
+    "ejercicio_id": "escaladora_ej"
+   },
+   {
+    "texto": "Escalón de una escalera",
+    "porque": "en casa",
+    "equipo_id": null,
+    "ejercicio_id": "subida_cajon"
+   }
+  ],
+  "ejercicios": [
+   "subida_cajon"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "cuerda_saltar",
+  "nombre": "Cuerda para saltar",
+  "apodos": [
+   "reata",
+   "cuerda"
+  ],
+  "nombre_en": "Jump rope",
+  "categoria": "cardio",
+  "como_reconocer": "Cuerda delgada con dos mangos.",
+  "musculos": [
+   "pantorrilla",
+   "cardio"
+  ],
+  "ajustes": [
+   "Largo: pisándola al centro, los mangos llegan a las axilas"
+  ],
+  "uso": [
+   "Ajusta el largo",
+   "Codos pegados, gira con las muñecas",
+   "Saltos bajos sobre la punta",
+   "Empieza por bloques cortos"
+  ],
+  "errores": [
+   "Saltar muy alto",
+   "Girar con los hombros",
+   "Piso muy duro o resbaloso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Caminadora",
+    "porque": "cardio continuo con menos impacto",
+    "equipo_id": "caminadora",
+    "ejercicio_id": "caminata_caminadora"
+   },
+   {
+    "texto": "Bicicleta",
+    "porque": "sin impacto",
+    "equipo_id": "bici_estatica",
+    "ejercicio_id": "bici_estatica_ej"
+   },
+   {
+    "texto": "Saltos de tijera",
+    "porque": "sin cuerda",
+    "equipo_id": null,
+    "ejercicio_id": "saltos_tijera"
+   }
+  ],
+  "ejercicios": [
+   "saltar_cuerda"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "cuerdas_batalla",
+  "nombre": "Cuerdas de batalla",
+  "apodos": [
+   "battle ropes",
+   "cuerdas"
+  ],
+  "nombre_en": "Battle ropes",
+  "categoria": "cardio",
+  "como_reconocer": "Cuerda muy gruesa y larga anclada por la mitad a un poste o al piso.",
+  "musculos": [
+   "hombro",
+   "abdomen",
+   "cardio"
+  ],
+  "ajustes": [
+   "Distancia al ancla: cambia el esfuerzo"
+  ],
+  "uso": [
+   "Toma un extremo en cada mano",
+   "Rodillas dobladas, cadera atrás, espalda recta",
+   "Haz olas alternando brazos",
+   "Trabaja por intervalos cortos"
+  ],
+  "errores": [
+   "Espalda encorvada",
+   "Mover sólo las muñecas",
+   "Parado tieso"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Bicicleta de aire",
+    "porque": "intervalos con brazos y piernas",
+    "equipo_id": "bici_aire",
+    "ejercicio_id": "bici_aire_ej"
+   },
+   {
+    "texto": "Remadora",
+    "porque": "intervalos de cuerpo completo",
+    "equipo_id": "remadora",
+    "ejercicio_id": "remo_ergometro"
+   },
+   {
+    "texto": "Burpees",
+    "porque": "intervalos sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "burpee"
+   }
+  ],
+  "ejercicios": [
+   "cuerdas_batalla_ej"
+  ],
+  "fuente": "ACE Exercise Library (índice leído 2026-12-11; ficha específica leída sólo en jalón al pecho y sentadilla con barra) https://www.acefitness.org/resources/everyone/exercise-library/"
+ },
+ {
+  "id": "tapete",
+  "nombre": "Tapete",
+  "apodos": [
+   "colchoneta",
+   "mat"
+  ],
+  "nombre_en": "Exercise mat",
+  "categoria": "accesorio",
+  "como_reconocer": "Colchoneta delgada enrollable o plegable.",
+  "musculos": [
+   "abdomen"
+  ],
+  "ajustes": [
+   "Ninguno"
+  ],
+  "uso": [
+   "Extiéndelo en una zona libre",
+   "Revisa que no resbale",
+   "Úsalo para piso, rodillas y estiramientos",
+   "Límpialo y regrésalo"
+  ],
+  "errores": [
+   "Usarlo en zona de pesas con gente pasando",
+   "No limpiarlo",
+   "Dejarlo tirado"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Banco",
+    "porque": "algunos abdominales se hacen en banco",
+    "equipo_id": "banco_ajustable",
+    "ejercicio_id": "crunch"
+   },
+   {
+    "texto": "Pelota suiza",
+    "porque": "crunch con más rango",
+    "equipo_id": "pelota_suiza",
+    "ejercicio_id": "crunch"
+   },
+   {
+    "texto": "Toalla en el piso",
+    "porque": "en casa",
+    "equipo_id": null,
+    "ejercicio_id": "plancha"
+   }
+  ],
+  "ejercicios": [
+   "plancha",
+   "plancha_lateral",
+   "crunch",
+   "elevacion_piernas_suelo",
+   "rueda_abdominal_ej",
+   "giro_ruso",
+   "bicho_muerto",
+   "perro_pajaro"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "agarres_polea",
+  "nombre": "Agarres para polea",
+  "apodos": [
+   "cuerda",
+   "triángulo",
+   "barra recta",
+   "barra V",
+   "estribo",
+   "tobillera"
+  ],
+  "nombre_en": "Cable attachments",
+  "categoria": "accesorio",
+  "como_reconocer": "Piezas que se enganchan al mosquetón del cable: cuerda de dos puntas, barra recta o en V, maneral en triángulo, estribo de una mano, barra larga de jalón y tobillera con velcro.",
+  "musculos": [
+   "triceps",
+   "biceps",
+   "espalda",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Mosquetón bien cerrado",
+   "elegir agarre según el ejercicio"
+  ],
+  "uso": [
+   "Baja el peso a cero antes de cambiar el agarre",
+   "Engancha y cierra el mosquetón",
+   "Jala suave para comprobar",
+   "Al terminar regresa el agarre a su lugar"
+  ],
+  "errores": [
+   "Cambiar el agarre con el cable tenso",
+   "Mosquetón abierto",
+   "Acaparar varios agarres"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Otro agarre",
+    "porque": "cuerda, barra y estribo se cubren entre sí; el músculo es el mismo",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "extension_triceps_polea"
+   },
+   {
+    "texto": "Toalla pasada por el mosquetón",
+    "porque": "hace de cuerda",
+    "equipo_id": "polea_ajustable",
+    "ejercicio_id": "extension_triceps_cuerda"
+   },
+   {
+    "texto": "Liga con manerales",
+    "porque": "en casa",
+    "equipo_id": "bandas_elasticas",
+    "ejercicio_id": "curl_banda"
+   }
+  ],
+  "ejercicios": [
+   "cruce_de_poleas",
+   "cruce_polea_baja",
+   "elevacion_lateral_polea",
+   "face_pull",
+   "jalon_al_pecho",
+   "jalon_agarre_cerrado",
+   "jalon_supino",
+   "jalon_brazos_rectos",
+   "remo_sentado_polea",
+   "pull_through",
+   "patada_gluteo_polea",
+   "curl_polea",
+   "extension_triceps_polea",
+   "extension_triceps_cuerda",
+   "extension_triceps_sobre_cabeza",
+   "crunch_polea",
+   "press_pallof",
+   "lenador_polea"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante) · Lusk 2010, agarre en jalón (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20543740/"
+ },
+ {
+  "id": "collarines",
+  "nombre": "Collarines (seguros de barra)",
+  "apodos": [
+   "seguros",
+   "candados",
+   "clips"
+  ],
+  "nombre_en": "Barbell collars",
+  "categoria": "accesorio",
+  "como_reconocer": "Pinzas de resorte o candados de plástico con palanca que se ponen en la barra después de los discos.",
+  "musculos": [
+   "antebrazo"
+  ],
+  "ajustes": [
+   "Uno por lado, pegado al último disco"
+  ],
+  "uso": [
+   "Carga los discos",
+   "Aprieta el collarín y deslízalo hasta tocar el disco",
+   "Comprueba que no se mueva",
+   "Quítalos antes de descargar"
+  ],
+  "errores": [
+   "No usarlos: los discos se recorren y la barra se voltea",
+   "Dejarlos tirados"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Collarín de palanca",
+    "porque": "cualquier tipo cumple la misma función",
+    "equipo_id": "collarines",
+    "ejercicio_id": "press_banca"
+   },
+   {
+    "texto": "Smith o máquinas",
+    "porque": "no necesitan collarín para que no se voltee, pero sí conviene",
+    "equipo_id": "smith",
+    "ejercicio_id": "press_smith"
+   },
+   {
+    "texto": "Mancuernas",
+    "porque": "no llevan collarín",
+    "equipo_id": "mancuernas",
+    "ejercicio_id": "press_mancuernas"
+   }
+  ],
+  "ejercicios": [
+   "press_banca",
+   "press_banca_inclinado",
+   "press_banca_declinado",
+   "press_militar",
+   "remo_con_barra",
+   "sentadilla_barra",
+   "sentadilla_frontal",
+   "peso_muerto",
+   "peso_muerto_rumano",
+   "peso_muerto_sumo",
+   "peso_muerto_hexagonal",
+   "hip_thrust_barra",
+   "curl_barra",
+   "curl_barra_z",
+   "press_frances",
+   "press_banca_cerrado"
+  ],
+  "fuente": "American Family Physician 2003, seguridad en pesas (leído 2026-12-11) https://www.aafp.org/pubs/afp/issues/2003/0115/p371.html · Kerr 2010, lesiones con pesas en urgencias (resumen leído) https://pubmed.ncbi.nlm.nih.gov/20139328/"
+ },
+ {
+  "id": "trineo",
+  "nombre": "Trineo",
+  "apodos": [
+   "sled",
+   "prowler"
+  ],
+  "nombre_en": "Sled",
+  "categoria": "accesorio",
+  "como_reconocer": "Base metálica con postes verticales para empujar y un perno para discos, sobre pasto sintético.",
+  "musculos": [
+   "cuadriceps",
+   "gluteo",
+   "pantorrilla",
+   "cardio"
+  ],
+  "ajustes": [
+   "Discos",
+   "altura del agarre (alto es más fácil)"
+  ],
+  "uso": [
+   "Carga ligero la primera vez",
+   "Manos en los postes, brazos firmes, cuerpo inclinado",
+   "Empuja con pasos cortos y fuertes",
+   "Revisa que el carril esté libre"
+  ],
+  "errores": [
+   "Espalda redondeada",
+   "Pasos muy largos",
+   "Empujar con gente en el carril"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Caminadora inclinada",
+    "porque": "empuje de piernas continuo",
+    "equipo_id": "caminadora",
+    "ejercicio_id": "caminata_caminadora"
+   },
+   {
+    "texto": "Prensa a 45°",
+    "porque": "mismo empuje de piernas",
+    "equipo_id": "prensa_45",
+    "ejercicio_id": "prensa_piernas"
+   },
+   {
+    "texto": "Desplante caminando",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "desplante_caminando"
+   }
+  ],
+  "ejercicios": [
+   "empuje_trineo"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "caminadora",
+  "nombre": "Caminadora",
+  "apodos": [
+   "banda",
+   "cinta",
+   "treadmill"
+  ],
+  "nombre_en": "Treadmill",
+  "categoria": "cardio",
+  "como_reconocer": "Banda ancha que corre sobre una plataforma con dos barandales y un tablero; trae un clip rojo de seguridad con cordón.",
+  "musculos": [
+   "cardio",
+   "cuadriceps",
+   "pantorrilla",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Velocidad",
+   "Inclinación",
+   "Clip de paro de emergencia prendido a la ropa"
+  ],
+  "uso": [
+   "Párate en los bordes laterales, no sobre la banda",
+   "Engancha el clip de seguridad",
+   "Enciende a velocidad baja y entonces sube a la banda",
+   "Sube velocidad o inclinación poco a poco",
+   "Para terminar baja la velocidad y espera a que se detenga"
+  ],
+  "errores": [
+   "Subir o bajar con la banda rápida",
+   "Colgarse de los barandales con mucha inclinación",
+   "Mirar el celular"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Elíptica",
+    "porque": "cardio parecido con menos impacto",
+    "equipo_id": "eliptica",
+    "ejercicio_id": "eliptica_ej"
+   },
+   {
+    "texto": "Bicicleta",
+    "porque": "sin impacto",
+    "equipo_id": "bici_estatica",
+    "ejercicio_id": "bici_estatica_ej"
+   },
+   {
+    "texto": "Caminar o trotar afuera",
+    "porque": "lo mismo sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "caminata_caminadora"
+   }
+  ],
+  "ejercicios": [
+   "caminata_caminadora",
+   "trote_caminadora"
+  ],
+  "fuente": "ACSM 2009, modelos de progresión (resumen leído) https://pubmed.ncbi.nlm.nih.gov/19204579/ · Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "eliptica",
+  "nombre": "Elíptica",
+  "apodos": [
+   "elíptico",
+   "crosstrainer"
+  ],
+  "nombre_en": "Elliptical",
+  "categoria": "cardio",
+  "como_reconocer": "Dos pedales grandes que se mueven en óvalo y dos manerales largos que van y vienen; no hay banda ni asiento.",
+  "musculos": [
+   "cardio",
+   "cuadriceps",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Resistencia",
+   "Inclinación o largo de zancada en algunas"
+  ],
+  "uso": [
+   "Sube a los pedales sujetándote de los manerales fijos",
+   "Empieza a pedalear para que encienda",
+   "Ajusta la resistencia",
+   "Mantente erguido",
+   "Deja que se detenga antes de bajar"
+  ],
+  "errores": [
+   "Recargarse en el tablero",
+   "Resistencia tan baja que los pies rebotan",
+   "Bajar en movimiento"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Caminadora",
+    "porque": "cardio de pie",
+    "equipo_id": "caminadora",
+    "ejercicio_id": "caminata_caminadora"
+   },
+   {
+    "texto": "Escaladora",
+    "porque": "cardio de piernas",
+    "equipo_id": "escaladora",
+    "ejercicio_id": "escaladora_ej"
+   },
+   {
+    "texto": "Caminar a paso vivo",
+    "porque": "sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "caminata_caminadora"
+   }
+  ],
+  "ejercicios": [
+   "eliptica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_estatica",
+  "nombre": "Bicicleta estática",
+  "apodos": [
+   "bici fija",
+   "bici vertical"
+  ],
+  "nombre_en": "Upright bike",
+  "categoria": "cardio",
+  "como_reconocer": "Bicicleta fija con asiento tipo bici, manubrio y tablero; volante cubierto.",
+  "musculos": [
+   "cardio",
+   "cuadriceps"
+  ],
+  "ajustes": [
+   "Altura del asiento: rodilla apenas doblada con el pedal abajo",
+   "Correas de los pedales",
+   "Resistencia"
+  ],
+  "uso": [
+   "Ajusta el asiento a la altura de tu cadera estando de pie",
+   "Sube y comprueba que la rodilla queda poco doblada abajo",
+   "Ajusta las correas",
+   "Empieza suave y sube la resistencia"
+  ],
+  "errores": [
+   "Asiento bajo (carga la rodilla)",
+   "Asiento alto (la cadera se mece)",
+   "Pedalear con las puntas"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Bicicleta reclinada",
+    "porque": "mismo pedaleo con respaldo",
+    "equipo_id": "bici_reclinada",
+    "ejercicio_id": "bici_reclinada_ej"
+   },
+   {
+    "texto": "Elíptica",
+    "porque": "cardio sin impacto",
+    "equipo_id": "eliptica",
+    "ejercicio_id": "eliptica_ej"
+   },
+   {
+    "texto": "Caminar",
+    "porque": "sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "caminata_caminadora"
+   }
+  ],
+  "ejercicios": [
+   "bici_estatica_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_reclinada",
+  "nombre": "Bicicleta reclinada",
+  "apodos": [
+   "bici con respaldo",
+   "recumbente"
+  ],
+  "nombre_en": "Recumbent bike",
+  "categoria": "cardio",
+  "como_reconocer": "Bicicleta fija con asiento ancho con respaldo y los pedales al frente, no abajo.",
+  "musculos": [
+   "cardio",
+   "cuadriceps"
+  ],
+  "ajustes": [
+   "Distancia del asiento: rodilla apenas doblada con la pierna estirada",
+   "Resistencia"
+  ],
+  "uso": [
+   "Desliza el asiento hasta que la pierna casi se estire al frente",
+   "Espalda apoyada",
+   "Ajusta las correas",
+   "Pedalea suave y sube la resistencia"
+  ],
+  "errores": [
+   "Asiento muy cerca",
+   "Despegar la espalda",
+   "Resistencia cero"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Bicicleta estática",
+    "porque": "mismo pedaleo",
+    "equipo_id": "bici_estatica",
+    "ejercicio_id": "bici_estatica_ej"
+   },
+   {
+    "texto": "Elíptica",
+    "porque": "sin impacto",
+    "equipo_id": "eliptica",
+    "ejercicio_id": "eliptica_ej"
+   },
+   {
+    "texto": "Caminar",
+    "porque": "sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "caminata_caminadora"
+   }
+  ],
+  "ejercicios": [
+   "bici_reclinada_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_spinning",
+  "nombre": "Bicicleta de spinning",
+  "apodos": [
+   "bici de ciclismo bajo techo",
+   "spinning"
+  ],
+  "nombre_en": "Indoor cycle",
+  "categoria": "cardio",
+  "como_reconocer": "Bicicleta fija con volante pesado a la vista, manubrio tipo carrera, perilla de resistencia y pedales con jaula; piñón fijo.",
+  "musculos": [
+   "cardio",
+   "cuadriceps",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Altura y avance del asiento",
+   "Altura del manubrio",
+   "Perilla de resistencia (apretarla a fondo frena)"
+  ],
+  "uso": [
+   "Ajusta asiento y manubrio",
+   "Mete los pies en las jaulas y aprieta",
+   "Pon algo de resistencia antes de pedalear",
+   "Para frenar aprieta la perilla, no dejes de pedalear de golpe: el volante sigue girando"
+  ],
+  "errores": [
+   "Pedalear sin resistencia",
+   "Sacar el pie con el volante girando",
+   "Asiento mal ajustado"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Bicicleta estática",
+    "porque": "pedaleo con paro libre",
+    "equipo_id": "bici_estatica",
+    "ejercicio_id": "bici_estatica_ej"
+   },
+   {
+    "texto": "Bicicleta de aire",
+    "porque": "intervalos",
+    "equipo_id": "bici_aire",
+    "ejercicio_id": "bici_aire_ej"
+   },
+   {
+    "texto": "Saltos de tijera",
+    "porque": "sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "saltos_tijera"
+   }
+  ],
+  "ejercicios": [
+   "spinning_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "escaladora",
+  "nombre": "Escaladora",
+  "apodos": [
+   "escalera sin fin",
+   "stepper",
+   "stairmaster"
+  ],
+  "nombre_en": "Stair climber / stepmill",
+  "categoria": "cardio",
+  "como_reconocer": "Escalera eléctrica corta de tres o cuatro escalones que giran, con barandales altos; o dos pedales que suben y bajan.",
+  "musculos": [
+   "cardio",
+   "gluteo",
+   "cuadriceps",
+   "pantorrilla"
+  ],
+  "ajustes": [
+   "Velocidad o nivel"
+  ],
+  "uso": [
+   "Sube sujetándote de los barandales",
+   "Empieza en nivel bajo",
+   "Pisa con todo el pie y mantente erguido",
+   "Toca los barandales sólo para equilibrio",
+   "Baja el nivel antes de parar"
+  ],
+  "errores": [
+   "Colgar el peso en los barandales",
+   "Pisar sólo con la punta",
+   "Velocidad alta de inicio"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Caminadora inclinada",
+    "porque": "mismo trabajo de subida",
+    "equipo_id": "caminadora",
+    "ejercicio_id": "caminata_caminadora"
+   },
+   {
+    "texto": "Subidas a cajón",
+    "porque": "mismo gesto",
+    "equipo_id": "cajon_pliometrico",
+    "ejercicio_id": "subida_cajon"
+   },
+   {
+    "texto": "Subir escaleras",
+    "porque": "sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "subida_cajon"
+   }
+  ],
+  "ejercicios": [
+   "escaladora_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "remadora",
+  "nombre": "Remadora",
+  "apodos": [
+   "máquina de remo",
+   "ergómetro"
+  ],
+  "nombre_en": "Rowing machine",
+  "categoria": "cardio",
+  "como_reconocer": "Riel largo con un asiento que se desliza, apoyos con correa para los pies y un maneral con cadena o cuerda unido a un ventilador o tanque de agua.",
+  "musculos": [
+   "cardio",
+   "espalda",
+   "cuadriceps",
+   "gluteo"
+  ],
+  "ajustes": [
+   "Altura del apoyo del pie: la correa sobre la parte ancha del pie",
+   "Palanca de resistencia (media, no al máximo)"
+  ],
+  "uso": [
+   "Ajusta las correas",
+   "Empuja primero con las piernas",
+   "Luego inclina un poco el tronco y al final jala el maneral al pecho bajo",
+   "Regresa al revés: brazos, tronco, piernas",
+   "Ritmo tranquilo"
+  ],
+  "errores": [
+   "Jalar con los brazos antes de empujar con las piernas",
+   "Redondear la espalda",
+   "Resistencia al máximo"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Elíptica",
+    "porque": "cardio de cuerpo completo",
+    "equipo_id": "eliptica",
+    "ejercicio_id": "eliptica_ej"
+   },
+   {
+    "texto": "Bicicleta de aire",
+    "porque": "brazos y piernas",
+    "equipo_id": "bici_aire",
+    "ejercicio_id": "bici_aire_ej"
+   },
+   {
+    "texto": "Burpees",
+    "porque": "cuerpo completo sin máquina",
+    "equipo_id": null,
+    "ejercicio_id": "burpee"
+   }
+  ],
+  "ejercicios": [
+   "remo_ergometro"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "bici_aire",
+  "nombre": "Bicicleta de aire",
+  "apodos": [
+   "assault bike",
+   "air bike",
+   "bici de ventilador"
+  ],
+  "nombre_en": "Air bike",
+  "categoria": "cardio",
+  "como_reconocer": "Bicicleta fija con un ventilador grande al frente y manerales que se mueven junto con los pedales.",
+  "musculos": [
+   "cardio",
+   "cuadriceps",
+   "hombro"
+  ],
+  "ajustes": [
+   "Altura del asiento",
+   "la resistencia sube sola al ir más rápido"
+  ],
+  "uso": [
+   "Ajusta el asiento como en una bici",
+   "Empuja y jala los manerales mientras pedaleas",
+   "Empieza suave",
+   "Usa intervalos cortos",
+   "Deja que se detenga antes de bajar"
+  ],
+  "errores": [
+   "Salir a tope sin calentar",
+   "Asiento bajo",
+   "Bajar con los pedales girando"
+  ],
+  "sustitutos": [
+   {
+    "texto": "Remadora",
+    "porque": "cuerpo completo",
+    "equipo_id": "remadora",
+    "ejercicio_id": "remo_ergometro"
+   },
+   {
+    "texto": "Bicicleta estática",
+    "porque": "pedaleo sin brazos",
+    "equipo_id": "bici_estatica",
+    "ejercicio_id": "bici_estatica_ej"
+   },
+   {
+    "texto": "Escaladores en el piso",
+    "porque": "intervalos sin equipo",
+    "equipo_id": null,
+    "ejercicio_id": "escaladores"
+   }
+  ],
+  "ejercicios": [
+   "bici_aire_ej"
+  ],
+  "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ }
+]

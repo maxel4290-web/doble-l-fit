@@ -1,0 +1,2081 @@
+{
+ "pullover_mancuerna": {
+  "ajuste": [
+   "Banco plano. Acuéstate boca arriba a lo largo, con los pies apoyados en el piso."
+  ],
+  "agarre": [
+   "ACE lo describe con una mancuerna en cada mano y las palmas enfrentadas.",
+   "Muñecas rectas, pulgar abrazando el mango."
+  ],
+  "postura": [
+   "Cabeza, espalda alta y glúteos sobre el banco; pies firmes.",
+   "Sin arquear la espalda baja al llevar el peso atrás (práctica común, sin fuente leída)."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados sobre el pecho.",
+   "Lleva el peso en arco hacia atrás de la cabeza, estirando los brazos.",
+   "Regresa lento en arco hasta quedar sobre el pecho."
+  ],
+  "respiracion": "ACE no la describe; respira sin aguantar el aire.",
+  "claves": [
+   "Movimiento sólo del hombro.",
+   "Regresa lento.",
+   "Poco peso."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Lying supine lengthwise on a flat bench, feet on the floor, arms extended above the chest holding dumbbells with palms facing each other",
+   "pos2": "Arms reached back in an arc overhead beside the ears, elbows nearly straight, lower back flat, ribs down",
+   "musculos": "pectoralis major, latissimus dorsi, long head of triceps, teres major",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Lying Pullovers",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/37/lying-pullovers/",
+    "marca": "L"
+   },
+   {
+    "cita": "Marchetti y Uchida, 2011, EMG de pectoral y dorsal en el pullover (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21975179/",
+    "marca": "R"
+   },
+   {
+    "cita": "Di Fonza et al., 2026, Revisión narrativa de EMG del dorsal (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42647355/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "La versión con una sola mancuerna tomada con las dos manos (la de la ficha actual): ACE describe dos mancuernas.",
+   "Codos «apenas doblados»: ACE dice codos estirados.",
+   "Hasta qué ángulo bajar: ninguna fuente leída da un tope.",
+   "Respiración y riesgos para el hombro: no los cubren las fuentes leídas."
+  ],
+  "corregir": [
+   "La ficha lo clasifica como espalda. En el estudio de Marchetti 2011 el pullover activó más el pectoral que el dorsal; ACE lo pone en pecho."
+  ]
+ },
+ "dominada": {
+  "ajuste": [
+   "Alcanza la barra estirándote, con un saltito o desde un escalón firme."
+  ],
+  "agarre": [
+   "Palmas al frente y pulgar abrazando la barra.",
+   "Manos apenas por fuera del ancho de hombros. Muy abierto cambia el movimiento del hombro.",
+   "Muñecas rectas, en línea con el antebrazo."
+  ],
+  "postura": [
+   "Cuélgate con los brazos estirados y el abdomen firme.",
+   "Cruza un pie sobre el otro para que las piernas no se muevan.",
+   "Baja y junta los hombros (lejos de las orejas) antes de jalar y mantenlos así.",
+   "Cuerpo vertical, cabeza en línea con el tronco, sin columpiarte."
+  ],
+  "recorrido": [
+   "Empieza colgado con los codos estirados.",
+   "Jala llevando los codos hacia el piso, pegados a los costados (como las 3 y las 9 del reloj).",
+   "Sube hasta que la barbilla quede a la altura de la barra; piensa en llevar el pecho hacia ella.",
+   "Pausa corta y baja lento hasta estirar los brazos por completo."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos al piso.",
+   "Pecho hacia la barra.",
+   "Baja completo y lento."
+  ],
+  "seguridad": [
+   "Si aún no sale una completa, usa la asistida o el jalón: es la progresión que propone la NSCA.",
+   "Un estudio ligó el agarre muy abierto con posiciones de más riesgo de pellizco en el hombro."
+  ],
+  "foto": {
+   "pos1": "Dead hang from pull-up bar, overhand grip just outside shoulder width, thumbs wrapped, elbows fully extended, ankles crossed, body vertical",
+   "pos2": "Chin level with the bar, elbows pointing down beside the torso, chest toward bar, shoulders down and back, legs still",
+   "musculos": "latissimus dorsi, biceps brachii, lower trapezius, infraspinatus, teres major",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Pull-ups",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Youdas et al., 2010, EMG en dominada pronada y supina (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "marca": "R"
+   },
+   {
+    "cita": "Dickie et al., 2017, EMG en variantes de dominada (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "marca": "R"
+   },
+   {
+    "cita": "Prinold y Bull, 2016, Cinemática de la escápula en dominadas (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+    "marca": "R"
+   },
+   {
+    "cita": "ExRx.net, s/f, fichas de ejercicio (el sitio rechazó la lectura; no leído)",
+    "url": "https://exrx.net/Lists/Directory",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura ideal de la barra respecto a tu estatura.",
+   "Que haya que tocar la barra con el pecho: ACE pide barbilla a la altura de la barra.",
+   "Número de segundos exacto para la bajada."
+  ],
+  "corregir": []
+ },
+ "dominada_supina": {
+  "ajuste": [
+   "Alcanza la barra estirándote, con un saltito o desde un escalón firme."
+  ],
+  "agarre": [
+   "Palmas hacia ti y pulgar abrazando la barra.",
+   "Muñecas rectas, en línea con el antebrazo.",
+   "El ancho no lo fija la fuente leída; usa el que no te moleste en muñecas ni hombros."
+  ],
+  "postura": [
+   "Cuélgate con los brazos estirados y el abdomen firme.",
+   "Cruza un pie sobre el otro.",
+   "Baja y junta los hombros antes de jalar y mantenlos así.",
+   "Cuerpo vertical, sin columpiarte."
+  ],
+  "recorrido": [
+   "Empieza colgado con los codos estirados.",
+   "Jala llevando los codos hacia el piso, por delante del cuerpo.",
+   "Sube hasta que la barbilla quede a la altura de la barra.",
+   "Pausa corta y baja lento hasta estirar por completo."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos al frente y abajo.",
+   "Sin patalear.",
+   "Estira completo abajo."
+  ],
+  "seguridad": [
+   "Con palmas hacia ti trabajan más el bíceps y el pecho; el dorsal trabaja parecido.",
+   "Un estudio vio rotación extrema del hombro con este agarre; si te molesta, usa palmas al frente o neutras."
+  ],
+  "foto": {
+   "pos1": "Dead hang from pull-up bar, underhand grip about shoulder width, thumbs wrapped, elbows fully extended, ankles crossed",
+   "pos2": "Chin level with the bar, elbows pointing down in front of the torso, shoulders down, body vertical",
+   "musculos": "latissimus dorsi, biceps brachii, pectoralis major, brachialis",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Chin-ups",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Youdas et al., 2010, EMG en dominada pronada y supina (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "marca": "R"
+   },
+   {
+    "cita": "Dickie et al., 2017, EMG en variantes de dominada (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "marca": "R"
+   },
+   {
+    "cita": "Prinold y Bull, 2016, Cinemática de la escápula en dominadas (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "El ancho «al ancho de hombros» de la ficha actual: ACE no da ancho para esta variante."
+  ],
+  "corregir": []
+ },
+ "dominada_asistida": {
+  "ajuste": [
+   "Peso: aquí es al revés, más placas es más ayuda. La máquina te resta ese peso.",
+   "Si el cojín de rodillas está guardado, colócalo y trábalo antes de subir.",
+   "Elige un peso con el que hagas las repeticiones completas sin columpiarte."
+  ],
+  "agarre": [
+   "Palmas al frente, más abierto que los hombros, pulgar abrazando el maneral.",
+   "Si la máquina tiene varios manerales, elige un juego y usa el mismo toda la serie."
+  ],
+  "postura": [
+   "Párate en los escalones, toma los manerales y sube una rodilla y luego la otra al cojín.",
+   "Abdomen firme y cuerpo en línea: no subas las rodillas hacia el pecho.",
+   "Cabeza derecha; no pegues la barbilla al pecho."
+  ],
+  "recorrido": [
+   "Baja hasta estirar bien brazos y tronco.",
+   "Sube con el cuerpo alineado hasta que la barbilla llegue a la altura de los manerales.",
+   "Baja lento y no dejes que las placas choquen entre repeticiones."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Más placas, más fácil.",
+   "Rodillas quietas en el cojín.",
+   "Baja lento."
+  ],
+  "seguridad": [
+   "Para bajarte: con el cojín abajo quita una rodilla y pisa el escalón; luego la otra cuando el cojín suba.",
+   "No sueltes el cojín de golpe: sube solo con fuerza."
+  ],
+  "foto": {
+   "pos1": "Kneeling on the assist pad of a chin/dip machine, overhand grip wider than shoulders, arms fully extended, torso long and upright",
+   "pos2": "Chin at handle height, elbows pointing down beside the ribs, knees still on the pad, body aligned without hip flexion",
+   "musculos": "latissimus dorsi, biceps brachii, brachialis, rhomboids",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Dip & Chin Assist SU86",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=26",
+    "marca": "L"
+   },
+   {
+    "cita": "Sussexsport (Univ. of Sussex), 2012, Assisted Chin Up",
+    "url": "https://www.sussex.ac.uk/sport/documents/assisted-chin-up.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Prinold y Bull, 2016, Cinemática de la escápula en dominadas (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26383875/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Pull-ups",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Cuánta ayuda usar en porcentaje de tu peso.",
+   "Cada cuánto quitar placas para progresar.",
+   "Subir hasta la barbilla en la asistida: tomado de la dominada libre (ACE)."
+  ],
+  "corregir": []
+ },
+ "jalon_al_pecho": {
+  "ajuste": [
+   "Cojín de muslos: bájalo hasta que apriete firme la parte de arriba de tus muslos, con los pies planos en el piso.",
+   "El cojín se mueve con una perilla o palanca; debe dejar las piernas bien ancladas para que no te levante el peso.",
+   "Asiento (si se ajusta): que alcances la barra apenas, con los brazos estirados.",
+   "Toma la barra de pie y luego siéntate con ella; al acabar, párate para que las placas bajen despacio."
+  ],
+  "agarre": [
+   "Palmas al frente y pulgar abrazando la barra.",
+   "Ancho: de 1 a 2 veces el ancho de tus hombros. Las fuentes difieren y un estudio no halló diferencia en el dorsal.",
+   "Para empezar: un poco más ancho que los hombros. Muy abierto se levantó menos peso en ese estudio.",
+   "Muñecas rectas, manos a la misma distancia del centro de la barra."
+  ],
+  "postura": [
+   "Inclínate un poco hacia atrás (no más de unos 30°) y quédate ahí toda la serie.",
+   "Pecho arriba, abdomen firme, sin arquear de más la espalda baja.",
+   "Antes de doblar los codos, baja los hombros lejos de las orejas.",
+   "Cabeza en línea con la espalda; no la eches al frente."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados arriba.",
+   "Baja la barra por delante de la cara hacia la parte alta del pecho, a la altura de las clavículas.",
+   "Codos hacia el piso y hacia tus costados. Alto cuando la barra roza el pecho o los codos empiezan a irse atrás.",
+   "Pausa corta y sube lento hasta estirar los brazos; deja subir un poco los omóplatos."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Hombros abajo primero, luego codos al piso.",
+   "Barra a las clavículas, no al ombligo.",
+   "El tronco no se mece."
+  ],
+  "seguridad": [
+   "Siempre por delante. Tras nuca no activó más el dorsal y los estudios recomiendan evitarlo.",
+   "Jalar tras nuca se asoció con signos de hombro inestable en quienes entrenan con pesas.",
+   "No sueltes la barra arriba: regresa las placas con control."
+  ],
+  "foto": {
+   "pos1": "Seated at lat pulldown, thigh pad snug on top of thighs, feet flat, arms fully extended overhead, overhand grip slightly wider than shoulders, torso leaning back slightly",
+   "pos2": "Bar pulled in front of the face to the upper chest at clavicle level, elbows pointing down beside the ribs, chest up, shoulders down, same slight lean",
+   "musculos": "latissimus dorsi, teres major, biceps brachii, rear deltoid, lower and middle trapezius",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Lat Pulldown",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Lat Pulldown SU45",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=19",
+    "marca": "L"
+   },
+   {
+    "cita": "Sussexsport (Univ. of Sussex), 2012, Signature Pulldown (Life Fitness Signature)",
+    "url": "https://www.sussex.ac.uk/sport/documents/signature-pulldown.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Nitschke (NFPT), 2025, Proper Form for a Lat Pulldown",
+    "url": "https://nfpt.com/proper-form-for-a-lat-pulldown/",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM, s/f, The Biomechanics of the Lat Pulldown",
+    "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form",
+    "marca": "L"
+   },
+   {
+    "cita": "Andersen et al., 2014, Ancho de agarre en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+    "marca": "R"
+   },
+   {
+    "cita": "Lusk et al., 2010, Ancho y orientación del agarre en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+    "marca": "R"
+   },
+   {
+    "cita": "Signorile et al., 2002, Posiciones de mano en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12423182/",
+    "marca": "R"
+   },
+   {
+    "cita": "Sperandei et al., 2009, EMG de tres tipos de jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19855327/",
+    "marca": "R"
+   },
+   {
+    "cita": "Padovan et al., 2024, Jalón al frente vs tras nuca con EMG de alta densidad (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38689585/",
+    "marca": "R"
+   },
+   {
+    "cita": "Kolber et al., 2013, Inestabilidad anterior de hombro en quienes entrenan con pesas (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22836608/",
+    "marca": "R"
+   },
+   {
+    "cita": "Snyder y Leech, 2009, Instrucción y actividad del dorsal en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19826307/",
+    "marca": "R"
+   },
+   {
+    "cita": "Ronai (ACSM Health & Fitness Journal), 2019, The Lat Pulldown (sólo resumen)",
+    "url": "https://digitalcommons.sacredheart.edu/pthms_exscifac/32",
+    "marca": "R"
+   },
+   {
+    "cita": "ExRx.net, s/f, fichas de ejercicio (el sitio rechazó la lectura; no leído)",
+    "url": "https://exrx.net/Lists/Directory",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura exacta del asiento en centímetros o por número de orificio: cambia con cada marca.",
+   "Que el agarre sin pulgar («de gancho») active más el dorsal.",
+   "Que el agarre muy abierto «ensanche» más la espalda: Andersen 2014 no halló más activación del dorsal.",
+   "Meter la clavija hasta el fondo: sólo visto en un fragmento del buscador (manual Hammer Strength MTS)."
+  ],
+  "corregir": []
+ },
+ "jalon_agarre_cerrado": {
+  "ajuste": [
+   "Cojín de muslos firme sobre los muslos, pies planos.",
+   "Engancha el maneral en V (triángulo).",
+   "Toma el maneral de pie y siéntate con él."
+  ],
+  "agarre": [
+   "Palmas enfrentadas, pulgar abrazando el maneral.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Inclínate apenas atrás y quédate ahí.",
+   "Pecho arriba, hombros lejos de las orejas antes de jalar."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados arriba.",
+   "Jala el maneral hacia la parte alta del pecho con los codos pegados al cuerpo.",
+   "Sube lento hasta estirar los brazos."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Codos pegados a las costillas.",
+   "Pecho al encuentro del maneral.",
+   "Sin mecerte."
+  ],
+  "seguridad": [
+   "No sueltes el maneral arriba: regresa las placas con control."
+  ],
+  "foto": {
+   "pos1": "Seated at lat pulldown with V-handle, neutral grip, arms fully extended overhead, thighs under the pad, slight backward lean",
+   "pos2": "V-handle pulled to the upper chest, elbows tight beside the ribs, chest up, shoulders down",
+   "musculos": "latissimus dorsi, biceps brachii, brachialis, pectoralis major (lower fibers)",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "Sperandei et al., 2009, EMG de tres tipos de jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19855327/",
+    "marca": "R"
+   },
+   {
+    "cita": "Signorile et al., 2002, Posiciones de mano en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12423182/",
+    "marca": "R"
+   },
+   {
+    "cita": "Andersen et al., 2014, Ancho de agarre en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+    "marca": "R"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Lat Pulldown SU45",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=19",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Lat Pulldown",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Que el agarre cerrado trabaje la parte «baja» del dorsal: lo dice el manual de Life Fitness, sin estudio que lo respalde.",
+   "Signorile 2002 midió menos dorsal con agarre cerrado que con abierto al frente; Sperandei 2009 no halló diferencia.",
+   "El error «jalar al abdomen» de la ficha actual: sin fuente específica para el maneral en V."
+  ],
+  "corregir": []
+ },
+ "jalon_supino": {
+  "ajuste": [
+   "Cojín de muslos firme sobre los muslos, pies planos.",
+   "Toma la barra de pie y siéntate con ella."
+  ],
+  "agarre": [
+   "Palmas hacia ti, al ancho de hombros (así lo midió el estudio de Lusk), pulgar abrazando la barra.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Inclínate apenas atrás y quédate ahí.",
+   "Pecho arriba, hombros abajo antes de jalar."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados arriba.",
+   "Jala la barra a la parte alta del pecho con los codos por delante del cuerpo.",
+   "Sube lento hasta estirar los brazos."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Codos al frente y abajo.",
+   "Muñecas rectas.",
+   "Tronco quieto."
+  ],
+  "seguridad": [
+   "Con palmas al frente el dorsal se activó más que con palmas hacia ti; ésta es una variante, no la principal."
+  ],
+  "foto": {
+   "pos1": "Seated at lat pulldown, underhand shoulder-width grip, arms fully extended overhead, thighs under the pad, slight lean back",
+   "pos2": "Bar at the upper chest, elbows pointing down in front of the torso, wrists straight, chest up",
+   "musculos": "latissimus dorsi, biceps brachii, brachialis, teres major",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "Lusk et al., 2010, Ancho y orientación del agarre en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+    "marca": "R"
+   },
+   {
+    "cita": "Lehman et al., 2004, Activación en jalón y remo sentado (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15228624/",
+    "marca": "R"
+   },
+   {
+    "cita": "Signorile et al., 2002, Posiciones de mano en el jalón (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12423182/",
+    "marca": "R"
+   },
+   {
+    "cita": "NASM, s/f, The Biomechanics of the Lat Pulldown",
+    "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Lat Pulldown",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Que el agarre supino meta más bíceps: NASM lo afirma, pero Lusk 2010 y Lehman 2004 no midieron diferencia en el bíceps.",
+   "«Codos por delante del cuerpo»: tomado de la dominada supina de ACE."
+  ],
+  "corregir": []
+ },
+ "jalon_palanca": {
+  "ajuste": [
+   "Ajusta asiento y cojín de muslos (los dos se mueven) hasta quedar trabado y alcanzar los manerales.",
+   "Los brazos son independientes: pon los mismos discos en cada lado.",
+   "Tope del fabricante en el modelo Hammer Strength: 5 discos de 45 lb por brazo."
+  ],
+  "agarre": [
+   "En el modelo Hammer Strength el agarre es con palmas hacia ti. Usa los manerales como vienen.",
+   "Pulgar abrazando el maneral, muñecas rectas."
+  ],
+  "postura": [
+   "Sentado derecho, muslos trabados, pecho arriba.",
+   "Hombros abajo antes de jalar."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados arriba.",
+   "Jala los manerales hacia abajo y atrás, llevando los codos a las costillas.",
+   "Regresa lento hasta estirar, sin dejar caer los brazos de la máquina."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Los dos lados suben y bajan parejos.",
+   "Codos a las costillas.",
+   "Regreso lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in plate-loaded iso-lateral front pulldown, thighs under pads, arms fully extended overhead holding both handles, chest up",
+   "pos2": "Both handles pulled down beside the shoulders, elbows close to the ribs, torso upright, shoulders down",
+   "musculos": "latissimus dorsi, teres major, biceps brachii, rhomboids",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness/Hammer Strength, s/f, Plate-Loaded Iso-Lateral Front Lat Pulldown (ficha de producto)",
+    "url": "https://www.lifefitness.com/en-hk/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-front-lat-pulldown",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Lat Pulldown",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Pasos de ajuste del fabricante: el manual de Hammer Strength no se pudo abrir (archivo muy grande).",
+   "Cargar parejo y usar collarines en los postes: lógica de uso, no instrucción leída.",
+   "Hasta dónde bajar los manerales en esta máquina: tomado del jalón con polea."
+  ],
+  "corregir": []
+ },
+ "jalon_brazos_rectos": {
+  "ajuste": [
+   "Polea arriba con barra o cuerda (práctica común; no hallé fuente de las pedidas que lo describa)."
+  ],
+  "agarre": [
+   "Palmas hacia abajo en la barra (práctica común, sin fuente leída)."
+  ],
+  "postura": [
+   "Tronco apenas inclinado y codos casi estirados y fijos (práctica común, sin fuente leída)."
+  ],
+  "recorrido": [
+   "De la altura de la cara a los muslos, en arco (práctica común, sin fuente leída)."
+  ],
+  "respiracion": "Suelta el aire al bajar la barra y toma aire al regresar (regla general de ACE para el esfuerzo).",
+  "claves": [
+   "Los codos no se doblan.",
+   "Peso ligero y control."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing facing a high pulley, slight forward torso lean, arms nearly straight holding a bar at face height, overhand grip",
+   "pos2": "Bar brought down in an arc to the front of the thighs, elbows still nearly straight, shoulders down, torso unchanged",
+   "musculos": "latissimus dorsi, teres major, long head of triceps, pectoralis major (lower fibers)",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Marchetti y Uchida, 2011, EMG de pectoral y dorsal en el pullover (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21975179/",
+    "marca": "R"
+   },
+   {
+    "cita": "Di Fonza et al., 2026, Revisión narrativa de EMG del dorsal (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42647355/",
+    "marca": "R"
+   },
+   {
+    "cita": "ExRx.net, s/f, fichas de ejercicio (el sitio rechazó la lectura; no leído)",
+    "url": "https://exrx.net/Lists/Directory",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "Toda la técnica de este ejercicio: ACE, NASM y NSCA no tienen ficha abierta y ExRx rechazó la lectura.",
+   "Sólo hay evidencia indirecta: en el pullover (mismo gesto del hombro) trabajó más el pectoral que el dorsal.",
+   "Ángulo del tronco, altura exacta de inicio y si conviene barra o cuerda."
+  ],
+  "corregir": [
+   "La fuente de la ficha dice «pendiente»: sigue pendiente; no se halló fuente abierta."
+  ]
+ },
+ "pullover_maquina_ej": {
+  "ajuste": [
+   "Asiento: sube o baja hasta que el eje de giro de la máquina quede a la altura de tus hombros.",
+   "Empieza ligero: el arranque es la parte más dura y un peso alto lo vuelve muy difícil.",
+   "Si tu máquina trae pedal o cinturón, úsalos como indique su etiqueta."
+  ],
+  "agarre": [
+   "Brazos (parte de atrás) apoyados en los cojines.",
+   "Manos sólo descansando en la barra, sin apretar: empuja con los codos, no con las manos."
+  ],
+  "postura": [
+   "Pies planos en el piso, cabeza arriba.",
+   "Espalda con un arco ligero, apoyada en el respaldo."
+  ],
+  "recorrido": [
+   "Empieza con los codos arriba, donde el hombro esté cómodo.",
+   "Empuja los codos hacia abajo y al frente tan lejos como puedas.",
+   "Pausa de uno o dos segundos abajo y regresa lento."
+  ],
+  "respiracion": "Suelta el aire al bajar los codos y toma aire al regresar (regla general de ACE).",
+  "claves": [
+   "Empuja con los codos.",
+   "Manos flojas.",
+   "Pausa abajo."
+  ],
+  "seguridad": [
+   "El fabricante avisa que pide algo de estiramiento: no vayas atrás más de lo que tu hombro tolera."
+  ],
+  "foto": {
+   "pos1": "Seated in a pullover machine, shoulders level with the pivot, upper arms on the pads with elbows raised beside the head, hands resting on the bar",
+   "pos2": "Elbows driven down and forward to the sides of the ribs, bar near the abdomen, back against the pad, feet flat",
+   "musculos": "latissimus dorsi, pectoralis major, teres major, long head of triceps, rear deltoid",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Pullover SU60",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=22",
+    "marca": "L"
+   },
+   {
+    "cita": "Marchetti y Uchida, 2011, EMG de pectoral y dorsal en el pullover (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21975179/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "El uso del pedal para tomar la barra (ficha actual): depende del modelo; el manual leído no trae pedal.",
+   "Hasta el abdomen como tope exacto: el manual dice «abajo y al frente tan lejos como se pueda»."
+  ],
+  "corregir": []
+ },
+ "remo_con_barra": {
+  "ajuste": [
+   "Barra en el piso con los mismos discos por lado y collarines puestos.",
+   "Levántala como peso muerto: espalda recta y fuerza de piernas.",
+   "Al acabar la serie, deja la barra en el piso antes de enderezarte."
+  ],
+  "agarre": [
+   "Palmas hacia abajo, pulgar abrazando la barra.",
+   "Más abierto que los hombros, manos parejas respecto al centro.",
+   "Muñeca, codo y hombro en línea al colgar la barra."
+  ],
+  "postura": [
+   "Pies al ancho de hombros, rodillas un poco dobladas.",
+   "Cadera atrás y tronco inclinado: entre 45° y casi paralelo al piso; las fuentes difieren.",
+   "Espalda plana y abdomen firme; el tronco no cambia de ángulo en toda la serie.",
+   "Mirada al piso, poco adelante de tus pies."
+  ],
+  "recorrido": [
+   "Empieza con la barra colgando bajo los hombros, brazos estirados, sin tocar el piso.",
+   "Jala la barra hacia el pecho bajo o el abdomen alto (entre esternón bajo y ombligo), codos hacia arriba.",
+   "Toca el cuerpo con la barra y baja lento hasta estirar los brazos."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Espalda plana, tronco quieto.",
+   "Codos al techo.",
+   "Si te enderezas para jalar, es mucho peso."
+  ],
+  "seguridad": [
+   "Es el remo que más carga la zona lumbar. Con dolor o historial de espalda, elige remo invertido o con pecho apoyado.",
+   "No redondees la espalda ni des tirones con el tronco para subir la barra."
+  ],
+  "foto": {
+   "pos1": "Standing hip hinge, feet shoulder width, knees slightly bent, flat back, torso between 45 degrees and just above parallel, barbell hanging under shoulders, overhand grip wider than shoulders",
+   "pos2": "Barbell touching lower chest / upper abdomen, elbows pointing up, same flat back and torso angle, knees still slightly bent",
+   "musculos": "latissimus dorsi, middle and lower trapezius, rhomboids, rear deltoid, erector spinae, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Bent-over Row",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/12/bent-over-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Sussexsport (Univ. of Sussex), 2012, Bent Over Barbell Row",
+    "url": "https://www.sussex.ac.uk/sport/documents/bent-over-barbell-row.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+    "marca": "R"
+   },
+   {
+    "cita": "Ronai (ACSM Health & Fitness Journal), 2017, The Barbell Row (sólo resumen)",
+    "url": "https://digitalcommons.sacredheart.edu/pthms_fac/261",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Qué ángulo exacto del tronco es mejor: NSCA pide casi paralelo; Sussex, 45°.",
+   "Si los codos van pegados o abiertos: NSCA sólo dice «hacia arriba» y la hoja de Sussex se contradice.",
+   "Agarre con palmas hacia arriba y uso de cinturón.",
+   "Cómo poner los collarines: las fuentes leídas no lo describen."
+  ],
+  "corregir": [
+   "Fuente de la ficha: cambiar el resumen de terceros por la lista de cotejo NSCA (WIU) y ACE, ya leídas."
+  ]
+ },
+ "remo_mancuerna": {
+  "ajuste": [
+   "Banco plano."
+  ],
+  "agarre": [
+   "Pulgar abrazando el mango y muñeca recta. ACE no describe hacia dónde ve la palma."
+  ],
+  "postura": [
+   "Mano y rodilla del lado libre sobre el banco: mano bajo el hombro, rodilla bajo la cadera.",
+   "Espalda plana y cabeza en línea con ella; abdomen firme.",
+   "Hombro del brazo que trabaja abajo y atrás, sin dejarlo caer al piso."
+  ],
+  "recorrido": [
+   "Empieza con el brazo estirado hacia el piso, sin girar el tronco.",
+   "Jala doblando el codo y llevando el brazo hacia atrás, pegado al costado.",
+   "Sube hasta donde llegues sin girar el tronco y baja lento."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "El tronco no gira.",
+   "Brazo pegado al costado.",
+   "Espalda de mesa."
+  ],
+  "seguridad": [
+   "Mírate en un espejo las primeras veces: revisa que la espalda no se redondee ni gire."
+  ],
+  "foto": {
+   "pos1": "One knee and same-side hand on a flat bench (hand under shoulder, knee under hip), flat back, opposite arm hanging straight with dumbbell, neutral grip",
+   "pos2": "Dumbbell pulled up beside the lower ribs, elbow pointing up close to the side, shoulders level, no torso rotation",
+   "musculos": "latissimus dorsi, rhomboids, middle trapezius, rear deltoid, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Single-arm Row",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "«Jalar el codo hacia la cadera»: ACE sólo dice brazo pegado al costado, sin punto exacto de llegada.",
+   "Dónde poner el pie de apoyo y hacia dónde ve la palma: ACE no lo describe."
+  ],
+  "corregir": []
+ },
+ "remo_sentado_polea": {
+  "ajuste": [
+   "Engancha el maneral angosto (en V).",
+   "Siéntate lo bastante atrás para que, con los brazos estirados, la espalda se estire apenas al tomar el maneral.",
+   "Pies en la plataforma, rodillas un poco dobladas."
+  ],
+  "agarre": [
+   "Con el maneral en V, palmas enfrentadas; pulgar abrazando.",
+   "Muñecas rectas, en línea con el antebrazo.",
+   "Maneral angosto y codos pegados dieron más dorsal en estudios separados; con barra ancha cambia el énfasis."
+  ],
+  "postura": [
+   "Tronco derecho, espalda recta y pecho arriba.",
+   "Tres apoyos fijos: dos pies y los glúteos en el asiento.",
+   "Hombros abajo y atrás; al empezar aprende a jalar sin dejar que se vayan al frente.",
+   "El tronco no se mece para ayudar."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados al frente.",
+   "Jala los codos hacia atrás, pegados a las costillas, hasta que el maneral toque el abdomen.",
+   "Alto cuando los codos lleguen a la línea del tronco; pausa de un segundo.",
+   "Regresa lento hasta estirar los brazos, sin redondear la espalda."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Pecho arriba, codos a las costillas.",
+   "Maneral al abdomen.",
+   "El tronco no se columpia."
+  ],
+  "seguridad": [
+   "Carga menos la espalda baja que el remo con barra, pero sólo si el tronco se queda quieto.",
+   "No sueltes el maneral: regresa las placas lento."
+  ],
+  "foto": {
+   "pos1": "Seated at low pulley row, feet on the footplate, knees slightly bent, torso upright, arms fully extended holding a V-handle, chest up",
+   "pos2": "V-handle touching the abdomen, elbows back beside the ribs in line with the torso, shoulder blades together, torso still upright",
+   "musculos": "latissimus dorsi, middle trapezius, rhomboids, rear deltoid, biceps brachii, erector spinae",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Row (cable)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/48/seated-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Low Row SU50",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=20",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Row (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Lehman et al., 2004, Activación en jalón y remo sentado (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15228624/",
+    "marca": "R"
+   },
+   {
+    "cita": "Di Fonza et al., 2026, Revisión narrativa de EMG del dorsal (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42647355/",
+    "marca": "R"
+   },
+   {
+    "cita": "Ronai (ACSM Health & Fitness Journal), 2019, The Seated Cable Row (sólo resumen)",
+    "url": "https://digitalcommons.sacredheart.edu/pthms_exscifac/36",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Si conviene dejar ir los hombros al frente al regresar: ACE pide aprender primero sin ese movimiento; Life Fitness pide sentir el estirón.",
+   "Que «apretar los omóplatos» a propósito active más el trapecio medio: Lehman 2004 no halló diferencia.",
+   "Cuánto se puede inclinar el tronco adelante y atrás.",
+   "Cómo tomar y dejar el maneral sin doblar la espalda."
+  ],
+  "corregir": []
+ },
+ "remo_maquina": {
+  "ajuste": [
+   "Asiento: manerales a la altura de los hombros o un poco abajo (ACE, Cybex). Otras marcas piden a medio pecho.",
+   "Regla práctica de NSCA: al tomar los manerales, los brazos quedan casi paralelos al piso.",
+   "Cojín de pecho: que alcances los manerales con los brazos estirados y un ligero estirón, tronco vertical.",
+   "Pies firmes en el piso o en los apoyos."
+  ],
+  "agarre": [
+   "El que traiga la máquina (neutro o palmas abajo), pulgar abrazando.",
+   "Muñecas rectas, en línea con el antebrazo."
+  ],
+  "postura": [
+   "Pecho pegado al cojín toda la serie.",
+   "Tronco vertical, espalda con su curva natural, sin arquear.",
+   "Hombros abajo y atrás; cabeza quieta, sin llevar la barbilla al pecho."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Jala los codos hacia atrás, pegados a los costados, hacia el pecho o el abdomen alto.",
+   "Llega hasta que los codos pasen apenas la línea del cuerpo; pausa corta.",
+   "Regresa lento sin despegar el pecho ni dejar caer las placas."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Pecho pegado al cojín.",
+   "Codos a las costillas.",
+   "Regreso lento."
+  ],
+  "seguridad": [
+   "Con el cojín más lejos el tronco tiene que trabajar más para sostenerte: acércalo al empezar."
+  ],
+  "foto": {
+   "pos1": "Seated in a selectorized row machine, chest against the pad, handles at shoulder height, arms fully extended, torso vertical, feet planted",
+   "pos2": "Handles pulled back with elbows just past the torso and close to the ribs, chest still on the pad, shoulders down and back",
+   "musculos": "latissimus dorsi, rhomboids, middle trapezius, rear deltoid, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Row (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Seated Row SU55",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=21",
+    "marca": "L"
+   },
+   {
+    "cita": "Sussexsport (Univ. of Sussex), 2012, Signature Row (Life Fitness Signature)",
+    "url": "https://www.sussex.ac.uk/sport/documents/signature-row.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "NASM Exercise Library, s/f, Seated Machine Row Close Grip",
+    "url": "https://www.nasm.org/resource-center/exercise-library/seated-machine-row-close-grip",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura única del asiento: va de «manerales a los hombros» (ACE, Cybex) a «cojín a medio pecho» (Life Fitness).",
+   "Si estirar por completo al regresar: ACE y NSCA dicen sí; NASM dice quedarse un poco antes."
+  ],
+  "corregir": []
+ },
+ "remo_palanca": {
+  "ajuste": [
+   "Asiento (se ajusta): que el cojín largo te quede en el pecho y alcances los manerales con los brazos estirados.",
+   "Los brazos son independientes: pon los mismos discos en cada lado.",
+   "Pies firmes en los apoyos."
+  ],
+  "agarre": [
+   "La máquina trae varios manerales: elige uno y úsalo igual en las dos manos.",
+   "Pulgar abrazando, muñecas rectas."
+  ],
+  "postura": [
+   "Pecho pegado al cojín toda la serie: es lo que quita el impulso.",
+   "Tronco quieto, hombros abajo, cabeza en línea."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Jala los codos atrás, cerca de las costillas, hasta que pasen apenas la línea del cuerpo.",
+   "Regresa lento hasta estirar, sin soltar los brazos de la máquina."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Pecho al cojín.",
+   "Los dos lados parejos.",
+   "Regreso lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated in plate-loaded iso-lateral row, chest against the long chest pad, feet on supports, both arms fully extended on the handles",
+   "pos2": "Both handles pulled back, elbows just past the torso and near the ribs, chest still against the pad, shoulder blades together",
+   "musculos": "latissimus dorsi, trapezius, rhomboids, rear deltoid, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Life Fitness/Hammer Strength, s/f, Plate-Loaded Iso-Lateral Row (ficha de producto)",
+    "url": "https://www.lifefitness.com/en-hk/catalog/strength-training/plate-loaded/plate-loaded-iso-lateral-row",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Row (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Pasos de ajuste del fabricante: el manual de Hammer Strength no se pudo abrir (archivo muy grande).",
+   "Cargar parejo, collarines en los postes y carga máxima de este modelo: no leídos.",
+   "Recorrido exacto en esta máquina: tomado del remo sentado de ACE y NSCA."
+  ],
+  "corregir": []
+ },
+ "remo_en_t": {
+  "ajuste": [
+   "Discos chicos dan más recorrido que los grandes (práctica común, sin fuente leída).",
+   "Con cojín de pecho: acomódate de modo que el pecho quede apoyado y alcances el maneral con brazos estirados."
+  ],
+  "agarre": [
+   "Pulgar abrazando el maneral y muñecas rectas.",
+   "El tipo de agarre depende del maneral de tu máquina."
+  ],
+  "postura": [
+   "De pie: rodillas un poco dobladas, cadera atrás, espalda plana y tronco quieto, como en el remo con barra.",
+   "Con cojín: pecho pegado todo el tiempo.",
+   "Mirada al piso, poco adelante."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Jala hacia el pecho bajo o el abdomen alto, codos hacia arriba y atrás.",
+   "Baja lento hasta estirar."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Espalda plana.",
+   "El tronco no sube y baja.",
+   "Baja con control."
+  ],
+  "seguridad": [
+   "De pie, la espalda baja sostiene el tronco como en el remo con barra; con dolor de espalda usa la versión con cojín."
+  ],
+  "foto": {
+   "pos1": "T-bar row, feet planted either side of the bar, hip hinge with flat back and knees slightly bent, arms fully extended holding the handle",
+   "pos2": "Handle pulled to the lower chest / upper abdomen, elbows up and back near the body, torso angle unchanged, back flat",
+   "musculos": "latissimus dorsi, middle trapezius, rhomboids, rear deltoid, erector spinae, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+    "marca": "R"
+   },
+   {
+    "cita": "ExRx.net, s/f, fichas de ejercicio (el sitio rechazó la lectura; no leído)",
+    "url": "https://exrx.net/Lists/Directory",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "No hallé ficha abierta del remo en T: postura y recorrido se tomaron del remo con barra (NSCA) y del remo apoyado.",
+   "Ángulo del tronco, ancho de pies y «codos cerca del cuerpo» para esta máquina.",
+   "Que los discos grandes «topan» (ficha actual): sin fuente."
+  ],
+  "corregir": [
+   "La fuente de la ficha dice «pendiente»: sigue pendiente de un manual del fabricante."
+  ]
+ },
+ "remo_pecho_apoyado": {
+  "ajuste": [
+   "Banco inclinado; la ficha propone 30° a 45°, pero ninguna fuente leída fija el ángulo.",
+   "Con los brazos colgando estirados, las mancuernas no deben tocar el piso (práctica común, sin fuente leída)."
+  ],
+  "agarre": [
+   "Pulgar abrazando el mango, muñecas rectas.",
+   "Palmas enfrentadas o hacia atrás; las fuentes leídas no fijan una."
+  ],
+  "postura": [
+   "Boca abajo, pecho apoyado en el respaldo; el banco sostiene el tronco y le quita trabajo a la espalda baja.",
+   "Cabeza en línea con la espalda, hombros lejos de las orejas."
+  ],
+  "recorrido": [
+   "Empieza con los brazos colgando estirados hacia el piso.",
+   "Jala hacia tu cintura llevando los codos atrás.",
+   "Baja lento hasta estirar por completo."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Pecho pegado al banco.",
+   "Codos atrás.",
+   "Estira completo abajo."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Lying prone on an incline bench, chest on the backrest, feet on the floor, arms hanging straight down holding dumbbells",
+   "pos2": "Dumbbells pulled up toward the waist, elbows back past the torso, chest still on the bench, shoulder blades together",
+   "musculos": "latissimus dorsi, rhomboids, middle trapezius, rear deltoid, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Row (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/168/seated-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Ángulo del banco (30° a 45° en la ficha actual).",
+   "Agarre y trayecto exactos con mancuernas: NSCA lo describe con barra en banco plano."
+  ],
+  "corregir": []
+ },
+ "remo_invertido": {
+  "ajuste": [
+   "Barra fija a la altura de la cintura, más o menos. En Smith, revisa que los ganchos queden bien asentados."
+  ],
+  "agarre": [
+   "Palmas hacia tus pies (pronado), más abierto que los hombros; pulgar abrazando la barra.",
+   "Con palmas hacia ti el dorsal se activó distinto en un estudio; las dos formas sirven."
+  ],
+  "postura": [
+   "Cuélgate debajo de la barra con el cuerpo recto como tabla, de talones a cabeza.",
+   "Talones en el piso, brazos estirados.",
+   "Abdomen y glúteos firmes para que la cadera no se caiga."
+  ],
+  "recorrido": [
+   "Empieza colgado con los brazos estirados.",
+   "Jala el pecho hacia la barra juntando los omóplatos.",
+   "Baja con control hasta estirar los brazos."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Cuerpo de tabla.",
+   "Pecho a la barra.",
+   "Cadera arriba."
+  ],
+  "seguridad": [
+   "Es el remo con menos carga en la espalda baja de los que se compararon; buena opción si te molesta."
+  ],
+  "foto": {
+   "pos1": "Hanging under a waist-height bar, body straight from heels to head, heels on the floor, arms fully extended, overhand grip wider than shoulders",
+   "pos2": "Chest pulled to the bar, shoulder blades retracted, elbows back, body still in a straight line, heels on the floor",
+   "musculos": "latissimus dorsi, middle and lower trapezius, rear deltoid, biceps brachii, glutes and trunk stabilizers",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Fenwick, Brown y McGill, 2009, Comparación de remos y carga lumbar (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+    "marca": "R"
+   },
+   {
+    "cita": "Youdas et al., 2016, Activación muscular en el remo invertido (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26422610/",
+    "marca": "R"
+   },
+   {
+    "cita": "Di Fonza et al., 2026, Revisión narrativa de EMG del dorsal (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42647355/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Hacerlo en una mesa de casa (ficha actual): ninguna fuente leída lo avala como seguro.",
+   "Altura exacta de la barra según tu estatura.",
+   "Que más vertical sea más fácil: lógica del ejercicio, no dato leído.",
+   "Cómo comprobar el enganche del Smith."
+  ],
+  "corregir": [
+   "La fuente de la ficha cita el índice de ACE; cambiar por el estudio ACE 2018 y Fenwick 2009, ya leídos."
+  ]
+ },
+ "remo_trx": {
+  "ajuste": [
+   "Colócate de frente al punto de anclaje.",
+   "Más difícil: aléjate del anclaje y alarga las correas."
+  ],
+  "agarre": [
+   "Una manija en cada mano, palmas enfrentadas.",
+   "Muñecas rectas."
+  ],
+  "postura": [
+   "Pies en paso (uno adelante del otro) apuntando al frente; no los muevas.",
+   "Recárgate atrás con el cuerpo rígido: cabeza, espalda y cadera en línea.",
+   "Abdomen firme, omóplatos abajo y atrás."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados a la altura del pecho.",
+   "Jala todo el cuerpo hacia las manos, codos pegados a las costillas.",
+   "Regresa lento sin que los hombros se vayan al frente."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar.",
+  "claves": [
+   "Cuerpo de tabla.",
+   "Codos a las costillas.",
+   "Hombros atrás al regresar."
+  ],
+  "seguridad": [
+   "ACE lo marca como avanzado: primero domina mantener firme la espalda baja.",
+   "Si la espalda baja o la cadera se hunden, detente."
+  ],
+  "foto": {
+   "pos1": "Facing the suspension trainer anchor, leaning back with a rigid body, split stance, arms extended at chest height, neutral grip on handles",
+   "pos2": "Body pulled toward the hands, elbows close to the ribs, wrists neutral, body still in a straight line, shoulders back",
+   "musculos": "latissimus dorsi, rhomboids, middle trapezius, rear deltoid, biceps brachii, trunk stabilizers",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, TRX Back Row",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/84/trx-reg-back-row/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2018, What Is the Best Back Exercise?",
+    "url": "https://www.acefitness.org/education-and-resources/professional/certified/april-2018/6959/ace-sponsored-research-what-is-the-best-back-exercise/",
+    "marca": "L"
+   },
+   {
+    "cita": "Lincoln, Ill e Ibrahim (NSCA PTQ 10.2), 2023, Teaching Fundamental Movement Patterns",
+    "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "Harris et al., 2017, Activación muscular en ejercicios en suspensión (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28217415/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Altura del anclaje y largo de correa de inicio: ACE no los da.",
+   "Cómo comprobar el anclaje (ficha actual): recomendación común, sin manual del fabricante leído.",
+   "Que ponerse más vertical lo haga más fácil: lógica del ejercicio; ACE sólo describe cómo hacerlo más difícil."
+  ],
+  "corregir": [
+   "La fuente de la ficha cita el índice de ACE; cambiar por la ficha ACE «TRX Back Row», ya leída."
+  ]
+ },
+ "remo_banda": {
+  "ajuste": [
+   "Sentado en el piso con las piernas estiradas, pasa la liga por las plantas de los pies.",
+   "Si la liga es larga, dale una o dos vueltas en los pies."
+  ],
+  "agarre": [
+   "Un extremo en cada mano, bien agarrado."
+  ],
+  "postura": [
+   "Espalda derecha y alta, sin echarte atrás."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Jala hacia el abdomen juntando los omóplatos.",
+   "Regresa lento a la posición inicial."
+  ],
+  "respiracion": "Suelta el aire al jalar y toma aire al regresar (regla general de ACE).",
+  "claves": [
+   "Espalda alta.",
+   "Junta los omóplatos.",
+   "Regresa lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated on the floor, legs extended, resistance band looped around the soles of the feet, arms extended holding the band ends, back tall",
+   "pos2": "Band pulled to the abdomen, elbows back beside the ribs, shoulder blades squeezed together, torso upright",
+   "musculos": "latissimus dorsi, rhomboids, middle trapezius, rear deltoid, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "University of Illinois Extension, s/f, Seated Row (liga)",
+    "url": "https://eat-move-save.extension.illinois.edu/move/exercise/seated-row",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "La versión anclada a un punto fijo a la altura del abdomen (ficha actual): no hallé fuente abierta; Ronai 2023 no se pudo leer.",
+   "Qué anclajes de casa son seguros (puerta, poste).",
+   "Revisar la liga antes de usarla y el riesgo de latigazo: recomendación común, sin manual leído.",
+   "Tensión inicial de la liga y posición de muñecas."
+  ],
+  "corregir": [
+   "La fuente de la ficha cita el índice de ACE; cambiar por Univ. of Illinois Extension, ya leída."
+  ]
+ },
+ "curl_barra": {
+  "ajuste": [
+   "Mismos discos en cada lado y collarines puestos."
+  ],
+  "agarre": [
+   "Palmas hacia arriba, al ancho de hombros, pulgar abrazando la barra.",
+   "Muñeca, codo y hombro en línea al empezar."
+  ],
+  "postura": [
+   "De pie, pies al menos al ancho de hombros, rodillas un poco dobladas.",
+   "Espalda con su curva natural, pecho quieto.",
+   "Codos pegados a los costados toda la repetición."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Sube la barra hacia los hombros doblando sólo los codos.",
+   "Baja lento y con control hasta estirar por completo."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos clavados a las costillas.",
+   "El tronco no se mece.",
+   "Baja completo."
+  ],
+  "seguridad": [
+   "Si tienes que mecer el cuerpo para subirla, es mucho peso.",
+   "Barra recta y barra Z activaron parecido: elige la que te acomode en las muñecas."
+  ],
+  "foto": {
+   "pos1": "Standing, feet shoulder width, knees slightly bent, arms fully extended, straight barbell in front of thighs, shoulder-width underhand grip",
+   "pos2": "Barbell curled to shoulder height, elbows still at the sides of the torso, wrists straight, torso upright",
+   "musculos": "biceps brachii, brachialis, brachioradialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Bicep Curl (barra)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "Marcolin et al., 2018, EMG de bíceps y braquiorradial en tres variantes de curl (PeerJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella et al., 2023, Agarres en el curl de bíceps y EMG (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36976950/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "«Bajar en dos o tres segundos» (ficha actual): las fuentes sólo piden bajar con control; Marcolin usó 3 s por repetición completa.",
+   "Si conviene un agarre más abierto o más cerrado que los hombros.",
+   "Cómo poner los collarines y de dónde tomar la barra."
+  ],
+  "corregir": []
+ },
+ "curl_barra_z": {
+  "ajuste": [
+   "Mismos discos en cada lado y collarines puestos."
+  ],
+  "agarre": [
+   "Toma la barra en los tramos inclinados: la palma queda entre «hacia arriba» y «de martillo».",
+   "Pulgar abrazando la barra.",
+   "Agarre abierto o cerrado en la Z: los dos se usaron en el estudio de ACE."
+  ],
+  "postura": [
+   "De pie, rodillas un poco dobladas, espalda con su curva natural.",
+   "Codos pegados a los costados."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Sube hacia los hombros doblando sólo los codos.",
+   "Baja lento hasta estirar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos quietos.",
+   "Sin balanceo.",
+   "Baja completo."
+  ],
+  "seguridad": [
+   "Entre barra recta y Z la activación fue parecida: es cuestión de comodidad en el agarre."
+  ],
+  "foto": {
+   "pos1": "Standing with an EZ-curl bar at the thighs, hands on the angled sections, arms fully extended, elbows at the sides",
+   "pos2": "EZ bar curled to shoulder height, elbows still at the sides, wrists straight, torso upright",
+   "musculos": "biceps brachii, brachioradialis, brachialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Marcolin et al., 2018, EMG de bíceps y braquiorradial en tres variantes de curl (PeerJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Cuál tramo inclinado (interno o externo) es «mejor».",
+   "Que la barra Z proteja las muñecas: Marcolin sólo habla de comodidad.",
+   "Postura de pie: tomada de la lista NSCA para curl con barra."
+  ],
+  "corregir": []
+ },
+ "curl_mancuernas": {
+  "ajuste": [
+   "Sentado: cabeza, hombros y glúteos pegados al respaldo, pies firmes en el piso."
+  ],
+  "agarre": [
+   "Pulgar abrazando el mango, muñecas rectas.",
+   "Puedes empezar con palmas al frente, o con palmas hacia el cuerpo y girar.",
+   "Si giras: voltea la palma hacia arriba antes de que el antebrazo llegue a horizontal."
+  ],
+  "postura": [
+   "Brazos colgando pegados a los costados.",
+   "Hombros abajo y atrás, sin encogerlos.",
+   "Codos quietos: no dejes que se vayan al frente."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Sube las mancuernas hacia el pecho alto.",
+   "Baja lento hasta estirar; si giraste al subir, regresa la palma al bajar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos quietos.",
+   "Palma al techo arriba.",
+   "Sin despegar la espalda."
+  ],
+  "seguridad": [
+   "Con palma hacia arriba el bíceps se activó más que con agarre neutro o palma abajo."
+  ],
+  "foto": {
+   "pos1": "Seated or standing, arms hanging straight at the sides holding dumbbells, palms forward (or facing the thighs), shoulders down",
+   "pos2": "Dumbbells curled to shoulder height with palms facing up, elbows at the sides, wrists straight, torso upright",
+   "musculos": "biceps brachii, brachialis, brachioradialis",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Biceps Curl (mancuernas)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "Marcolin et al., 2018, EMG de bíceps y braquiorradial en tres variantes de curl (PeerJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/",
+    "marca": "L"
+   },
+   {
+    "cita": "Oliveira et al., 2009, Posición del hombro y EMG del bíceps en curls con mancuerna",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella et al., 2023, Agarres en el curl de bíceps y EMG (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36976950/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "«Girar el meñique hacia afuera» como clave extra arriba: las fuentes sólo describen voltear la palma hacia arriba."
+  ],
+  "corregir": []
+ },
+ "curl_martillo": {
+  "ajuste": [],
+  "agarre": [
+   "Palmas viendo al cuerpo (agarre neutro) todo el tiempo, pulgar abrazando el mango.",
+   "Muñecas rectas; si pegadas al muslo se doblan, acomoda las mancuernas donde queden rectas."
+  ],
+  "postura": [
+   "De pie con un pie un poco adelante del otro para más equilibrio.",
+   "Abdomen firme, omóplatos abajo y atrás.",
+   "Codos junto al cuerpo, sin adelantarlos."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados junto a los muslos.",
+   "Sube hasta que la mancuerna llegue al frente del hombro.",
+   "Baja lento hasta estirar los codos. Puedes hacerlo con los dos brazos o alternando."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Palma siempre hacia adentro.",
+   "Codos quietos.",
+   "Sin encoger hombros."
+  ],
+  "seguridad": [
+   "No arquees la espalda baja para subir."
+  ],
+  "foto": {
+   "pos1": "Standing in a slight split stance, arms extended at the sides holding dumbbells with palms facing the thighs (neutral grip)",
+   "pos2": "Dumbbell raised to the front of the shoulder with the palm still facing inward, elbow at the side, wrist straight",
+   "musculos": "brachialis, brachioradialis, biceps brachii",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Hammer Curl",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "Coratella et al., 2023, Agarres en el curl de bíceps y EMG (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36976950/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE, s/f, Build Your Biceps Workout",
+    "url": "https://www.acefitness.org/resources/everyone/blog/5694/build-your-biceps-workout/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Que el martillo trabaje más el braquiorradial: Coratella 2023 midió más braquiorradial con palma hacia arriba.",
+   "El énfasis en el braquial: los estudios leídos no lo midieron."
+  ],
+  "corregir": []
+ },
+ "curl_inclinado": {
+  "ajuste": [
+   "Banco inclinado. La ficha propone 45° a 60°, pero las fuentes leídas no fijan el ángulo.",
+   "La idea del ejercicio: el brazo queda por detrás de la línea del tronco (hombro extendido)."
+  ],
+  "agarre": [
+   "Palmas al frente, pulgar abrazando el mango, muñecas rectas."
+  ],
+  "postura": [
+   "Espalda y hombros apoyados en el respaldo.",
+   "Brazos colgando libres hacia el piso."
+  ],
+  "recorrido": [
+   "Empieza con los brazos casi estirados colgando.",
+   "Sube doblando sólo el codo; el esfuerzo del bíceps es mayor al final de la subida.",
+   "Baja lento hasta casi estirar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "El brazo cuelga atrás del tronco.",
+   "Sólo se dobla el codo.",
+   "Peso moderado."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated on an incline bench, head and shoulders against the backrest, arms hanging straight down behind the torso line, palms forward",
+   "pos2": "Dumbbells curled to shoulder height, elbows still pointing to the floor behind the torso line, shoulders on the bench",
+   "musculos": "biceps brachii (long head emphasis), brachialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Oliveira et al., 2009, Posición del hombro y EMG del bíceps en curls con mancuerna",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/",
+    "marca": "L"
+   },
+   {
+    "cita": "Kobayashi et al., 2026, Curl inclinado vs predicador, hipertrofia por músculo (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+    "marca": "R"
+   },
+   {
+    "cita": "Zabaleta-Korta et al., 2023, Curl inclinado vs predicador, hipertrofia regional (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37559762/",
+    "marca": "R"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "Pedrosa et al., 2023, Rango inicial vs final en curl predicador (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36828324/",
+    "marca": "R"
+   }
+  ],
+  "sin_respaldo": [
+   "Ángulo exacto del banco.",
+   "Que el inclinado sea «mejor» para el bíceps: Kobayashi 2026 halló algo más de bíceps; Zabaleta-Korta 2023 no vio crecimiento.",
+   "«No adelantar los codos» y «no despegar cabeza y hombros» (ficha actual): sin fuente de técnica leída.",
+   "Molestia al frente del hombro en esta posición: no la tratan las fuentes leídas."
+  ],
+  "corregir": [
+   "La ficha aplica al inclinado el hallazgo de Pedrosa 2023, que se hizo en curl predicador; moverlo o matizarlo."
+  ]
+ },
+ "curl_predicador": {
+  "ajuste": [
+   "Asiento: que la parte de atrás de los brazos quede apoyada completa en el cojín.",
+   "En máquina con eje marcado, alinea el codo con ese punto."
+  ],
+  "agarre": [
+   "Palmas hacia arriba (o en los tramos inclinados de la Z), pulgar abrazando, muñecas rectas."
+  ],
+  "postura": [
+   "Espalda derecha, cabeza arriba, pies planos.",
+   "Codos y brazos pegados al cojín toda la repetición."
+  ],
+  "recorrido": [
+   "Empieza con los brazos casi estirados, sin trabar el codo.",
+   "Sube hacia los hombros sin despegar los codos; pausa corta arriba.",
+   "Baja lento hasta casi estirar: la mitad baja es donde más trabaja el bíceps y la que más aportó en un estudio."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos pegados al cojín.",
+   "Baja lento y casi completo.",
+   "No recortes la parte de abajo."
+  ],
+  "seguridad": [
+   "No dejes caer el peso abajo: ahí es donde este curl exige más al bíceps."
+  ],
+  "foto": {
+   "pos1": "Seated at a preacher bench, backs of the upper arms flat on the pad, chest against the pad, arms almost fully extended holding an EZ bar",
+   "pos2": "EZ bar curled toward the shoulders, upper arms and elbows still on the pad, wrists straight, hips on the seat",
+   "musculos": "biceps brachii, brachialis, brachioradialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Pedrosa et al., 2023, Rango inicial vs final en curl predicador (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36828324/",
+    "marca": "R"
+   },
+   {
+    "cita": "Oliveira et al., 2009, Posición del hombro y EMG del bíceps en curls con mancuerna",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737788/",
+    "marca": "L"
+   },
+   {
+    "cita": "Kobayashi et al., 2026, Curl inclinado vs predicador, hipertrofia por músculo (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+    "marca": "R"
+   },
+   {
+    "cita": "Zabaleta-Korta et al., 2023, Curl inclinado vs predicador, hipertrofia regional (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37559762/",
+    "marca": "R"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Arm Curl SU75",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=25",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Biceps Curl (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/184/seated-biceps-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Axilas en el borde del cojín» (ficha actual): ninguna fuente leída lo describe.",
+   "Altura exacta del asiento en banco libre.",
+   "Cómo tomar y dejar la barra en el soporte.",
+   "Riesgo para el codo o el tendón al estirar de golpe: no lo midieron las fuentes leídas."
+  ],
+  "corregir": []
+ },
+ "curl_polea": {
+  "ajuste": [
+   "Polea en la posición más baja, con barra corta o cuerda (práctica común, sin fuente leída)."
+  ],
+  "agarre": [
+   "Con barra: palmas hacia arriba, al ancho de hombros, pulgar abrazando."
+  ],
+  "postura": [
+   "De pie, rodillas un poco dobladas, espalda con su curva natural.",
+   "Codos pegados a los costados.",
+   "Sin mecer el cuerpo."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Sube hacia los hombros doblando sólo los codos.",
+   "Baja lento y con control hasta estirar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos quietos.",
+   "Tronco quieto.",
+   "Baja con control."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing facing a low pulley, feet shoulder width, arms fully extended holding a short straight bar with underhand grip, elbows at the sides",
+   "pos2": "Bar curled to shoulder height, elbows still at the sides, torso upright, cable taut",
+   "musculos": "biceps brachii, brachialis, brachioradialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE Exercise Library, s/f, Bicep Curl (barra)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "No hallé ficha abierta del curl en polea: la técnica se tomó de la lista NSCA para curl de bíceps.",
+   "Distancia a la polea («un paso atrás» en la ficha actual) y si conviene barra o cuerda.",
+   "«Que las placas no descansen» (ficha actual): sin fuente leída."
+  ],
+  "corregir": [
+   "La fuente de la ficha dice «pendiente»: sigue pendiente de una fuente específica de polea."
+  ]
+ },
+ "curl_maquina": {
+  "ajuste": [
+   "Asiento: sube o baja hasta que la mitad del codo quede alineada con el eje de giro (punto marcado).",
+   "Brazos sobre el cojín inclinado, pies planos en el piso."
+  ],
+  "agarre": [
+   "Palmas hacia arriba, pulgar abrazando los manerales.",
+   "Muñecas rectas, en línea con el antebrazo."
+  ],
+  "postura": [
+   "Espalda derecha, cabeza arriba, hombros abajo y atrás.",
+   "Codos sobre el cojín y alineados con el eje toda la repetición."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados pero sin trabar el codo.",
+   "Sube los manerales hacia los hombros hasta donde doble el codo; pausa corta.",
+   "Baja lento hasta que el antebrazo roce el cojín, sin trabar."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codo en el eje.",
+   "Codos pegados al cojín.",
+   "Baja lento."
+  ],
+  "seguridad": [
+   "No eches el tronco atrás para subir: carga la espalda baja."
+  ],
+  "foto": {
+   "pos1": "Seated in a biceps curl machine, upper arms on the angled pad, elbows aligned with the machine pivot, arms extended but not locked, underhand grip",
+   "pos2": "Handles curled toward the shoulders, elbows still on the pad and aligned with the pivot, wrists straight, back straight",
+   "musculos": "biceps brachii, brachialis",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Seated Biceps Curl (máquina)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/184/seated-biceps-curl/",
+    "marca": "L"
+   },
+   {
+    "cita": "Life Fitness, s/f, Pro Series User Manual: Arm Curl SU75",
+    "url": "https://www.manualsdir.com/manuals/166239/life-fitness-pro-series.html?page=25",
+    "marca": "L"
+   },
+   {
+    "cita": "Munson Healthcare, s/f, Cybex Weight Machine Manual",
+    "url": "https://www.munsonhealthcare.org/media/file/MHF_Weight_Machine_Guide.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [],
+  "corregir": []
+ },
+ "curl_concentrado": {
+  "ajuste": [
+   "Siéntate en un banco o silla."
+  ],
+  "agarre": [
+   "Una mancuerna, palma viendo al frente, pulgar abrazando el mango."
+  ],
+  "postura": [
+   "Apoya la parte de atrás del brazo en la cara interna del muslo del mismo lado y no la despegues.",
+   "Deja colgar la mancuerna entre las piernas.",
+   "El brazo apoyado evita el balanceo: el hombro no ayuda."
+  ],
+  "recorrido": [
+   "Empieza con el brazo estirado.",
+   "Sube la mancuerna hacia el hombro.",
+   "Baja lento hasta estirar. Termina un brazo y cambia."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Brazo pegado al muslo.",
+   "Sólo se mueve el antebrazo.",
+   "Baja lento."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Seated on a bench, knees apart, back of the working upper arm against the inner thigh, arm extended with the dumbbell hanging between the legs",
+   "pos2": "Dumbbell curled toward the shoulder, upper arm still braced on the inner thigh, wrist straight, torso still",
+   "musculos": "biceps brachii, brachialis",
+   "vista": "45"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s/f, Build Your Biceps Workout",
+    "url": "https://www.acefitness.org/resources/everyone/blog/5694/build-your-biceps-workout/",
+    "marca": "L"
+   },
+   {
+    "cita": "ACE/Porcari (Univ. Wisconsin-La Crosse), 2014, ACE Study Reveals Best Biceps Exercises",
+    "url": "https://www.acefitness.org/education-and-resources/professional/prosource/august-2014/4933/ace-study-reveals-best-biceps-exercises/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "«Apretar arriba» (ficha actual) como requisito: ACE no lo pide.",
+   "Qué hacer con la mano libre y cuánto inclinar el tronco."
+  ],
+  "corregir": []
+ },
+ "curl_banda": {
+  "ajuste": [
+   "Pisa el centro de la liga con los pies al ancho de la cadera."
+  ],
+  "agarre": [
+   "Una manija o extremo en cada mano, palmas al frente."
+  ],
+  "postura": [
+   "De pie, brazos a los costados.",
+   "Codos junto al cuerpo y tronco quieto."
+  ],
+  "recorrido": [
+   "Empieza con los brazos estirados.",
+   "Sube las manos hacia los hombros.",
+   "Baja lento. Puedes subir un brazo mientras baja el otro."
+  ],
+  "respiracion": "Suelta el aire al subir y toma aire al bajar.",
+  "claves": [
+   "Codos a los costados.",
+   "Baja lento.",
+   "Pie firme sobre la liga."
+  ],
+  "seguridad": [],
+  "foto": {
+   "pos1": "Standing on the middle of a resistance band, feet hip width, arms straight at the sides holding the handles, palms forward",
+   "pos2": "Handles curled to shoulder height, elbows at the sides, wrists straight, band taut under the feet",
+   "musculos": "biceps brachii, brachialis, brachioradialis",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE, s/f, Build Your Biceps Workout",
+    "url": "https://www.acefitness.org/resources/everyone/blog/5694/build-your-biceps-workout/",
+    "marca": "L"
+   },
+   {
+    "cita": "Western Illinois University, 2005, NSCA Lifting Proficiencies (lista de cotejo basada en NSCA)",
+    "url": "https://wiu.edu/coehs/healthwellness/documents/exercise_science/lift.pdf",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "Revisar la liga, usar calzado y el riesgo de latigazo: recomendación común, sin manual del fabricante leído.",
+   "Ajustar la dificultad tomando la liga más cerca del centro: visto sólo en resultados del buscador.",
+   "«Liga floja abajo» como error (ficha actual): sin fuente leída."
+  ],
+  "corregir": [
+   "La fuente de la ficha cita el índice de ACE; cambiar por ACE «Build Your Biceps Workout», ya leída."
+  ]
+ },
+ "curl_muneca": {
+  "ajuste": [
+   "Banco plano. Hincado frente al banco, apoya los codos en él doblados a unos 90°.",
+   "Las manos con las mancuernas quedan colgando fuera de la orilla del cojín."
+  ],
+  "agarre": [
+   "Palmas hacia arriba, pulgar abrazando el mango.",
+   "Aprieta fuerte la mancuerna todo el tiempo: que no ruede hacia los dedos."
+  ],
+  "postura": [
+   "Antebrazos apoyados a lo largo del banco y quietos.",
+   "No te inclines adelante ni atrás; los codos no se mueven.",
+   "Empieza con la muñeca recta."
+  ],
+  "recorrido": [
+   "Deja bajar la mano doblando la muñeca hacia el piso; pausa corta abajo.",
+   "Sube doblando la muñeca hacia ti.",
+   "Sólo se mueve la muñeca."
+  ],
+  "respiracion": "Toma aire al bajar la mano y suéltalo al subir.",
+  "claves": [
+   "Sólo la muñeca.",
+   "Aprieta la mancuerna.",
+   "Lento."
+  ],
+  "seguridad": [
+   "No aflojes el agarre al bajar: sube el riesgo de lastimar la muñeca y de que se caiga la mancuerna."
+  ],
+  "foto": {
+   "pos1": "Kneeling at a flat bench, forearms resting on the bench with elbows at about 90 degrees, palms up, wrists extended so the dumbbells hang below the bench edge",
+   "pos2": "Wrists curled up toward the body, forearms still flat on the bench, dumbbells gripped firmly in closed hands",
+   "musculos": "wrist flexors (flexor carpi radialis, flexor carpi ulnaris), finger flexors",
+   "vista": "side"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Wrist Curl - Flexion",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/30/wrist-curl-flexion/",
+    "marca": "L"
+   }
+  ],
+  "sin_respaldo": [
+   "La versión con los antebrazos sobre los muslos (ficha actual): ACE sólo describe la versión en banco.",
+   "Cuánto peso usar."
+  ],
+  "corregir": [
+   "La ficha dice «deja rodar la mancuerna hacia los dedos»: ACE lo desaconseja por riesgo para la muñeca y de que se caiga."
+  ]
+ },
+ "paseo_granjero": {
+  "ajuste": [
+   "Decide la distancia antes de empezar."
+  ],
+  "agarre": [
+   "Una mancuerna en cada mano, agarre firme y apretado.",
+   "Brazos colgando a los lados, mancuernas junto a la cadera."
+  ],
+  "postura": [
+   "Recógelas doblando cadera y rodillas, con la espalda recta (práctica común, sin fuente leída).",
+   "Espalda recta, sin inclinarte a un lado."
+  ],
+  "recorrido": [
+   "Camina al frente la distancia que fijaste.",
+   "Al llegar, date la vuelta y regresa al inicio."
+  ],
+  "respiracion": "Respira normal mientras caminas (ninguna fuente leída lo detalla).",
+  "claves": [
+   "Camina derecho.",
+   "Agarre fuerte.",
+   "Si te tuerces, termina."
+  ],
+  "seguridad": [
+   "Termina cuando la espalda se desalinee o el paso se descomponga: fue el criterio de un estudio para fijar la carga."
+  ],
+  "foto": {
+   "pos1": "Standing tall holding a heavy dumbbell in each hand at the sides of the hips, arms straight, back straight, shoulders level",
+   "pos2": "Mid-stride walking forward with the same upright posture, dumbbells still beside the hips, shoulders level, no side lean",
+   "musculos": "forearm and finger flexors (grip), trapezius, trunk stabilizers, gluteus medius, quadriceps",
+   "vista": "front"
+  },
+  "fuentes": [
+   {
+    "cita": "ACE Exercise Library, s/f, Farmer's Carry",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry/",
+    "marca": "L"
+   },
+   {
+    "cita": "Holmstrup et al., 2018, Carga máxima segura en el paseo del granjero a una mano (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30544822/",
+    "marca": "R"
+   },
+   {
+    "cita": "McGill et al., 2009, Eventos de strongman y carga lumbar (resumen)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19528856/",
+    "marca": "R"
+   },
+   {
+    "cita": "NSCA, s/f, Strongman Training (sólo fragmento del buscador; página bloqueada)",
+    "url": "https://www.nsca.com/education/articles/kinetic-select/strongman-training/",
+    "marca": "B"
+   }
+  ],
+  "sin_respaldo": [
+   "«20 a 40 metros» y «pasos cortos» (ficha actual): ACE sólo dice una distancia fijada de antemano.",
+   "«Hombros atrás» y cómo recoger y dejar las mancuernas: ACE no lo describe.",
+   "Cuánto peso usar; la NSCA señala que no hay estudios de seguridad de este ejercicio (dato del buscador).",
+   "La respiración al caminar."
+  ],
+  "corregir": []
+ }
+}
