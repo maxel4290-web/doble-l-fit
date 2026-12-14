@@ -282,3 +282,24 @@ body { font-feature-settings: "cv11", "ss03"; }
 .rank li .btn.fino { flex: none; padding: 6px 10px; min-height: 0; }
 .rank-n { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; background: #ffffff14; border: 1px solid var(--linea); }
 .rank li:nth-child(-n+3) .rank-n { background: linear-gradient(160deg, #d6c8ff, #a78bfa); color: #120a24; border-color: #e9e0ff; }
+
+/* Gustos por secciones */
+.gusto-sec { border: 1px solid var(--borde, rgba(255,255,255,.12)); border-radius: 16px; padding: 10px 12px; margin: 8px 0; background: rgba(255,255,255,.03); }
+.gusto-sec summary { display: flex; justify-content: space-between; align-items: center; cursor: pointer; list-style: none; padding: 4px 0; }
+.gusto-sec summary::-webkit-details-marker { display: none; }
+.gusto-sec[open] summary { margin-bottom: 8px; }
+
+/* Menú como platillo */
+.platillo { font-size: 15px; font-weight: 700; margin: 4px 0 2px; }
+.platillo-como { font-size: 13px; opacity: .8; margin: 0 0 6px; }
+.seg { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.06); }
+.seg button { flex: 1; border: 0; border-radius: 999px; padding: 8px 10px; background: transparent; color: inherit; font: inherit; font-weight: 600; }
+.seg button[aria-pressed="true"] { background: linear-gradient(135deg, #a78bfa, #f472b6); color: #111; }
+
+/* Tablas de súper y proteínas */
+.tabla-simple { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tabla-simple th, .tabla-simple td { text-align: left; padding: 8px 6px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; }
+.tabla-simple td.num, .tabla-simple th.num { text-align: right; white-space: nowrap; }
+.barra-pres { height: 10px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; }
+.barra-pres > div { height: 100%; background: linear-gradient(90deg, #a78bfa, #f472b6); }
+.barra-pres.pasa > div { background: #f87171; }

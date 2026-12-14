@@ -1,4 +1,6 @@
 // Motor de dieta: calorías, macros, ajuste con el peso real y armado de platos.
+import { alimentoBloqueado, platoBloqueado, claveGusto } from './preferencias.js';
+import { nombrarPlato } from './platillos.js';
 import {
   ACTIVIDAD, ENERGIA, KCAL_MINIMAS, PROTEINA, PROTEINA_POR_COMIDA, GRASA_MIN_GKG, GRASA_PCT,
   FIBRA_POR_1000, FIBRA_MIN, AJUSTE_ADAPTATIVO_KCAL, DEFICIT_MAX_KCAL, GLP1,
@@ -135,13 +137,16 @@ export const GUSTOS = {
   manzana: ['Manzana', /manzana/], aguacate: ['Aguacate', /aguacate/], nueces: ['Nueces y cacahuates', /nuez|almendra|cacahuate/],
 };
 export function permitido(a, perfil) {
+  if (alimentoBloqueado(a, perfil)) return false;
   return !((perfil && perfil.noCome) || []).some((k) => { const r = NO_COME[k]; return r && (r.grupo === a.grupo || r.re.test(a.id)); });
 }
 export const platoPermitido = (nombre, perfil) => {
   const t = String(nombre).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (platoBloqueado(nombre, perfil)) return false;
   return !((perfil && perfil.noCome) || []).some((k) => NO_COME[k] && NO_COME[k].txt.test(t));
 };
-const favorito = (a, perfil) => ((perfil && perfil.gustos) || []).some((k) => GUSTOS[k] && GUSTOS[k][1].test(a.id));
+// Gustos nuevos: clave por nombre base (g:...). Los viejos (pollo, res...) siguen sirviendo.
+export const favorito = (a, perfil) => { const c = claveGusto(a); return ((perfil && perfil.gustos) || []).some((k) => k === c || (GUSTOS[k] && GUSTOS[k][1].test(a.id))); };
 
 // Ordena platos de una cadena para una comida: primero que quepa en las calorías de esa comida,
 // luego que buena parte de sus calorías venga de proteína y que se acerque a la proteína de esa comida.
@@ -181,7 +186,8 @@ const redondeo = (g, a) => {
   return Math.max(paso, Math.round(g / paso) * paso);
 };
 
-const rotar = (lista, n) => (lista.length ? [...lista.slice(n % lista.length), ...lista.slice(0, n % lista.length)] : lista);
+const familia = (a) => (/frijol/.test(a.id) ? 'frijol' : /huevo_entero|huevo_cocido|huevo_frito/.test(a.id) ? 'huevo' : a.id.replace(/_(crud[oa]s?|cocid[oa]s?|asad[oa])$/, ''));
+const rotarTodo = (lista, n) => (lista.length ? [...lista.slice(n % lista.length), ...lista.slice(0, n % lista.length)] : lista);
 
 // Tope razonable de un alimento en un solo plato, para que el menú se pueda comer.
 function tope(a) {
@@ -198,7 +204,7 @@ function tope(a) {
 }
 
 // Arma un plato con lo disponible para acercarse a los macros de esa comida.
-export function armarPlato(disponibles, meta, tipo, semilla = 0) {
+export function armarPlato(disponibles, meta, tipo, semilla = 0, favs = null) {
   const ligero = /desayuno|colaci/i.test(tipo);
   const apto = (a) => {
     const t = `${a.id} ${(a.alias || []).join(' ')}`.toLowerCase();
@@ -209,12 +215,16 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0) {
   const pool = disponibles.filter(apto);
   const usar = pool.length >= 2 ? pool : disponibles;
   const g = (...grupos) => usar.filter((a) => grupos.includes(a.grupo));
-  const protes = rotar([...g('proteina_animal', 'suplemento'), ...g('lacteo', 'leguminosa').filter((a) => a.por100.prot >= 7)], semilla);
+  // Si le gusta algo de un grupo, se rota entre lo que le gusta; lo demás queda de reserva.
+  const rotar = (lista, n) => { if (!favs) return rotarTodo(lista, n); const si = lista.filter((a) => favs.has(a.id)); return si.length ? [...rotarTodo(si, n), ...rotarTodo(lista.filter((a) => !favs.has(a.id)), n)] : rotarTodo(lista, n); };
+  // La proteína en polvo va en desayuno o colación (licuado), no en la comida fuerte.
+  const protes = rotar([...g('proteina_animal'), ...(ligero ? g('suplemento') : []), ...g('lacteo', 'leguminosa').filter((a) => a.por100.prot >= 7)], semilla);
   const base = rotar(g('cereal').filter((a) => a.por100.carb >= 10), semilla);
   const legum = rotar(g('leguminosa'), semilla);
   const frutas = rotar(g('fruta'), semilla);
   const carbos = ligero ? [base[0], frutas[0], ...base.slice(1), ...frutas.slice(1)] : [base[0], legum[0], ...base.slice(1), frutas[0]];
-  const verduras = rotar(g('verdura'), semilla);
+  // Chile, cebolla, ajo y cilantro son para sazonar, no la verdura del plato.
+  const verduras = rotar(g('verdura').filter((a) => !/chile|cebolla|ajo|cilantro|limon|pure_tomate|tomate_verde/.test(a.id)), semilla);
   const grasas = rotar(g('grasa'), semilla);
   const items = [];
   const total = () => sumar(items.map((i) => macrosDe(i.alimento, i.g)));
@@ -225,6 +235,9 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0) {
     let usadas = 0;
     for (const a of fuentes) {
       if (!a || tiene(a) || usadas >= maxFuentes) continue;
+      // No dos versiones del mismo alimento (huevo crudo y huevo duro, frijol de la olla y refrito).
+      const fam = familia(a);
+      if (items.some((i) => familia(i.alimento) === fam)) continue;
       const falta = meta[macro] * (macro === 'prot' ? 0.88 : 1) - total()[macro];
       if (falta <= minimo || total().kcal > meta.kcal * 1.02) break;
       const porKcal = ((meta.kcal * 1.05 - total().kcal) * 100) / a.por100.kcal;
@@ -234,10 +247,19 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0) {
   };
 
   llenar(protes, 'prot', meta.prot * 0.15, 2);
-  if (!/colaci/i.test(tipo) && verduras[0]) agregar(verduras[0], 120);
-  llenar(carbos.filter(Boolean), 'carb', 8, 3);
+  // Con huevo: jitomate, cebolla o la verdura que haya, para que salga un platillo (huevos a la mexicana, con nopales…).
+  const conHuevo = items.some((i) => /huevo|clara/.test(i.alimento.id));
+  const verdDesayuno = disponibles.filter((a) => a.grupo === 'verdura' && /jitomate|cebolla|chile|nopal|espinaca|champinon|calabacita|pimiento/.test(a.id));
+  if (/desayuno/i.test(tipo) && conHuevo && verdDesayuno.length) {
+    const jit = verdDesayuno.find((a) => a.id === 'jitomate'); const ceb = verdDesayuno.find((a) => a.id === 'cebolla');
+    if (jit && ceb && semilla % 2 === 0) { agregar(jit, 80); agregar(ceb, 30); } else agregar(rotar(verdDesayuno, semilla)[0], 100);
+  } else if (!/colaci|desayuno/i.test(tipo) && verduras[0]) agregar(verduras[0], 120);
+  // Con huevo van mejor tortilla, pan, frijoles o papa que avena.
+  const vaConHuevo = (a) => /tortilla|pan_|bolillo|frijol|papa|thins|pan_/.test(a.id);
+  const carbsOrden = conHuevo ? [...carbos.filter((a) => a && vaConHuevo(a)), ...carbos.filter((a) => a && !vaConHuevo(a))] : carbos.filter(Boolean);
+  llenar(carbsOrden, 'carb', 8, 3);
   llenar(grasas, 'grasa', 5, 2);
-  return { tipo, items, total: total(), meta, completo: items.length > 0 && protes.length > 0 };
+  return { tipo, items, total: total(), meta, completo: items.length > 0 && protes.length > 0, platillo: nombrarPlato(items, tipo) };
 }
 
 // Menú de un día con lo que hay en la alacena.
@@ -249,6 +271,7 @@ export function armarMenu(todos, dieta, semilla = 0, opciones = {}) {
   // En GLP-1: primero pescado, huevo, yogur y queso (suelen caer mejor); carne roja y carnes frías al final (aviso conjunto 2025).
   const glp = perfil && perfil.medicamento === 'glp1';
   const peso = (a) => (favorito(a, perfil) ? 0 : 2) + (glp && /tilapia|atun|salmon|sardina|camaron|huevo|clara|yogur|requeson|panela|cottage/.test(a.id) ? -1 : 0) + (glp && /res_|bistec|arrachera|cerdo|tocino|chorizo|salchicha|jamon|pepperoni/.test(a.id) ? 2 : 0);
+  const favs = new Set(permitidos.filter((a) => favorito(a, perfil)).map((a) => a.id));
   const disponibles = permitidos.map((a, i) => ({ a, i })).sort((x, y) => peso(x.a) - peso(y.a) || x.i - y.i).map((x) => x.a);
   const completo = REPARTO[dieta.comidas] || REPARTO[4];
   const afuera = fuera && completo.find(([tipo]) => tipo === fuera.tipo);
@@ -266,7 +289,7 @@ export function armarMenu(todos, dieta, semilla = 0, opciones = {}) {
     comidaFuera = { tipo: fuera.tipo, kcal, prot, estimado: !(fuera.kcal > 0) };
   }
   const comidas = reparto.map(([tipo, f], i) =>
-    armarPlato(disponibles, { kcal: meta.kcal * f, prot: meta.prot * f, carb: meta.carb * f, grasa: meta.grasa * f }, tipo, semilla + i),
+    armarPlato(disponibles, { kcal: meta.kcal * f, prot: meta.prot * f, carb: meta.carb * f, grasa: meta.grasa * f }, tipo, semilla + i, favs),
   );
   const total = sumar(comidas.map((c) => c.total));
   if (comidaFuera) { total.kcal += comidaFuera.kcal; total.prot += comidaFuera.prot; }

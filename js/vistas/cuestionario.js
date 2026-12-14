@@ -1,7 +1,8 @@
 // Cuestionario inicial: de aquí salen la rutina y la dieta.
 import { OBJETIVOS, NIVELES, ACTIVIDAD, AVISOS } from '../reglas.js';
 import { generarRutina, EQUIPO_SIEMPRE } from '../motor-rutina.js';
-import { NO_COME, GUSTOS } from '../motor-dieta.js';
+import { NO_COME } from '../motor-dieta.js';
+import { ALERGIAS, seccionesGustos } from '../preferencias.js';
 import { esc, en, $, aviso, ICONO } from '../ui.js';
 import { hoy } from '../store.js';
 
@@ -16,9 +17,12 @@ const PASOS = [
   { id: 'cuerpo', titulo: 'Tus datos', sub: 'Para calcular tus calorías y tu proteína. Se quedan en tu teléfono.', tipo: 'datos' },
   { id: 'actividad', titulo: 'Fuera del gimnasio, ¿cómo es tu día?', sub: '', tipo: 'una', opciones: Object.entries(ACTIVIDAD).map(([v, o]) => [v, o.nombre, '']) },
   { id: 'comidas', titulo: '¿Cuántas veces comes al día?', sub: 'Contando colaciones. Repartimos tus calorías y tu proteína en esas comidas.', tipo: 'numero', opciones: [3, 4, 5] },
-  { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto, costumbre o alergia. No saldrá en tus menús.', tipo: 'varias', opciones: [['ninguna', 'Como de todo'], ...Object.entries(NO_COME).map(([v, o]) => [v, o.nombre])], nota: 'Si tienes alergia, revisa siempre las etiquetas: la app filtra por el nombre del alimento, no por sus ingredientes.' },
-  { id: 'gustos', titulo: '¿Qué te gusta más?', sub: 'Lo que marques sale primero cuando te armemos el menú.', tipo: 'varias', chips: true, opciones: [['ninguna', 'Nada en especial'], ...Object.entries(GUSTOS).map(([v, o]) => [v, o[0]])] },
+  { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto o costumbre. No saldrá en tus menús.', tipo: 'varias', opciones: [['ninguna', 'Como de todo'], ...Object.entries(NO_COME).map(([v, o]) => [v, o.nombre])], texto: { id: 'noGustaTxt', etiqueta: '¿Algo más que no te guste? Escríbelo', ph: 'Ej.: brócoli, hígado, champiñones' } },
+  { id: 'alergias', titulo: '¿Eres alérgico a algún alimento?', sub: 'Lo quitamos de todo: menús, súper y comer fuera.', tipo: 'varias', opciones: [['ninguna', 'No tengo alergias'], ...Object.entries(ALERGIAS).map(([v, o]) => [v, o.nombre])], texto: { id: 'alergiaTxt', etiqueta: '¿Otra alergia? Escríbela', ph: 'Ej.: fresa, kiwi, mostaza' }, nota: 'La app quita los alimentos por su nombre; no puede ver ingredientes ocultos ni trazas. Revisa siempre la etiqueta y, si has tenido una reacción fuerte, sigue lo que te indicó tu médico.' },
+  { id: 'gustos', titulo: 'Arma lo que te gusta', sub: 'Abre cada sección y marca todo lo que te gusta comer. Tu menú se arma con eso primero.', tipo: 'gustos', opciones: [['ninguna', 'Nada en especial']] },
   { id: 'medicamento', titulo: '¿Tomas algún medicamento para bajar de peso?', sub: 'Si estás en tratamiento con GLP-1, tu apetito cambia y ajustamos tus comidas y consejos.', tipo: 'una', opciones: [['no', 'No', ''], ['glp1', 'Sí, un GLP-1', 'Mounjaro, Ozempic, Wegovy, Saxenda o Rybelsus (tirzepatida, semaglutida o liraglutida)'], ['otro', 'Sí, otro medicamento', 'La dosis y los cambios los decide tu médico']] },
+  { id: 'suplementos', titulo: '¿Tomas algún suplemento o vitamina?', sub: 'Lo tomamos en cuenta en tu plan y te recordamos cómo tomarlo.', tipo: 'varias', opciones: [['ninguna', 'Ninguno'], ['proteina', 'Proteína en polvo'], ['creatina', 'Creatina'], ['multi', 'Multivitamínico'], ['vitd', 'Vitamina D'], ['omega3', 'Omega-3'], ['cafeina', 'Cafeína o pre-entreno']], texto: { id: 'suplementosTxt', etiqueta: '¿Otro? Escríbelo', ph: 'Ej.: magnesio, hierro, colágeno' } },
+  { id: 'presupuesto', titulo: '¿Cuánto quieres gastar a la semana en tu comida?', sub: 'Sólo lo del súper o el mercado para tu plan. Lo armamos para que te alcance.', tipo: 'presupuesto' },
   { id: 'condiciones', titulo: 'Tu salud', sub: 'Marca lo que aplique. Si marcas algo, la app te da referencias y te pide revisarlas con tu médico.', tipo: 'varias', opciones: [['ninguna', 'Ninguna'], ['corazon', 'Problema del corazón o presión alta'], ['diabetes', 'Diabetes'], ['embarazo', 'Embarazo o lactancia'], ['lesion', 'Lesión u operación reciente'], ['tca', 'Antecedente de trastorno alimentario'], ['otro', 'Otra condición o tomo medicamentos']] },
 ];
 
@@ -59,6 +63,16 @@ function pintar(ctx) {
     cuerpo = `<div class="botones"><button class="btn sec fino" data-eq-todo="1" style="flex:1">Marcar todo</button><button class="btn sec fino" data-eq-todo="0" style="flex:1">Quitar todo</button></div>
       ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="eq-rejilla">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="eq" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${fotoDe(e, ctx.datos) ? `<img src="${fotoDe(e, ctx.datos)}" alt="" loading="lazy">` : ''}<span class="eq-ok">${ICONO.check}</span><b>${esc(e.nombre)}</b>${e.como_reconocer ? `<small>${esc(e.como_reconocer)}</small>` : ''}</button>`).join('')}</div>`).join('')}
       <p class="nota">La foto muestra un modelo común; el de tu gimnasio puede verse distinto pero se usa igual. Esta lista se cambia después en tu perfil.</p>`;
+  } else if (p.tipo === 'gustos') {
+    const sel = new Set(v || []);
+    cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible"><button class="chip" data-multi="ninguna" aria-pressed="${sel.has('ninguna')}">Nada en especial</button></div>
+      ${seccionesGustos(ctx.datos.alimentos).map((s, i) => { const n = s.items.filter((x) => sel.has(x.clave)).length; return `<details class="gusto-sec" ${i === 0 ? 'open' : ''}><summary><b>${esc(s.nombre)}</b><span class="etq" data-cuenta>${n ? `${n} ✓` : s.items.length}</span></summary>
+        <div class="chips" style="flex-wrap:wrap;overflow:visible">${s.items.map((x) => `<button class="chip" data-multi="${esc(x.clave)}" aria-pressed="${sel.has(x.clave)}">${esc(x.nombre)}</button>`).join('')}</div></details>`; }).join('')}`;
+  } else if (p.tipo === 'presupuesto') {
+    const op = [[0, 'Sin límite'], [400, '$400'], [600, '$600'], [800, '$800'], [1000, '$1,000'], [1500, '$1,500'], [2000, '$2,000']];
+    cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible">${op.map(([n, tx]) => `<button class="chip" data-pres="${n}" aria-pressed="${v === n}">${tx}</button>`).join('')}</div>
+      <label class="campo"><span>O escribe tu cantidad (pesos por semana)</span><input inputmode="numeric" data-pres-txt value="${v > 0 && !op.some(([n]) => n === v) ? v : ''}" placeholder="Ej.: 900"></label>
+      <p class="nota">Con los precios que juntamos te decimos cuánto cuesta tu semana y, si no alcanza, cambiamos lo caro por opciones más baratas. Se cambia cuando quieras en Comida.</p>`;
   } else if (p.tipo === 'varias' && p.chips) {
     cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible">${p.opciones.map(([val, nom]) => `<button class="chip" data-multi="${esc(val)}" aria-pressed="${(v || []).includes(val)}">${esc(nom)}</button>`).join('')}</div>`;
   } else if (p.tipo === 'varias') {
@@ -78,6 +92,7 @@ function pintar(ctx) {
     <h2 class="titulo">${esc(p.titulo)}</h2>
     ${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}
     ${cuerpo}
+    ${p.texto ? `<label class="campo"><span>${esc(p.texto.etiqueta)}</span><input data-texto="${p.texto.id}" value="${esc(r[p.texto.id] || '')}" placeholder="${esc(p.texto.ph)}" autocomplete="off"></label>` : ''}
     ${p.nota ? `<p class="nota">${esc(p.nota)}</p>` : ''}
     ${ultimo ? `<p class="nota">${esc(AVISOS.medico)}</p>` : ''}
     <div class="pie-fijo"><div class="botones">
@@ -88,7 +103,11 @@ function pintar(ctx) {
 
 function valido() {
   const p = pasos()[paso];
-  if (p.tipo === 'varias') return (r[p.id] || []).length ? true : 'Elige al menos una opción (o «' + p.opciones[0][1] + '»).';
+  if (p.tipo === 'varias' || p.tipo === 'gustos') return (r[p.id] || []).length || (p.texto && String(r[p.texto.id] || '').trim()) ? true : 'Elige al menos una opción (o «' + p.opciones[0][1] + '»).';
+  if (p.tipo === 'presupuesto') {
+    if (r.presupuesto == null) return 'Elige una cantidad o «Sin límite».';
+    return r.presupuesto > 0 && r.presupuesto < 150 ? 'Revisa la cantidad: es por semana, en pesos.' : true;
+  }
   if (p.tipo === 'equipo') return (r.equipo || [1]).length ? true : 'Marca al menos un equipo.';
   if (p.tipo === 'datos') {
     const { edad, estatura, peso, sexo } = r;
@@ -107,9 +126,10 @@ export default {
   render(ctx) {
     if (!r) {
       const previo = ctx.estado.perfil;
-      r = { molestias: [], condiciones: [], noCome: [], gustos: [], comidas: 4, ...(previo || {}) };
+      r = { molestias: [], condiciones: [], noCome: [], alergias: [], gustos: [], suplementos: [], comidas: 4, ...(previo || {}) };
       // Quien ya contestó y dejó vacío, lo ve como «Ninguna».
-      if (previo) ['molestias', 'noCome', 'gustos', 'condiciones'].forEach((k) => { if (Array.isArray(previo[k]) && !previo[k].length && (k !== 'noCome' && k !== 'gustos' || previo.comidas)) r[k] = ['ninguna']; });
+      const TXT = { noCome: 'noGustaTxt', alergias: 'alergiaTxt', suplementos: 'suplementosTxt' };
+      if (previo) ['molestias', 'noCome', 'alergias', 'gustos', 'suplementos', 'condiciones'].forEach((k) => { if (Array.isArray(previo[k]) && !previo[k].length && !String(previo[TXT[k]] || '').trim() && (k !== 'noCome' && k !== 'gustos' || previo.comidas)) r[k] = ['ninguna']; });
       paso = 0;
     }
     return pintar(ctx);
@@ -131,6 +151,18 @@ export default {
       else { set.delete('ninguna'); set.add(val); }
       r[id] = [...set];
       el.querySelectorAll('[data-multi]').forEach((x) => x.setAttribute('aria-pressed', set.has(x.dataset.multi)));
+      el.querySelectorAll('details.gusto-sec').forEach((d) => { const n = d.querySelectorAll('[aria-pressed="true"]').length; d.querySelector('[data-cuenta]').textContent = n ? `${n} ✓` : d.querySelectorAll('[data-multi]').length; });
+    });
+    en(el, 'input', '[data-texto]', (e, inp) => {
+      r[inp.dataset.texto] = inp.value;
+      const id = pasos()[paso].id;
+      if (inp.value.trim() && (r[id] || []).includes('ninguna')) { r[id] = r[id].filter((x) => x !== 'ninguna'); el.querySelectorAll('[data-multi="ninguna"]').forEach((x) => x.setAttribute('aria-pressed', false)); }
+    });
+    en(el, 'click', '[data-pres]', (e, b) => { r.presupuesto = Number(b.dataset.pres); const tx = el.querySelector('[data-pres-txt]'); if (tx) tx.value = ''; el.querySelectorAll('[data-pres]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
+    en(el, 'input', '[data-pres-txt]', (e, inp) => {
+      const n = Number(String(inp.value).replace(/[^0-9]/g, ''));
+      r.presupuesto = n || null;
+      el.querySelectorAll('[data-pres]').forEach((x) => x.setAttribute('aria-pressed', false));
     });
     en(el, 'click', '[data-eq]', (e, b) => {
       const set = new Set(Array.isArray(r.equipo) ? r.equipo : elegible(ctx.datos).map((x) => x.id));
@@ -147,7 +179,8 @@ export default {
       if (ok !== true) return aviso(ok);
       if (paso < pasos().length - 1) { paso += 1; return repintar(); }
       const perfil = { ...r };
-      ['molestias', 'noCome', 'gustos', 'condiciones'].forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
+      ['molestias', 'noCome', 'alergias', 'gustos', 'suplementos', 'condiciones'].forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
+      ['noGustaTxt', 'alergiaTxt', 'suplementosTxt'].forEach((k) => { perfil[k] = String(perfil[k] || '').trim(); });
       if (perfil.lugar !== 'gimnasio') delete perfil.equipo;
       const rutina = generarRutina(perfil, ctx.datos.ejercicios, ctx.datos.equipo);
       ctx.guardar((s) => {

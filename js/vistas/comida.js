@@ -5,6 +5,9 @@ import { macrosDe, armarMenu, sumar, permitido, platoPermitido, REPARTO, rankear
 import { hoy } from '../store.js';
 import { analizarFoto, pedirFoto } from '../ia.js';
 import { guiaNutricion } from './guia-nutricion.js';
+import { vistaSemana, montarSemana } from './semana.js';
+import { vistaSuplementos, montarSuplementos } from './suplementos.js';
+import { selectorVista, pintarComida } from './menu-comun.js';
 
 const GRUPOS = { proteina_animal: 'Carnes, huevo y pescado', lacteo: 'Lácteos', leguminosa: 'Leguminosas', cereal: 'Cereales y tortillas', fruta: 'Frutas', verdura: 'Verduras', grasa: 'Grasas y semillas', azucar: 'Dulces', bebida: 'Bebidas', preparado: 'Preparados', suplemento: 'Suplementos' };
 const MOMENTOS = ['Desayuno', 'Comida', 'Cena', 'Colación'];
@@ -90,9 +93,11 @@ function diario(ctx) {
     <div class="botones"><button class="btn" data-a="foto">${ICONO.camara} Foto de mi comida</button></div>
     <div class="botones"><button class="btn sec" data-a="buscar">${ICONO.buscar} Buscar alimento</button></div>
     <div class="lista">
+      <a href="#/comida/semana"><div class="crece"><b>Mi semana y lista del súper</b><small>7 días de platillos con lo que te gusta y cuánto cuesta</small></div><span class="fin">${ICONO.flecha}</span></a>
       <a href="#/comida/alacena"><div class="crece"><b>Menú con lo que tengo en casa</b><small>Foto de tu alacena o refri, o márcalo a mano</small></div><span class="fin">${ICONO.flecha}</span></a>
       <a href="#/comida/guia"><div class="crece"><b>Tu guía de nutrición</b><small>De dónde sale tu número y cómo se ajusta</small></div><span class="fin">${ICONO.flecha}</span></a>
       <a href="#/comida/fuera"><div class="crece"><b>Voy a comer fuera</b><small>Qué pedir sin salirte de tu plan</small></div><span class="fin">${ICONO.flecha}</span></a>
+      <a href="#/comida/suplementos"><div class="crece"><b>Suplementos y proteína</b><small>${(ctx.estado.perfil.suplementos || []).length ? 'Cómo tomar los tuyos y cuál conviene por precio' : 'Cuál conviene por precio y sabor'}</small></div><span class="fin">${ICONO.flecha}</span></a>
     </div>
     ${MOMENTOS.map((mo) => {
       const items = lista.map((x, i) => ({ x, i })).filter(({ x }) => x.comida === mo);
@@ -209,9 +214,8 @@ function pintarMenu(ctx) {
   return `<p class="sec">Tu menú de hoy · ${macrosTxt(menu.total)}</p>
     ${menu.fuera ? `<div class="tarjeta realce"><div class="entre"><h3>${esc(menu.fuera.tipo)} · fuera de casa</h3><span class="etq acento">${macrosTxt(menu.fuera)}</span></div><p class="nota">${menu.fuera.estimado ? 'Sin dato del plato: se cuenta como tu porción normal de esa comida.' : 'Con el dato que anotaste.'} Lo demás está repartido en las otras comidas.</p></div>` : ''}
     ${menu.faltantes.map((f) => `<p class="nota"><span class="etq ojo">Falta</span> ${esc(f)}</p>`).join('')}
-    ${menu.comidas.map((c, i) => `<div class="tarjeta"><div class="entre"><h3>${esc(c.tipo)}</h3><span class="etq">${macrosTxt(c.total)}</span></div>
-      ${c.items.length ? `<ul class="pasos">${c.items.map((it) => `<li><b>${num(it.g)} g</b> de ${esc(it.alimento.nombre.toLowerCase())}${it.alimento.porcion ? ` <span class="nota">(≈ ${num(it.g / it.alimento.porcion.g, 1)} × ${esc(it.alimento.porcion.nombre.replace(/^1\s+/, ''))})</span>` : ''}</li>`).join('')}</ul>
-      <button class="btn sec fino" data-comer="${i}">Anotar que lo comí</button>` : '<p class="nota">Con lo marcado no alcanza para esta comida.</p>'}</div>`).join('')}
+    ${selectorVista(ctx.estado.verMenu)}
+    ${menu.comidas.map((c, i) => pintarComida(c, ctx.estado.verMenu, `<button class="btn sec fino" data-comer="${i}">Anotar que lo comí</button>`)).join('')}
     <button class="btn sec" data-a="otra">Dame otra combinación</button>
     <p class="nota">Los gramos son del alimento como está en la lista (crudo o cocido). Guísalo como quieras: plancha, hervido, al horno; si usas aceite, cuéntalo.</p>`;
 }
@@ -267,14 +271,19 @@ function fuera(ctx) {
 
 export default {
   pestana: 'comida',
-  cabecera: (ctx) => ({ titulo: { alacena: 'Con lo que tengo', fuera: 'Comer fuera', guia: 'Guía de nutrición' }[ctx.params[0]] || 'Comida', atras: ctx.params[0] ? 'comida' : null }),
+  cabecera: (ctx) => ({ titulo: { alacena: 'Con lo que tengo', fuera: 'Comer fuera', guia: 'Guía de nutrición', semana: 'Mi semana', suplementos: 'Suplementos' }[ctx.params[0]] || 'Comida', atras: ctx.params[0] ? 'comida' : null }),
   render(ctx) {
     if (ctx.params[0] === 'alacena') return alacena(ctx);
     if (ctx.params[0] === 'fuera') return fuera(ctx);
     if (ctx.params[0] === 'guia') return guiaNutricion(ctx);
+    if (ctx.params[0] === 'semana') return vistaSemana(ctx);
+    if (ctx.params[0] === 'suplementos') return vistaSuplementos(ctx);
     return diario(ctx);
   },
   montar(el, ctx) {
+    if (ctx.params[0] === 'semana') return montarSemana(el, ctx);
+    if (ctx.params[0] === 'suplementos') return montarSuplementos(el, ctx);
+    en(el, 'click', '[data-vista-menu]', (e, b) => { ctx.guardar({ verMenu: b.dataset.vistaMenu }); if (menu) $('[data-menu]', el).innerHTML = pintarMenu(ctx); });
     en(el, 'click', '[data-a="buscar"]', () => hojaBuscar(ctx));
     en(el, 'click', '[data-a="foto"]', (e, b) => conFoto(b, 'comida', (r) => hojaFoto(ctx, r)));
     en(el, 'click', '[data-borrar]', (e, b) => { ctx.guardar((s) => { s.diario[hoy()].splice(Number(b.dataset.borrar), 1); }); ctx.refrescar(); });

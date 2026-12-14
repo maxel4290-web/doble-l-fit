@@ -29,8 +29,10 @@ async function cargar(nombre) {
 }
 
 async function cargarDatos() {
-  const [ejercicios, equipo, alimentos, fuera, lugares] = await Promise.all(['ejercicios', 'equipo', 'alimentos', 'comer-fuera', 'lugares-ranking'].map(cargar));
-  Object.assign(datos, { ejercicios, equipo, alimentos, fuera, lugares: lugares?.lugares || [] });
+  const [ejercicios, equipo, alimentosBase, fuera, lugares, precios, suplementos] = await Promise.all(['ejercicios', 'equipo', 'alimentos', 'comer-fuera', 'lugares-ranking', 'precios', 'suplementos'].map(cargar));
+  // Productos de marca (pan Doble Cero, leche con proteína…) entran como alimentos más, con su etiqueta oficial.
+  const alimentos = [...alimentosBase, ...((precios && precios.productos) || []).filter((x) => x.por100 && x.por100.kcal).map((x) => ({ estado: 'listo', alias: [], ...x }))];
+  Object.assign(datos, { ejercicios, equipo, alimentos, fuera, lugares: lugares?.lugares || [], precios, suplementos });
   // Guía fina de técnica (ajustes, agarre, recorrido), por partes. Si falta una parte, la ficha sale sin ella.
   const partes = await Promise.all(['empuje', 'jalon', 'pierna', 'core-cardio'].map((n) => cargar(`tecnica/${n}`)));
   datos.fina = Object.assign({}, ...partes.filter((x) => x && !Array.isArray(x)));
