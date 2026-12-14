@@ -30,7 +30,7 @@ export const VOLUMEN = {
   grasa: { principiante: [6, 7, 12], intermedio: [10, 11, 20], avanzado: [12, 13, 20] },
   fuerza: { principiante: [4, 6, 8], intermedio: [6, 8, 10], avanzado: [8, 10, 12] },
   salud: { principiante: [4, 5, 8], intermedio: [4, 6, 10], avanzado: [6, 8, 12] },
-  // Glúteo: series semanales de glúteo (Pelland 2025; los cortes por nivel son propuesta del informe, Investigacion/Gluteo-y-pierna.md).
+  // Glúteo: series semanales de glúteo (Pelland 2026, Sports Med; los cortes por nivel son propuesta del informe, Investigacion/Gluteo-y-pierna.md).
   gluteo: { principiante: [6, 10, 16], intermedio: [10, 14, 20], avanzado: [14, 20, 26] },
 };
 
@@ -99,7 +99,7 @@ export const ENERGIA = {
   recomposicion: { ajuste: -0.1, ritmoSemanal: [-0.005, 0] },
   salud: { ajuste: 0, ritmoSemanal: [-0.0025, 0.0025] },
   fuerza: { ajuste: 0.05, ritmoSemanal: [0, 0.0025] },
-  // Glúteo y pierna: superávit chico, +5–10 % (Iraki 2019; Helms 2023: subir más rápido sube sobre todo grasa).
+  // Glúteo y pierna: superávit chico. Iraki 2019: ~10–20 % y «más conservador» al avanzar; Helms 2023: 15 % contra 5 % no dio más músculo, sólo más grasa. Por eso 10/7/5 %.
   gluteo: { ajuste: { principiante: 0.1, intermedio: 0.07, avanzado: 0.05 }, ritmoSemanal: [0.0025, 0.005] },
   musculo: { ajuste: { principiante: 0.12, intermedio: 0.1, avanzado: 0.05 }, ritmoSemanal: [0.0025, 0.005] } // +10–20 %; avanzado +5–10 % (Iraki 2019, Slater 2019),
 };

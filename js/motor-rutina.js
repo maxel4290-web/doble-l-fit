@@ -249,7 +249,7 @@ export function generarRutina(perfil, lib, equipo = []) {
   dias.forEach((d) => { d.minutos = minutosDe(d); });
 
   if (dias.some((d) => d.recortado)) notas.push(`Ajustamos el plan a tus ${perfil.minutos} minutos: se quedó lo que más rinde. Si un día tienes más tiempo, agrega una serie a los últimos ejercicios.`);
-  if (gluteo) notas.push('Baja profundo en la sentadilla y aprieta arriba en el hip thrust: el rango completo hizo crecer más el glúteo. Mide tu cadera y toma fotos cada 4 semanas; la báscula sola no cuenta la historia.');
+  if (gluteo) notas.push('Baja profundo en la sentadilla y aprieta arriba en el hip thrust: la sentadilla completa hizo crecer más el glúteo que la media (Kubo 2019). Mide tu cadera y toma fotos cada 4 semanas; la báscula sola no cuenta la historia.');
   if (perfil.nivel === 'principiante') notas.push('Empieza con pesos que domines. Las primeras semanas el avance viene de aprender el movimiento.');
   if ((perfil.molestias || []).length) notas.push('Quitamos ejercicios que suelen molestar en las zonas que marcaste. Si algo duele (dolor agudo, no cansancio), detente y cámbialo.');
   if (perfil.edad >= 60) notas.push('A tu edad las pesas son de lo mejor que puedes hacer. Sube poco a poco y cuida el equilibrio.');
@@ -257,7 +257,7 @@ export function generarRutina(perfil, lib, equipo = []) {
   // Series semanales reales por músculo, para mostrar el porqué.
   const volumen = {};
   dias.forEach((d) => d.ejercicios.forEach((x) => { volumen[x.slot.musculo] = (volumen[x.slot.musculo] || 0) + x.series; }));
-  // Glúteo: conteo fraccionado de Pelland 2025 como en el informe (sentadilla y zancada 1, prensa y peso muerto rumano 0.5, abducción 1).
+  // Glúteo: conteo fraccionado de Pelland 2026 como en el informe (sentadilla y zancada 1, prensa y peso muerto rumano 0.5, abducción 1).
   if (gluteo) {
     let extra = 0;
     dias.forEach((d) => d.ejercicios.forEach((x) => {

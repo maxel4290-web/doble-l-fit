@@ -21,8 +21,8 @@ function semana(ctx) {
       <p class="nota">Lo que midieron los estudios, entrenando y comiendo suficiente proteína. Cada cuerpo responde distinto: son promedios, no promesas.</p>
       <ul class="pasos">
         <li><b>Semanas 1–4:</b> sube sobre todo la fuerza. Si la pierna se ve más llena, parte es hinchazón del entrenamiento (Damas 2016).</li>
-        <li><b>Semanas 8–12:</b> en quienes empiezan, el glúteo creció en promedio entre 5 y 20 % medido con resonancia o ultrasonido (Plotkin 2023, Kassiano 2024); el femoral, 9–14 % en 12 semanas (Maeo 2021).</li>
-        <li><b>¿Cuándo en el espejo?</b> No hay estudios que lo midan. Toma fotos y mide tu cadera cada 4 semanas en Progreso.</li>
+        <li><b>Semanas 9–10:</b> en quienes empiezan, el crecimiento ya se puede medir. En mujeres, el grosor del glúteo subió 6–9 % en 10 semanas (Kassiano 2024, con ultrasonido); con sentadilla profunda, +6.7 % en 10 semanas (Kubo 2019, en hombres).</li>
+        <li><b>¿Cuándo en el espejo? ¿Y a las 16 semanas?</b> No hay estudios que lo midan. Toma fotos y mide tu cadera cada 4 semanas en Progreso.</li>
         <li><b>Si ya entrenabas,</b> el avance suele ser más lento.</li>
         <li><b>Si a la vez quieres bajar grasa,</b> se puede (Barakat 2020): la báscula puede no moverse mientras la cintura baja y la cadera crece.</li>
       </ul>
@@ -34,7 +34,7 @@ function semana(ctx) {
     <p class="sec">Por qué este plan</p>
     <div class="tarjeta">
       ${rutina.objetivo === 'gluteo'
-        ? `<p class="nota">Series duras por semana en cada músculo. Para el glúteo, a tu nivel, la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>. Al glúteo le sumamos la sentadilla, la búlgara y la abducción, y media serie de la prensa y del peso muerto rumano, porque también lo trabajan (Pelland 2025).</p>`
+        ? `<p class="nota">Series duras por semana en cada músculo. Para el glúteo, a tu nivel, la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>. Al glúteo le sumamos la sentadilla, la búlgara y la abducción, y media serie de la prensa y del peso muerto rumano, porque también lo trabajan (Pelland 2026).</p>`
         : `<p class="nota">Series duras por semana en cada músculo. Para tu objetivo y nivel la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>; brazos, hombro y glúteo llevan menos series directas porque ya trabajan en los ejercicios compuestos.</p>`}
       ${vol.map(([m, n]) => `<div class="barra"><div class="barra-txt"><span>${esc(NOMBRE_MUSCULO[m] || m)}</span><b>${n}<i> series</i></b></div><div class="barra-via"><div class="barra-lleno" style="width:${Math.min(100, (n / rutina.rangoVolumen[2]) * 100)}%"></div></div></div>`).join('')}
       <a class="btn sec fino" href="#/perfil/evidencia">Ver la evidencia</a>
