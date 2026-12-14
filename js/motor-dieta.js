@@ -138,6 +138,8 @@ export const GUSTOS = {
 };
 export function permitido(a, perfil) {
   if (alimentoBloqueado(a, perfil)) return false;
+  // Lo que marcó en «Marca lo que no te gustaría en tu dieta».
+  if (((perfil && perfil.noQuiere) || []).includes(claveGusto(a))) return false;
   return !((perfil && perfil.noCome) || []).some((k) => { const r = NO_COME[k]; return r && (r.grupo === a.grupo || r.re.test(a.id)); });
 }
 export const platoPermitido = (nombre, perfil) => {

@@ -303,3 +303,5 @@ body { font-feature-settings: "cv11", "ss03"; }
 .barra-pres { height: 10px; border-radius: 999px; background: rgba(255,255,255,.08); overflow: hidden; }
 .barra-pres > div { height: 100%; background: linear-gradient(90deg, #a78bfa, #f472b6); }
 .barra-pres.pasa > div { background: #f87171; }
+/* «Lo que no te gustaría»: lo marcado se ve tachado */
+.gusto-sec .chip[aria-pressed="true"] { background: rgba(248,113,113,.18); border-color: #f87171; color: #fecaca; text-decoration: line-through; }

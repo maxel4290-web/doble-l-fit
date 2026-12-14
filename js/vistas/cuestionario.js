@@ -19,7 +19,7 @@ const PASOS = [
   { id: 'comidas', titulo: '¿Cuántas veces comes al día?', sub: 'Contando colaciones. Repartimos tus calorías y tu proteína en esas comidas.', tipo: 'numero', opciones: [3, 4, 5] },
   { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto o costumbre. No saldrá en tus menús.', tipo: 'varias', opciones: [['ninguna', 'Como de todo'], ...Object.entries(NO_COME).map(([v, o]) => [v, o.nombre])], texto: { id: 'noGustaTxt', etiqueta: '¿Algo más que no te guste? Escríbelo', ph: 'Ej.: brócoli, hígado, champiñones' } },
   { id: 'alergias', titulo: '¿Eres alérgico a algún alimento?', sub: 'Lo quitamos de todo: menús, súper y comer fuera.', tipo: 'varias', opciones: [['ninguna', 'No tengo alergias'], ...Object.entries(ALERGIAS).map(([v, o]) => [v, o.nombre])], texto: { id: 'alergiaTxt', etiqueta: '¿Otra alergia? Escríbela', ph: 'Ej.: fresa, kiwi, mostaza' }, nota: 'La app quita los alimentos por su nombre; no puede ver ingredientes ocultos ni trazas. Revisa siempre la etiqueta y, si has tenido una reacción fuerte, sigue lo que te indicó tu médico.' },
-  { id: 'gustos', titulo: 'Arma lo que te gusta', sub: 'Abre cada sección y marca todo lo que te gusta comer. Tu menú se arma con eso primero.', tipo: 'gustos', opciones: [['ninguna', 'Nada en especial']] },
+  { id: 'noQuiere', titulo: 'Marca lo que no te gustaría en tu dieta', sub: 'Abre cada sección y marca lo que no quieres comer. Todo lo que no marques puede salir en tu plan.', tipo: 'gustos', opciones: [['ninguna', 'Me gusta todo']] },
   { id: 'medicamento', titulo: '¿Tomas algún medicamento para bajar de peso?', sub: 'Si estás en tratamiento con GLP-1, tu apetito cambia y ajustamos tus comidas y consejos.', tipo: 'una', opciones: [['no', 'No', ''], ['glp1', 'Sí, un GLP-1', 'Mounjaro, Ozempic, Wegovy, Saxenda o Rybelsus (tirzepatida, semaglutida o liraglutida)'], ['otro', 'Sí, otro medicamento', 'La dosis y los cambios los decide tu médico']] },
   { id: 'suplementos', titulo: '¿Tomas algún suplemento o vitamina?', sub: 'Lo tomamos en cuenta en tu plan y te recordamos cómo tomarlo.', tipo: 'varias', opciones: [['ninguna', 'Ninguno'], ['proteina', 'Proteína en polvo'], ['creatina', 'Creatina'], ['multi', 'Multivitamínico'], ['vitd', 'Vitamina D'], ['omega3', 'Omega-3'], ['cafeina', 'Cafeína o pre-entreno']], texto: { id: 'suplementosTxt', etiqueta: '¿Otro? Escríbelo', ph: 'Ej.: magnesio, hierro, colágeno' } },
   { id: 'presupuesto', titulo: '¿Cuánto quieres gastar a la semana en tu comida?', sub: 'Sólo lo del súper o el mercado para tu plan. Lo armamos para que te alcance.', tipo: 'presupuesto' },
@@ -65,7 +65,7 @@ function pintar(ctx) {
       <p class="nota">La foto muestra un modelo común; el de tu gimnasio puede verse distinto pero se usa igual. Esta lista se cambia después en tu perfil.</p>`;
   } else if (p.tipo === 'gustos') {
     const sel = new Set(v || []);
-    cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible"><button class="chip" data-multi="ninguna" aria-pressed="${sel.has('ninguna')}">Nada en especial</button></div>
+    cuerpo = `<div class="chips" style="flex-wrap:wrap;overflow:visible"><button class="chip" data-multi="ninguna" aria-pressed="${sel.has('ninguna')}">${esc(p.opciones[0][1])}</button></div>
       ${seccionesGustos(ctx.datos.alimentos).map((s, i) => { const n = s.items.filter((x) => sel.has(x.clave)).length; return `<details class="gusto-sec" ${i === 0 ? 'open' : ''}><summary><b>${esc(s.nombre)}</b><span class="etq" data-cuenta>${n ? `${n} ✓` : s.items.length}</span></summary>
         <div class="chips" style="flex-wrap:wrap;overflow:visible">${s.items.map((x) => `<button class="chip" data-multi="${esc(x.clave)}" aria-pressed="${sel.has(x.clave)}">${esc(x.nombre)}</button>`).join('')}</div></details>`; }).join('')}`;
   } else if (p.tipo === 'presupuesto') {
@@ -126,10 +126,10 @@ export default {
   render(ctx) {
     if (!r) {
       const previo = ctx.estado.perfil;
-      r = { molestias: [], condiciones: [], noCome: [], alergias: [], gustos: [], suplementos: [], comidas: 4, ...(previo || {}) };
+      r = { molestias: [], condiciones: [], noCome: [], alergias: [], gustos: [], noQuiere: [], suplementos: [], comidas: 4, ...(previo || {}) };
       // Quien ya contestó y dejó vacío, lo ve como «Ninguna».
       const TXT = { noCome: 'noGustaTxt', alergias: 'alergiaTxt', suplementos: 'suplementosTxt' };
-      if (previo) ['molestias', 'noCome', 'alergias', 'gustos', 'suplementos', 'condiciones'].forEach((k) => { if (Array.isArray(previo[k]) && !previo[k].length && !String(previo[TXT[k]] || '').trim() && (k !== 'noCome' && k !== 'gustos' || previo.comidas)) r[k] = ['ninguna']; });
+      if (previo) ['molestias', 'noCome', 'alergias', 'gustos', 'noQuiere', 'suplementos', 'condiciones'].forEach((k) => { if (Array.isArray(previo[k]) && !previo[k].length && !String(previo[TXT[k]] || '').trim() && (k !== 'noCome' && k !== 'gustos' || previo.comidas)) r[k] = ['ninguna']; });
       paso = 0;
     }
     return pintar(ctx);
@@ -179,7 +179,7 @@ export default {
       if (ok !== true) return aviso(ok);
       if (paso < pasos().length - 1) { paso += 1; return repintar(); }
       const perfil = { ...r };
-      ['molestias', 'noCome', 'alergias', 'gustos', 'suplementos', 'condiciones'].forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
+      ['molestias', 'noCome', 'alergias', 'gustos', 'noQuiere', 'suplementos', 'condiciones'].forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
       ['noGustaTxt', 'alergiaTxt', 'suplementosTxt'].forEach((k) => { perfil[k] = String(perfil[k] || '').trim(); });
       if (perfil.lugar !== 'gimnasio') delete perfil.equipo;
       const rutina = generarRutina(perfil, ctx.datos.ejercicios, ctx.datos.equipo);
