@@ -17,13 +17,25 @@ function semana(ctx) {
         ${i === toca ? '<span class="etq acento">Sigue</span>' : ''}<span class="fin">${ICONO.flecha}</span>
       </a>`).join('')}</div>
     ${rutina.notas.map((n) => `<p class="nota">${esc(n)}</p>`).join('')}
+    ${rutina.objetivo === 'gluteo' ? `<details class="tarjeta"><summary><b>¿En cuánto tiempo se nota?</b></summary>
+      <p class="nota">Lo que midieron los estudios, entrenando y comiendo suficiente proteína. Cada cuerpo responde distinto: son promedios, no promesas.</p>
+      <ul class="pasos">
+        <li><b>Semanas 1–4:</b> sube sobre todo la fuerza. Si la pierna se ve más llena, parte es hinchazón del entrenamiento (Damas 2016).</li>
+        <li><b>Semanas 8–12:</b> en quienes empiezan, el glúteo creció en promedio entre 5 y 20 % medido con resonancia o ultrasonido (Plotkin 2023, Kassiano 2024); el femoral, 9–14 % en 12 semanas (Maeo 2021).</li>
+        <li><b>¿Cuándo en el espejo?</b> No hay estudios que lo midan. Toma fotos y mide tu cadera cada 4 semanas en Progreso.</li>
+        <li><b>Si ya entrenabas,</b> el avance suele ser más lento.</li>
+        <li><b>Si a la vez quieres bajar grasa,</b> se puede (Barakat 2020): la báscula puede no moverse mientras la cintura baja y la cadera crece.</li>
+      </ul>
+      <p class="nota">Embarazo, posparto o dolor de espalda baja: pide el visto bueno de tu médico antes de empezar.</p></details>` : ''}
     <p class="sec">Cardio y pasos</p>
     <div class="rejilla"><div class="dato"><span>Cardio moderado</span><b>${rutina.cardio.minutos} <i>min/sem</i></b></div>
       <div class="dato"><span>Pasos al día</span><b>${rutina.cardio.pasos.toLocaleString('es-MX')}</b></div></div>
     <p class="nota">${esc(rutina.cardio.nota)}</p>
     <p class="sec">Por qué este plan</p>
     <div class="tarjeta">
-      <p class="nota">Series duras por semana en cada músculo. Para tu objetivo y nivel la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>; brazos, hombro y glúteo llevan menos series directas porque ya trabajan en los ejercicios compuestos.</p>
+      ${rutina.objetivo === 'gluteo'
+        ? `<p class="nota">Series duras por semana en cada músculo. Para el glúteo, a tu nivel, la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>. Al glúteo le sumamos la sentadilla, la búlgara y la abducción, y media serie de la prensa y del peso muerto rumano, porque también lo trabajan (Pelland 2025).</p>`
+        : `<p class="nota">Series duras por semana en cada músculo. Para tu objetivo y nivel la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>; brazos, hombro y glúteo llevan menos series directas porque ya trabajan en los ejercicios compuestos.</p>`}
       ${vol.map(([m, n]) => `<div class="barra"><div class="barra-txt"><span>${esc(NOMBRE_MUSCULO[m] || m)}</span><b>${n}<i> series</i></b></div><div class="barra-via"><div class="barra-lleno" style="width:${Math.min(100, (n / rutina.rangoVolumen[2]) * 100)}%"></div></div></div>`).join('')}
       <a class="btn sec fino" href="#/perfil/evidencia">Ver la evidencia</a>
     </div>

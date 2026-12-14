@@ -32,6 +32,7 @@ function resumen(p) {
       <a href="#/perfil/evidencia"><div class="crece"><b>La evidencia detrás de tu plan</b><small>Por qué el plan hace lo que hace</small></div><span class="fin">${ICONO.flecha}</span></a>
       <button data-a="respaldar"><div class="crece"><b>Respaldar mis datos</b><small>Descarga un archivo con todo</small></div><span class="fin">${ICONO.flecha}</span></button>
       <button data-a="restaurar"><div class="crece"><b>Restaurar un respaldo</b><small>Carga un archivo descargado antes</small></div><span class="fin">${ICONO.flecha}</span></button>
+      <a href="#/tratamiento"><div class="crece"><b>Mi tratamiento</b><small>Si tomas un medicamento con receta: dosis, síntomas y resumen para tu médico</small></div><span class="fin">${ICONO.flecha}</span></a>
       <button data-a="borrar"><div class="crece"><b>Borrar todo</b><small>Elimina tus datos de este teléfono</small></div><span class="fin">${ICONO.flecha}</span></button>
     </div>
     <input type="file" accept="application/json,.json" data-archivo hidden>

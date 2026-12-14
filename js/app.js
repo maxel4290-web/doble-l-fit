@@ -12,6 +12,7 @@ const VISTAS = {
   guia: () => import('./vistas/guia.js'),
   progreso: () => import('./vistas/progreso.js'),
   perfil: () => import('./vistas/perfil.js'),
+  tratamiento: () => import('./vistas/tratamiento.js'),
 };
 const PESTANAS = [
   ['hoy', 'Hoy'], ['entreno', 'Entreno'], ['comida', 'Comida'], ['guia', 'Guía'], ['progreso', 'Progreso'],

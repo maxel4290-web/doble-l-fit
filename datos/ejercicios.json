@@ -8682,5 +8682,161 @@
    "caminata_caminadora"
   ],
   "fuente": "Técnica general del oficio; sin fuente abierta específica (pendiente de cotejar con el manual del fabricante)"
+ },
+ {
+  "id": "curl_femoral_toalla",
+  "nombre": "Curl femoral con toalla en el piso",
+  "musculo": "femoral",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "casa_mancuernas",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Boca arriba, talones sobre una toalla en piso liso (o deslizadores)",
+   "Sube la cadera como en un puente",
+   "Lleva los talones hacia los glúteos sin bajar la cadera",
+   "Estira las piernas despacio, en 2–3 segundos"
+  ],
+  "errores": [
+   "Dejar caer la cadera",
+   "Estirar de golpe",
+   "Hacerlo en alfombra (no desliza)"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sólo la bajada lenta y regresar caminando los pies",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "A una pierna",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Curl femoral con pelota",
+    "id": "curl_femoral_pelota"
+   }
+  ],
+  "sustitutos": [
+   "curl_femoral_pelota",
+   "peso_muerto_rumano_mancuernas"
+  ],
+  "fuente": "Rutina de glúteo y pierna, versión casa (Investigacion/Gluteo-y-pierna.md, 2026-12-14): curl con deslizadores, patada y abducción con liga; crecer con poco peso cerca del fallo (Schoenfeld 2017)."
+ },
+ {
+  "id": "patada_gluteo_liga",
+  "nombre": "Patada de glúteo con liga",
+  "musculo": "gluteo",
+  "secundarios": [
+   "femoral"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "bandas_elasticas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "casa_mancuernas",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "En cuatro puntos, liga en los pies o arriba de las rodillas",
+   "Abdomen firme y espalda recta",
+   "Empuja el talón hacia atrás y arriba hasta que la cadera se estire",
+   "Aprieta el glúteo 1 segundo y regresa despacio"
+  ],
+  "errores": [
+   "Arquear la espalda baja",
+   "Girar la cadera",
+   "Balancear la pierna"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Sin liga",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Liga más dura o pausa de 2 s arriba",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Patada en polea",
+    "id": "patada_gluteo_polea"
+   }
+  ],
+  "sustitutos": [
+   "patada_gluteo_polea",
+   "puente_gluteo_una_pierna"
+  ],
+  "fuente": "Rutina de glúteo y pierna, versión casa (Investigacion/Gluteo-y-pierna.md, 2026-12-14): curl con deslizadores, patada y abducción con liga; crecer con poco peso cerca del fallo (Schoenfeld 2017)."
+ },
+ {
+  "id": "abduccion_sentada_liga",
+  "nombre": "Abducción sentada con liga",
+  "musculo": "abductor",
+  "secundarios": [
+   "gluteo"
+  ],
+  "patron": "aislamiento",
+  "equipo": [
+   "bandas_elasticas"
+  ],
+  "nivel": "principiante",
+  "compuesto": false,
+  "evitar_si": [],
+  "lugar": [
+   "sin_equipo",
+   "casa_mancuernas",
+   "gimnasio"
+  ],
+  "tecnica": [
+   "Sentada en la orilla de una silla, liga arriba de las rodillas",
+   "Pies al ancho de cadera, tronco un poco inclinado al frente",
+   "Abre las rodillas lo más que puedas",
+   "Regresa despacio sin soltar la tensión"
+  ],
+  "errores": [
+   "Regresar de golpe",
+   "Usar una liga tan suave que no cansa"
+  ],
+  "variantes": [
+   {
+    "tipo": "mas_facil",
+    "texto": "Liga más suave",
+    "id": null
+   },
+   {
+    "tipo": "mas_dificil",
+    "texto": "Liga doble o pausa abierta",
+    "id": null
+   },
+   {
+    "tipo": "otro_equipo",
+    "texto": "Máquina de abductores",
+    "id": "abduccion_maquina"
+   }
+  ],
+  "sustitutos": [
+   "abduccion_maquina",
+   "caminata_lateral_banda"
+  ],
+  "fuente": "Rutina de glúteo y pierna, versión casa (Investigacion/Gluteo-y-pierna.md, 2026-12-14): curl con deslizadores, patada y abducción con liga; crecer con poco peso cerca del fallo (Schoenfeld 2017)."
  }
 ]

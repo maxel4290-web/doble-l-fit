@@ -33,6 +33,7 @@ function AYUDA_OBJ(v) {
     fuerza: 'Pocas repeticiones pesadas en los básicos, descansos largos',
     recomposicion: 'Déficit pequeño con proteína alta: verte más marcado sin perder fuerza',
     salud: 'Lo que recomienda la OMS: pesas y cardio en dosis razonables',
+    gluteo: 'Rutina enfocada en glúteo y piernas, con algo de tren superior. Comes un poco arriba de tu gasto',
   }[v];
 }
 

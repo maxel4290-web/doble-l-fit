@@ -42,6 +42,7 @@ export function guardar(cambio) {
 export function borrarTodo() {
   estado = structuredClone(VACIO);
   localStorage.removeItem(CLAVE);
+  try { indexedDB.deleteDatabase('doblel-archivos'); } catch { /* sin archivos */ }
 }
 
 export function exportar() {

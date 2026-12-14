@@ -8,7 +8,7 @@ import { hoy, historialDe } from '../store.js';
 const KG = (kg) => num(kg, Number.isInteger(kg) ? 0 : 1);
 
 // Gráfica de línea del peso (SVG), con los últimos 60 registros.
-function graficaPeso(pesos) {
+export function graficaPeso(pesos) {
   const datos = pesos.slice(-60);
   if (datos.length < 2) return '<p class="nota">Anota tu peso al menos dos veces para ver la gráfica. Una vez por semana es suficiente.</p>';
   const kgs = datos.map((p) => p.kg);
@@ -61,6 +61,7 @@ export default {
       <div class="dato"><span>Entrenamientos totales</span><b>${sesiones.length}</b></div>
       <div class="dato"><span>Peso actual</span><b>${ultPeso ? `${num(ultPeso.kg, 1)}<i> kg</i>` : '—'}</b></div>
     </div>
+    ${['glp1', 'otro'].includes(perfil.medicamento) || estado.trat ? `<a class="tarjeta realce" href="#/tratamiento" style="display:block;text-decoration:none;color:inherit"><div class="entre"><h3>Mi tratamiento</h3><span class="etq acento">Para tu médico</span></div><p class="nota">Dosis, síntomas del día, medidas y laboratorio. Arma tu resumen semanal para mandarlo a tu médico.</p></a>` : ''}
     <p class="sec">Peso corporal</p>
     <div class="tarjeta">
       <div class="botones">

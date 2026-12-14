@@ -10,6 +10,7 @@ export const OBJETIVOS = {
   fuerza: { nombre: 'Ganar fuerza', corto: 'Fuerza' },
   recomposicion: { nombre: 'Definir (bajar grasa y cuidar músculo)', corto: 'Definición' },
   salud: { nombre: 'Salud y condición general', corto: 'Salud' },
+  gluteo: { nombre: 'Crecer glúteo y pierna', corto: 'Glúteo y pierna' },
 };
 
 export const NIVELES = {
@@ -29,6 +30,8 @@ export const VOLUMEN = {
   grasa: { principiante: [6, 7, 12], intermedio: [10, 11, 20], avanzado: [12, 13, 20] },
   fuerza: { principiante: [4, 6, 8], intermedio: [6, 8, 10], avanzado: [8, 10, 12] },
   salud: { principiante: [4, 5, 8], intermedio: [4, 6, 10], avanzado: [6, 8, 12] },
+  // Glúteo: series semanales de glúteo (Pelland 2025; los cortes por nivel son propuesta del informe, Investigacion/Gluteo-y-pierna.md).
+  gluteo: { principiante: [6, 10, 16], intermedio: [10, 14, 20], avanzado: [14, 20, 26] },
 };
 
 // Repeticiones, cercanía al fallo (RIR = repeticiones que te guardas) y descanso (segundos).
@@ -60,6 +63,7 @@ export const RIR_EXTRA_PRINCIPIANTE = 1;
 
 // Cardio y pasos por objetivo (minutos por semana de intensidad moderada).
 export const CARDIO = {
+  gluteo: { minutos: 60, pasos: 7000, nota: 'Caminar está bien. El cardio no hace crecer el glúteo: lo que lo hace crecer son las pesas y comer suficiente.' },
   musculo: { minutos: 60, pasos: 7000, nota: 'Poco cardio y suave: caminar. No debe quitarte fuerza para las pesas.' },
   fuerza: { minutos: 60, pasos: 7000, nota: 'Caminar o bici suave en días distintos a pierna pesada.' },
   grasa: { minutos: 150, pasos: 8000, nota: 'Los pasos diarios hacen la mayor parte. El cardio suma, la dieta manda.' },
@@ -95,13 +99,15 @@ export const ENERGIA = {
   recomposicion: { ajuste: -0.1, ritmoSemanal: [-0.005, 0] },
   salud: { ajuste: 0, ritmoSemanal: [-0.0025, 0.0025] },
   fuerza: { ajuste: 0.05, ritmoSemanal: [0, 0.0025] },
+  // Glúteo y pierna: superávit chico, +5–10 % (Iraki 2019; Helms 2023: subir más rápido sube sobre todo grasa).
+  gluteo: { ajuste: { principiante: 0.1, intermedio: 0.07, avanzado: 0.05 }, ritmoSemanal: [0.0025, 0.005] },
   musculo: { ajuste: { principiante: 0.12, intermedio: 0.1, avanzado: 0.05 }, ritmoSemanal: [0.0025, 0.005] } // +10–20 %; avanzado +5–10 % (Iraki 2019, Slater 2019),
 };
 export const DEFICIT_MAX_KCAL = 500; // déficit de 500 kcal o menos para conservar músculo
 export const KCAL_MINIMAS = { hombre: 1500, mujer: 1200 };
 
 // Proteína en g por kg de peso (o de peso de referencia si hay obesidad).
-export const PROTEINA = { musculo: 1.8, fuerza: 1.8, salud: 1.4, recomposicion: 2.2, grasa: 2.2 };
+export const PROTEINA = { gluteo: 1.8, musculo: 1.8, fuerza: 1.8, salud: 1.4, recomposicion: 2.2, grasa: 2.2 };
 export const PROTEINA_POR_COMIDA = 0.4; // g/kg por comida, 3–5 comidas
 export const GRASA_MIN_GKG = 0.6;
 export const GRASA_PCT = 0.27;
