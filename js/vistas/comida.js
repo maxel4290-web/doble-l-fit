@@ -1,14 +1,49 @@
 // Comida: diario del día, foto del plato, menú con lo que hay en casa y opciones para comer fuera.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, barra, num, sinAcentos } from '../ui.js';
 import { dietaActual, totalDia } from '../plan.js';
-import { macrosDe, armarMenu, sumar, permitido, platoPermitido, REPARTO } from '../motor-dieta.js';
+import { macrosDe, armarMenu, sumar, permitido, platoPermitido, REPARTO, rankearPlatos } from '../motor-dieta.js';
 import { hoy } from '../store.js';
 import { analizarFoto, pedirFoto } from '../ia.js';
+import { guiaNutricion } from './guia-nutricion.js';
 
 const GRUPOS = { proteina_animal: 'Carnes, huevo y pescado', lacteo: 'Lácteos', leguminosa: 'Leguminosas', cereal: 'Cereales y tortillas', fruta: 'Frutas', verdura: 'Verduras', grasa: 'Grasas y semillas', azucar: 'Dulces', bebida: 'Bebidas', preparado: 'Preparados', suplemento: 'Suplementos' };
 const MOMENTOS = ['Desayuno', 'Comida', 'Cena', 'Colación'];
 let semilla = 0;
 let menu = null;
+let lugarFuera = null; // a dónde va a comer (cadena o tipo de lugar)
+const NIVEL = (pts) => (pts >= 0.72 ? ['bien', 'Mejor'] : pts >= 0.5 ? ['', 'Con medida'] : ['ojo', 'Mejor evitar']);
+const TIER = { mejor: ['bien', 'Mejor'], medida: ['', 'Con medida'], evitar: ['ojo', 'Mejor evitar'] };
+
+function adonde(ctx, d, tipo) {
+  const cadenas = (ctx.datos.fuera?.cadenas || []);
+  const lugares = ctx.datos.lugares || [];
+  const p = ctx.estado.perfil;
+  const reparto = REPARTO[d.comidas] || REPARTO[4];
+  const frac = reparto.find(([t]) => t === tipo)?.[1] || 0.3;
+  const meta = { kcal: d.kcal * frac, prot: d.protPorComida };
+  let lista = '';
+  const cad = cadenas.find((c) => c.nombre === lugarFuera);
+  const lug = lugares.find((l) => l.lugar === lugarFuera);
+  if (cad) {
+    const top = rankearPlatos(cad.opciones, meta, p);
+    lista = `<p class="nota">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta.kcal)} kcal</b> y <b>${num(meta.prot)} g de proteína</b>. Del 1 (mejor para ti) al ${top.length}:</p>
+      <ol class="rank">${top.map((o, i) => { const [c, t] = NIVEL(o.puntos); return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(o.nombre)}</b><small>${num(o.kcal)} kcal${o.prot != null ? ` · ${num(o.prot)} g proteína` : ''}${o.nota ? ` · ${esc(o.nota)}` : ''}</small></div><span class="etq ${c}">${t}</span><button class="btn sec fino" data-usar="${o.kcal}|${o.prot ?? ''}">Usar</button></li>`; }).join('')}</ol>
+      ${top.length < 10 ? `<p class="nota">Sólo hay ${top.length} platillos con datos oficiales de ${esc(cad.nombre)}${(p.noCome || []).length ? ' que sí comes' : ''}.</p>` : ''}
+      ${top.some((o) => o.prot == null) ? '<p class="nota">Esta cadena no publica la proteína: el orden va por calorías y por si el plato es de pollo, pescado o huevo.</p>' : ''}${cad.confianza === 'baja' ? '<p class="nota"><span class="etq ojo">Ojo</span> Los datos de esta cadena tienen errores visibles; tómalos como aproximados.</p>' : ''}
+      <p class="nota" style="font-size:12px">Fuente: ${esc(cad.fuente || '')}</p>`;
+  } else if (lug) {
+    const ops = lug.opciones.filter(([, n]) => platoPermitido(n, p)).slice(0, 10);
+    lista = `<p class="nota">Aquí no hay calorías oficiales: el orden va por cómo se prepara (asado o a la plancha antes que frito, empanizado o con queso). Del 1 (mejor) al ${ops.length}:</p>
+      <ol class="rank">${ops.map(([nivel, n, nota], i) => { const [c, t] = TIER[nivel]; return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(n)}</b>${nota ? `<small>${esc(nota)}</small>` : ''}</div><span class="etq ${c}">${t}</span></li>`; }).join('')}</ol>`;
+  }
+  return `<div class="tarjeta realce" data-adonde><h3>¿A dónde vas a comer?</h3>
+    <p class="nota">Elige el lugar y te digo qué pedir, de la mejor opción a la peor para tu plan.</p>
+    <p class="sec">Cadenas con datos oficiales</p>
+    <div class="chips" style="flex-wrap:wrap;overflow:visible">${cadenas.map((c) => `<button class="chip" data-lugar="${esc(c.nombre)}" aria-pressed="${c.nombre === lugarFuera}">${esc(c.nombre)}</button>`).join('')}</div>
+    <p class="sec">Tipo de lugar</p>
+    <div class="chips" style="flex-wrap:wrap;overflow:visible">${lugares.map((l) => `<button class="chip" data-lugar="${esc(l.lugar)}" aria-pressed="${l.lugar === lugarFuera}">${esc(l.lugar.replace(/ \(.*\)/, ''))}</button>`).join('')}</div>
+    ${lista}</div>`;
+}
 
 // Comida de hoy fuera de casa (si la hay).
 const fueraHoy = (estado) => (estado.fuera && estado.fuera.fecha === hoy() ? estado.fuera : null);
@@ -46,7 +81,7 @@ function diario(ctx) {
   const resta = d.kcal - t.kcal;
   return `
     <div><p class="sec">Hoy</p><h2 class="titulo">${resta >= 0 ? `Te quedan ${num(resta)} kcal` : `Vas ${num(-resta)} kcal arriba`}</h2>
-    <p class="sub">Meta: ${num(d.kcal)} kcal y ${d.prot} g de proteína. La proteína es la que más importa cumplir.</p></div>
+    <p class="sub">Meta: ${num(d.kcal)} kcal y ${d.prot} g de proteína. La proteína es la que más importa cumplir. <a href="#/comida/guia"><b>¿Cómo se calcula?</b></a></p></div>
     <div class="tarjeta">
       ${barra(t.kcal, d.kcal, 'Calorías', 'kcal')}${barra(t.prot, d.prot, 'Proteína', 'g')}
       ${barra(t.carb, d.carb, 'Carbohidratos', 'g')}${barra(t.grasa, d.grasa, 'Grasa', 'g')}
@@ -56,6 +91,7 @@ function diario(ctx) {
     <div class="botones"><button class="btn sec" data-a="buscar">${ICONO.buscar} Buscar alimento</button></div>
     <div class="lista">
       <a href="#/comida/alacena"><div class="crece"><b>Menú con lo que tengo en casa</b><small>Foto de tu alacena o refri, o márcalo a mano</small></div><span class="fin">${ICONO.flecha}</span></a>
+      <a href="#/comida/guia"><div class="crece"><b>Tu guía de nutrición</b><small>De dónde sale tu número y cómo se ajusta</small></div><span class="fin">${ICONO.flecha}</span></a>
       <a href="#/comida/fuera"><div class="crece"><b>Voy a comer fuera</b><small>Qué pedir sin salirte de tu plan</small></div><span class="fin">${ICONO.flecha}</span></a>
     </div>
     ${MOMENTOS.map((mo) => {
@@ -205,7 +241,7 @@ function fuera(ctx) {
       <button class="btn sec fino" data-a="fuera-quitar">Ya no voy a comer fuera</button>`;
   };
   const visible = (o) => platoPermitido(o.nombre, p);
-  return `
+  return adonde(ctx, d, sel) + `
     <div class="tarjeta realce" data-fuera><h3>Hoy como fuera: ajusta mi día</h3>
       <p class="nota">Dime en cuál comida y, si lo sabes, cuánto trae el plato. Reparto lo demás en tus otras comidas.</p>
       <div class="chips" style="flex-wrap:wrap;overflow:visible">${reparto.map(([t]) => `<button class="chip" data-fuera-tipo="${esc(t)}" aria-pressed="${t === sel}">${esc(t)}</button>`).join('')}</div>
@@ -231,10 +267,11 @@ function fuera(ctx) {
 
 export default {
   pestana: 'comida',
-  cabecera: (ctx) => ({ titulo: { alacena: 'Con lo que tengo', fuera: 'Comer fuera' }[ctx.params[0]] || 'Comida', atras: ctx.params[0] ? 'comida' : null }),
+  cabecera: (ctx) => ({ titulo: { alacena: 'Con lo que tengo', fuera: 'Comer fuera', guia: 'Guía de nutrición' }[ctx.params[0]] || 'Comida', atras: ctx.params[0] ? 'comida' : null }),
   render(ctx) {
     if (ctx.params[0] === 'alacena') return alacena(ctx);
     if (ctx.params[0] === 'fuera') return fuera(ctx);
+    if (ctx.params[0] === 'guia') return guiaNutricion(ctx);
     return diario(ctx);
   },
   montar(el, ctx) {
@@ -242,6 +279,8 @@ export default {
     en(el, 'click', '[data-a="foto"]', (e, b) => conFoto(b, 'comida', (r) => hojaFoto(ctx, r)));
     en(el, 'click', '[data-borrar]', (e, b) => { ctx.guardar((s) => { s.diario[hoy()].splice(Number(b.dataset.borrar), 1); }); ctx.refrescar(); });
 
+    // Comer fuera: a dónde va
+    en(el, 'click', '[data-lugar]', (e, b) => { lugarFuera = lugarFuera === b.dataset.lugar ? null : b.dataset.lugar; ctx.refrescar(); setTimeout(() => $('[data-adonde] .rank', el)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50); });
     // Comer fuera: ajustar el día
     en(el, 'click', '[data-fuera-tipo]', (e, b) => { el.querySelectorAll('[data-fuera-tipo]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     en(el, 'click', '[data-usar]', (e, b) => {

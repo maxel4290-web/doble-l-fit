@@ -29,8 +29,8 @@ async function cargar(nombre) {
 }
 
 async function cargarDatos() {
-  const [ejercicios, equipo, alimentos, fuera] = await Promise.all(['ejercicios', 'equipo', 'alimentos', 'comer-fuera'].map(cargar));
-  Object.assign(datos, { ejercicios, equipo, alimentos, fuera });
+  const [ejercicios, equipo, alimentos, fuera, lugares] = await Promise.all(['ejercicios', 'equipo', 'alimentos', 'comer-fuera', 'lugares-ranking'].map(cargar));
+  Object.assign(datos, { ejercicios, equipo, alimentos, fuera, lugares: lugares?.lugares || [] });
   // Guía fina de técnica (ajustes, agarre, recorrido), por partes. Si falta una parte, la ficha sale sin ella.
   const partes = await Promise.all(['empuje', 'jalon', 'pierna', 'core-cardio'].map((n) => cargar(`tecnica/${n}`)));
   datos.fina = Object.assign({}, ...partes.filter((x) => x && !Array.isArray(x)));

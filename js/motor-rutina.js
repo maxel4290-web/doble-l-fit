@@ -98,6 +98,10 @@ export function generarRutina(perfil, lib, equipo = []) {
   const pres = PRESCRIPCION[perfil.objetivo] || PRESCRIPCION.musculo;
   const extraRir = perfil.nivel === 'principiante' ? RIR_EXTRA_PRINCIPIANTE : 0;
   const maxSeries = perfil.nivel === 'principiante' ? 3 : perfil.nivel === 'avanzado' ? 5 : 4;
+  // Entrenamiento.md, tabla D (tiempo por sesión): ≤30 min 3–4 ejercicios de 2 series; 45 min 5–6 de 2–3; 60+ min 6–8 de 3–4.
+  const limite = perfil.minutos || 60;
+  const maxEj = limite <= 30 ? 4 : limite <= 45 ? 6 : 8;
+  const minSerie = (esComp) => (limite >= 60 ? 3 : limite >= 45 && esComp ? 3 : 2);
 
   // Cuántas veces aparece cada músculo en la semana.
   const veces = {};
@@ -126,29 +130,74 @@ export function generarRutina(perfil, lib, equipo = []) {
       if (perfil.objetivo === 'fuerza' && esComp && compuestos >= 2) p = { reps: [6, 10], rir: 2, descanso: 120 };
       if (esComp) compuestos += 1;
       const meta = vol[1] * (INDIRECTO[slot.musculo] || 1);
-      let series = Math.min(maxSeries, Math.max(2, Math.round(meta / veces[slot.musculo])));
+      let series = Math.max(minSerie(esComp), Math.min(maxSeries, Math.round(meta / veces[slot.musculo])));
       // En fuerza, los dos básicos del día llevan al menos 3 series pesadas.
       if (perfil.objetivo === 'fuerza' && esComp && compuestos <= 2) series = Math.max(3, series);
       ejercicios.push({ id: ej.id, slot, series, reps: [...p.reps], rir: p.rir + extraRir, descanso: p.descanso });
     });
     const dia = { clave, nombre: plantilla.nombre, diaSemana: division.semana[idx], ejercicios };
 
-    // Ajuste al tiempo disponible: primero se recortan series de aislamiento, luego se quitan huecos del final.
-    const limite = perfil.minutos || 60;
+    // Pocos ejercicios bien hechos rinden más que muchos con 2 series: tope de ejercicios según el tiempo.
+    // Se quitan primero aislamientos de un músculo que ya se trabaja ese día, luego los del final.
+    const quitarUno = () => {
+      const rev = [...dia.ejercicios].reverse();
+      const repetido = rev.find((x) => x.slot.tipo === A && dia.ejercicios.some((y) => y !== x && y.slot.musculo === x.slot.musculo));
+      const victima = repetido || rev.find((x) => x.slot.tipo === A) || rev[0];
+      dia.ejercicios.splice(dia.ejercicios.indexOf(victima), 1);
+    };
+    while (dia.ejercicios.length > maxEj) quitarUno();
+    // Ajuste fino al tiempo: menos series de aislamiento, luego menos ejercicios, al final menos series de básicos.
     let recorte = false;
     while (minutosDe(dia) > limite) {
       recorte = true;
-      const aisl = [...dia.ejercicios].reverse().find((x) => x.slot.tipo === A && x.series > 2);
+      const aisl = [...dia.ejercicios].reverse().find((x) => x.slot.tipo === A && x.series > minSerie(false));
       if (aisl) { aisl.series -= 1; continue; }
-      const comp = [...dia.ejercicios].reverse().find((x) => x.series > 2);
-      if (dia.ejercicios.length > 4) { dia.ejercicios.pop(); continue; }
+      if (dia.ejercicios.length > 4) { quitarUno(); continue; }
+      const comp = [...dia.ejercicios].filter((x) => x.series > 2).sort((p, q) => q.series - p.series)[0];
       if (comp) { comp.series -= 1; continue; }
       break;
+    }
+    // Si sobra tiempo, una serie más a los básicos (sin pasar del máximo del nivel).
+    let sobra = true;
+    while (sobra) {
+      sobra = false;
+      for (const x of dia.ejercicios.filter((y) => y.slot.tipo === C)) {
+        if (x.series >= maxSeries) continue;
+        x.series += 1;
+        if (minutosDe(dia) > limite || x.series > Math.round(vol[2] / Math.max(1, veces[x.slot.musculo]))) x.series -= 1;
+        else sobra = true;
+      }
     }
     if (recorte) dia.recortado = true;
     dia.minutos = minutosDe(dia);
     return dia;
   });
+
+  // Tope útil de series por semana (Entrenamiento.md, tabla B): si un músculo se pasa, se quita un ejercicio repetido de ese músculo o una serie.
+  const serieDe = () => { const v = {}; dias.forEach((d) => d.ejercicios.forEach((x) => { v[x.slot.musculo] = (v[x.slot.musculo] || 0) + x.series; })); return v; };
+  for (let vuelta = 0; vuelta < 200; vuelta++) {
+    const v = serieDe();
+    const m = Object.keys(v).find((k) => v[k] > vol[2] + 1);
+    if (!m) break;
+    const conM = dias.filter((d) => d.ejercicios.filter((x) => x.slot.musculo === m).length > 1 && d.ejercicios.length > 3);
+    if (conM.length) {
+      const d = conM.sort((p, q) => q.ejercicios.length - p.ejercicios.length)[0];
+      const lista = d.ejercicios.filter((x) => x.slot.musculo === m);
+      d.ejercicios.splice(d.ejercicios.indexOf(lista[lista.length - 1]), 1);
+      continue;
+    }
+    const x = dias.flatMap((d) => d.ejercicios).filter((y) => y.slot.musculo === m && y.series > minSerie(y.slot.tipo === C)).sort((p, q) => q.series - p.series)[0];
+    if (!x) {
+      // Antes que dejar series de 2, se quita un ejercicio de ese músculo en el día que más tenga.
+      const d = dias.filter((dd) => dd.ejercicios.length > 3 && dd.ejercicios.some((y) => y.slot.musculo === m)).sort((p, q) => q.ejercicios.length - p.ejercicios.length)[0];
+      if (!d) break;
+      const l = d.ejercicios.filter((y) => y.slot.musculo === m);
+      d.ejercicios.splice(d.ejercicios.indexOf(l[l.length - 1]), 1);
+      continue;
+    }
+    x.series -= 1;
+  }
+  dias.forEach((d) => { d.minutos = minutosDe(d); });
 
   if (dias.some((d) => d.recortado)) notas.push(`Ajustamos el plan a tus ${perfil.minutos} minutos: se quedó lo que más rinde. Si un día tienes más tiempo, agrega una serie a los últimos ejercicios.`);
   if (perfil.nivel === 'principiante') notas.push('Empieza con pesos que domines. Las primeras semanas el avance viene de aprender el movimiento.');
@@ -206,11 +255,15 @@ export const e1rm = (kg, reps) => (reps <= 1 ? kg : kg * (1 + reps / 30)); // Ep
 const redondear = (kg, salto) => Math.max(salto, Math.round(kg / salto) * salto);
 
 // historial: sesiones previas de ese ejercicio, de la más vieja a la más nueva: [{fecha, series:[{kg, reps, rir}]}]
-export function sugerir(historial, plan, salto = 2.5) {
+export function sugerir(historial, plan, salto = 2.5, nivel = 'intermedio') {
   const [min, max] = plan.reps;
   const ult = historial[historial.length - 1];
   if (!ult || !ult.series.length) {
-    return { kg: null, reps: min, tipo: 'prueba', texto: `Primera vez: elige un peso con el que hagas ${max} repeticiones sintiendo que te sobran 3. Ese es tu punto de partida.` };
+    // Entrenamiento.md, tema 5: no hay ensayo sobre el peso inicial; se busca con series de prueba (propuesta con apoyo de ACSM 2009 y Helms 2016).
+    const texto = nivel === 'principiante'
+      ? `Primera vez: empieza ligero, casi sin peso, y cuida la técnica. Si haces ${max} y te sobran más de 4, la app te dice cuánto subir en la siguiente serie.`
+      : `Primera vez: usa un peso con el que hagas ${max} guardándote ${plan.rir}. Anota lo que hiciste y la app ajusta la siguiente serie.`;
+    return { kg: null, reps: min, tipo: 'prueba', texto };
   }
   const kg = Math.max(...ult.series.map((x) => x.kg));
   const top = ult.series.filter((x) => x.kg === kg);
@@ -227,6 +280,22 @@ export function sugerir(historial, plan, salto = 2.5) {
   }
   const mejor = Math.min(...top.map((x) => x.reps));
   return { kg, reps: Math.min(max, mejor + 1), tipo: 'mantener', texto: `Mismo peso (${kg} kg). Meta: una repetición más por serie, hasta ${max}.` };
+}
+
+// Ajuste dentro de la sesión: con la serie que acabas de hacer, qué peso usar en la siguiente.
+// Usa Epley (fiable hasta ~10–12 reps) para pasar de las reps hechas a las de la meta. Regla de la nota: si sobran más de 4, subir.
+export function siguienteSerie(kg, reps, plan, salto = 2.5) {
+  const [min, max] = plan.reps;
+  if (!(kg > 0) || !(reps > 0)) return null;
+  if (reps >= min && reps <= max) return { tipo: 'igual', kg, texto: `Bien: sigue con ${kg} kg.` };
+  const meta = Math.round((min + max) / 2);
+  const est = e1rm(kg, Math.min(reps, 15)) / (1 + (meta + (plan.rir || 2)) / 30);
+  let nuevo = redondear(est, salto);
+  if (reps > max && nuevo <= kg) nuevo = kg + salto;
+  if (reps < min && nuevo >= kg) nuevo = Math.max(0, kg - salto);
+  return reps > max
+    ? { tipo: 'subir', kg: nuevo, texto: `Hiciste ${reps}, más de ${max}: sube a ${nuevo} kg en la siguiente.` }
+    : { tipo: 'bajar', kg: nuevo, texto: `Hiciste ${reps}, menos de ${min}: baja a ${nuevo} kg en la siguiente.` };
 }
 
 export function mejorMarca(historial) {

@@ -109,6 +109,13 @@ export const FIBRA_POR_1000 = 14;
 export const FIBRA_MIN = 25; // OMS 2023: 25 g al día o más
 export const AJUSTE_ADAPTATIVO_KCAL = 125; // cuánto mover si el peso no sigue el ritmo en 2 semanas
 
+// GLP-1 (tirzepatida, semaglutida, liraglutida). Aviso conjunto ACLM/ASN/OMA/TOS 2025 (Mozaffarian y cols., Am J Lifestyle Med / AJCN / Obesity), leído completo.
+export const GLP1 = {
+  protGkg: 1.4, // se proponen 1.2–1.6 g/kg al bajar de peso; ≥2 g/kg por mucho tiempo no se aconseja
+  protRango: [1.2, 1.6],
+  kcalRiesgo: { mujer: 1200, hombre: 1800 }, // por debajo hay riesgo de que falten vitaminas y minerales
+};
+
 export const AVISOS = {
   medico:
     'Esta app da orientación general y no sustituye a un médico, nutriólogo o entrenador. Si tienes una enfermedad, lesión, embarazo o tomas medicamentos, consulta antes de empezar.',

@@ -1,7 +1,7 @@
 // Sesión en vivo: registrar series, ver la sugerencia de peso y descansar con cronómetro.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, num } from '../ui.js';
 import { ejercicioDe, textoPlan, textoDescanso } from '../plan.js';
-import { sugerir, variantesSinEquipo } from '../motor-rutina.js';
+import { sugerir, variantesSinEquipo, siguienteSerie } from '../motor-rutina.js';
 import { demo, NOMBRE_MUSCULO } from '../ui.js';
 import { historialDe, hoy } from '../store.js';
 import { abrirCambio } from './entreno.js';
@@ -49,7 +49,7 @@ function abrir(ctx, idx) {
       inicio: Date.now(),
       ejercicios: dia.ejercicios.map((x, i) => {
         const ej = ejercicioDe(s, ctx.datos, dia, i);
-        const sug = sugerir(historialDe(ej.id), x, saltoDe(ej, ctx.datos));
+        const sug = sugerir(historialDe(ej.id), x, saltoDe(ej, ctx.datos), s.perfil?.nivel);
         return { id: ej.id, series: Array.from({ length: x.series }, () => ({ kg: sug.kg ?? '', reps: '', hecha: false })) };
       }),
     };
@@ -60,12 +60,15 @@ function tarjeta(ctx, dia, i) {
   const x = dia.ejercicios[i];
   const reg = ctx.estado.enCurso.ejercicios[i];
   const ej = ctx.datos.porId.ejercicio[reg.id] || ejercicioDe(ctx.estado, ctx.datos, dia, i);
-  const sug = sugerir(historialDe(ej.id), x, saltoDe(ej, ctx.datos));
+  const sug = sugerir(historialDe(ej.id), x, saltoDe(ej, ctx.datos), ctx.estado.perfil?.nivel);
+  const ultima = [...reg.series].reverse().find((s) => s.hecha);
+  const sig = reg.series.some((s) => !s.hecha) && ultima ? siguienteSerie(Number(ultima.kg), Number(ultima.reps), x, saltoDe(ej, ctx.datos)) : null;
   const hechas = reg.series.filter((s) => s.hecha).length;
   return `<section class="tarjeta" data-ej="${i}">
-    <div class="entre"><div><h3>${esc(ej.nombre)}</h3><p class="nota">${textoPlan(x)} · guarda ${x.rir} · descanso ${textoDescanso(x.descanso)}</p></div>
+    <div class="ej-cab">${demo(ej, 'mini')}<div class="crece"><h3>${esc(ej.nombre)}</h3><p class="nota">${textoPlan(x)} · guarda ${x.rir} · descanso ${textoDescanso(x.descanso)}</p></div>
       <span class="etq ${hechas === reg.series.length ? 'bien' : ''}">${hechas}/${reg.series.length}</span></div>
     <p class="nota"><span class="etq ${sug.tipo === 'subir' ? 'acento' : sug.tipo === 'bajar' ? 'ojo' : ''}">${{ subir: 'Sube', bajar: 'Baja', mantener: 'Igual', prueba: 'Nuevo' }[sug.tipo]}</span> ${esc(sug.texto)}</p>
+    ${sig && sig.tipo !== 'igual' ? `<p class="nota"><span class="etq ${sig.tipo === 'subir' ? 'acento' : 'ojo'}">Siguiente</span> ${esc(sig.texto)}</p>` : ''}
     <div class="serie serie-cab"><span>#</span><span>Kilos</span><span>Reps</span><span></span></div>
     ${reg.series.map((s, n) => `<div class="serie ${s.hecha ? 'hecha' : ''}" data-serie="${n}">
       <span class="n">${n + 1}</span>
@@ -122,8 +125,12 @@ export default {
       ctx.guardar((s) => {
         const lista = s.enCurso.ejercicios[i].series;
         lista[n].hecha = !lista[n].hecha;
-        // Copia el peso a la siguiente serie vacía para ahorrar toques.
-        if (lista[n].hecha && lista[n + 1] && lista[n + 1].kg === '') lista[n + 1].kg = lista[n].kg;
+        // Pone en la siguiente serie el peso que conviene según lo que hiciste (o el mismo si estuvo en rango).
+        if (lista[n].hecha && lista[n + 1] && !lista[n + 1].hecha) {
+          const ej = ctx.datos.porId.ejercicio[s.enCurso.ejercicios[i].id];
+          const sg = siguienteSerie(Number(lista[n].kg), Number(lista[n].reps), dia.ejercicios[i], saltoDe(ej, ctx.datos));
+          if (lista[n + 1].kg === '' || sg) lista[n + 1].kg = sg ? sg.kg : lista[n].kg;
+        }
       });
       repintarEj(i);
       if (curso().ejercicios[i].series[n].hecha) iniciarCrono(dia.ejercicios[i].descanso); else pararCrono();

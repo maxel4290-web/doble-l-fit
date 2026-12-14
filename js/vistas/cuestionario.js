@@ -12,13 +12,14 @@ const PASOS = [
   { id: 'minutos', titulo: '¿Cuánto tiempo tienes por sesión?', sub: 'Contando el calentamiento.', tipo: 'una', opciones: [[30, '30 minutos', 'Lo esencial'], [45, '45 minutos', ''], [60, '1 hora', 'Lo más común'], [75, '1 hora 15', ''], [90, '1 hora y media', '']] },
   { id: 'lugar', titulo: '¿Dónde entrenas?', sub: '', tipo: 'una', opciones: [['gimnasio', 'Gimnasio', 'Máquinas, barras y mancuernas'], ['casa_mancuernas', 'Casa con mancuernas', 'Mancuernas y, si hay, un banco'], ['sin_equipo', 'Sin equipo', 'Sólo tu cuerpo']] },
   { id: 'equipo', titulo: '¿Qué hay en tu gimnasio?', sub: 'Viene todo marcado. Toca la foto de lo que tu gimnasio NO tiene para quitarlo. La rutina sólo usará lo que sí hay.', tipo: 'equipo', soloSi: (x) => x.lugar === 'gimnasio' },
-  { id: 'molestias', titulo: '¿Alguna zona te molesta?', sub: 'Evitamos ejercicios que suelen cargarla. Puedes dejarlo vacío.', tipo: 'varias', opciones: [['hombro', 'Hombro'], ['rodilla', 'Rodilla'], ['espalda_baja', 'Espalda baja'], ['codo', 'Codo'], ['muneca', 'Muñeca']] },
+  { id: 'molestias', titulo: '¿Alguna zona te molesta?', sub: 'Evitamos ejercicios que suelen cargarla.', tipo: 'varias', opciones: [['ninguna', 'Ninguna'], ['hombro', 'Hombro'], ['rodilla', 'Rodilla'], ['espalda_baja', 'Espalda baja'], ['codo', 'Codo'], ['muneca', 'Muñeca']] },
   { id: 'cuerpo', titulo: 'Tus datos', sub: 'Para calcular tus calorías y tu proteína. Se quedan en tu teléfono.', tipo: 'datos' },
   { id: 'actividad', titulo: 'Fuera del gimnasio, ¿cómo es tu día?', sub: '', tipo: 'una', opciones: Object.entries(ACTIVIDAD).map(([v, o]) => [v, o.nombre, '']) },
   { id: 'comidas', titulo: '¿Cuántas veces comes al día?', sub: 'Contando colaciones. Repartimos tus calorías y tu proteína en esas comidas.', tipo: 'numero', opciones: [3, 4, 5] },
-  { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto, costumbre o alergia. No saldrá en tus menús. Puedes dejarlo vacío.', tipo: 'varias', opciones: Object.entries(NO_COME).map(([v, o]) => [v, o.nombre]), nota: 'Si tienes alergia, revisa siempre las etiquetas: la app filtra por el nombre del alimento, no por sus ingredientes.' },
-  { id: 'gustos', titulo: '¿Qué te gusta más?', sub: 'Lo que marques sale primero cuando te armemos el menú.', tipo: 'varias', chips: true, opciones: Object.entries(GUSTOS).map(([v, o]) => [v, o[0]]) },
-  { id: 'condiciones', titulo: 'Tu salud', sub: 'Marca lo que aplique. Si marcas algo, la app te da referencias y te pide revisarlas con tu médico.', tipo: 'varias', opciones: [['corazon', 'Problema del corazón o presión alta'], ['diabetes', 'Diabetes'], ['embarazo', 'Embarazo o lactancia'], ['lesion', 'Lesión u operación reciente'], ['tca', 'Antecedente de trastorno alimentario'], ['otro', 'Otra condición o tomo medicamentos']] },
+  { id: 'noCome', titulo: '¿Hay algo que no comes?', sub: 'Por gusto, costumbre o alergia. No saldrá en tus menús.', tipo: 'varias', opciones: [['ninguna', 'Como de todo'], ...Object.entries(NO_COME).map(([v, o]) => [v, o.nombre])], nota: 'Si tienes alergia, revisa siempre las etiquetas: la app filtra por el nombre del alimento, no por sus ingredientes.' },
+  { id: 'gustos', titulo: '¿Qué te gusta más?', sub: 'Lo que marques sale primero cuando te armemos el menú.', tipo: 'varias', chips: true, opciones: [['ninguna', 'Nada en especial'], ...Object.entries(GUSTOS).map(([v, o]) => [v, o[0]])] },
+  { id: 'medicamento', titulo: '¿Tomas algún medicamento para bajar de peso?', sub: 'Si estás en tratamiento con GLP-1, tu apetito cambia y ajustamos tus comidas y consejos.', tipo: 'una', opciones: [['no', 'No', ''], ['glp1', 'Sí, un GLP-1', 'Mounjaro, Ozempic, Wegovy, Saxenda o Rybelsus (tirzepatida, semaglutida o liraglutida)'], ['otro', 'Sí, otro medicamento', 'La dosis y los cambios los decide tu médico']] },
+  { id: 'condiciones', titulo: 'Tu salud', sub: 'Marca lo que aplique. Si marcas algo, la app te da referencias y te pide revisarlas con tu médico.', tipo: 'varias', opciones: [['ninguna', 'Ninguna'], ['corazon', 'Problema del corazón o presión alta'], ['diabetes', 'Diabetes'], ['embarazo', 'Embarazo o lactancia'], ['lesion', 'Lesión u operación reciente'], ['tca', 'Antecedente de trastorno alimentario'], ['otro', 'Otra condición o tomo medicamentos']] },
 ];
 
 function AYUDA_OBJ(v) {
@@ -87,7 +88,7 @@ function pintar(ctx) {
 
 function valido() {
   const p = pasos()[paso];
-  if (p.tipo === 'varias') return true;
+  if (p.tipo === 'varias') return (r[p.id] || []).length ? true : 'Elige al menos una opción (o «' + p.opciones[0][1] + '»).';
   if (p.tipo === 'equipo') return (r.equipo || [1]).length ? true : 'Marca al menos un equipo.';
   if (p.tipo === 'datos') {
     const { edad, estatura, peso, sexo } = r;
@@ -104,7 +105,13 @@ export default {
   sinNav: true,
   cabecera: (ctx) => ({ titulo: ctx.estado.perfil ? 'Editar mi plan' : 'Empecemos', sinPerfil: true, atras: ctx.estado.perfil ? 'perfil' : null }),
   render(ctx) {
-    if (!r) { r = { molestias: [], condiciones: [], noCome: [], gustos: [], comidas: 4, ...(ctx.estado.perfil || {}) }; paso = 0; }
+    if (!r) {
+      const previo = ctx.estado.perfil;
+      r = { molestias: [], condiciones: [], noCome: [], gustos: [], comidas: 4, ...(previo || {}) };
+      // Quien ya contestó y dejó vacío, lo ve como «Ninguna».
+      if (previo) ['molestias', 'noCome', 'gustos', 'condiciones'].forEach((k) => { if (Array.isArray(previo[k]) && !previo[k].length && (k !== 'noCome' && k !== 'gustos' || previo.comidas)) r[k] = ['ninguna']; });
+      paso = 0;
+    }
     return pintar(ctx);
   },
   montar(el, ctx) {
@@ -117,10 +124,13 @@ export default {
     });
     en(el, 'click', '[data-multi]', (e, b) => {
       const id = pasos()[paso].id;
-      const set = new Set(r[id] || []);
-      set.has(b.dataset.multi) ? set.delete(b.dataset.multi) : set.add(b.dataset.multi);
+      const val = b.dataset.multi;
+      let set = new Set(r[id] || []);
+      if (set.has(val)) set.delete(val);
+      else if (val === 'ninguna') set = new Set(['ninguna']); // «Ninguna» quita lo demás
+      else { set.delete('ninguna'); set.add(val); }
       r[id] = [...set];
-      b.setAttribute('aria-pressed', set.has(b.dataset.multi));
+      el.querySelectorAll('[data-multi]').forEach((x) => x.setAttribute('aria-pressed', set.has(x.dataset.multi)));
     });
     en(el, 'click', '[data-eq]', (e, b) => {
       const set = new Set(Array.isArray(r.equipo) ? r.equipo : elegible(ctx.datos).map((x) => x.id));
@@ -137,6 +147,7 @@ export default {
       if (ok !== true) return aviso(ok);
       if (paso < pasos().length - 1) { paso += 1; return repintar(); }
       const perfil = { ...r };
+      ['molestias', 'noCome', 'gustos', 'condiciones'].forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
       if (perfil.lugar !== 'gimnasio') delete perfil.equipo;
       const rutina = generarRutina(perfil, ctx.datos.ejercicios, ctx.datos.equipo);
       ctx.guardar((s) => {

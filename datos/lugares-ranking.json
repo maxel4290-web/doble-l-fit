@@ -1,0 +1,138 @@
+{
+  "consulta": "2026-12-14",
+  "origen": "Sede: 10-Proyectos/app-gimnasio/Investigacion/Comer-fuera-Mexico.md (secciones por lugar y reglas generales). Sin kcal oficial: el orden va por tipo de preparación (asado o a la plancha antes que frito, empanizado o con queso). Dentro de cada grupo el orden es aproximado.",
+  "lugares": [
+    { "lugar": "Taquería", "opciones": [
+      ["mejor", "Tacos de asada o bistec", "Con una tortilla, cebolla, cilantro, salsa y limón"],
+      ["mejor", "Tacos de pollo", "Asado, sin queso"],
+      ["mejor", "Plato de bistec con nopales", "Mucha proteína con pocas tortillas"],
+      ["mejor", "Alambre de res o pollo sin queso", "Con 2 o 3 tortillas"],
+      ["mejor", "Tacos al pastor", "Sin piña extra ni grasa del trompo"],
+      ["medida", "Tacos de arrachera", "Más grasa que la asada"],
+      ["medida", "Tacos de suadero", "Grasoso: pocos"],
+      ["evitar", "Gringas, volcanes o costras de queso", "El queso suma mucho"],
+      ["evitar", "Tacos de chorizo, longaniza, tripa o cabeza", "Los más grasosos"],
+      ["evitar", "Tacos dorados o carnitas con cuero", "Fritos"]
+    ] },
+    { "lugar": "Tortas", "opciones": [
+      ["mejor", "Torta de pechuga a la plancha", "Sin mayonesa ni crema; quita el migajón"],
+      ["mejor", "Torta de pierna", "Mucho jitomate y lechuga"],
+      ["mejor", "Torta de jamón de pavo", "Con poco aguacate"],
+      ["mejor", "Torta de huevo", "Sin crema"],
+      ["mejor", "Torta de milanesa de pollo a la plancha", "No empanizada frita"],
+      ["medida", "Media torta con frijoles ligeros", "El pan solo ronda 140 kcal o más"],
+      ["evitar", "Torta de milanesa empanizada frita", "Mejor compartir"],
+      ["evitar", "Torta de chorizo o queso de puerco", "Grasosas"],
+      ["evitar", "Torta cubana o con doble queso", "De las más pesadas"],
+      ["evitar", "Torta ahogada o pambazo", "Fritos o bañados en grasa"]
+    ] },
+    { "lugar": "Fonda o comida corrida", "opciones": [
+      ["mejor", "Doble guisado de pollo sin arroz", "Con ensalada"],
+      ["mejor", "Pollo, res o pescado a la plancha o asado", "Con frijoles de olla y 2 tortillas"],
+      ["mejor", "Consomé o sopa de verduras", "En vez de crema"],
+      ["mejor", "Tinga, picadillo o albóndigas en caldillo", "Guisos en salsa, no fritos"],
+      ["mejor", "Pollo en salsa verde o roja", "Con frijoles de olla"],
+      ["medida", "Arroz o pasta", "Sólo uno y media porción"],
+      ["medida", "Frijoles refritos", "Mejor de olla"],
+      ["evitar", "Chiles rellenos o tortitas capeadas", "Fritos y capeados"],
+      ["evitar", "Chicharrón en salsa o costillas", "Muy grasosos"],
+      ["evitar", "Agua de sabor y postre", "Casi puro azúcar"]
+    ] },
+    { "lugar": "Mariscos", "opciones": [
+      ["mejor", "Ceviche de pescado o camarón", "Con verduras"],
+      ["mejor", "Aguachile", ""],
+      ["mejor", "Pescado a la plancha o a la veracruzana", ""],
+      ["mejor", "Caldo de camarón o de pescado", ""],
+      ["mejor", "Cóctel de camarón o pulpo natural", "Con poca salsa: la catsup lleva azúcar"],
+      ["medida", "Pescado zarandeado sin mayonesa", ""],
+      ["medida", "Tostadas de ceviche", "Son fritas: 2 o 3"],
+      ["evitar", "Empapelado con crema o queso, o tacos gobernador", ""],
+      ["evitar", "Camarones a la diabla con mantequilla", ""],
+      ["evitar", "Pescado empanizado, capeado o mojarra frita", "Frito"]
+    ] },
+    { "lugar": "Sushi", "opciones": [
+      ["mejor", "Sashimi", "Pescado sin arroz"],
+      ["mejor", "Nigiri", ""],
+      ["mejor", "Tataki de atún", ""],
+      ["mejor", "Teppanyaki o yakitori de pollo o res con verduras", ""],
+      ["mejor", "Edamames, sopa miso o sunomono", "Para empezar"],
+      ["medida", "Rollo natural con poco arroz", "Pídelo sin queso crema o envuelto en pepino"],
+      ["evitar", "Rollo con tampico o mayonesa picante", ""],
+      ["evitar", "Yakimeshi (arroz frito)", ""],
+      ["evitar", "Tempura o gyozas fritas", ""],
+      ["evitar", "Rollo empanizado con queso crema", "El más común y el más pesado"]
+    ] },
+    { "lugar": "Tienda de conveniencia (Oxxo, 7-Eleven)", "opciones": [
+      ["mejor", "Atún en agua con galletas saladas", "Lata chica: unas 70 kcal y 16 g de proteína"],
+      ["mejor", "Yogur griego natural", "Con fruta o nueces"],
+      ["mejor", "Leche alta en proteína", ""],
+      ["mejor", "Jamón de pavo con queso panela", "Alto en sodio"],
+      ["mejor", "Huevo cocido", "Si hay"],
+      ["medida", "Barra con 10 g o más de proteína", "Revisa los sellos"],
+      ["medida", "Sándwich empacado", "Lee la etiqueta"],
+      ["evitar", "Hot dog, taquitos o pizza de la tienda", ""],
+      ["evitar", "Café con crema y jarabe", ""],
+      ["evitar", "Botanas fritas, pan dulce o refresco", ""]
+    ] },
+    { "lugar": "Pizza", "opciones": [
+      ["mejor", "2 rebanadas delgadas de pollo y verduras", "Sin queso extra"],
+      ["mejor", "Ensalada primero", "Si la hay"],
+      ["mejor", "2 rebanadas delgadas de jamón", ""],
+      ["medida", "Pizza de pepperoni", "Más grasa"],
+      ["medida", "Tercera rebanada", "Ahí se dispara"],
+      ["evitar", "Pizza de carnes frías o doble queso", ""],
+      ["evitar", "Orilla rellena de queso", ""],
+      ["evitar", "Pan de ajo o palitos de queso", ""],
+      ["evitar", "Dips y aderezos", ""],
+      ["evitar", "Refresco regular", "Mejor sin azúcar"]
+    ] },
+    { "lugar": "Pollo (KFC, Popeyes, El Pollo Loco, Pollo Feliz)", "opciones": [
+      ["mejor", "Pechuga asada sin piel", "Con tortillas contadas"],
+      ["mejor", "Pollo asado con frijoles de olla y ensalada", ""],
+      ["mejor", "Pierna asada", ""],
+      ["medida", "Pieza de pollo frito sin piel", "Quita el empanizado"],
+      ["medida", "Ensalada de col chica", "En vez de puré o papas"],
+      ["evitar", "Tiras o popcorn de pollo", "Más empanizado por bocado"],
+      ["evitar", "Puré con gravy", ""],
+      ["evitar", "Papas fritas", ""],
+      ["evitar", "Bísquet", ""],
+      ["evitar", "Combo con refresco regular", ""]
+    ] },
+    { "lugar": "Restaurante de cadena (Vips, Toks, Sanborns, Italianni's, Chili's)", "opciones": [
+      ["mejor", "Pechuga o pescado a la plancha con verduras", "Salsas cremosas aparte"],
+      ["mejor", "Huevos o claras a la mexicana", ""],
+      ["mejor", "Caldo de pollo", ""],
+      ["mejor", "Fajitas de pollo o res", "Sin crema ni queso, pocas tortillas"],
+      ["medida", "Media orden de enchiladas suizas", ""],
+      ["medida", "Media porción de pasta con salsa de tomate", "No Alfredo"],
+      ["evitar", "Pasta Alfredo o con crema", ""],
+      ["evitar", "Pan con aceite", ""],
+      ["evitar", "Platillos empanizados o capeados", ""],
+      ["evitar", "Postre y malteada", ""]
+    ] },
+    { "lugar": "Alitas", "opciones": [
+      ["mejor", "Alitas con hueso, salsa búfalo", ""],
+      ["mejor", "Alitas con hueso, salsa seca o picante", ""],
+      ["mejor", "Apio y zanahoria", ""],
+      ["medida", "Alitas con salsa dulce (BBQ, mango, miel)", "Azúcar"],
+      ["medida", "Media orden", "Si vas a compartir"],
+      ["evitar", "Boneless empanizado", ""],
+      ["evitar", "Aderezo ranch o queso azul", ""],
+      ["evitar", "Papas fritas", ""],
+      ["evitar", "Aros de cebolla", ""],
+      ["evitar", "Cerveza o refresco regular", ""]
+    ] },
+    { "lugar": "Cine", "opciones": [
+      ["mejor", "Palomitas chicas naturales", "Sin mantequilla extra"],
+      ["mejor", "Agua o refresco sin azúcar", ""],
+      ["mejor", "Llevar fruta o nueces de casa", "Si se permite"],
+      ["medida", "Palomitas medianas para compartir", ""],
+      ["medida", "Hot dog sencillo", ""],
+      ["evitar", "Palomitas con mantequilla o caramelo", ""],
+      ["evitar", "Nachos con queso", ""],
+      ["evitar", "Combo grande", ""],
+      ["evitar", "Icee o refresco grande", ""],
+      ["evitar", "Dulces", ""]
+    ] }
+  ]
+}

@@ -1,118 +1,1090 @@
 {
-  "consulta": "2026-12-11",
-  "origen": "Sede: 10-Proyectos/app-gimnasio/Investigacion/Comer-fuera-Mexico.md",
-  "reglas": [
-    { "lugar": "Taquería", "consejos": [
-      "Mejor: asada o bistec, pollo y pastor. Con medida: arrachera. Más grasosos: suadero, chorizo, longaniza, tripa, cabeza y carnitas con cuero.",
-      "Cada tortilla de maíz son unas 70 kcal (IMSS). Pide «con una tortilla» y ponle cebolla, cilantro, salsa y limón.",
-      "Para subir proteína: orden de carne asada o alambre sin queso con 2 o 3 tortillas, o un plato de bistec con nopales.",
-      "Lo que más suma: queso (gringas, volcanes, costras), tacos dorados, mucho guacamole, refresco y agua de sabor con azúcar."
-    ] },
-    { "lugar": "Tortas", "consejos": [
-      "Mejor: pechuga a la plancha, pierna, jamón de pavo, milanesa de pollo a la plancha o huevo.",
-      "Pídela sin mayonesa ni crema, con poco aguacate y mucho jitomate y lechuga. Quitar el migajón ayuda.",
-      "Para compartir o dejar para otro día: cubana, milanesa frita, chorizo, doble queso, tortas ahogadas y pambazos."
-    ] },
-    { "lugar": "Fonda o comida corrida", "consejos": [
-      "Primer tiempo: consomé o sopa de verduras en vez de crema. Arroz o pasta, sólo uno y media porción.",
-      "Guisado: pollo, res o pescado a la plancha, asado o en salsa (verde, roja, tinga, picadillo, albóndigas). Deja lo capeado y empanizado.",
-      "Frijoles de olla mejor que refritos (media taza ≈ 120 kcal, IMSS) y 2 tortillas (≈ 140 kcal).",
-      "Agua simple: el agua de sabor y el postre casi siempre son azúcar.",
-      "Truco: doble guisado de pollo sin arroz, o guisado con ensalada."
-    ] },
-    { "lugar": "Mariscos", "consejos": [
-      "Mejor: ceviche, aguachile, cóctel de camarón o pulpo, pescado a la plancha, a la veracruzana o zarandeado sin mayonesa, caldos.",
-      "El cóctel lleva catsup y a veces refresco: pídelo natural o con poca salsa. Las tostadas son fritas: cuenta 2 o 3.",
-      "Lo que más suma: empanizado, capeado, mojarra frita, a la diabla con mantequilla, tacos gobernador y pescadillas."
-    ] },
-    { "lugar": "Sushi", "consejos": [
-      "Mejor: sashimi, nigiri, tataki de atún, edamames, sopa miso, teppanyaki de pollo o res con verduras y rollos naturales con pescado.",
-      "Pide el rollo sin queso crema, con mitad de arroz o envuelto en pepino.",
-      "Lo que más suma: rollos empanizados o fritos, queso crema, tampico o mayonesa picante, salsa de anguila, yakimeshi y tempura."
-    ] },
-    { "lugar": "Tienda de conveniencia (Oxxo, 7-Eleven)", "consejos": [
-      "Lo empacado trae etiqueta: es lo más confiable. Mira primero la proteína por porción.",
-      "Combinaciones rápidas: atún en agua con galletas saladas o tostadas horneadas; yogur griego natural con fruta o nueces; leche alta en proteína; jamón de pavo con panela.",
-      "Barras: que tengan al menos 10 g de proteína y pocos sellos. Muchas «de proteína» son dulces.",
-      "Menos sellos es mejor, pero el sello no mide proteína. El de «exceso sodio» es casi inevitable en atún, jamón y quesos."
-    ] },
-    { "lugar": "Pizza", "consejos": [
-      "2 rebanadas de masa delgada con pollo o jamón y verduras; sin orilla rellena ni queso extra.",
-      "Si hay ensalada, pídela primero. Sin pan de ajo ni dips.",
-      "Ninguna cadena de pizza en México publica sus calorías de forma que se pueda leer: usa la regla, no un número."
-    ] },
-    { "lugar": "Pollo (KFC, Popeyes, El Pollo Loco, Pollo Feliz)", "consejos": [
-      "Pollo asado: pechuga sin piel, tortillas de maíz contadas, frijoles de olla y ensalada.",
-      "Pollo frito: piezas en vez de tiras o popcorn, quita la piel o el empanizado, ensalada de col chica en vez de puré y papas, sin bísquet."
-    ] },
-    { "lugar": "Restaurante de cadena (Vips, Toks, Sanborns, Italianni's, Chili's)", "consejos": [
-      "Pechuga o pescado a la plancha con verduras, caldo de pollo, huevos o claras a la mexicana. Salsas cremosas aparte.",
-      "Pasta: media porción con salsa de tomate, no Alfredo. Sin pan con aceite.",
-      "Fajitas de pollo o res sin crema ni queso y con pocas tortillas. Enchiladas suizas: media orden."
-    ] },
-    { "lugar": "Alitas", "consejos": [
-      "Alitas con hueso, no boneless empanizado. Salsa búfalo o seca en vez de las dulces.",
-      "Apio y zanahoria; sin aderezo ranch ni papas."
-    ] },
-    { "lugar": "Cine", "consejos": [
-      "Palomitas chicas naturales sin mantequilla extra, agua o refresco sin azúcar.",
-      "Deja los combos, los nachos con queso y el Icee."
-    ] }
-  ],
-  "cadenas": [
-    { "nombre": "Subway", "oficial": true, "fuente": "Subway México, información nutrimental, noviembre 2025 (PDF oficial). Sándwich de 15 cm, receta estándar; el de 30 cm es el doble.",
-      "opciones": [
-        { "nombre": "Sándwich de pollo, 15 cm", "kcal": 290, "prot": 25, "nota": "la mejor relación" },
-        { "nombre": "Sándwich Chicken Bacon Ranch, 15 cm", "kcal": 390, "prot": 29 },
-        { "nombre": "Sándwich pollo teriyaki, 15 cm", "kcal": 330, "prot": 22, "nota": "17 g de azúcares" },
-        { "nombre": "Sándwich carne y queso, 15 cm", "kcal": 370, "prot": 25 },
-        { "nombre": "Ensalada de pollo", "kcal": 120, "prot": 17, "nota": "sin aderezo" },
-        { "nombre": "Ensalada Chicken Bacon Ranch", "kcal": 220, "prot": 21, "nota": "sin aderezo" },
-        { "nombre": "Porción extra de tiras de pollo", "kcal": 70, "prot": 15 }
-      ],
-      "consejos": ["Doble pollo antes que queso extra. Aderezos: mayonesa 35 kcal, chipotle 30, ranch 80; vinagre 0.", "Los más pesados: costillas (660 kcal), boneless (540–580) y albóndigas (540). Cada galleta, 210–220 kcal."] },
-    { "nombre": "McDonald's", "oficial": true, "fuente": "mcdonalds.com.mx, información nutricional por producto. Algunos productos del sitio traen datos con errores; se dejaron fuera.",
-      "opciones": [
-        { "nombre": "Hamburguesa doble con queso", "kcal": 472, "prot": 28, "nota": "la mejor relación de las hamburguesas" },
-        { "nombre": "McNuggets, 10 piezas", "kcal": 431, "prot": 21, "nota": "sin salsa" },
-        { "nombre": "McNuggets, 6 piezas", "kcal": 258, "prot": 12 },
-        { "nombre": "Hamburguesa sencilla", "kcal": 272, "prot": 11 },
-        { "nombre": "Big Mac", "kcal": 541, "prot": 23 },
-        { "nombre": "Cuarto de libra con queso", "kcal": 640, "prot": 27 },
-        { "nombre": "Papas medianas", "kcal": 280, "prot": 4, "nota": "para saber cuánto suman" }
-      ],
-      "consejos": ["Sin combo: agua o refresco sin azúcar y, si acaso, papas chicas."] },
-    { "nombre": "Carl's Jr.", "oficial": true, "fuente": "carlsjr.com.mx, menú y nutrición. Los valores parecen ser los de la tabla de Estados Unidos.",
-      "opciones": [
-        { "nombre": "Original Grilled Chicken Salad", "kcal": 280, "prot": 32, "nota": "sin aderezo; la mejor opción" },
-        { "nombre": "Chargrilled BBQ Chicken", "kcal": 390, "prot": 30 },
-        { "nombre": "Low Carb Big Angus (sin pan)", "kcal": 420, "prot": 25 },
-        { "nombre": "Chargrilled Chicken Club", "kcal": 580, "prot": 36 },
-        { "nombre": "Famous Star con queso", "kcal": 670, "prot": 28 }
-      ],
-      "consejos": ["Pide sin mayonesa. La Double Western Bacon pasa de 1,000 kcal; las malteadas y las Chili Cheese Fries también suman mucho."] },
-    { "nombre": "Panda Express", "oficial": true, "fuente": "pandaexpress.com.mx, PDF de nutrición (tabla de Estados Unidos; porciones en onzas).",
-      "opciones": [
-        { "nombre": "Grilled Teriyaki Chicken", "kcal": 300, "prot": 36, "nota": "la salsa aparte suma 70 kcal" },
-        { "nombre": "String Bean Chicken Breast", "kcal": 190, "prot": 14 },
-        { "nombre": "Mushroom Chicken", "kcal": 170, "prot": 12 },
-        { "nombre": "Broccoli Beef", "kcal": 150, "prot": 9 },
-        { "nombre": "Guarnición: verduras mixtas", "kcal": 80, "prot": 4 },
-        { "nombre": "Guarnición: arroz blanco al vapor", "kcal": 380, "prot": 7 },
-        { "nombre": "Guarnición: arroz frito", "kcal": 520, "prot": 11 }
-      ],
-      "consejos": ["Mejor plato: media guarnición de verduras, media de arroz y doble pollo a la parrilla.", "Orange Chicken y Beijing Beef llevan 19–24 g de azúcar por porción."] },
-    { "nombre": "Starbucks", "oficial": true, "fuente": "starbucks.com.mx, menú. Sólo publica calorías, no proteína.",
-      "opciones": [
-        { "nombre": "Ensalada César con pollo", "kcal": 193 },
-        { "nombre": "Breakfast Muffin de huevo", "kcal": 240 },
-        { "nombre": "Piadini de claras con espinaca", "kcal": 312 },
-        { "nombre": "Bagel con pechuga y queso", "kcal": 370 },
-        { "nombre": "Latte alto / grande / venti", "kcal": 150, "nota": "120 / 150 / 200 kcal" },
-        { "nombre": "Espresso americano", "nota": "0 kcal" }
-      ],
-      "consejos": ["Bebida sin jarabe y con leche light o descremada. Los frappuccinos, paninis de queso y pasteles pasan de 550 kcal."] },
-    { "nombre": "Burger King", "oficial": false, "fuente": "Sin información nutrimental oficial legible en su sitio de México (consulta 2026-12-11).",
-      "consejos": ["Hamburguesa sencilla o Whopper sin mayonesa, sin papas y con bebida sin azúcar."] }
-  ]
+ "consulta": "2026-12-14",
+ "origen": "Sede: 10-Proyectos/app-gimnasio/Investigacion/Comer-fuera-Mexico.md",
+ "reglas": [
+  {
+   "lugar": "Taquería",
+   "consejos": [
+    "Mejor: asada o bistec, pollo y pastor. Con medida: arrachera. Más grasosos: suadero, chorizo, longaniza, tripa, cabeza y carnitas con cuero.",
+    "Cada tortilla de maíz son unas 70 kcal (IMSS). Pide «con una tortilla» y ponle cebolla, cilantro, salsa y limón.",
+    "Para subir proteína: orden de carne asada o alambre sin queso con 2 o 3 tortillas, o un plato de bistec con nopales.",
+    "Lo que más suma: queso (gringas, volcanes, costras), tacos dorados, mucho guacamole, refresco y agua de sabor con azúcar."
+   ]
+  },
+  {
+   "lugar": "Tortas",
+   "consejos": [
+    "Mejor: pechuga a la plancha, pierna, jamón de pavo, milanesa de pollo a la plancha o huevo.",
+    "Pídela sin mayonesa ni crema, con poco aguacate y mucho jitomate y lechuga. Quitar el migajón ayuda.",
+    "Para compartir o dejar para otro día: cubana, milanesa frita, chorizo, doble queso, tortas ahogadas y pambazos."
+   ]
+  },
+  {
+   "lugar": "Fonda o comida corrida",
+   "consejos": [
+    "Primer tiempo: consomé o sopa de verduras en vez de crema. Arroz o pasta, sólo uno y media porción.",
+    "Guisado: pollo, res o pescado a la plancha, asado o en salsa (verde, roja, tinga, picadillo, albóndigas). Deja lo capeado y empanizado.",
+    "Frijoles de olla mejor que refritos (media taza ≈ 120 kcal, IMSS) y 2 tortillas (≈ 140 kcal).",
+    "Agua simple: el agua de sabor y el postre casi siempre son azúcar.",
+    "Truco: doble guisado de pollo sin arroz, o guisado con ensalada."
+   ]
+  },
+  {
+   "lugar": "Mariscos",
+   "consejos": [
+    "Mejor: ceviche, aguachile, cóctel de camarón o pulpo, pescado a la plancha, a la veracruzana o zarandeado sin mayonesa, caldos.",
+    "El cóctel lleva catsup y a veces refresco: pídelo natural o con poca salsa. Las tostadas son fritas: cuenta 2 o 3.",
+    "Lo que más suma: empanizado, capeado, mojarra frita, a la diabla con mantequilla, tacos gobernador y pescadillas."
+   ]
+  },
+  {
+   "lugar": "Sushi",
+   "consejos": [
+    "Mejor: sashimi, nigiri, tataki de atún, edamames, sopa miso, teppanyaki de pollo o res con verduras y rollos naturales con pescado.",
+    "Pide el rollo sin queso crema, con mitad de arroz o envuelto en pepino.",
+    "Lo que más suma: rollos empanizados o fritos, queso crema, tampico o mayonesa picante, salsa de anguila, yakimeshi y tempura."
+   ]
+  },
+  {
+   "lugar": "Tienda de conveniencia (Oxxo, 7-Eleven)",
+   "consejos": [
+    "Lo empacado trae etiqueta: es lo más confiable. Mira primero la proteína por porción.",
+    "Combinaciones rápidas: atún en agua con galletas saladas o tostadas horneadas; yogur griego natural con fruta o nueces; leche alta en proteína; jamón de pavo con panela.",
+    "Barras: que tengan al menos 10 g de proteína y pocos sellos. Muchas «de proteína» son dulces.",
+    "Menos sellos es mejor, pero el sello no mide proteína. El de «exceso sodio» es casi inevitable en atún, jamón y quesos."
+   ]
+  },
+  {
+   "lugar": "Pizza",
+   "consejos": [
+    "2 rebanadas de masa delgada con pollo o jamón y verduras; sin orilla rellena ni queso extra.",
+    "Si hay ensalada, pídela primero. Sin pan de ajo ni dips.",
+    "Ninguna cadena de pizza en México publica sus calorías de forma que se pueda leer: usa la regla, no un número."
+   ]
+  },
+  {
+   "lugar": "Pollo (KFC, Popeyes, El Pollo Loco, Pollo Feliz)",
+   "consejos": [
+    "Pollo asado: pechuga sin piel, tortillas de maíz contadas, frijoles de olla y ensalada.",
+    "Pollo frito: piezas en vez de tiras o popcorn, quita la piel o el empanizado, ensalada de col chica en vez de puré y papas, sin bísquet."
+   ]
+  },
+  {
+   "lugar": "Restaurante de cadena (Vips, Toks, Sanborns, Italianni's, Chili's)",
+   "consejos": [
+    "Pechuga o pescado a la plancha con verduras, caldo de pollo, huevos o claras a la mexicana. Salsas cremosas aparte.",
+    "Pasta: media porción con salsa de tomate, no Alfredo. Sin pan con aceite.",
+    "Fajitas de pollo o res sin crema ni queso y con pocas tortillas. Enchiladas suizas: media orden."
+   ]
+  },
+  {
+   "lugar": "Alitas",
+   "consejos": [
+    "Alitas con hueso, no boneless empanizado. Salsa búfalo o seca en vez de las dulces.",
+    "Apio y zanahoria; sin aderezo ranch ni papas."
+   ]
+  },
+  {
+   "lugar": "Cine",
+   "consejos": [
+    "Palomitas chicas naturales sin mantequilla extra, agua o refresco sin azúcar.",
+    "Deja los combos, los nachos con queso y el Icee."
+   ]
+  }
+ ],
+ "cadenas": [
+  {
+   "nombre": "Subway",
+   "oficial": true,
+   "fuente": "Subway México, Información nutrimental, noviembre de 2025 (PDF oficial), consulta 2026-12-14: https://www.subway.com/es-MX/-/media/Mexico/Documents/Nutritional-Info/Mexico-Nutrition-112025-SP.pdf . Sándwich de 15 cm, receta estándar (30 cm = doble). Ensaladas sin aderezo.",
+   "opciones": [
+    {
+     "nombre": "Ensalada de pechuga de pavo",
+     "kcal": 100,
+     "prot": 8,
+     "nota": "sin aderezo"
+    },
+    {
+     "nombre": "Porción extra de tiras de pollo",
+     "kcal": 70,
+     "prot": 15
+    },
+    {
+     "nombre": "Ensalada de pollo",
+     "kcal": 120,
+     "prot": 17,
+     "nota": "sin aderezo"
+    },
+    {
+     "nombre": "Ensalada Chicken Bacon Ranch",
+     "kcal": 220,
+     "prot": 21,
+     "nota": "sin aderezo"
+    },
+    {
+     "nombre": "Ensalada carne y queso",
+     "kcal": 230,
+     "prot": 21,
+     "nota": "sin aderezo"
+    },
+    {
+     "nombre": "Sándwich de pollo, 15 cm",
+     "kcal": 290,
+     "prot": 25,
+     "nota": "la mejor relación"
+    },
+    {
+     "nombre": "Sándwich pechuga de pavo, 15 cm",
+     "kcal": 270,
+     "prot": 15
+    },
+    {
+     "nombre": "Sándwich de jamón, 15 cm",
+     "kcal": 270,
+     "prot": 16
+    },
+    {
+     "nombre": "Sándwich Deleite Vegetariano, 15 cm",
+     "kcal": 250,
+     "prot": 12
+    },
+    {
+     "nombre": "Sándwich de atún, 15 cm",
+     "kcal": 320,
+     "prot": 19
+    },
+    {
+     "nombre": "Sándwich pollo teriyaki, 15 cm",
+     "kcal": 330,
+     "prot": 22,
+     "nota": "17 g de azúcares"
+    },
+    {
+     "nombre": "Sándwich carne y queso, 15 cm",
+     "kcal": 370,
+     "prot": 25
+    },
+    {
+     "nombre": "Sándwich Chicken Bacon Ranch, 15 cm",
+     "kcal": 390,
+     "prot": 29
+    },
+    {
+     "nombre": "Sándwich Italiano B.M.T., 15 cm",
+     "kcal": 390,
+     "prot": 19
+    },
+    {
+     "nombre": "Sándwich milanesa de pollo, 15 cm",
+     "kcal": 390,
+     "prot": 19
+    },
+    {
+     "nombre": "Sándwich Texano, 15 cm",
+     "kcal": 490,
+     "prot": 30
+    },
+    {
+     "nombre": "Sándwich Albóndigas, 15 cm",
+     "kcal": 540,
+     "prot": 28
+    },
+    {
+     "nombre": "Sándwich Crunchy Steak Bacon, 15 cm",
+     "kcal": 550,
+     "prot": 30
+    },
+    {
+     "nombre": "Sándwich Bonelesslicious, 15 cm",
+     "kcal": 580,
+     "prot": 25,
+     "nota": "2080 mg de sodio"
+    },
+    {
+     "nombre": "Sándwich Costillas Holy Moly Guacamoli, 15 cm",
+     "kcal": 660,
+     "prot": 23,
+     "nota": "el más alto de los sándwiches"
+    },
+    {
+     "nombre": "Footlong Cookie de chispas de chocolate (postre)",
+     "kcal": 1090,
+     "prot": null,
+     "nota": "proteína ilegible en el PDF"
+    }
+   ],
+   "consejos": [
+    "Doble pollo antes que queso extra. Aderezos: mayonesa 35 kcal, chipotle 30, ranch 80; vinagre 0.",
+    "Los más pesados: costillas (660 kcal), boneless (540–580) y albóndigas (540). Cada galleta, 210–220 kcal."
+   ]
+  },
+  {
+   "nombre": "McDonald's",
+   "oficial": true,
+   "fuente": "mcdonalds.com.mx, información nutricional en la página de cada producto, consulta 2026-12-14: https://www.mcdonalds.com.mx/menu (ej. https://www.mcdonalds.com.mx/menu/pollo/mcnuggets-10). Algunos productos traen errores visibles; se excluyeron McPollo, McCrispy Deluxe, McCrispy Spicy, McTocino, McNífica y McMuffin de huevo.",
+   "opciones": [
+    {
+     "nombre": "McNuggets, 4 piezas",
+     "kcal": 172,
+     "prot": 8,
+     "nota": "sin salsa"
+    },
+    {
+     "nombre": "McNuggets, 6 piezas",
+     "kcal": 258,
+     "prot": 12,
+     "nota": "sin salsa"
+    },
+    {
+     "nombre": "Hamburguesa sencilla",
+     "kcal": 272,
+     "prot": 11
+    },
+    {
+     "nombre": "McMuffin a la mexicana",
+     "kcal": 293,
+     "prot": 14
+    },
+    {
+     "nombre": "Hamburguesa con queso",
+     "kcal": 323,
+     "prot": 14
+    },
+    {
+     "nombre": "McBurrito a la mexicana",
+     "kcal": 374,
+     "prot": 18,
+     "nota": "la página da 36 g de grasa y 8 g de carbohidratos: parecen invertidos"
+    },
+    {
+     "nombre": "Hamburguesa doble gourmet",
+     "kcal": 422,
+     "prot": 23
+    },
+    {
+     "nombre": "McNuggets, 10 piezas",
+     "kcal": 431,
+     "prot": 21,
+     "nota": "sin salsa"
+    },
+    {
+     "nombre": "Hamburguesa doble con queso",
+     "kcal": 472,
+     "prot": 28,
+     "nota": "la mejor relación de las hamburguesas"
+    },
+    {
+     "nombre": "Big Mac",
+     "kcal": 541,
+     "prot": 23
+    },
+    {
+     "nombre": "Signature Club House",
+     "kcal": 607,
+     "prot": 34
+    },
+    {
+     "nombre": "Cuarto de libra con queso",
+     "kcal": 640,
+     "prot": 27
+    },
+    {
+     "nombre": "Desayuno Deluxe",
+     "kcal": 732,
+     "prot": 32
+    },
+    {
+     "nombre": "Signature Club House doble",
+     "kcal": 855,
+     "prot": 53
+    },
+    {
+     "nombre": "McNuggets, 20 piezas",
+     "kcal": 861,
+     "prot": 41
+    },
+    {
+     "nombre": "Cuarto de libra doble con queso",
+     "kcal": 958,
+     "prot": 48
+    },
+    {
+     "nombre": "Signature CBO doble",
+     "kcal": 1205,
+     "prot": 43
+    },
+    {
+     "nombre": "Grand Bacon Deluxe doble",
+     "kcal": 1215,
+     "prot": 44,
+     "nota": "la triple aparece con 1155 kcal y 453 g: no cuadra"
+    },
+    {
+     "nombre": "Papas medianas",
+     "kcal": 280,
+     "prot": 4,
+     "nota": "para saber cuánto suman"
+    },
+    {
+     "nombre": "Malteada de chocolate (postre)",
+     "kcal": 437,
+     "prot": 8
+    }
+   ],
+   "consejos": [
+    "Sin combo: agua o refresco sin azúcar y, si acaso, papas chicas."
+   ]
+  },
+  {
+   "nombre": "Carl's Jr.",
+   "oficial": true,
+   "fuente": "carlsjr.com.mx, Menú y Nutrición, ficha de cada producto, consulta 2026-12-14: https://www.carlsjr.com.mx/menu-y-nutricion (ej. https://www.carlsjr.com.mx/menu/original-grilled-chicken-salad). Sí trae proteína. Los valores parecen los de la tabla de EE. UU. (pie de página © 2023 Carl Karcher Enterprises).",
+   "opciones": [
+    {
+     "nombre": "Ensalada chica (Side Salad)",
+     "kcal": 140,
+     "prot": 6,
+     "nota": "sin aderezo"
+    },
+    {
+     "nombre": "Chicken Stars",
+     "kcal": 260,
+     "prot": 12
+    },
+    {
+     "nombre": "Original Grilled Chicken Salad",
+     "kcal": 280,
+     "prot": 32,
+     "nota": "sin aderezo; la mejor opción"
+    },
+    {
+     "nombre": "Chargrilled BBQ Chicken",
+     "kcal": 390,
+     "prot": 30
+    },
+    {
+     "nombre": "Low Carb Big Angus (sin pan)",
+     "kcal": 420,
+     "prot": 25,
+     "nota": "en el sitio: Low Carb Thickburger"
+    },
+    {
+     "nombre": "Chargrilled Santa Fe Chicken",
+     "kcal": 560,
+     "prot": 33
+    },
+    {
+     "nombre": "Chargrilled Chicken Club",
+     "kcal": 580,
+     "prot": 36
+    },
+    {
+     "nombre": "Teriyaki Burger",
+     "kcal": 630,
+     "prot": 28
+    },
+    {
+     "nombre": "Big Chicken Fillet",
+     "kcal": 650,
+     "prot": 33
+    },
+    {
+     "nombre": "Famous Star con queso",
+     "kcal": 670,
+     "prot": 28
+    },
+    {
+     "nombre": "Loaded Breakfast Burrito",
+     "kcal": 760,
+     "prot": 33
+    },
+    {
+     "nombre": "Bacon Swiss Big Chicken Fillet",
+     "kcal": 770,
+     "prot": 42
+    },
+    {
+     "nombre": "The Original Thickburger",
+     "kcal": 780,
+     "prot": 47
+    },
+    {
+     "nombre": "Western Bacon Thickburger",
+     "kcal": 870,
+     "prot": 33
+    },
+    {
+     "nombre": "The Big Carl",
+     "kcal": 920,
+     "prot": 47
+    },
+    {
+     "nombre": "Super Star con queso",
+     "kcal": 920,
+     "prot": 48
+    },
+    {
+     "nombre": "Guacamole Bacon Thickburger",
+     "kcal": 950,
+     "prot": 39
+    },
+    {
+     "nombre": "Double Western Bacon Cheeseburger",
+     "kcal": 1010,
+     "prot": 55
+    },
+    {
+     "nombre": "Malteada de chocolate (postre)",
+     "kcal": 690,
+     "prot": 12
+    }
+   ],
+   "consejos": [
+    "Pide sin mayonesa. La Double Western Bacon pasa de 1,000 kcal; las malteadas y las Chili Cheese Fries también suman mucho."
+   ]
+  },
+  {
+   "nombre": "Panda Express",
+   "oficial": true,
+   "fuente": "pandaexpress.com.mx, PDF «Información nutricional y alergénica», consulta 2026-12-14: https://www.pandaexpress.com.mx/sites/default/files/Nutrition.pdf . Es la tabla de EE. UU. (porciones en onzas, 1 oz = 28.35 g; nombres en inglés); algunos platos pueden no venderse en México. Tabla de EE. UU. en onzas.",
+   "opciones": [
+    {
+     "nombre": "Guarnición: verduras mixtas",
+     "kcal": 80,
+     "prot": 4
+    },
+    {
+     "nombre": "Broccoli Beef",
+     "kcal": 150,
+     "prot": 9
+    },
+    {
+     "nombre": "Mushroom Chicken",
+     "kcal": 170,
+     "prot": 12
+    },
+    {
+     "nombre": "String Bean Chicken Breast",
+     "kcal": 190,
+     "prot": 14
+    },
+    {
+     "nombre": "Black Pepper Chicken",
+     "kcal": 280,
+     "prot": 13
+    },
+    {
+     "nombre": "Kung Pao Chicken",
+     "kcal": 290,
+     "prot": 16
+    },
+    {
+     "nombre": "Grilled Teriyaki Chicken",
+     "kcal": 300,
+     "prot": 36,
+     "nota": "la salsa aparte suma 70 kcal"
+    },
+    {
+     "nombre": "Shanghai Angus Steak",
+     "kcal": 310,
+     "prot": 22
+    },
+    {
+     "nombre": "Honey Walnut Shrimp",
+     "kcal": 360,
+     "prot": 13
+    },
+    {
+     "nombre": "Orange Chicken",
+     "kcal": 380,
+     "prot": 14,
+     "nota": "19 g de azúcar"
+    },
+    {
+     "nombre": "SweetFire Chicken Breast",
+     "kcal": 380,
+     "prot": 13,
+     "nota": "27 g de azúcar"
+    },
+    {
+     "nombre": "Beijing Beef",
+     "kcal": 470,
+     "prot": 13,
+     "nota": "24 g de azúcar"
+    },
+    {
+     "nombre": "Guarnición: arroz blanco al vapor",
+     "kcal": 380,
+     "prot": 7
+    },
+    {
+     "nombre": "Guarnición: Chow Mein",
+     "kcal": 510,
+     "prot": 13
+    },
+    {
+     "nombre": "Guarnición: arroz frito",
+     "kcal": 520,
+     "prot": 11
+    }
+   ],
+   "consejos": [
+    "Mejor plato: media guarnición de verduras, media de arroz y doble pollo a la parrilla.",
+    "Orange Chicken y Beijing Beef llevan 19–24 g de azúcar por porción."
+   ]
+  },
+  {
+   "nombre": "Starbucks",
+   "oficial": true,
+   "fuente": "starbucks.com.mx, ficha de cada producto («Contenido energético»), consulta 2026-12-14: https://www.starbucks.com.mx/web/starbucks/menu/alimentos/elige-tu-complemento-favorito (ej. https://www.starbucks.com.mx/web/starbucks/w/ensalada-c%C3%A9sar). Sólo kcal y peso; no publica proteína.",
+   "opciones": [
+    {
+     "nombre": "Ensalada César con pollo",
+     "kcal": 193,
+     "prot": null
+    },
+    {
+     "nombre": "Breakfast Muffin de huevo",
+     "kcal": 240,
+     "prot": null
+    },
+    {
+     "nombre": "Piadini de claras con espinaca",
+     "kcal": 312,
+     "prot": null
+    },
+    {
+     "nombre": "Bagel con pechuga y queso",
+     "kcal": 370,
+     "prot": null
+    },
+    {
+     "nombre": "Croissant con pechuga y queso",
+     "kcal": 437,
+     "prot": null
+    },
+    {
+     "nombre": "Bagel con guacamole y queso crema",
+     "kcal": 440,
+     "prot": null
+    },
+    {
+     "nombre": "Sándwich de pavo y panela",
+     "kcal": 462,
+     "prot": null
+    },
+    {
+     "nombre": "Grilled Cheese Sándwich",
+     "kcal": 470,
+     "prot": null
+    },
+    {
+     "nombre": "Envuelto poblano",
+     "kcal": 476,
+     "prot": null
+    },
+    {
+     "nombre": "Baguette clásica",
+     "kcal": 540,
+     "prot": null
+    },
+    {
+     "nombre": "Baguette española",
+     "kcal": 630,
+     "prot": null
+    },
+    {
+     "nombre": "Baguette suprema",
+     "kcal": 635,
+     "prot": null
+    },
+    {
+     "nombre": "Panini 3 quesos",
+     "kcal": 697,
+     "prot": null
+    },
+    {
+     "nombre": "Pastel de chocolate (postre)",
+     "kcal": 796,
+     "prot": null
+    },
+    {
+     "nombre": "Latte alto / grande / venti",
+     "kcal": 150,
+     "prot": null,
+     "nota": "120 / 150 / 200 kcal"
+    },
+    {
+     "nombre": "Espresso americano",
+     "kcal": 0,
+     "prot": null,
+     "nota": "0 kcal"
+    }
+   ],
+   "consejos": [
+    "Bebida sin jarabe y con leche light o descremada. Los frappuccinos, paninis de queso y pasteles pasan de 550 kcal."
+   ]
+  },
+  {
+   "nombre": "Burger King",
+   "oficial": true,
+   "fuente": "burgerking.com.mx: la ficha de cada producto muestra peso y calorías (ej. Whopper «278 Gramos 1000 Calorías»), consulta 2026-12-14: https://www.burgerking.com.mx/es/menu . Cifras leídas del gestor de contenido que alimenta esa página (Sanity, dataset prod_bk_mx). CONFIANZA BAJA: cifras redondas repetidas y errores evidentes; sin proteína. Confianza baja: el mismo sistema da cifras distintas para el Whopper.",
+   "opciones": [
+    {
+     "nombre": "6 Nuggets",
+     "kcal": 249,
+     "prot": null
+    },
+    {
+     "nombre": "Whopper Jr",
+     "kcal": 420,
+     "prot": null
+    },
+    {
+     "nombre": "Whopper Jr con queso",
+     "kcal": 420,
+     "prot": null,
+     "nota": "misma cifra que sin queso"
+    },
+    {
+     "nombre": "Crispy Chicken con queso",
+     "kcal": 430,
+     "prot": null
+    },
+    {
+     "nombre": "10 Nuggets",
+     "kcal": 480,
+     "prot": null
+    },
+    {
+     "nombre": "Big King",
+     "kcal": 570,
+     "prot": null
+    },
+    {
+     "nombre": "Long Rodeo con queso",
+     "kcal": 670,
+     "prot": null
+    },
+    {
+     "nombre": "Rodeo Burger",
+     "kcal": 670,
+     "prot": null
+    },
+    {
+     "nombre": "King de Pollo con queso",
+     "kcal": 700,
+     "prot": null,
+     "nota": "misma cifra que sin queso"
+    },
+    {
+     "nombre": "Whopper Vegetal",
+     "kcal": 700,
+     "prot": null
+    },
+    {
+     "nombre": "Classic Crispy King",
+     "kcal": 780,
+     "prot": null
+    },
+    {
+     "nombre": "Whopper",
+     "kcal": 1000,
+     "prot": null,
+     "nota": "visible en la página; otra ficha del mismo sistema da 572.68 kcal y 29.91 g de proteína (195 g)"
+    },
+    {
+     "nombre": "Whopper doble con queso",
+     "kcal": 1000,
+     "prot": null,
+     "nota": "igual que el Whopper sencillo: dato dudoso"
+    },
+    {
+     "nombre": "Mega Stacker Doble",
+     "kcal": 1050,
+     "prot": null,
+     "nota": "otra ficha da 977 kcal"
+    },
+    {
+     "nombre": "Mega Stacker Cuádruple",
+     "kcal": 1804,
+     "prot": null,
+     "nota": "el más alto"
+    }
+   ],
+   "consejos": [
+    "Hamburguesa sencilla o Whopper sin mayonesa, sin papas y con bebida sin azúcar."
+   ],
+   "confianza": "baja"
+  },
+  {
+   "nombre": "Domino's",
+   "oficial": true,
+   "fuente": "Domino's México, sitio «Viviendo en equilibrio», calculadora «Información nutrimental» (basada en NOM-051), consulta 2026-12-14: https://responsabilidad.dominos.com.mx/#nutrimental (enlazado desde el pie de dominos.com.mx). Pizza grande masa original, 1 rebanada (1/8) salvo que se indique.",
+   "opciones": [
+    {
+     "nombre": "Pizza Queso, 1 rebanada grande",
+     "kcal": 250,
+     "prot": 9
+    },
+    {
+     "nombre": "Pizza Veggie, 1 rebanada grande",
+     "kcal": 270,
+     "prot": 10
+    },
+    {
+     "nombre": "Pizza Hawaiana, 1 rebanada grande",
+     "kcal": 280,
+     "prot": 11
+    },
+    {
+     "nombre": "Pizza Pepperoni, 1 rebanada grande",
+     "kcal": 290,
+     "prot": 12
+    },
+    {
+     "nombre": "Pizza Chicken Hawaiana, 1 rebanada grande",
+     "kcal": 300,
+     "prot": 11
+    },
+    {
+     "nombre": "Pizza Mexicana, 1 rebanada grande",
+     "kcal": 300,
+     "prot": 11
+    },
+    {
+     "nombre": "Pizza Deluxe, 1 rebanada grande",
+     "kcal": 300,
+     "prot": 12
+    },
+    {
+     "nombre": "Pizza Carnes frías, 1 rebanada grande",
+     "kcal": 320,
+     "prot": 14
+    },
+    {
+     "nombre": "Pizza 4 Quesos, 1 rebanada grande",
+     "kcal": 330,
+     "prot": 12
+    },
+    {
+     "nombre": "Pizza Triple Pepperoni, 1 rebanada grande",
+     "kcal": 340,
+     "prot": 15
+    },
+    {
+     "nombre": "Pizza Pepperoni orilla rellena, 1 rebanada grande",
+     "kcal": 350,
+     "prot": 16
+    },
+    {
+     "nombre": "Pizza Extravaganzza, 1 rebanada grande",
+     "kcal": 380,
+     "prot": 16
+    },
+    {
+     "nombre": "Pizza Veggie masa Crunchy, 1/8 grande",
+     "kcal": 180,
+     "prot": 4
+    },
+    {
+     "nombre": "Boneless (sin salsa)",
+     "kcal": 340,
+     "prot": 26,
+     "nota": "1930 mg de sodio"
+    },
+    {
+     "nombre": "Alitas",
+     "kcal": 460,
+     "prot": 41
+    },
+    {
+     "nombre": "Cheese Bread, 8 tiras",
+     "kcal": 840,
+     "prot": 32,
+     "nota": "el más alto"
+    }
+   ]
+  },
+  {
+   "nombre": "Vips",
+   "oficial": true,
+   "fuente": "vips.com.mx, menú en línea: cada platillo trae kcal en la descripción, consulta 2026-12-14: https://vips.com.mx/menu/comidas-cenas?v=1&z=1&lang=es y https://vips.com.mx/menu/desayunos?v=1&z=1&lang=es . Legales del sitio: energía calculada por ingredientes (SMAE 4.ª ed.). Sólo kcal, sin proteína.",
+   "opciones": [
+    {
+     "nombre": "Huevos revueltos a la poblana",
+     "kcal": 388,
+     "prot": null
+    },
+    {
+     "nombre": "Pechuga asada con ensalada y verduras",
+     "kcal": 456,
+     "prot": null
+    },
+    {
+     "nombre": "Tostado de aguacate con huevo",
+     "kcal": 460,
+     "prot": null
+    },
+    {
+     "nombre": "Huevos al gusto",
+     "kcal": 544,
+     "prot": null
+    },
+    {
+     "nombre": "Chilaquiles Vips",
+     "kcal": 560,
+     "prot": null
+    },
+    {
+     "nombre": "Huevos divorciados",
+     "kcal": 587,
+     "prot": null
+    },
+    {
+     "nombre": "Pechuga a la parrilla al limón con puré",
+     "kcal": 610,
+     "prot": null
+    },
+    {
+     "nombre": "Omelette veggie",
+     "kcal": 620,
+     "prot": null
+    },
+    {
+     "nombre": "Tostadas de pollo",
+     "kcal": 680,
+     "prot": null
+    },
+    {
+     "nombre": "Filete de pescado al gusto con arroz y verduras",
+     "kcal": 727,
+     "prot": null
+    },
+    {
+     "nombre": "Carne asada",
+     "kcal": 819,
+     "prot": null
+    },
+    {
+     "nombre": "Milanesa de pollo tradicional con papas",
+     "kcal": 830,
+     "prot": null
+    },
+    {
+     "nombre": "Salmón al limón",
+     "kcal": 847,
+     "prot": null
+    },
+    {
+     "nombre": "Enchiladas suizas",
+     "kcal": 920,
+     "prot": null
+    },
+    {
+     "nombre": "Vips Club (sándwich)",
+     "kcal": 1010,
+     "prot": null
+    },
+    {
+     "nombre": "Hamburguesa Vips clásica con queso",
+     "kcal": 1240,
+     "prot": null
+    },
+    {
+     "nombre": "Molcajete Vips",
+     "kcal": 1373,
+     "prot": null
+    },
+    {
+     "nombre": "Hamburguesa tocino y queso",
+     "kcal": 1642,
+     "prot": null
+    },
+    {
+     "nombre": "Sandwiqueso con papas",
+     "kcal": 1779,
+     "prot": null,
+     "nota": "el más alto"
+    }
+   ]
+  },
+  {
+   "nombre": "Italianni's",
+   "oficial": true,
+   "fuente": "italiannis.com.mx, menú de comidas: peso y kcal junto al nombre de cada platillo, consulta 2026-12-14: https://italiannis.com.mx/menu-comidas . Sólo kcal, sin proteína.",
+   "opciones": [
+    {
+     "nombre": "Insalata della Casa mediana",
+     "kcal": 204,
+     "prot": null
+    },
+    {
+     "nombre": "Zuppa Minestrone",
+     "kcal": 270,
+     "prot": null
+    },
+    {
+     "nombre": "Insalata Cesare mediana",
+     "kcal": 268,
+     "prot": null
+    },
+    {
+     "nombre": "Pechuga a la parrilla (complemento de ensalada)",
+     "kcal": 278,
+     "prot": null
+    },
+    {
+     "nombre": "Insalata della Casa grande",
+     "kcal": 414,
+     "prot": null
+    },
+    {
+     "nombre": "Insalata Cesare grande",
+     "kcal": 710,
+     "prot": null
+    },
+    {
+     "nombre": "Spaghetti alla Bolognese",
+     "kcal": 720,
+     "prot": null
+    },
+    {
+     "nombre": "Cannelloni Emilia Romagna",
+     "kcal": 733,
+     "prot": null
+    },
+    {
+     "nombre": "Lasagna alla Biancini",
+     "kcal": 787,
+     "prot": null
+    },
+    {
+     "nombre": "Ravioli al Pomodoro",
+     "kcal": 788,
+     "prot": null
+    },
+    {
+     "nombre": "Linguini Fra Diavolo",
+     "kcal": 1004,
+     "prot": null
+    },
+    {
+     "nombre": "Insalata di pera e gorgonzola con pollo",
+     "kcal": 1010,
+     "prot": null
+    },
+    {
+     "nombre": "Salmone Portofino",
+     "kcal": 1048,
+     "prot": null
+    },
+    {
+     "nombre": "Fettuccini Alfredo",
+     "kcal": 1306,
+     "prot": null
+    },
+    {
+     "nombre": "Pollo alla Parmigiana",
+     "kcal": 1407,
+     "prot": null
+    },
+    {
+     "nombre": "Capellini con pollo e spinaci",
+     "kcal": 1408,
+     "prot": null
+    },
+    {
+     "nombre": "Pollo Milanese",
+     "kcal": 1812,
+     "prot": null
+    },
+    {
+     "nombre": "Sottofiletto",
+     "kcal": 1922,
+     "prot": null,
+     "nota": "el más alto"
+    }
+   ]
+  },
+  {
+   "nombre": "Chili's",
+   "oficial": true,
+   "fuente": "chilis.com.mx, menú por estado (CDMX): kcal en la descripción de cada platillo, consulta 2026-12-14: https://chilis.com.mx/ciudad-de-mexico/menu (ej. https://chilis.com.mx/ciudad-de-mexico/menu/lighter-choices). Sólo kcal, sin proteína.",
+   "opciones": [
+    {
+     "nombre": "Chicken Noodle Soup",
+     "kcal": 200,
+     "prot": null
+    },
+    {
+     "nombre": "Southwestern Soup",
+     "kcal": 290,
+     "prot": null
+    },
+    {
+     "nombre": "Classic Fajitas de pollo, 1 persona",
+     "kcal": 510,
+     "prot": null
+    },
+    {
+     "nombre": "Chicken Platter",
+     "kcal": 540,
+     "prot": null
+    },
+    {
+     "nombre": "Famous Wings, 8 a 10 piezas",
+     "kcal": 610,
+     "prot": null
+    },
+    {
+     "nombre": "Boneless Wings, 10 piezas",
+     "kcal": 740,
+     "prot": null
+    },
+    {
+     "nombre": "Ancho Salmon",
+     "kcal": 800,
+     "prot": null
+    },
+    {
+     "nombre": "Chicken Crispers",
+     "kcal": 850,
+     "prot": null
+    },
+    {
+     "nombre": "Half Rack Famous Baby Back Ribs",
+     "kcal": 860,
+     "prot": null,
+     "nota": "el Half Rack Choice aparece con 424 kcal y el mismo peso: no cuadra"
+    },
+    {
+     "nombre": "Oldtimer con queso",
+     "kcal": 990,
+     "prot": null
+    },
+    {
+     "nombre": "Santa Fe Chicken Salad",
+     "kcal": 1030,
+     "prot": null
+    },
+    {
+     "nombre": "Chipotle Pesto Pasta con pollo",
+     "kcal": 1040,
+     "prot": null
+    },
+    {
+     "nombre": "Big Boss Burger",
+     "kcal": 1600,
+     "prot": null,
+     "nota": "el más alto"
+    },
+    {
+     "nombre": "Molten Chocolate Cake (postre)",
+     "kcal": 1090,
+     "prot": null
+    }
+   ]
+  }
+ ]
 }

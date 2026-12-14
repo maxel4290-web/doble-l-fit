@@ -1,7 +1,7 @@
 // Motor de dieta: calorías, macros, ajuste con el peso real y armado de platos.
 import {
   ACTIVIDAD, ENERGIA, KCAL_MINIMAS, PROTEINA, PROTEINA_POR_COMIDA, GRASA_MIN_GKG, GRASA_PCT,
-  FIBRA_POR_1000, FIBRA_MIN, AJUSTE_ADAPTATIVO_KCAL, DEFICIT_MAX_KCAL,
+  FIBRA_POR_1000, FIBRA_MIN, AJUSTE_ADAPTATIVO_KCAL, DEFICIT_MAX_KCAL, GLP1,
 } from './reglas.js';
 
 const r5 = (n) => Math.round(n / 5) * 5;
@@ -43,14 +43,16 @@ export function calcularDieta(p, ajusteExtra = 0) {
   const e = ENERGIA[objetivo];
   const ajuste = typeof e.ajuste === 'object' ? e.ajuste[p.nivel] ?? 0.08 : e.ajuste;
   let kcal = Math.max(mantenimiento * (1 + ajuste), mantenimiento - DEFICIT_MAX_KCAL) + ajusteExtra;
-  const piso = Math.max(KCAL_MINIMAS[p.sexo === 'mujer' ? 'mujer' : 'hombre'], tmb * 0.9);
+  const glp = p.medicamento === 'glp1';
+  const piso = Math.max(glp ? GLP1.kcalRiesgo[p.sexo === 'mujer' ? 'mujer' : 'hombre'] : KCAL_MINIMAS[p.sexo === 'mujer' ? 'mujer' : 'hombre'], tmb * 0.9);
+  if (glp) avisos.push('Estás en tratamiento con GLP-1: el medicamento ya baja tu apetito. Tu meta de calorías es una referencia; lo que más importa es llegar a tu proteína y no quedarte muy por debajo. Revisa tu plan con tu médico.');
   if (kcal < piso) {
     kcal = piso;
     avisos.push('Ajustamos tus calorías al mínimo seguro. Bajar más rápido no conviene: se pierde músculo y cuesta sostenerlo.');
   }
 
   const ref = pesoReferencia(p);
-  const prot = PROTEINA[objetivo] * ref;
+  const prot = (glp ? GLP1.protGkg : PROTEINA[objetivo]) * ref;
   const grasa = Math.max(GRASA_MIN_GKG * ref, (kcal * GRASA_PCT) / 9);
   const carb = Math.max(0, (kcal - prot * 4 - grasa * 9) / 4);
   const comidas = p.comidas || 4;
@@ -141,6 +143,29 @@ export const platoPermitido = (nombre, perfil) => {
 };
 const favorito = (a, perfil) => ((perfil && perfil.gustos) || []).some((k) => GUSTOS[k] && GUSTOS[k][1].test(a.id));
 
+// Ordena platos de una cadena para una comida: primero que quepa en las calorías de esa comida,
+// luego que buena parte de sus calorías venga de proteína y que se acerque a la proteína de esa comida.
+export function rankearPlatos(opciones, meta, perfil) {
+  const glp = perfil && perfil.medicamento === 'glp1';
+  const magro = /pollo|pechuga|pavo|pescado|salm[oó]n|at[uú]n|camar[oó]n|huevo|clara|tilapia|teriyaki/i;
+  const puntos = (o) => {
+    const kcal = o.kcal || 0;
+    const cabe = kcal <= meta.kcal ? 1 : Math.max(0, 1 - (kcal - meta.kcal) / meta.kcal);
+    // Sin proteína publicada: se ordena por calorías y por si la base es pollo, pescado o huevo.
+    if (o.prot == null) return 0.8 * cabe + (magro.test(o.nombre) ? 0.2 : 0);
+    const prot = Math.min(1, o.prot / meta.prot);
+    const dens = kcal ? Math.min(1, (o.prot * 4) / kcal / 0.4) : 0;
+    // En GLP-1 pesa más la proteína por bocado: se llenan rápido.
+    return glp ? 0.3 * cabe + 0.5 * dens + 0.2 * prot : 0.35 * cabe + 0.45 * dens + 0.2 * prot;
+  };
+  const todos = opciones
+    .filter((o) => o.kcal > 0 && platoPermitido(o.nombre, perfil))
+    .map((o) => ({ ...o, puntos: puntos(o) }))
+    .sort((a, b) => b.puntos - a.puntos);
+  // Del 1 (mejor) al 10 (peor): las 7 mejores y las 3 peores, para ver también qué evitar.
+  return todos.length <= 10 ? todos : [...todos.slice(0, 7), ...todos.slice(-3)];
+}
+
 export const REPARTO = {
   3: [['Desayuno', 0.3], ['Comida', 0.4], ['Cena', 0.3]],
   4: [['Desayuno', 0.25], ['Comida', 0.35], ['Colación', 0.12], ['Cena', 0.28]],
@@ -221,7 +246,10 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0) {
 export function armarMenu(todos, dieta, semilla = 0, opciones = {}) {
   const { perfil, fuera } = opciones;
   const permitidos = todos.filter((a) => permitido(a, perfil));
-  const disponibles = [...permitidos.filter((a) => favorito(a, perfil)), ...permitidos.filter((a) => !favorito(a, perfil))];
+  // En GLP-1: primero pescado, huevo, yogur y queso (suelen caer mejor); carne roja y carnes frías al final (aviso conjunto 2025).
+  const glp = perfil && perfil.medicamento === 'glp1';
+  const peso = (a) => (favorito(a, perfil) ? 0 : 2) + (glp && /tilapia|atun|salmon|sardina|camaron|huevo|clara|yogur|requeson|panela|cottage/.test(a.id) ? -1 : 0) + (glp && /res_|bistec|arrachera|cerdo|tocino|chorizo|salchicha|jamon|pepperoni/.test(a.id) ? 2 : 0);
+  const disponibles = permitidos.map((a, i) => ({ a, i })).sort((x, y) => peso(x.a) - peso(y.a) || x.i - y.i).map((x) => x.a);
   const completo = REPARTO[dieta.comidas] || REPARTO[4];
   const afuera = fuera && completo.find(([tipo]) => tipo === fuera.tipo);
   const reparto = afuera ? completo.filter(([tipo]) => tipo !== fuera.tipo) : completo;

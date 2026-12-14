@@ -266,3 +266,19 @@ body { font-feature-settings: "cv11", "ss03"; }
 .eq[aria-pressed="false"] { opacity: .45; }
 .eq[aria-pressed="false"] img { filter: grayscale(1); }
 .eq[aria-pressed="false"] .eq-ok { background: #0c0a12cc; color: transparent; border-color: #ffffff59; }
+
+/* Sesión: foto del ejercicio junto al nombre */
+.ej-cab { display: flex; gap: 12px; align-items: center; }
+.ej-cab .demo.mini { flex: 0 0 64px; width: 64px; height: 64px; }
+.ej-cab h3 { margin: 0 0 2px; }
+
+/* Comer fuera: lista del 1 al 10 */
+.rank { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.rank li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: var(--vidrio); border: 1px solid var(--linea); }
+.rank li .crece { min-width: 0; }
+.rank li b { display: block; font-size: 14px; line-height: 1.3; }
+.rank li small { display: block; font-size: 12px; color: var(--suave); line-height: 1.3; }
+.rank li .etq { flex: none; font-size: 11px; }
+.rank li .btn.fino { flex: none; padding: 6px 10px; min-height: 0; }
+.rank-n { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; background: #ffffff14; border: 1px solid var(--linea); }
+.rank li:nth-child(-n+3) .rank-n { background: linear-gradient(160deg, #d6c8ff, #a78bfa); color: #120a24; border-color: #e9e0ff; }

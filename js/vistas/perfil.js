@@ -59,8 +59,8 @@ function evidencia(ctx) {
     <h2 class="titulo">La evidencia detrás de tu plan</h2>
     <p class="sub">Esto es lo que dicen los estudios detrás de cada número que usa tu plan, explicado sin tecnicismos.</p>
     ${bloque('Cuántas series por semana',
-      `Tu plan te deja entre <b>${vol[0]} y ${vol[2]} series duras por semana</b> en cada músculo, buscando la meta de ${vol[1]}. «Duras» significa cerca del fallo, no series sueltas de calentamiento. Más series ayudan hasta un punto; después lo que manda es recuperarte bien.`,
-      'Schoenfeld, Ogborn y Krieger 2017 (J Sports Sci); Pelland y cols. 2026 (Sports Med); ACSM 2026')}
+      `Tu plan te deja entre <b>${vol[0]} y ${vol[2]} series duras por semana</b> en cada músculo, buscando la meta de ${vol[1]}. «Duras» significa cerca del fallo, no series sueltas de calentamiento. Más series ayudan hasta un punto; después lo que manda es recuperarte bien. Con tus ${p.minutos || 60} minutos por sesión van ${(p.minutos||60) <= 30 ? "3 o 4 ejercicios de 2 series" : (p.minutos||60) <= 45 ? "5 o 6 ejercicios de 2 a 3 series" : "6 a 8 ejercicios de 3 a 4 series"}: pocos ejercicios bien hechos rinden más que muchos a medias.`,
+      'Schoenfeld, Ogborn y Krieger 2017 (J Sports Sci); Pelland y cols. 2026 (Sports Med); ACSM 2026; Iversen y cols. 2021 (tiempo por sesión)')}
     ${bloque('Repeticiones y «guardarse repeticiones»',
       `En ejercicios compuestos buscas <b>${pres.compuesto.reps[0]}–${pres.compuesto.reps[1]} repeticiones</b> y en aislamientos <b>${pres.aislamiento.reps[0]}–${pres.aislamiento.reps[1]}</b>. «Guarda ${pres.compuesto.rir + extra}» quiere decir terminar la serie cuando sientes que te quedaban ${pres.compuesto.rir + extra} repeticiones bien hechas${extra ? ' (una más que los avanzados, porque al principio manda la técnica)' : ''}. No hace falta llegar al fallo para progresar.`,
       'Schoenfeld y cols. 2021 (Sports); Robinson y cols. 2024 (Sports Med)')}
