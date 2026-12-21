@@ -3,6 +3,7 @@ import { esc, en, $, num, aviso } from '../ui.js';
 import { dietaActual } from '../plan.js';
 import { planSemana, cantidadCompra } from '../cotizador.js';
 import { selectorVista, pintarComida } from './menu-comun.js';
+import { diaSemana } from '../store.js';
 
 const DIAS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
 // Nombres cortos y sin repetir: «rib eye, arrachera, salmón y 12 más».
@@ -21,6 +22,13 @@ function calcular(ctx) {
   return plan;
 }
 
+// El platillo que toca hoy en tu semana para ese momento; «salto» da otros días como ideas.
+export function comidaDeHoy(ctx, momento, salto = 0) {
+  const plan = calcular(ctx);
+  const dia = plan.dias[(diaSemana() + salto) % 7];
+  return dia.comidas.find((c) => c.tipo.startsWith(momento)) || null;
+}
+
 export function vistaSemana(ctx) {
   const p = ctx.estado.perfil;
   const pr = ctx.datos.precios;
@@ -30,7 +38,7 @@ export function vistaSemana(ctx) {
   const pres = p.presupuesto || 0;
   const pct = pres ? Math.min(100, (plan.total / pres) * 100) : 0;
   return `
-    <div><h2 class="titulo">Tu semana</h2><p class="sub">7 días de comida con tus gustos, tu meta de ${num(dietaActual(ctx.estado).kcal)} kcal y lo que cuesta en el súper.</p></div>
+    <div><h2 class="titulo">Tu semana</h2><p class="sub">7 días de comida con tus gustos<span class="num-k">, tu meta de ${num(dietaActual(ctx.estado).kcal)} kcal</span> y lo que cuesta en el súper.</p></div>
     <div class="tarjeta realce">
       <div class="entre"><h3>Costo de la semana</h3><b style="font-size:22px">${pesos(plan.total)}</b></div>
       ${pres ? `<div class="barra-pres ${plan.alcanza ? '' : 'pasa'}"><div style="width:${pct}%"></div></div>
@@ -39,10 +47,10 @@ export function vistaSemana(ctx) {
       : '<p class="nota">Sin límite de presupuesto. Si quieres que lo ajustemos, pon una cantidad abajo.</p>'}
       <label class="campo"><span>Mi presupuesto por semana (pesos; 0 = sin límite)</span><input inputmode="numeric" data-presupuesto value="${pres || ''}" placeholder="Ej.: 900"></label>
       <button class="btn sec fino" data-a="guardar-pres">Ajustar a este presupuesto</button>
-      <p class="nota">En promedio por día: ${num(plan.promedio.kcal)} kcal y ${num(plan.promedio.prot)} g de proteína. Precios promedio de ${esc(pr.fuenteCorta || 'Profeco y tiendas en línea')}, consulta ${esc(pr.consulta || '')}; en tu tienda pueden variar.</p>
+      <p class="nota"><span class="num-k">En promedio por día: ${num(plan.promedio.kcal)} kcal y ${num(plan.promedio.prot)} g de proteína. </span>Precios promedio de ${esc(pr.fuenteCorta || 'Profeco y tiendas en línea')}, consulta ${esc(pr.consulta || '')}; en tu tienda pueden variar.</p>
     </div>
     ${selectorVista(modo)}
-    ${plan.dias.map((m, d) => `<details class="gusto-sec" ${d === 0 ? 'open' : ''}><summary><b>${DIAS[d]}</b><span class="etq">${num(m.total.kcal)} kcal · ${num(m.total.prot)} g prot</span></summary>
+    ${plan.dias.map((m, d) => `<details class="gusto-sec" ${d === diaSemana() ? 'open' : ''}><summary><b>${DIAS[d]}${d === diaSemana() ? ' · hoy' : ''}</b><span class="etq num-k">${num(m.total.kcal)} kcal · ${num(m.total.prot)} g prot</span></summary>
       ${m.comidas.map((c) => pintarComida(c, modo)).join('')}</details>`).join('')}
     <button class="btn sec" data-a="otra-semana">Dame otra semana</button>
     <p class="sec">Lista del súper</p>

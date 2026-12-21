@@ -16,7 +16,12 @@ export const ICONO = {
   hoy: trazo('<path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9.5h11V10"/>'),
   entreno: trazo('<path d="M3.5 9.5v5M6.5 7v10M17.5 7v10M20.5 9.5v5M6.5 12h11"/>'),
   comida: trazo('<path d="M7 3.5v7a2 2 0 0 0 2 2v8M5 3.5v5M9 3.5v5M16.5 20.5v-17c-2 1.5-3 4-3 7.5h3"/>'),
-  guia: trazo('<rect x="4" y="6.5" width="16" height="12.5" rx="2.5"/><circle cx="12" cy="12.8" r="3.2"/><path d="M9 6.5 10.2 4.5h3.6L15 6.5"/>'),
+  guia: trazo('<path d="M12 6.8C10 5.3 7.4 4.8 4 5v13c3.4-.2 6 .3 8 1.8 2-1.5 4.6-2 8-1.8V5c-3.4-.2-6 .3-8 1.8zM12 6.8v13"/>'),
+  menos: trazo('<path d="M5.5 12h13"/>'),
+  compartir: trazo('<path d="M12 15V4M8 7.5 12 3.8l4 3.7M6 11.5v7.5h12v-7.5"/>'),
+  fuego: trazo('<path d="M12 3.5c.6 3.2 4.8 5 4.8 9.8a4.8 4.8 0 0 1-9.6 0c0-2 .9-3.2 1.9-4.2.2 1.4.8 2.2 1.6 2.6-.3-3 .2-5.8 1.3-8.2z"/>'),
+  candado: trazo('<rect x="5.5" y="10.5" width="13" height="9" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/>'),
+  sonido: trazo('<path d="M5 9.5v5h3l4 3.5v-12l-4 3.5zM15.5 9.5a3.5 3.5 0 0 1 0 5M17.8 7.2a6.8 6.8 0 0 1 0 9.6"/>'),
   progreso: trazo('<path d="M4 19.5h16M6.5 16l4-5 3 3 4.5-7"/>'),
   perfil: trazo('<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>'),
   atras: trazo('<path d="M14.5 5.5 8 12l6.5 6.5"/>'),
@@ -66,14 +71,38 @@ export function cerrarHoja() {
 
 // Imagen de demostración del ejercicio (2D, hecha en Flow). Si aún no existe, queda un recuadro con el nombre.
 // Cada ejercicio tiene dos fotos: <id>-1.webp (inicio) y <id>-2.webp (final). En chico sólo se ve la primera.
+// Con la IA de fotos encendida, la imagen sí sale del teléfono: se avisa junto a cada botón.
+export const AVISO_IA = '<p class="nota">La foto se manda a un servicio de inteligencia artificial para reconocerla.</p>';
+
+export const SIN_FOTO = ['curl_femoral_toalla', 'patada_gluteo_liga', 'abduccion_sentada_liga']; // faltan por hacer: no se piden para no fallar
 export function demo(ej, clase = '') {
   const musculo = esc(NOMBRE_MUSCULO[ej.musculo] || ej.musculo);
   const foto = (n, pie) => `<div class="demo ${clase}" data-musculo="${esc(ej.musculo)}">
-    <img src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" loading="lazy" onerror="this.remove()">
+    ${SIN_FOTO.includes(ej.id) ? ICONO.entreno : `<img src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" loading="lazy" onerror="this.remove()">`}
     <span>${pie}</span></div>`;
   if (clase.includes('mini')) return foto(1, musculo);
   return `<div class="demo-par">${foto(1, '1 · Inicio')}${foto(2, '2 · Final')}</div>`;
 }
+
+// Las dos posiciones en un solo cuadro que se alterna solo: se ve el movimiento sin video.
+export function demoViva(ej, extra = '', clase = '') {
+  const img = (n) => `<img class="p${n}" src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" onerror="this.parentNode.classList.add('sin-foto');this.remove()">`;
+  const no = SIN_FOTO.includes(ej.id);
+  return `<div class="viva ${clase} ${no ? 'vacia' : ''}">${no ? ICONO.entreno : img(1) + img(2)}<div class="viva-txt">${extra}</div></div>`;
+}
+
+// Palabras de gimnasio, explicadas con un toque. Cualquier botón con data-ayuda="clave" las abre (app.js).
+export const GLOSARIO = {
+  reserva: ['¿Cuándo termino la serie?', 'Termina la serie cuando sientas que todavía te saldrían las repeticiones que te marca (casi siempre 2 o 3), bien hechas. No hace falta llegar al límite para avanzar.'],
+  fuerza: ['¿Qué es la fuerza estimada?', 'Es el peso que quizá podrías levantar una sola vez, calculado con tus series (fórmula de Epley). No lo intentes para probarlo: sirve para comparar tu avance. Sólo cuenta series de 12 repeticiones o menos y es más confiable con 10 o menos.'],
+  series: ['¿Series y repeticiones?', 'Una repetición es hacer el movimiento una vez. Una serie es hacerlo varias veces seguidas. «3 series de 8 a 12» es: haz de 8 a 12, descansa y repítelo 3 veces.'],
+  ayuda: ['¿Kilos de ayuda?', 'En esta máquina las placas te empujan hacia arriba: más placas es más fácil. Avanzar es ir quitando ayuda.'],
+  calentar: ['Cómo calentar', '5 minutos de cardio suave. Antes del primer ejercicio pesado, haz 2 o 3 series ligeras subiendo el peso: por ejemplo la mitad de tu peso × 8, luego un poco más × 5 y casi todo × 2. Si es tu primera vez, basta con una serie muy ligera.'],
+};
+export const ayuda = (clave, texto) => `<button class="ayuda" data-ayuda="${clave}">${texto}<i>?</i></button>`;
+
+// Aro de avance: valor de 0 a 1.
+export const aro = (f, dentro = '', clase = '') => `<div class="aro ${clase}"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><circle cx="60" cy="60" r="52"/><circle class="lleno" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${Math.max(0, Math.min(1, f)) * 100} 100"/></svg><div>${dentro}</div></div>`;
 
 export const NOMBRE_MUSCULO = {
   pecho: 'Pecho', espalda: 'Espalda', hombro: 'Hombro', biceps: 'Bíceps', triceps: 'Tríceps', cuadriceps: 'Cuádriceps',

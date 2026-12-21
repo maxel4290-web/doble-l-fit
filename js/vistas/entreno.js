@@ -1,22 +1,26 @@
 // Plan de la semana y detalle de cada día.
-import { esc, en, ICONO, demo, hoja, cerrarHoja, NOMBRE_MUSCULO, aviso } from '../ui.js';
-import { ejercicioDe, siguienteDia, textoPlan, textoDescanso } from '../plan.js';
-import { sustitutosDe, generarRutina } from '../motor-rutina.js';
+import { esc, en, ICONO, demo, hoja, cerrarHoja, NOMBRE_MUSCULO, aviso, ayuda } from '../ui.js';
+import { ejercicioDe, siguienteDia, textoPlan, textoDescanso, musculosDia } from '../plan.js';
+import { sustitutosDe, generarRutina, nombreDia } from '../motor-rutina.js';
 import { OBJETIVOS } from '../reglas.js';
+import { cuidados } from './listo.js';
+import { textoInvitacion } from './cuestionario.js';
 
 function semana(ctx) {
   const { rutina } = ctx.estado;
   const toca = siguienteDia(ctx.estado);
   const vol = Object.entries(rutina.volumen).sort((a, b) => b[1] - a[1]);
   return `
-    <div><p class="sec">${esc(OBJETIVOS[rutina.objetivo]?.corto || '')} · ${esc(rutina.nivel)}</p>
-    <h2 class="titulo">${esc(rutina.division)}</h2></div>
-    <div class="lista">${rutina.dias.map((d, i) => `
+    <div><p class="sec">${esc(OBJETIVOS[rutina.objetivo]?.corto || '')}</p>
+    <h2 class="titulo">Tu semana: ${rutina.dias.length} días</h2></div>
+    <div class="lista dias">${rutina.dias.map((d, i) => `
       <a href="#/entreno/${i}">
-        <div class="crece"><b>${esc(d.nombre)}</b><small>${d.ejercicios.length} ejercicios · ~${d.minutos} min</small></div>
-        ${i === toca ? '<span class="etq acento">Sigue</span>' : ''}<span class="fin">${ICONO.flecha}</span>
+        ${demo(ejercicioDe(ctx.estado, ctx.datos, d, 0), 'mini')}
+        <div class="crece"><b>${esc(nombreDia(d))}${i === toca ? ' <span class="etq acento">Sigue</span>' : ''}</b><small>${musculosDia(ctx.estado, ctx.datos, d).map(esc).join(' · ')}<br>${d.ejercicios.length} ejercicios · unos ${d.minutos} min</small></div>
+        <span class="fin">${ICONO.flecha}</span>
       </a>`).join('')}</div>
-    ${rutina.notas.map((n) => `<p class="nota">${esc(n)}</p>`).join('')}
+    ${cuidados(ctx)}
+    ${rutina.notas.length ? `<details class="tarjeta"><summary><b>Consejos para tu plan</b></summary>${rutina.notas.map((n) => `<p class="nota">${esc(n)}</p>`).join('')}</details>` : ''}
     ${rutina.objetivo === 'gluteo' ? `<details class="tarjeta"><summary><b>¿En cuánto tiempo se nota?</b></summary>
       <p class="nota">Lo que midieron los estudios, entrenando y comiendo suficiente proteína. Cada cuerpo responde distinto: son promedios, no promesas.</p>
       <ul class="pasos">
@@ -31,14 +35,14 @@ function semana(ctx) {
     <div class="rejilla"><div class="dato"><span>Cardio moderado</span><b>${rutina.cardio.minutos} <i>min/sem</i></b></div>
       <div class="dato"><span>Pasos al día</span><b>${rutina.cardio.pasos.toLocaleString('es-MX')}</b></div></div>
     <p class="nota">${esc(rutina.cardio.nota)}</p>
-    <p class="sec">Por qué este plan</p>
-    <div class="tarjeta">
+    <details class="tarjeta"><summary><b>Por qué este plan</b></summary>
       ${rutina.objetivo === 'gluteo'
         ? `<p class="nota">Series duras por semana en cada músculo. Para el glúteo, a tu nivel, la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>. Al glúteo le sumamos la sentadilla, la búlgara y la abducción, y media serie de la prensa y del peso muerto rumano, porque también lo trabajan (Pelland 2026).</p>`
         : `<p class="nota">Series duras por semana en cada músculo. Para tu objetivo y nivel la evidencia apunta a <b>${rutina.rangoVolumen[0]}–${rutina.rangoVolumen[2]}</b>; brazos, hombro y glúteo llevan menos series directas porque ya trabajan en los ejercicios compuestos.</p>`}
       ${vol.map(([m, n]) => `<div class="barra"><div class="barra-txt"><span>${esc(NOMBRE_MUSCULO[m] || m)}</span><b>${n}<i> series</i></b></div><div class="barra-via"><div class="barra-lleno" style="width:${Math.min(100, (n / rutina.rangoVolumen[2]) * 100)}%"></div></div></div>`).join('')}
       <a class="btn sec fino" href="#/perfil/evidencia">Ver la evidencia</a>
-    </div>
+    </details>
+    <button class="btn sec" data-a="invitar">${ICONO.compartir} Invitar a alguien con mi plan</button>
     <button class="btn sec" data-a="rehacer">Volver a armar la rutina</button>`;
 }
 
@@ -46,17 +50,28 @@ function fichaDia(ctx, idx) {
   const dia = ctx.estado.rutina.dias[idx];
   if (!dia) return '<p class="vacio">Ese día no existe.</p>';
   return `
-    <div><p class="sec">Día ${idx + 1} · ~${dia.minutos} min</p><h2 class="titulo">${esc(dia.nombre)}</h2></div>
+    <div><p class="sec">Día ${idx + 1} · unos ${dia.minutos} min</p><h2 class="titulo">${esc(nombreDia(dia))}</h2></div>
+    <div class="botones suelto">${ayuda('series', 'Series y repeticiones')}${ayuda('reserva', '¿Cuándo paro?')}</div>
     <div class="lista">${dia.ejercicios.map((x, i) => {
       const ej = ejercicioDe(ctx.estado, ctx.datos, dia, i);
       return `<div>
         ${demo(ej, 'mini')}
-        <a class="crece" href="#/guia/ejercicio/${esc(ej.id)}"><b>${esc(ej.nombre)}</b><small>${textoPlan(x)} · guarda ${x.rir} · descanso ${textoDescanso(x.descanso)}</small></a>
+        <a class="crece" href="#/guia/ejercicio/${esc(ej.id)}"><b>${esc(ej.nombre)}</b><small>${textoPlan(x)}<br>Descansa ${textoDescanso(x.descanso)}</small></a>
         <button class="icono" data-cambiar="${i}" aria-label="Cambiar ${esc(ej.nombre)}">${ICONO.cambiar}</button>
       </div>`;
     }).join('')}</div>
-    <p class="nota"><b>«Guarda 2»</b> quiere decir terminar la serie cuando sientas que sólo te quedaban 2 repeticiones bien hechas. No hace falta llegar al fallo para crecer.</p>
+    <p class="nota">¿Una no te acomoda? Toca las flechas y te doy otras que trabajan lo mismo.</p>
     <div class="pie-fijo"><a class="btn" href="#/sesion/${idx}">Empezar este entrenamiento</a></div>`;
+}
+
+// Manda un link con el mismo plan (objetivo, nivel, días, minutos y lugar). No lleva nombre ni datos personales.
+export async function invitar(perfil) {
+  const url = `${location.origin}${location.pathname}#/con/${textoInvitacion(perfil)}`;
+  const texto = `Voy a entrenar ${perfil.dias} días por semana. ¿Le entras con el mismo plan?`;
+  try {
+    if (navigator.share) await navigator.share({ title: 'Doble L Fit', text: texto, url });
+    else { await navigator.clipboard.writeText(`${texto} ${url}`); aviso('Link copiado: pégalo en un mensaje'); }
+  } catch (e) { if (e.name !== 'AbortError') aviso('No se pudo compartir el link'); }
 }
 
 export function abrirCambio(ctx, dia, i, alCambiar) {
@@ -86,10 +101,11 @@ export default {
       const dia = ctx.estado.rutina.dias[Number(ctx.params[0])];
       abrirCambio(ctx, dia, Number(b.dataset.cambiar), ctx.refrescar);
     });
+    en(el, 'click', '[data-a="invitar"]', () => invitar(ctx.estado.perfil));
     en(el, 'click', '[data-a="rehacer"]', () => {
-      const c = hoja('Volver a armar', '<p class="nota">Se arma una rutina nueva con tus respuestas actuales y se borran los cambios de ejercicios que hiciste. Tu historial de pesos se conserva.</p><button class="btn" data-ok>Armar de nuevo</button><a class="btn sec" href="#/cuestionario" data-cerrar>Cambiar mis respuestas</a>');
+      const c = hoja('Volver a armar', `<p class="nota">Se arma una rutina nueva con tus respuestas actuales y se borran los cambios de ejercicios que hiciste. Tu historial de pesos se conserva.${ctx.estado.enCurso ? ' <b>Se descarta el entrenamiento que tienes abierto.</b>' : ''}</p><button class="btn" data-ok>Armar de nuevo</button><a class="btn sec" href="#/cuestionario" data-cerrar>Cambiar mis respuestas</a>`);
       en(c, 'click', '[data-ok]', () => {
-        ctx.guardar((s) => { s.rutina = generarRutina(s.perfil, ctx.datos.ejercicios, ctx.datos.equipo); s.cambios = {}; });
+        ctx.guardar((s) => { s.rutina = generarRutina(s.perfil, ctx.datos.ejercicios, ctx.datos.equipo); s.cambios = {}; s.enCurso = null; });
         cerrarHoja();
         ctx.refrescar();
       });

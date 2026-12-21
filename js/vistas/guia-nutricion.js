@@ -56,7 +56,7 @@ export function guiaNutricion(ctx) {
       <p class="nota">La forma de afinarlo es tu báscula: pésate al menos 2 mañanas por semana y anótalo en Progreso. Desde la tercera semana la app compara tu promedio semanal con el ritmo esperado y, si no va, te propone mover tu meta 125 kcal (tú lo aceptas). No se cambia por un solo día.</p>
       ${fuente('Frankenfield y cols. 2005; Hall y cols. 2011, Lancet; Zheng y cols. 2015, Obesity')}</div>
 
-    ${glp ? bloqueGlp1(d, p) : `<div class="tarjeta"><h3>¿Tomas Mounjaro, Ozempic o Wegovy?</h3><p class="nota">Si estás en tratamiento con GLP-1, dilo en tu perfil («Cambiar mis respuestas»): la app ajusta tus comidas y te da consejos para ese tratamiento.</p></div>`}
+    ${glp ? bloqueGlp1(d, p) : `<div class="tarjeta"><h3>¿Tomas Mounjaro, Ozempic o Wegovy?</h3><p class="nota">Si estás en tratamiento con GLP-1, dilo en tu perfil («Mi comida»): la app ajusta tus comidas y te da consejos para ese tratamiento.</p></div>`}
 
     <p class="nota">${esc(AVISOS.medico)}</p>`;
 }

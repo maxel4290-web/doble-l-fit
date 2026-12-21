@@ -1,7 +1,11 @@
 // Arranque, datos y rutas.
 import * as store from './store.js';
-import { $, esc, ICONO } from './ui.js';
-import { APP } from './reglas.js';
+import { $, en, esc, ICONO, cerrarHoja, hoja, aviso, GLOSARIO, SIN_FOTO } from './ui.js';
+import { iaActiva } from './ia.js';
+import { ejercicioDe, cuidar, acabarDescanso } from './plan.js';
+import { sonar } from './sensores.js';
+import { formato } from './motor-rutina.js';
+import { peso } from './unidades.js';
 
 const VISTAS = {
   cuestionario: () => import('./vistas/cuestionario.js'),
@@ -13,6 +17,8 @@ const VISTAS = {
   progreso: () => import('./vistas/progreso.js'),
   perfil: () => import('./vistas/perfil.js'),
   tratamiento: () => import('./vistas/tratamiento.js'),
+  listo: () => import('./vistas/listo.js'),
+  logro: () => import('./vistas/logro.js'),
 };
 const PESTANAS = [
   ['hoy', 'Hoy'], ['entreno', 'Entreno'], ['comida', 'Comida'], ['guia', 'Guía'], ['progreso', 'Progreso'],
@@ -60,18 +66,23 @@ function pintarCab(titulo, { atras, sinPerfil } = {}) {
     ${sinPerfil ? '<span class="icono"></span>' : `<a class="icono" href="#/perfil" aria-label="Perfil y ajustes">${ICONO.perfil}</a>`}`;
 }
 
+formato.peso = peso; // los consejos de peso salen en kilos o libras, como elijas
+let invitado = null; // plan con el que te invitaron por link
 let turno = 0;
 async function navegar() {
   const mio = ++turno;
-  const partes = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  const partes = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch { return ''; } });
   let [nombre, ...params] = partes;
   const estado = store.get();
+  if (nombre === 'con') { [invitado] = params; nombre = estado.perfil ? 'hoy' : 'cuestionario'; params = []; }
   if (!estado.perfil && nombre !== 'cuestionario') { nombre = 'cuestionario'; params = []; }
   if (!VISTAS[nombre]) nombre = estado.perfil ? 'hoy' : 'cuestionario';
 
   const vista = (await VISTAS[nombre]()).default;
   if (mio !== turno) return;
-  const ctx = { estado, datos, ir, params, guardar: store.guardar, refrescar: navegar };
+  const ctx = { estado, datos, ir, params, invitado, guardar: store.guardar, refrescar: navegar };
+  cerrarHoja(); // si se regresó con el gesto, la hoja no se queda encima
+  document.body.classList.toggle('sin-numeros', cuidar(estado.perfil));
   const el = $('#vista');
   const cab = vista.cabecera ? vista.cabecera(ctx) : { titulo: vista.titulo };
   pintarCab(cab.titulo, cab);
@@ -85,10 +96,49 @@ async function navegar() {
   if (!vista.conservaScroll) window.scrollTo(0, 0);
 }
 
+// Baja de fondo las fotos de los ejercicios de tu rutina, para verlas en el gimnasio sin señal.
+let fotosDe = null;
+async function guardarFotos() {
+  const estado = store.get();
+  if (!estado.rutina || fotosDe === estado.rutina.creada || navigator.connection?.saveData || !navigator.serviceWorker.controller) return;
+  fotosDe = estado.rutina.creada;
+  const ids = [...new Set(estado.rutina.dias.flatMap((d) => d.ejercicios.map((_, i) => ejercicioDe(estado, datos, d, i).id)))];
+  for (const id of ids.filter((x) => !SIN_FOTO.includes(x))) await Promise.all([1, 2].map((n) => fetch(`img/ejercicios/${id}-${n}.webp`).catch(() => {})));
+}
+
 window.addEventListener('hashchange', navegar);
 
+// El descanso sigue corriendo aunque te salgas a ver la guía: se ve arriba y avisa al terminar.
+setInterval(() => {
+  const d = store.get().enCurso?.descanso;
+  const pastilla = $('#descansando');
+  if (!pastilla) return;
+  const fuera = Boolean(d) && $('#vista')?.dataset.vista !== 'sesion';
+  pastilla.hidden = !fuera;
+  document.body.classList.toggle('descansando', fuera);
+  if (!fuera) return;
+  const queda = Math.ceil((d.fin - Date.now()) / 1000);
+  if (queda > 0) { pastilla.textContent = `Descanso ${Math.floor(queda / 60)}:${String(queda % 60).padStart(2, '0')}`; pastilla.href = `#/sesion/${store.get().enCurso.diaIdx}`; return; }
+  store.guardar(acabarDescanso);
+  pastilla.hidden = true;
+  document.body.classList.remove('descansando');
+  if (queda > -60) { sonar('fin'); aviso('Terminó tu descanso'); }
+}, 500);
+// Cualquier «?» explica su palabra en una hoja.
+en(document.body, 'click', '[data-ayuda]', (e, b) => { const [titulo, texto] = GLOSARIO[b.dataset.ayuda]; hoja(titulo, `<p class="sub">${texto}</p><button class="btn sec" data-cerrar>Entendido</button>`); });
+
 (async () => {
-  await cargarDatos();
-  await navegar();
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  await Promise.all([cargarDatos(), iaActiva().then((si) => { datos.ia = si; })]);
+  await navegar().catch((e) => setTimeout(() => { throw e; })); // aunque falle una pantalla, sigue y puede actualizarse
+  if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Llegó una versión nueva: se recarga sola, menos a media sesión o contestando.
+  const habia = Boolean(navigator.serviceWorker.controller);
+  let nueva = false;
+  const estrenar = () => { if (nueva && !store.get().enCurso && store.get().perfil && $('#vista')?.dataset.vista !== 'cuestionario') location.reload(); };
+  navigator.serviceWorker.addEventListener('controllerchange', () => { nueva = habia; estrenar(); }, { once: true });
+  window.addEventListener('hashchange', estrenar);
+  await navigator.serviceWorker.ready;
+  guardarFotos();
+  window.addEventListener('hashchange', guardarFotos);
 })();

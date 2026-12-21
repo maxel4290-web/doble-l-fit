@@ -1,7 +1,8 @@
 // Tu perfil: resumen de tus respuestas, respaldo de datos y la evidencia detrás del plan.
-import { esc, en, ICONO, hoja, cerrarHoja, aviso, num } from '../ui.js';
+import { esc, en, ICONO, hoja, cerrarHoja, aviso, num, fecha } from '../ui.js';
 import { exportar, importar, borrarTodo, hoy } from '../store.js';
-import { dietaActual, textoDescanso } from '../plan.js';
+import { dietaActual, dietaLista, textoDescanso } from '../plan.js';
+import { invitar } from './entreno.js';
 import {
   APP, OBJETIVOS, NIVELES, AVISOS, VOLUMEN, PRESCRIPCION, PROGRESION, ENERGIA, PROTEINA, CARDIO,
 } from '../reglas.js';
@@ -9,36 +10,40 @@ import {
 const NOMBRE_LUGAR = { gimnasio: 'Gimnasio', casa_mancuernas: 'Casa con mancuernas', sin_equipo: 'Sin equipo' };
 const PCT = (x) => `${Math.round(x * 1000) / 10}`;
 
-function resumen(p) {
+function resumen(p, estado, ia) {
+  const fila = (href, titulo, texto) => `<a href="${href}"><div class="crece"><b>${titulo}</b><small>${texto}</small></div><span class="fin">${ICONO.flecha}</span></a>`;
+  const boton = (a, titulo, texto) => `<button data-a="${a}"><div class="crece"><b>${titulo}</b><small>${texto}</small></div><span class="fin">${ICONO.flecha}</span></button>`;
+  const seg = (campo, opciones, actual) => `<div class="seg chico" role="group">${opciones.map(([v, t]) => `<button data-poner="${campo}" data-valor="${v}" aria-pressed="${v === actual}">${t}</button>`).join('')}</div>`;
   return `
-    <div class="tarjeta">
-      <p class="sec">Tu perfil</p>
-      <h2 class="titulo">${esc(OBJETIVOS[p.objetivo]?.nombre || p.objetivo || '')}</h2>
-      <div class="rejilla">
-        <div class="dato"><span>Nivel</span><b>${esc(NIVELES[p.nivel]?.nombre || p.nivel || '—')}</b></div>
-        <div class="dato"><span>Días por semana</span><b>${esc(p.dias ?? '—')}<i> días</i></b></div>
-        <div class="dato"><span>Tiempo por sesión</span><b>${esc(p.minutos ?? '—')}<i> min</i></b></div>
-        <div class="dato"><span>Lugar</span><b>${esc(NOMBRE_LUGAR[p.lugar] || p.lugar || '—')}</b></div>
-        <div class="dato"><span>Peso</span><b>${esc(p.peso ?? '—')}<i> kg</i></b></div>
-        <div class="dato"><span>Estatura</span><b>${esc(p.estatura ?? '—')}<i> cm</i></b></div>
-        <div class="dato"><span>Edad</span><b>${esc(p.edad ?? '—')}<i> años</i></b></div>
-        <div class="dato"><span>Equipo del gimnasio</span><b>${p.lugar === 'gimnasio' ? (Array.isArray(p.equipo) ? p.equipo.length : 'Todo') : '—'}<i>${Array.isArray(p.equipo) && p.lugar === 'gimnasio' ? ' marcados' : ''}</i></b></div>
-        <div class="dato"><span>No como</span><b>${(p.noCome || []).length}<i> cosas</i></b></div>
-      </div>
-      <a class="btn sec" href="#/cuestionario">Cambiar mis respuestas</a>
-    </div>
-    <p class="sec">Opciones</p>
+    <div><h2 class="titulo">${esc(p.nombre || 'Tu perfil')}</h2><p class="sub">${esc(OBJETIVOS[p.objetivo]?.nombre || '')} · ${esc(NIVELES[p.nivel]?.nombre || '')}</p></div>
+    <p class="sec">Mis respuestas</p>
     <div class="lista">
-      <a href="#/perfil/evidencia"><div class="crece"><b>La evidencia detrás de tu plan</b><small>Por qué el plan hace lo que hace</small></div><span class="fin">${ICONO.flecha}</span></a>
-      <button data-a="respaldar"><div class="crece"><b>Respaldar mis datos</b><small>Descarga un archivo con todo</small></div><span class="fin">${ICONO.flecha}</span></button>
-      <button data-a="restaurar"><div class="crece"><b>Restaurar un respaldo</b><small>Carga un archivo descargado antes</small></div><span class="fin">${ICONO.flecha}</span></button>
-      <a href="#/tratamiento"><div class="crece"><b>Mi tratamiento</b><small>Si tomas un medicamento con receta: dosis, síntomas y resumen para tu médico</small></div><span class="fin">${ICONO.flecha}</span></a>
-      <button data-a="borrar"><div class="crece"><b>Borrar todo</b><small>Elimina tus datos de este teléfono</small></div><span class="fin">${ICONO.flecha}</span></button>
+      ${fila('#/cuestionario/entreno', 'Mi entrenamiento', `${esc(p.dias)} días · ${esc(p.minutos)} min · ${esc(NOMBRE_LUGAR[p.lugar] || '')}`)}
+      ${p.lugar === 'gimnasio' ? fila('#/cuestionario/equipo', 'Lo que hay en mi gimnasio', Array.isArray(p.equipo) ? `${p.equipo.length} equipos marcados` : 'Todo marcado. Quita lo que no haya') : ''}
+      ${fila('#/cuestionario/comida', 'Mi comida', dietaLista(p) ? `${esc(p.peso)} kg · ${esc(p.estatura)} cm · ${esc(p.comidas)} comidas al día` : 'Contéstalo para armar tu plan de comida')}
+    </div>
+    <p class="sec">Ajustes</p>
+    <div class="lista">
+      <div><div class="crece"><b>Peso de las pesas</b><small>Como venga en tu gimnasio</small></div>${seg('unidad', [['kg', 'Kilos'], ['lb', 'Libras']], estado.unidad || 'kg')}</div>
+      <div><div class="crece"><b>Sonido del descanso</b><small>Avisa cuando toca la otra serie</small></div>${seg('sonido', [['si', 'Sí'], ['no', 'No']], estado.sonido === false ? 'no' : 'si')}</div>
+    </div>
+    <p class="sec">Compartir</p>
+    <div class="lista">${boton('invitar', 'Invitar a alguien con mi plan', 'Manda un link; no lleva tus datos')}</div>
+    <p class="sec">Mis datos</p>
+    <div class="lista">
+      ${boton('respaldar', 'Respaldar mis datos', estado.respaldo ? `Última copia: ${fecha(estado.respaldo)}` : 'Guarda un archivo con todo tu historial')}
+      ${boton('restaurar', 'Restaurar un respaldo', 'Carga un archivo guardado antes')}
+      ${boton('borrar', 'Borrar todo', 'Elimina tus datos de este teléfono')}
     </div>
     <input type="file" accept="application/json,.json" data-archivo hidden>
-    <p class="nota">Tus datos viven sólo en este teléfono. Las fotos que tomes se mandan a un servicio de IA sólo para leerlas y no se guardan en la app.</p>
+    <p class="cuidado">${ICONO.candado}<span><b>Tus datos viven sólo en este teléfono.</b> No hay cuenta y no los vemos.${ia ? ' Sólo las fotos de comida, alacena o máquina que tomes se mandan a un servicio de inteligencia artificial para reconocerlas.' : ''} Si lo pierdes o borras el navegador se van: guarda una copia de vez en cuando.</span></p>
+    <p class="sec">Más</p>
+    <div class="lista">
+      ${fila('#/perfil/evidencia', 'La evidencia detrás de tu plan', 'De qué estudios sale cada número')}
+      ${fila('#/tratamiento', 'Mi tratamiento', 'Si tomas un medicamento con receta: dosis, síntomas y resumen para tu médico')}
+    </div>
     <p class="nota">${esc(AVISOS.medico)}</p>
-    <p class="nota" style="text-align:center">${esc(APP.nombre)} · versión ${esc(APP.version)}</p>`;
+    <p class="nota centro">${esc(APP.nombre)} · versión ${esc(APP.version)}</p>`;
 }
 
 // Los números se leen de reglas.js y del plan real del usuario, nunca escritos a mano.
@@ -49,7 +54,8 @@ function evidencia(ctx) {
   const vol = rutina?.rangoVolumen || VOLUMEN[p.objetivo]?.[p.nivel] || [6, 9, 12];
   const pres = PRESCRIPCION[p.objetivo] || PRESCRIPCION.musculo;
   const extra = p.nivel === 'principiante' ? 1 : 0;
-  const dieta = dietaActual(ctx.estado);
+  const conDieta = dietaLista(p);
+  const dieta = conDieta ? dietaActual(ctx.estado) : { objetivo: p.objetivo };
   const energia = ENERGIA[dieta.objetivo] || ENERGIA.salud;
   const ajuste = typeof energia.ajuste === 'object' ? (energia.ajuste[p.nivel] ?? 0) : energia.ajuste;
   const cardio = CARDIO[p.objetivo] || CARDIO.salud;
@@ -71,10 +77,10 @@ function evidencia(ctx) {
     ${bloque('Cómo sube el peso (doble progresión)',
       `Primero subes repeticiones con el mismo peso hasta llegar al tope del rango; cuando completas el tope en tus series, subes el peso <b>${PCT(PROGRESION.subirPct[0])}–${PCT(PROGRESION.subirPct[1])} %</b> (lo más cercano posible al salto mínimo de la máquina) y vuelves a empezar abajo. Si dos sesiones seguidas no llegas al mínimo, bajas <b>~${PCT(PROGRESION.bajarPct)} %</b> y reconstruyes con buena técnica.`,
       'ACSM 2009, Progression Models in Resistance Training')}
-    ${bloque('Calorías',
+    ${!conDieta ? '' : bloque('Calorías',
       `Tus calorías salen de la fórmula de <b>Mifflin-St Jeor</b>: calcula lo que tu cuerpo gasta en reposo (${num(dieta.tmb)} kcal) según tu peso, estatura, edad y sexo, se multiplica por tu actividad diaria y por lo que aportan tus entrenamientos, y da un mantenimiento de ~${num(dieta.mantenimiento)} kcal. A eso se le suma el ajuste de tu objetivo (<b>${ajuste === 0 ? 'mantenimiento' : `${ajuste > 0 ? '+' : '−'}${PCT(Math.abs(ajuste))} %`}</b>), con un piso mínimo de seguridad. Tu meta actual: <b>${num(dieta.kcal)} kcal al día</b>.`,
       'Mifflin y cols. 1990 (Am J Clin Nutr); Frankenfield y cols. 2005')}
-    ${bloque('Proteína',
+    ${!conDieta ? '' : bloque('Proteína',
       `Tu plan marca <b>${num(dieta.prot)} g de proteína al día</b>: ${PCT(PROTEINA[dieta.objetivo])} g por kilo de peso, repartidas en ${dieta.comidas} comidas de ~${num(dieta.protPorComida)} g. Con eso le das al músculo lo que necesita para recuperarse, sobre todo cuando comes con déficit.`,
       'Morton y cols. 2018 (Br J Sports Med); ISSN 2017')}
     ${bloque('Pérdida de grasa sin pasarte',
@@ -89,26 +95,29 @@ function evidencia(ctx) {
 }
 
 export default {
-  pestana: 'hoy',
-  cabecera: (ctx) => (ctx.params[0] === 'evidencia' ? { titulo: 'La evidencia detrás de tu plan', atras: 'perfil' } : { titulo: 'Tu perfil' }),
+  pestana: 'ninguna',
+  cabecera: (ctx) => (ctx.params[0] === 'evidencia' ? { titulo: 'La evidencia detrás de tu plan', atras: 'perfil' } : { titulo: '', atras: 'hoy', sinPerfil: true }),
   render(ctx) {
     if (ctx.params[0] === 'evidencia') return evidencia(ctx);
     const p = ctx.estado.perfil;
     if (!p) return '<p class="vacio">Aún no tienes perfil.</p>';
-    return resumen(p);
+    return resumen(p, ctx.estado, ctx.datos.ia);
   },
   montar(el, ctx) {
+    en(el, 'click', '[data-a="invitar"]', () => invitar(ctx.estado.perfil));
+    en(el, 'click', '[data-poner]', (e, b) => { ctx.guardar({ [b.dataset.poner]: b.dataset.poner === 'sonido' ? b.dataset.valor === 'si' : b.dataset.valor }); b.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
     en(el, 'click', '[data-a="respaldar"]', () => {
       const blob = new Blob([exportar()], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `forja-respaldo-${hoy()}.json`;
+      a.download = `doble-l-fit-respaldo-${hoy()}.json`;
       document.body.append(a);
       a.click();
       a.remove();
-      URL.revokeObjectURL(url);
-      aviso('Respaldo descargado');
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      ctx.guardar({ respaldo: hoy() });
+      aviso('Copia guardada en tus archivos');
     });
     en(el, 'click', '[data-a="restaurar"]', () => {
       const entrada = el.querySelector('[data-archivo]');

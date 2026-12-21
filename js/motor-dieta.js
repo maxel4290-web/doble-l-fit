@@ -38,9 +38,17 @@ export function calcularDieta(p, ajusteExtra = 0) {
     objetivo = 'salud';
     avisos.push('Tu peso ya está bajo para tu estatura: no te damos déficit. Si te preocupa tu peso, consulta a un profesional.');
   }
-  if (p.condiciones && p.condiciones.length) {
-    avisos.push('Marcaste una condición de salud: usa estos números sólo como referencia y revísalos con tu médico o nutriólogo.');
+  // Nutricion.md: con embarazo, lactancia o antecedente de trastorno alimentario la app no da déficit.
+  if ((objetivo === 'grasa' || objetivo === 'recomposicion') && (p.condiciones || []).some((c) => c === 'embarazo' || c === 'tca')) {
+    objetivo = 'salud';
+    avisos.push('Por lo que marcaste en tu salud, no te damos una dieta para bajar de peso: te dejamos en mantenimiento. Tu alimentación llévala con tu médico o nutriólogo.');
   }
+  if (p.condiciones && p.condiciones.length) {
+    avisos.push(p.condiciones.includes('tca') ? 'Marcaste una condición de salud: estas ideas son sólo orientación, coméntalas con tu médico o nutriólogo.' : 'Marcaste una condición de salud: usa estos números sólo como referencia y revísalos con tu médico o nutriólogo.');
+  }
+
+  // Tampoco sigue un recorte que se había aplicado antes de marcar la condición.
+  if ((p.condiciones || []).some((c) => c === 'embarazo' || c === 'tca') || p.edad < 18 || i < 18.5) ajusteExtra = Math.max(0, ajusteExtra);
 
   const e = ENERGIA[objetivo];
   const ajuste = typeof e.ajuste === 'object' ? e.ajuste[p.nivel] ?? 0.08 : e.ajuste;
@@ -94,6 +102,7 @@ export function tendenciaPeso(registros) {
 
 // Calorías adaptativas: compara el cambio real con el esperado y propone mover las calorías.
 export function ajusteAdaptativo(p, dieta, registros) {
+  if ((p.condiciones || []).some((c) => c === 'embarazo' || c === 'tca')) return { cambio: 0, motivo: 'Por lo que marcaste en tu salud, la app no ajusta calorías según tu peso. Revísalo con tu médico o nutriólogo.' };
   const t = tendenciaPeso(registros);
   if (!t || t.semanas < 2) return { cambio: 0, motivo: 'Registra tu peso al menos 2 veces por semana durante 3 semanas para ajustar con tus datos reales.' };
   const [min, max] = ENERGIA[dieta.objetivo].ritmoSemanal.map((x) => x * p.peso);
@@ -221,7 +230,10 @@ export function armarPlato(disponibles, meta, tipo, semilla = 0, favs = null) {
   const rotar = (lista, n) => { if (!favs) return rotarTodo(lista, n); const si = lista.filter((a) => favs.has(a.id)); return si.length ? [...rotarTodo(si, n), ...rotarTodo(lista.filter((a) => !favs.has(a.id)), n)] : rotarTodo(lista, n); };
   // La proteína en polvo va en desayuno o colación (licuado), no en la comida fuerte.
   const protes = rotar([...g('proteina_animal'), ...(ligero ? g('suplemento') : []), ...g('lacteo', 'leguminosa').filter((a) => a.por100.prot >= 7)], semilla);
-  const base = rotar(g('cereal').filter((a) => a.por100.carb >= 10), semilla);
+  // La avena y la granola son de desayuno: en comida y cena sólo entran si no hay otra base.
+  const cereales = g('cereal').filter((a) => a.por100.carb >= 10);
+  const salados = ligero ? cereales : cereales.filter((a) => !/avena|granola|hot_?cake/.test(a.id));
+  const base = rotar(salados.length || g('leguminosa').length ? salados : cereales, semilla);
   const legum = rotar(g('leguminosa'), semilla);
   const frutas = rotar(g('fruta'), semilla);
   const carbos = ligero ? [base[0], frutas[0], ...base.slice(1), ...frutas.slice(1)] : [base[0], legum[0], ...base.slice(1), frutas[0]];

@@ -13,12 +13,12 @@ const DIAS = {
   completoA: { nombre: 'Cuerpo completo A', slots: [s('sentadilla', 'cuadriceps'), s('empuje_horizontal', 'pecho'), s('jalon_horizontal', 'espalda'), s('bisagra', 'femoral'), s('empuje_vertical', 'hombro'), s('aislamiento', 'biceps', A), s('aislamiento', 'triceps', A), s('core', 'abdomen', A)] },
   completoB: { nombre: 'Cuerpo completo B', slots: [s('bisagra', 'gluteo'), s('jalon_vertical', 'espalda'), s('empuje_horizontal', 'pecho'), s('zancada', 'cuadriceps'), s('aislamiento', 'hombro', A), s('aislamiento', 'triceps', A), s('aislamiento', 'biceps', A), s('pantorrilla', 'pantorrilla', A)] },
   completoC: { nombre: 'Cuerpo completo C', slots: [s('sentadilla', 'cuadriceps'), s('empuje_vertical', 'hombro'), s('jalon_horizontal', 'espalda'), s('aislamiento', 'femoral', A), s('aislamiento', 'pecho', A), s('jalon_vertical', 'espalda'), s('pantorrilla', 'pantorrilla', A), s('core', 'abdomen', A)] },
-  torsoA: { nombre: 'Torso A', slots: [s('empuje_horizontal', 'pecho'), s('jalon_horizontal', 'espalda'), s('empuje_vertical', 'hombro'), s('jalon_vertical', 'espalda'), s('aislamiento', 'pecho', A), s('aislamiento', 'hombro', A), s('aislamiento', 'biceps', A), s('aislamiento', 'triceps', A)] },
-  torsoB: { nombre: 'Torso B', slots: [s('jalon_vertical', 'espalda'), s('empuje_vertical', 'hombro'), s('jalon_horizontal', 'espalda'), s('empuje_horizontal', 'pecho'), s('aislamiento', 'hombro', A), s('aislamiento', 'triceps', A), s('aislamiento', 'biceps', A), s('core', 'abdomen', A)] },
+  torsoA: { nombre: 'Parte de arriba A', slots: [s('empuje_horizontal', 'pecho'), s('jalon_horizontal', 'espalda'), s('empuje_vertical', 'hombro'), s('jalon_vertical', 'espalda'), s('aislamiento', 'pecho', A), s('aislamiento', 'hombro', A), s('aislamiento', 'biceps', A), s('aislamiento', 'triceps', A)] },
+  torsoB: { nombre: 'Parte de arriba B', slots: [s('jalon_vertical', 'espalda'), s('empuje_vertical', 'hombro'), s('jalon_horizontal', 'espalda'), s('empuje_horizontal', 'pecho'), s('aislamiento', 'hombro', A), s('aislamiento', 'triceps', A), s('aislamiento', 'biceps', A), s('core', 'abdomen', A)] },
   piernaA: { nombre: 'Pierna A', slots: [s('sentadilla', 'cuadriceps'), s('bisagra', 'femoral'), s('zancada', 'cuadriceps'), s('aislamiento', 'femoral', A), s('aislamiento', 'cuadriceps', A), s('pantorrilla', 'pantorrilla', A), s('core', 'abdomen', A)] },
   piernaB: { nombre: 'Pierna B', slots: [s('bisagra', 'gluteo'), s('sentadilla', 'cuadriceps'), s('aislamiento', 'femoral', A), s('zancada', 'gluteo'), s('aislamiento', 'cuadriceps', A), s('pantorrilla', 'pantorrilla', A), s('core', 'abdomen', A)] },
-  empuje: { nombre: 'Empuje (pecho, hombro, tríceps)', slots: [s('empuje_horizontal', 'pecho'), s('empuje_vertical', 'hombro'), s('empuje_horizontal', 'pecho'), s('aislamiento', 'hombro', A), s('aislamiento', 'triceps', A), s('aislamiento', 'pecho', A), s('aislamiento', 'triceps', A)] },
-  jalon: { nombre: 'Jalón (espalda, bíceps)', slots: [s('jalon_vertical', 'espalda'), s('jalon_horizontal', 'espalda'), s('jalon_vertical', 'espalda'), s('aislamiento', 'hombro', A), s('aislamiento', 'biceps', A), s('aislamiento', 'biceps', A), s('core', 'abdomen', A)] },
+  empuje: { nombre: 'Pecho, hombro y tríceps', slots: [s('empuje_horizontal', 'pecho'), s('empuje_vertical', 'hombro'), s('empuje_horizontal', 'pecho'), s('aislamiento', 'hombro', A), s('aislamiento', 'triceps', A), s('aislamiento', 'pecho', A), s('aislamiento', 'triceps', A)] },
+  jalon: { nombre: 'Espalda y bíceps', slots: [s('jalon_vertical', 'espalda'), s('jalon_horizontal', 'espalda'), s('jalon_vertical', 'espalda'), s('aislamiento', 'hombro', A), s('aislamiento', 'biceps', A), s('aislamiento', 'biceps', A), s('core', 'abdomen', A)] },
 };
 
 // Glúteo y pierna. Cada hueco trae su prescripción del informe (series para intermedia; principiante −1, avanzada +0)
@@ -35,9 +35,9 @@ const GLUTEO = {
   gA: { nombre: 'Glúteo y pierna A', slots: [g('sentadilla', 'cuadriceps', C, SENT, 3, [6, 10], 2, 150, [12, 20]), g('bisagra', 'gluteo', C, HT, 3, [8, 12], 1, 120, [12, 20]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [8, 15]), g('jalon_horizontal', 'espalda', C, [], 3, [8, 12], 2, 90), g('empuje_horizontal', 'pecho', C, [], 2, [8, 12], 2, 90), g('aislamiento', 'abductor', A, ABD, 2, [12, 20], 1, 60, [20, 30])] },
   gB: { nombre: 'Glúteo y pierna B', slots: [g('bisagra', 'femoral', C, RDL, 3, [6, 10], 2, 150, [10, 15]), g('zancada', 'cuadriceps', C, BULG, 3, [8, 12], 2, 90, [10, 15]), g('bisagra', 'gluteo', C, [...HT].reverse(), 2, [10, 15], 1, 90, [12, 20]), g('aislamiento', 'cuadriceps', A, ['extension_cuadriceps_ej', 'sentadilla_pared'], 2, [10, 15], 1, 75, [15, 25]), g('jalon_vertical', 'espalda', C, [], 3, [8, 12], 2, 90), g('empuje_vertical', 'hombro', C, [], 2, [8, 12], 2, 90)] },
   // Rutina principal de 3 días.
-  g1: { nombre: 'Día 1 · cuádriceps y glúteo', slots: [g('sentadilla', 'cuadriceps', C, SENT, 3, [6, 10], 2, 150, [12, 20]), g('bisagra', 'gluteo', C, HT, 3, [8, 12], 1, 120, [12, 20]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [8, 15]), g('jalon_horizontal', 'espalda', C, [], 3, [8, 12], 2, 90), g('aislamiento', 'abductor', A, ABD, 2, [12, 20], 1, 60, [20, 30])] },
-  g2: { nombre: 'Día 2 · femoral, glúteo y tren superior', slots: [g('bisagra', 'femoral', C, RDL, 3, [6, 10], 2, 150, [10, 15]), g('zancada', 'cuadriceps', C, BULG, 3, [8, 12], 2, 90, [10, 15]), g('aislamiento', 'cuadriceps', A, ['extension_cuadriceps_ej', 'sentadilla_pared'], 3, [10, 15], 1, 75, [15, 25]), g('empuje_horizontal', 'pecho', C, [], 3, [8, 12], 2, 90), g('jalon_vertical', 'espalda', C, [], 3, [8, 12], 2, 90)] },
-  g3: { nombre: 'Día 3 · glúteo y femoral', slots: [g('bisagra', 'gluteo', C, HT, 3, [6, 10], 1, 120, [10, 15]), g('sentadilla', 'cuadriceps', C, ['prensa_piernas', 'prensa_horizontal_ej', 'sentadilla_goblet'], 3, [10, 15], 2, 120, [10, 15]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [10, 15]), g('aislamiento', 'gluteo', A, PATADA, 2, [12, 15], 1, 60, [15, 25]), g('empuje_vertical', 'hombro', C, [], 2, [8, 12], 2, 75)] },
+  g1: { nombre: 'Cuádriceps y glúteo', slots: [g('sentadilla', 'cuadriceps', C, SENT, 3, [6, 10], 2, 150, [12, 20]), g('bisagra', 'gluteo', C, HT, 3, [8, 12], 1, 120, [12, 20]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [8, 15]), g('jalon_horizontal', 'espalda', C, [], 3, [8, 12], 2, 90), g('aislamiento', 'abductor', A, ABD, 2, [12, 20], 1, 60, [20, 30])] },
+  g2: { nombre: 'Femoral, glúteo y parte de arriba', slots: [g('bisagra', 'femoral', C, RDL, 3, [6, 10], 2, 150, [10, 15]), g('zancada', 'cuadriceps', C, BULG, 3, [8, 12], 2, 90, [10, 15]), g('aislamiento', 'cuadriceps', A, ['extension_cuadriceps_ej', 'sentadilla_pared'], 3, [10, 15], 1, 75, [15, 25]), g('empuje_horizontal', 'pecho', C, [], 3, [8, 12], 2, 90), g('jalon_vertical', 'espalda', C, [], 3, [8, 12], 2, 90)] },
+  g3: { nombre: 'Glúteo y femoral', slots: [g('bisagra', 'gluteo', C, HT, 3, [6, 10], 1, 120, [10, 15]), g('sentadilla', 'cuadriceps', C, ['prensa_piernas', 'prensa_horizontal_ej', 'sentadilla_goblet'], 3, [10, 15], 2, 120, [10, 15]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [10, 15]), g('aislamiento', 'gluteo', A, PATADA, 2, [12, 15], 1, 60, [15, 25]), g('empuje_vertical', 'hombro', C, [], 2, [8, 12], 2, 75)] },
   // 4 días: 2 de pierna y 2 de tren superior con glúteo.
   g4a: { nombre: 'Pierna · cuádriceps', slots: [g('sentadilla', 'cuadriceps', C, SENT, 4, [6, 10], 2, 150, [12, 20]), g('sentadilla', 'cuadriceps', C, ['prensa_piernas', 'prensa_horizontal_ej', 'sentadilla_goblet'], 3, [10, 15], 2, 120, [12, 20]), g('aislamiento', 'cuadriceps', A, ['extension_cuadriceps_ej'], 3, [10, 15], 1, 90, [15, 25]), g('aislamiento', 'femoral', A, CURL, 3, [10, 15], 1, 90, [8, 15]), g('aislamiento', 'abductor', A, ABD, 2, [15, 20], 1, 60, [20, 30])] },
   g4b: { nombre: 'Tren superior y glúteo A', slots: [g('bisagra', 'gluteo', C, HT, 4, [8, 12], 1, 120, [12, 20]), g('empuje_horizontal', 'pecho', C, [], 3, [8, 12], 2, 90), g('jalon_horizontal', 'espalda', C, [], 3, [8, 12], 2, 90), g('empuje_vertical', 'hombro', C, [], 2, [8, 12], 2, 90), g('aislamiento', 'hombro', A, [], 2, [12, 20], 1, 60), g('aislamiento', 'abductor', A, ABD, 2, [15, 20], 1, 60, [20, 30])] },
@@ -53,9 +53,9 @@ const DIVISIONES_GLUTEO = {
 const DIVISIONES = {
   2: { nombre: 'Cuerpo completo, 2 días', dias: ['completoA', 'completoB'], semana: [0, 3] },
   3: { nombre: 'Cuerpo completo, 3 días', dias: ['completoA', 'completoB', 'completoC'], semana: [0, 2, 4] },
-  4: { nombre: 'Torso / pierna, 4 días', dias: ['torsoA', 'piernaA', 'torsoB', 'piernaB'], semana: [0, 1, 3, 4] },
-  5: { nombre: 'Torso / pierna + empuje / jalón / pierna, 5 días', dias: ['torsoA', 'piernaA', 'empuje', 'jalon', 'piernaB'], semana: [0, 1, 3, 4, 5] },
-  6: { nombre: 'Empuje / jalón / pierna, 6 días', dias: ['empuje', 'jalon', 'piernaA', 'empuje', 'jalon', 'piernaB'], semana: [0, 1, 2, 3, 4, 5] },
+  4: { nombre: 'Arriba y pierna, 4 días', dias: ['torsoA', 'piernaA', 'torsoB', 'piernaB'], semana: [0, 1, 3, 4] },
+  5: { nombre: 'Por músculos, 5 días', dias: ['torsoA', 'piernaA', 'empuje', 'jalon', 'piernaB'], semana: [0, 1, 3, 4, 5] },
+  6: { nombre: 'Por músculos, 6 días', dias: ['empuje', 'jalon', 'piernaA', 'empuje', 'jalon', 'piernaB'], semana: [0, 1, 2, 3, 4, 5] },
 };
 export const DIAS_SEMANA = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
 
@@ -85,10 +85,15 @@ export function disponible(ej, perfil) {
   return true;
 }
 
+// Se aguantan por tiempo o distancia: la rutina cuenta repeticiones, así que no los pone sola (están en la guía).
+const POR_TIEMPO = /^(plancha|plancha_lateral|sentadilla_pared|paseo_granjero)$/;
+// Versiones fáciles para quien empieza: con más nivel sólo salen si no hay otra.
+const FACILES = ['lagartija_rodillas', 'sentadilla_caja'];
+
 const MAQUINA = ['selectorizada', 'poleas', 'discos'];
 
 function candidatos(lib, slot, perfil, catEquipo = {}) {
-  const ok = lib.filter((e) => disponible(e, perfil) && !/isom[eé]tric|plancha lateral/i.test(e.nombre));
+  const ok = lib.filter((e) => disponible(e, perfil) && !POR_TIEMPO.test(e.id));
   // Huecos con ejercicios preferidos (rutina de glúteo): primero los de la lista que se puedan hacer, en su orden.
   if (slot.pref && slot.pref.length) {
     const pref = slot.pref.map((id) => ok.find((e) => e.id === id)).filter(Boolean);
@@ -107,10 +112,14 @@ function candidatos(lib, slot, perfil, catEquipo = {}) {
   const puntos = (e) =>
     (Boolean(e.compuesto) === esComp ? 0 : 4) +
     (perfil.nivel === 'principiante' ? nivelNum(e.nivel) * 2 : Math.abs(nivelNum(e.nivel) - Math.min(1, nivelNum(perfil.nivel)))) +
+    // La asistida se entiende al revés (más placas, más fácil): primero algo directo, como el jalón al pecho.
+    (esAsistido(e) ? 1.5 : 0) +
     (perfil.lugar && e.lugar && e.lugar[0] === perfil.lugar ? 0 : 0.5) +
     // En el gimnasio los aislados van mejor en máquina o polea: más estables y fáciles de progresar.
     (perfil.lugar === 'gimnasio' && !esComp && !enMaquina(e) ? 1 : 0);
-  return c.map((e, i) => ({ e, p: puntos(e), i })).sort((a, b) => a.p - b.p || a.i - b.i).map((x) => x.e);
+  const orden = c.map((e, i) => ({ e, p: puntos(e), i })).sort((a, b) => a.p - b.p || a.i - b.i).map((x) => x.e);
+  const sinFaciles = orden.filter((e) => perfil.nivel === 'principiante' || !FACILES.includes(e.id));
+  return sinFaciles.length ? sinFaciles : orden;
 }
 
 function minutosDe(dia) {
@@ -169,6 +178,8 @@ export function generarRutina(perfil, lib, equipo = []) {
       const esComp = slot.tipo === C;
       let p = esComp ? pres.compuesto : pres.aislamiento;
       if (perfil.objetivo === 'fuerza' && esComp && compuestos >= 2) p = { reps: [6, 10], rir: 2, descanso: 120 };
+      // Series de 3 a 6 sólo donde se puede cargar pesado; con tu cuerpo o en aislados, las repeticiones normales.
+      if (perfil.objetivo === 'fuerza' && esComp && (!ej.compuesto || !(ej.equipo || []).length)) p = PRESCRIPCION.musculo[ej.compuesto ? 'compuesto' : 'aislamiento'];
       if (esComp) compuestos += 1;
       const meta = vol[1] * (INDIRECTO[slot.musculo] || 1);
       let series = Math.max(minSerie(esComp), Math.min(maxSeries, Math.round(meta / veces[slot.musculo])));
@@ -184,6 +195,14 @@ export function generarRutina(perfil, lib, equipo = []) {
       if (perfil.objetivo === 'fuerza' && esComp && compuestos <= 2) series = Math.max(3, series);
       ejercicios.push({ id: ej.id, slot, series, reps: [...p.reps], rir: p.rir + extraRir, descanso: p.descanso });
     });
+    // En casa y con una molestia pueden quedar muy pocos: el día se completa con abdomen.
+    while (ejercicios.length < 4) {
+      const slot = { patron: 'core', musculo: 'abdomen', tipo: A };
+      const ej = candidatos(lib, slot, perfil, catEquipo).find((e) => e.musculo === 'abdomen' && !enDia.has(e.id));
+      if (!ej) break;
+      enDia.add(ej.id);
+      ejercicios.push({ id: ej.id, slot, series: minSerie(false), reps: [...pres.aislamiento.reps], rir: pres.aislamiento.rir + extraRir, descanso: pres.aislamiento.descanso });
+    }
     const dia = { clave, nombre: plantilla.nombre, diaSemana: division.semana[idx], ejercicios };
 
     // Pocos ejercicios bien hechos rinden más que muchos con 2 series: tope de ejercicios según el tiempo.
@@ -252,7 +271,7 @@ export function generarRutina(perfil, lib, equipo = []) {
   if (gluteo) notas.push('Baja profundo en la sentadilla y aprieta arriba en el hip thrust: la sentadilla completa hizo crecer más el glúteo que la media (Kubo 2019). Mide tu cadera y toma fotos cada 4 semanas; la báscula sola no cuenta la historia.');
   if (perfil.nivel === 'principiante') notas.push('Empieza con pesos que domines. Las primeras semanas el avance viene de aprender el movimiento.');
   if ((perfil.molestias || []).length) notas.push('Quitamos ejercicios que suelen molestar en las zonas que marcaste. Si algo duele (dolor agudo, no cansancio), detente y cámbialo.');
-  if (perfil.edad >= 60) notas.push('A tu edad las pesas son de lo mejor que puedes hacer. Sube poco a poco y cuida el equilibrio.');
+  if (perfil.edad >= 60) notas.push('Sube de peso poco a poco y ten de dónde agarrarte en los ejercicios de equilibrio.');
 
   // Series semanales reales por músculo, para mostrar el porqué.
   const volumen = {};
@@ -309,20 +328,50 @@ export function variantesSinEquipo(ej, lib, perfil) {
     .slice(0, 6);
 }
 
+// Nombre vigente de un día o división: las rutinas guardadas antes traen el nombre viejo.
+export const nombreDia = (dia) => (DIAS[dia.clave] || GLUTEO[dia.clave] || dia).nombre;
+
 // ---------- Progresión ----------
+// Cómo se escribe un peso en los textos; la app lo cambia a libras si así lo eliges.
+export const formato = { peso: (kg) => `${kg} kg` };
+const P = (kg) => formato.peso(kg);
 export const e1rm = (kg, reps) => (reps <= 1 ? kg : kg * (1 + reps / 30)); // Epley; fiable hasta ~10 reps
 
 const redondear = (kg, salto) => Math.max(salto, Math.round(kg / salto) * salto);
 
 // historial: sesiones previas de ese ejercicio, de la más vieja a la más nueva: [{fecha, series:[{kg, reps, rir}]}]
-export function sugerir(historial, plan, salto = 2.5, nivel = 'intermedio') {
+// En la máquina asistida las placas son ayuda: avanzar es quitar kilos, no subirlos.
+export const esAsistido = (ej) => (ej?.equipo || []).includes('asistida_dominadas_fondos');
+
+function sugerirAsistido(ult, prev, plan, salto) {
+  const [min, max] = plan.reps;
+  const kg = Math.min(...ult.series.map((x) => x.kg));
+  const top = ult.series.filter((x) => x.kg === kg);
+  const bajo = (ses) => ses && ses.series.some((x) => x.reps < min);
+  if (kg === 0) return { kg, reps: min, tipo: 'mantener', texto: 'Ya la haces sin ayuda. Puedes cambiarla por dominadas normales.' };
+  if (top.length >= Math.min(plan.series, 2) && top.every((x) => x.reps >= max)) {
+    const nuevo = kg > salto ? redondear(kg - salto, salto) : 0;
+    return { kg: nuevo, reps: min, tipo: 'subir', texto: `Completaste ${max} en todas: ${nuevo ? `baja la ayuda a ${P(nuevo)}` : 'inténtalo sin ayuda'} y busca ${min}–${max}.` };
+  }
+  if (bajo(ult) && bajo(prev)) {
+    const nuevo = redondear(kg + salto, salto);
+    return { kg: nuevo, reps: max - 1, tipo: 'bajar', texto: `Dos sesiones sin llegar a ${min}: pon ${P(nuevo)} de ayuda y reconstruye con buena técnica.` };
+  }
+  return { kg, reps: Math.min(max, Math.min(...top.map((x) => x.reps)) + 1), tipo: 'mantener', texto: `Misma ayuda (${P(kg)}). Meta: una repetición más por serie, hasta ${max}.` };
+}
+
+export function sugerir(historial, plan, salto = 2.5, nivel = 'intermedio', asistido = false) {
   const [min, max] = plan.reps;
   const ult = historial[historial.length - 1];
+  if (asistido && (!ult || !ult.series.length)) {
+    return { kg: null, reps: min, tipo: 'prueba', texto: `Primera vez: aquí los kilos son ayuda (más placas, más fácil). Pon la ayuda con la que hagas ${max} y sientas que podrías hacer ${plan.rir} más.` };
+  }
+  if (asistido) return sugerirAsistido(ult, historial[historial.length - 2], plan, salto);
   if (!ult || !ult.series.length) {
     // Entrenamiento.md, tema 5: no hay ensayo sobre el peso inicial; se busca con series de prueba (propuesta con apoyo de ACSM 2009 y Helms 2016).
     const texto = nivel === 'principiante'
       ? `Primera vez: empieza ligero, casi sin peso, y cuida la técnica. Si haces ${max} y te sobran más de 4, la app te dice cuánto subir en la siguiente serie.`
-      : `Primera vez: usa un peso con el que hagas ${max} guardándote ${plan.rir}. Anota lo que hiciste y la app ajusta la siguiente serie.`;
+      : `Primera vez: usa un peso con el que hagas ${max} y sientas que podrías hacer ${plan.rir} más. Anota lo que hiciste y la app ajusta la siguiente serie.`;
     return { kg: null, reps: min, tipo: 'prueba', texto };
   }
   const kg = Math.max(...ult.series.map((x) => x.kg));
@@ -330,32 +379,40 @@ export function sugerir(historial, plan, salto = 2.5, nivel = 'intermedio') {
   const todasTope = top.length >= Math.min(plan.series, 2) && top.every((x) => x.reps >= max);
   const bajo = (ses) => ses && ses.series.some((x) => x.reps < min);
   const prev = historial[historial.length - 2];
+  if (todasTope && kg === 0) return { kg, reps: max, tipo: 'mantener', texto: `Completaste ${max} en todas sin peso extra: pasa a la variante más difícil de su ficha o agrega peso.` };
   if (todasTope) {
     const nuevo = redondear(Math.max(kg + salto, kg * (1 + PROGRESION.subirPct[0])), salto);
-    return { kg: nuevo, reps: min, tipo: 'subir', texto: `Completaste ${max} en todas: sube a ${nuevo} kg y busca ${min}–${max}.` };
+    return { kg: nuevo, reps: min, tipo: 'subir', texto: `Completaste ${max} en todas: sube a ${P(nuevo)} y busca ${min}–${max}.` };
   }
   if (bajo(ult) && bajo(prev) && kg > salto) {
-    const nuevo = redondear(kg * (1 - PROGRESION.bajarPct), salto);
-    return { kg: nuevo, reps: max - 1, tipo: 'bajar', texto: `Dos sesiones sin llegar a ${min}: baja a ${nuevo} kg y reconstruye con buena técnica.` };
+    const nuevo = Math.min(redondear(kg * (1 - PROGRESION.bajarPct), salto), kg - salto);
+    return { kg: nuevo, reps: max - 1, tipo: 'bajar', texto: `Dos sesiones sin llegar a ${min}: baja a ${P(nuevo)} y reconstruye con buena técnica.` };
   }
   const mejor = Math.min(...top.map((x) => x.reps));
-  return { kg, reps: Math.min(max, mejor + 1), tipo: 'mantener', texto: `Mismo peso (${kg} kg). Meta: una repetición más por serie, hasta ${max}.` };
+  return { kg, reps: Math.min(max, mejor + 1), tipo: 'mantener', texto: `${kg ? `Mismo peso (${P(kg)})` : 'Sin peso extra'}. Meta: una repetición más por serie, hasta ${max}.` };
 }
 
 // Ajuste dentro de la sesión: con la serie que acabas de hacer, qué peso usar en la siguiente.
 // Usa Epley (fiable hasta ~10–12 reps) para pasar de las reps hechas a las de la meta. Regla de la nota: si sobran más de 4, subir.
-export function siguienteSerie(kg, reps, plan, salto = 2.5) {
+export function siguienteSerie(kg, reps, plan, salto = 2.5, asistido = false) {
   const [min, max] = plan.reps;
   if (!(kg > 0) || !(reps > 0)) return null;
-  if (reps >= min && reps <= max) return { tipo: 'igual', kg, texto: `Bien: sigue con ${kg} kg.` };
+  if (asistido) {
+    if (reps >= min && reps <= max) return { tipo: 'igual', kg, texto: `Bien: sigue con ${P(kg)} de ayuda.` };
+    const con = Math.max(0, kg + (reps > max ? -salto : salto));
+    return reps > max
+      ? { tipo: 'subir', kg: con, texto: `Hiciste ${reps}, más de ${max}: ${con ? `baja la ayuda a ${P(con)}` : 'quita la ayuda'} en la siguiente.` }
+      : { tipo: 'bajar', kg: con, texto: `Hiciste ${reps}, menos de ${min}: pon ${P(con)} de ayuda en la siguiente.` };
+  }
+  if (reps >= min && reps <= max) return { tipo: 'igual', kg, texto: `Bien: sigue con ${P(kg)}.` };
   const meta = Math.round((min + max) / 2);
   const est = e1rm(kg, Math.min(reps, 15)) / (1 + (meta + (plan.rir || 2)) / 30);
   let nuevo = redondear(est, salto);
   if (reps > max && nuevo <= kg) nuevo = kg + salto;
   if (reps < min && nuevo >= kg) nuevo = Math.max(0, kg - salto);
   return reps > max
-    ? { tipo: 'subir', kg: nuevo, texto: `Hiciste ${reps}, más de ${max}: sube a ${nuevo} kg en la siguiente.` }
-    : { tipo: 'bajar', kg: nuevo, texto: `Hiciste ${reps}, menos de ${min}: baja a ${nuevo} kg en la siguiente.` };
+    ? { tipo: 'subir', kg: nuevo, texto: `Hiciste ${reps}, más de ${max}: sube a ${P(nuevo)} en la siguiente.` }
+    : { tipo: 'bajar', kg: nuevo, texto: `Hiciste ${reps}, menos de ${min}: baja a ${P(nuevo)} en la siguiente.` };
 }
 
 export function mejorMarca(historial) {

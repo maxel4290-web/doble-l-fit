@@ -4,6 +4,7 @@ import { leerFoto } from './ui.js';
 let activa = null;
 export async function iaActiva() {
   if (activa !== null) return activa;
+  if (/\.github\.io$/.test(location.hostname)) return (activa = false); // página fija: no hay servidor que lea fotos
   try {
     const r = await fetch('api/ia/estado');
     activa = r.ok ? Boolean((await r.json()).activa) : false;

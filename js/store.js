@@ -15,12 +15,18 @@ const VACIO = {
   fuera: null, // { fecha, tipo, kcal, prot }: comida de hoy fuera de casa
 };
 
+// Versiones viejas guardaban «ninguna» dentro de las listas: hoy una lista vacía ya dice eso.
+function alDia(e) {
+  Object.entries(e.perfil || {}).forEach(([k, v]) => { if (Array.isArray(v)) e.perfil[k] = v.filter((x) => x !== 'ninguna'); });
+  return e;
+}
+
 let estado = cargar();
 
 function cargar() {
   try {
     const crudo = localStorage.getItem(CLAVE);
-    return crudo ? { ...structuredClone(VACIO), ...JSON.parse(crudo) } : structuredClone(VACIO);
+    return crudo ? alDia({ ...structuredClone(VACIO), ...JSON.parse(crudo) }) : structuredClone(VACIO);
   } catch {
     return structuredClone(VACIO);
   }
@@ -52,12 +58,12 @@ export function exportar() {
 export function importar(texto) {
   const datos = JSON.parse(texto);
   if (!datos || typeof datos !== 'object' || !('perfil' in datos)) throw new Error('El archivo no es un respaldo de la app.');
-  estado = { ...structuredClone(VACIO), ...datos };
+  estado = alDia({ ...structuredClone(VACIO), ...datos });
+  estado.fotos = []; // las imágenes no viajan en el respaldo
   guardar();
 }
 
-export const hoy = () => {
-  const d = new Date();
+export const hoy = (d = new Date()) => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 

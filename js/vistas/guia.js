@@ -1,9 +1,12 @@
 // Guía: busca máquinas y ejercicios, fichas de cada uno y lectura de máquina por foto.
-import { esc, en, ICONO, demo, hoja, cerrarHoja, aviso, fecha, num, sinAcentos, NOMBRE_MUSCULO, NOMBRE_CATEGORIA } from '../ui.js';
+import { esc, en, ICONO, demo, hoja, cerrarHoja, aviso, fecha, sinAcentos, NOMBRE_MUSCULO, NOMBRE_CATEGORIA, AVISO_IA } from '../ui.js';
 import { historialDe } from '../store.js';
-import { mejorMarca, sustitutosDe } from '../motor-rutina.js';
+import { sustitutosDe } from '../motor-rutina.js';
+import { avanceDe } from '../plan.js';
 import { NIVELES } from '../reglas.js';
 import { pedirFoto, analizarFoto } from '../ia.js';
+import { peso } from '../unidades.js';
+import { fotoDe } from './cuestionario.js';
 
 // La elección del selector se recuerda mientras dura la sesión.
 let modo = 'equipo'; // 'equipo' | 'ejercicio'
@@ -47,9 +50,7 @@ function resultados(ctx) {
   let html = '';
   if (modo === 'equipo') {
     const items = (ctx.datos.equipo || []).filter((m) => (!filtro || m.categoria === filtro) && (!q || coincide(m, q)));
-    html = items.map((m) => `<a href="#/guia/maquina/${esc(m.id)}">
-      <div class="crece"><b>${esc(m.nombre)}</b><small>${esc(NOMBRE_CATEGORIA[m.categoria] || m.categoria || '')}${(m.musculos || []).length ? ` · ${m.musculos.map((x) => esc(NOMBRE_MUSCULO[x] || x)).join(', ')}` : ''}</small></div>
-      <span class="fin">${ICONO.flecha}</span></a>`).join('');
+    if (items.length) return `<div class="eq-rejilla">${items.map((m) => `<a class="eq" href="#/guia/maquina/${esc(m.id)}">${fotoDe(m, ctx.datos) ? `<img src="${fotoDe(m, ctx.datos)}" alt="" loading="lazy">` : ''}<b>${esc(m.nombre)}</b><small>${(m.musculos || []).length ? m.musculos.slice(0, 2).map((x) => esc(NOMBRE_MUSCULO[x] || x)).join(', ') : esc(NOMBRE_CATEGORIA[m.categoria] || '')}</small></a>`).join('')}</div>`;
   } else {
     const items = (ctx.datos.ejercicios || []).filter((ej) => (!filtro || ej.musculo === filtro) && (!q || coincide(ej, q)));
     html = items.map((ej) => `<a href="#/guia/ejercicio/${esc(ej.id)}">
@@ -62,10 +63,11 @@ function resultados(ctx) {
 
 function portada(ctx) {
   return `
-    <div class="tarjeta realce">
+    ${ctx.datos.ia ? '' : '<div><h2 class="titulo">¿Cómo se usa?</h2><p class="sub">Encuentra la máquina en las fotos o escribe su nombre.</p></div>'}
+    <div class="tarjeta realce" ${ctx.datos.ia ? '' : 'hidden'}>
       <h2>Tómale foto a la máquina</h2>
       <p class="nota">Te digo cuál es, cómo ajustarla y con qué cambiarla si está ocupada.</p>
-      <button class="btn" data-foto>${ICONO.camara} Tomar foto</button>
+      <button class="btn" data-foto>${ICONO.camara} Tomar foto</button>${AVISO_IA}
     </div>
     <div class="chips">
       <button class="chip" data-modo="equipo" aria-pressed="${modo === 'equipo'}">Máquinas y equipo</button>
@@ -121,12 +123,12 @@ function maquina(ctx, id) {
     }).join('')}</div>` : '<p class="nota">No tengo un sustituto anotado para esta.</p>'}
     ${ejercicios.length ? `<p class="sec">Ejercicios en este equipo</p><div class="lista">${ejercicios.map((ej) => `<a href="#/guia/ejercicio/${esc(ej.id)}">${demo(ej, 'mini')}<div class="crece"><b>${esc(ej.nombre)}</b><small>${esc(NOMBRE_MUSCULO[ej.musculo] || ej.musculo)}</small></div><span class="fin">${ICONO.flecha}</span></a>`).join('')}</div>` : ''}
     <p class="nota">Primera vez en esta máquina: empieza con poco peso, haz 10 repeticiones lentas y sube hasta que te cueste terminar con buena técnica.</p>
-    ${m.fuente ? `<p class="nota" style="font-size:12px">Fuente: ${esc(m.fuente)}</p>` : ''}`;
+    ${m.fuente ? `<details class="nota"><summary>De dónde sale esto</summary><p>${esc(m.fuente)}</p></details>` : ''}`;
 }
 
 // ---------- Ficha de ejercicio ----------
 function textoSerie(s) {
-  return `${num(s.kg, Number.isInteger(s.kg) ? 0 : 1)} kg × ${s.reps}`;
+  return `${peso(s.kg)} × ${s.reps}`;
 }
 
 function ejercicio(ctx, id) {
@@ -135,7 +137,7 @@ function ejercicio(ctx, id) {
   const historial = historialDe(id);
   const sustitutos = sustitutosDe(ej, ctx.datos.ejercicios || [], ctx.estado.perfil || {});
   const equipos = (ej.equipo || []).map((eid) => ctx.datos.porId.equipo[eid]).filter(Boolean);
-  const marca = historial.length ? mejorMarca(historial) : 0;
+  const marca = historial.length ? avanceDe(ej, historial) : null;
   return `
     ${demo(ej)}
     <h2 class="titulo">${esc(ej.nombre)}</h2>
@@ -143,7 +145,6 @@ function ejercicio(ctx, id) {
       <span class="etq acento">${esc(NOMBRE_MUSCULO[ej.musculo] || ej.musculo)}</span>
       ${(ej.secundarios || []).map((x) => `<span class="etq">${esc(NOMBRE_MUSCULO[x] || x)}</span>`).join('')}
       ${ej.nivel ? `<span class="etq">${esc(NIVELES[ej.nivel]?.nombre || ej.nivel)}</span>` : ''}
-      <span class="etq">${ej.compuesto ? 'Compuesto' : 'Aislado'}</span>
     </div>
     ${(ej.tecnica || []).length ? `<p class="sec">Técnica</p><ol class="pasos">${ej.tecnica.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
     ${finaDe(ctx.datos.fina?.[ej.id])}
@@ -156,7 +157,7 @@ function ejercicio(ctx, id) {
     ${sustitutos.length ? `<div class="lista">${sustitutos.map((s) => `<a href="#/guia/ejercicio/${esc(s.id)}">${demo(s, 'mini')}<div class="crece"><b>${esc(s.nombre)}</b><small>${esc(NOMBRE_MUSCULO[s.musculo] || s.musculo)}</small></div><span class="fin">${ICONO.flecha}</span></a>`).join('')}</div>` : '<p class="nota">No hay otra opción disponible con tu equipo y nivel.</p>'}
     ${equipos.length ? `<p class="sec">Equipo</p><div class="lista">${equipos.map((m) => `<a href="#/guia/maquina/${esc(m.id)}"><div class="crece"><b>${esc(m.nombre)}</b><small>${esc(NOMBRE_CATEGORIA[m.categoria] || m.categoria || '')}</small></div><span class="fin">${ICONO.flecha}</span></a>`).join('')}</div>` : ''}
     ${historial.length ? `<div class="tarjeta"><h3>Tu historial</h3>
-      <div class="dato"><span>1RM estimado</span><b>${num(marca, 1)}<i> kg</i></b></div>
+      <div class="dato"><span>${marca.etiqueta}</span><b>${marca.valor}</b></div>
       <div class="lista">${historial.slice(-3).reverse().map((h) => `<div><div class="crece"><b>${fecha(h.fecha)}</b><small>${h.series.map(textoSerie).join(' · ')}</small></div></div>`).join('')}</div>
     </div>` : ''}`;
 }
