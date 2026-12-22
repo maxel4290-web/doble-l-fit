@@ -62,11 +62,28 @@ export function hoja(titulo, html) {
     <div class="hoja-cuerpo">${html}</div></div>`;
   fondo.addEventListener('click', (e) => { if (e.target === fondo || e.target.closest('[data-cerrar]')) cerrarHoja(); });
   document.body.append(fondo);
+  seguirTeclado(fondo);
   requestAnimationFrame(() => fondo.classList.add('ver'));
   return $('.hoja-cuerpo', fondo);
 }
 export function cerrarHoja() {
-  $$('.hoja-fondo').forEach((f) => f.remove());
+  $$('.hoja-fondo').forEach((f) => { f.quitarTeclado?.(); f.remove(); });
+}
+// En iPhone el teclado tapa lo que está pegado abajo: la hoja se acomoda al área que sí se ve.
+function seguirTeclado(fondo) {
+  const vv = window.visualViewport;
+  if (!vv) return;
+  const ajusta = () => {
+    const tapado = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    fondo.style.top = `${vv.offsetTop}px`;
+    fondo.style.height = `${vv.height}px`;
+    fondo.style.bottom = 'auto';
+    fondo.classList.toggle('teclado', tapado > 80);
+  };
+  ajusta();
+  vv.addEventListener('resize', ajusta);
+  vv.addEventListener('scroll', ajusta);
+  fondo.quitarTeclado = () => { vv.removeEventListener('resize', ajusta); vv.removeEventListener('scroll', ajusta); };
 }
 
 // Imagen de demostración del ejercicio (2D, hecha en Flow). Si aún no existe, queda un recuadro con el nombre.

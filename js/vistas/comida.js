@@ -36,8 +36,12 @@ function quePedir(ctx, d, tipo) {
   }
   if (!lug) return '';
   const ops = lug.opciones.filter(([, n]) => platoPermitido(n, p)).slice(0, 10);
-  return `<ol class="rank">${ops.map(([nivel, n, nota], i) => { const [c, t] = TIER[nivel]; return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(n)}</b>${nota ? `<small>${esc(nota)}</small>` : ''}<span class="etq ${c}">${t}</span></div></li>`; }).join('')}</ol>
-    <p class="nota">Aquí no hay calorías oficiales: el orden va por cómo se prepara (asado o a la plancha antes que frito, empanizado o con queso).</p>`;
+  const frac = d ? (REPARTO[d.comidas] || REPARTO[4]).find(([t]) => t === tipo)?.[1] || 0.3 : 0;
+  const meta = d ? d.kcal * frac : 0;
+  const cuanto = (s) => cuantoPedir(s, meta, lug.opciones);
+  return `${d ? `<p class="nota num-k">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta)} kcal</b>: con eso te digo cuánto pedir.</p>` : ''}
+    <ol class="rank">${ops.map(([nivel, n, nota, s], i) => { const [c, t] = TIER[nivel]; return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(n)}</b>${nota ? `<small>${esc(nota)}</small>` : ''}${s ? cuanto(s) : ''}<span class="etq ${c}">${t}</span></div></li>`; }).join('')}</ol>
+    <p class="nota">Aquí no hay calorías oficiales: el orden va por cómo se prepara (asado o a la plancha antes que frito, empanizado o con queso). Las cantidades son aproximadas, con la guía de alimentos de la Secretaría de Salud.</p>`;
 }
 
 // Comida de hoy fuera de casa (si la hay).
@@ -239,6 +243,27 @@ function pintarMenu(ctx) {
     ${menu.comidas.map((c, i) => pintarComida(c, ctx.estado.verMenu, `<button class="btn sec fino" data-comer="${i}">Anotar que lo comí</button>`)).join('')}
     <button class="btn sec" data-a="otra">Dame otra combinación</button>
     <p class="nota">Los gramos son del alimento como está en la lista (crudo o cocido). Guísalo como quieras: plancha, hervido, al horno; si usas aceite, cuéntalo.</p>`;
+}
+
+// Cuánto pedir de una opción. meta = kcal de esa comida (0 si aún no hay plan de comida).
+// Con antecedente de trastorno alimentario se ocultan las cuentas (clase num-k) y queda sólo la medida.
+function cuantoPedir(s, meta, opciones) {
+  // k puede ser un rango [pieza chica, pieza bien servida]: entonces sale «de 5 a 7».
+  const ks = (x) => [].concat(x.k);
+  const cuantos = (k, x) => Math.max(1, Math.min(x.tope || 8, Math.floor(meta / k)));
+  const piezas = (a, b, u) => (a === b ? `${a} ${u[a === 1 ? 0 : 1]}` : `De ${a} a ${b} ${u[1]} (${a} si vienen bien servidos)`);
+  let cuenta = '';
+  if (s.u && meta) {
+    const k = ks(s);
+    cuenta = piezas(cuantos(k[k.length - 1], s), cuantos(k[0], s), s.u);
+  } else if (s.u) { const k = ks(s); cuenta = k.length > 1 ? `Cada ${s.u[0]}: unas ${num(k[0])} kcal chico y ${num(k[1])} bien servido` : `Cada ${s.u[0]}: unas ${num(k[0])} kcal`; }
+  else if (s.mitad != null && meta) {
+    const ref = opciones[s.mitad][3], k = ks(ref);
+    const n = Math.max(1, Math.floor(cuantos(k[k.length - 1], ref) / 2));
+    cuenta = `${n} ${ref.u[n === 1 ? 0 : 1]} como máximo`;
+  } else if (s.k && meta) cuenta = `Unas ${num(s.k)} kcal${s.k > meta * 1.15 ? ': te pasa, deja una parte' : ''}`;
+  else if (s.k) cuenta = `Unas ${num(s.k)} kcal`;
+  return `<span class="cuanto"><span class="num-k">${cuenta ? `<b>${esc(cuenta)}.</b> ` : ''}</span>${esc(s.d)}</span>`;
 }
 
 // ---------- Comer fuera ----------
