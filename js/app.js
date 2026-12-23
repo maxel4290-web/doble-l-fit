@@ -1,10 +1,10 @@
 // Arranque, datos y rutas.
 import * as store from './store.js';
-import { $, en, esc, ICONO, cerrarHoja, hoja, aviso, GLOSARIO, SIN_FOTO } from './ui.js';
+import { $, en, esc, ICONO, cerrarHoja, hoja, aviso, GLOSARIO, SIN_FOTO, ponerPuntos } from './ui.js';
 import { iaActiva } from './ia.js';
 import { ejercicioDe, cuidar, acabarDescanso } from './plan.js';
 import { sonar } from './sensores.js';
-import { formato } from './motor-rutina.js';
+import { formato, generarRutina } from './motor-rutina.js';
 import { peso } from './unidades.js';
 
 const VISTAS = {
@@ -17,6 +17,9 @@ const VISTAS = {
   progreso: () => import('./vistas/progreso.js'),
   perfil: () => import('./vistas/perfil.js'),
   tratamiento: () => import('./vistas/tratamiento.js'),
+  editar: () => import('./vistas/editar.js'),
+  primer: () => import('./vistas/primer-dia.js'),
+  privacidad: () => import('./vistas/privacidad.js'),
   listo: () => import('./vistas/listo.js'),
   logro: () => import('./vistas/logro.js'),
 };
@@ -41,6 +44,8 @@ async function cargarDatos() {
   const alimentos = [...alimentosBase, ...((precios && precios.productos) || []).filter((x) => x.por100 && x.por100.kcal).map((x) => ({ estado: 'listo', alias: [], ...x }))];
   Object.assign(datos, { ejercicios, equipo, alimentos, fuera, lugares: lugares?.lugares || [], precios, suplementos });
   // Guía fina de técnica (ajustes, agarre, recorrido), por partes. Si falta una parte, la ficha sale sin ella.
+  const mov = await cargar('movimiento');
+  ponerPuntos(Array.isArray(mov) ? {} : mov);
   const partes = await Promise.all(['empuje', 'jalon', 'pierna', 'core-cardio'].map((n) => cargar(`tecnica/${n}`)));
   datos.fina = Object.assign({}, ...partes.filter((x) => x && !Array.isArray(x)));
   datos.porId = {
@@ -75,7 +80,7 @@ async function navegar() {
   let [nombre, ...params] = partes;
   const estado = store.get();
   if (nombre === 'con') { [invitado] = params; nombre = estado.perfil ? 'hoy' : 'cuestionario'; params = []; }
-  if (!estado.perfil && nombre !== 'cuestionario') { nombre = 'cuestionario'; params = []; }
+  if (!estado.perfil && !['cuestionario', 'privacidad'].includes(nombre)) { nombre = 'cuestionario'; params = []; }
   if (!VISTAS[nombre]) nombre = estado.perfil ? 'hoy' : 'cuestionario';
 
   const vista = (await VISTAS[nombre]()).default;
@@ -124,11 +129,46 @@ setInterval(() => {
   document.body.classList.remove('descansando');
   if (queda > -60) { sonar('fin'); aviso('Terminó tu descanso'); }
 }, 500);
+// Visor de movimiento y pestañas de la ficha: funcionan igual en la guía y en la hoja del entrenamiento.
+en(document.body, 'click', '[data-fase-ver]', (e, b) => {
+  b.closest('.visor').dataset.fase = b.dataset.faseVer;
+  b.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+});
+en(document.body, 'click', '[data-pest]', (e, b) => {
+  const caja = b.closest('.pestanas');
+  caja.querySelectorAll('[data-pest]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+  caja.querySelectorAll('[data-panel-de]').forEach((x) => { x.hidden = x.dataset.panelDe !== b.dataset.pest; });
+});
 // Cualquier «?» explica su palabra en una hoja.
 en(document.body, 'click', '[data-ayuda]', (e, b) => { const [titulo, texto] = GLOSARIO[b.dataset.ayuda]; hoja(titulo, `<p class="sub">${texto}</p><button class="btn sec" data-cerrar>Entendido</button>`); });
 
+// Si el teléfono se queda sin espacio, se dice y se queda a la vista hasta que se pueda guardar.
+window.addEventListener('espacio', (e) => {
+  let caja = $('#sin-espacio');
+  if (e.detail) { caja?.remove(); return; }
+  if (caja) return;
+  caja = document.createElement('div');
+  caja.id = 'sin-espacio';
+  caja.setAttribute('role', 'alert');
+  caja.innerHTML = '<b>Tu teléfono no tiene espacio y no pudimos guardar lo último.</b> No cierres la app: libera espacio o guarda una copia. <a href="#/perfil">Respaldar mis datos</a>';
+  document.body.append(caja);
+});
+
+const sinDatos = () => {
+  $('#vista').innerHTML = '<div class="tarjeta realce"><h2>No pude cargar los ejercicios</h2><p class="nota">Revisa tu internet y vuelve a intentar. Sólo hace falta la primera vez: después funciona sin conexión. Lo que ya anotaste está a salvo.</p><button class="btn" data-a="reintentar">Reintentar</button></div>';
+  en($('#vista'), 'click', '[data-a="reintentar"]', () => location.reload());
+};
+// Un respaldo viejo o dañado puede llegar sin rutina: se arma otra con las respuestas guardadas.
+function asegurarRutina() {
+  const e = store.get();
+  if (!e.perfil || (e.rutina && e.rutina.dias.some((d) => d.ejercicios.length || d.mio))) return;
+  store.guardar((s) => { s.rutina = generarRutina(s.perfil, datos.ejercicios, datos.equipo); s.cambios = {}; s.enCurso = null; });
+}
+
 (async () => {
   await Promise.all([cargarDatos(), iaActiva().then((si) => { datos.ia = si; })]);
+  if (!datos.ejercicios.length || !datos.alimentos.length) { window.removeEventListener('hashchange', navegar); sinDatos(); return; }
+  asegurarRutina();
   await navegar().catch((e) => setTimeout(() => { throw e; })); // aunque falle una pantalla, sigue y puede actualizarse
   if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
   navigator.serviceWorker.register('sw.js').catch(() => {});

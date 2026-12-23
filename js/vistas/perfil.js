@@ -1,10 +1,13 @@
 // Tu perfil: resumen de tus respuestas, respaldo de datos y la evidencia detrás del plan.
 import { esc, en, ICONO, hoja, cerrarHoja, aviso, num, fecha } from '../ui.js';
-import { exportar, importar, borrarTodo, hoy } from '../store.js';
-import { dietaActual, dietaLista, textoDescanso } from '../plan.js';
+import { exportar, borrarTodo, hoy } from '../store.js';
+import { dietaActual, dietaLista, textoDescanso, cuidar } from '../plan.js';
 import { invitar } from './entreno.js';
+import { escucharRespaldo } from './cuestionario.js';
+import { esTiempo } from '../motor-rutina.js';
+import { mostrar, unidad } from '../unidades.js';
 import {
-  APP, OBJETIVOS, NIVELES, AVISOS, VOLUMEN, PRESCRIPCION, PROGRESION, ENERGIA, PROTEINA, CARDIO,
+  APP, OBJETIVOS, NIVELES, AVISOS, VOLUMEN, PRESCRIPCION, PROGRESION, ENERGIA, PROTEINA, CARDIO, GLP1,
 } from '../reglas.js';
 
 const NOMBRE_LUGAR = { gimnasio: 'Gimnasio', casa_mancuernas: 'Casa con mancuernas', sin_equipo: 'Sin equipo' };
@@ -20,7 +23,7 @@ function resumen(p, estado, ia) {
     <div class="lista">
       ${fila('#/cuestionario/entreno', 'Mi entrenamiento', `${esc(p.dias)} días · ${esc(p.minutos)} min · ${esc(NOMBRE_LUGAR[p.lugar] || '')}`)}
       ${p.lugar === 'gimnasio' ? fila('#/cuestionario/equipo', 'Lo que hay en mi gimnasio', Array.isArray(p.equipo) ? `${p.equipo.length} equipos marcados` : 'Todo marcado. Quita lo que no haya') : ''}
-      ${fila('#/cuestionario/comida', 'Mi comida', dietaLista(p) ? `${esc(p.peso)} kg · ${esc(p.estatura)} cm · ${esc(p.comidas)} comidas al día` : 'Contéstalo para armar tu plan de comida')}
+      ${fila('#/cuestionario/comida', 'Mi comida', dietaLista(p) ? `${cuidar(p) ? '' : `${esc(p.peso)} kg · ${esc(p.estatura)} cm · `}${esc(p.comidas)} comidas al día` : 'Contéstalo para armar tu plan de comida')}
     </div>
     <p class="sec">Ajustes</p>
     <div class="lista">
@@ -32,6 +35,7 @@ function resumen(p, estado, ia) {
     <p class="sec">Mis datos</p>
     <div class="lista">
       ${boton('respaldar', 'Respaldar mis datos', estado.respaldo ? `Última copia: ${fecha(estado.respaldo)}` : 'Guarda un archivo con todo tu historial')}
+      ${boton('csv', 'Bajar mi historial para Excel', 'Todas tus series con fecha, peso y repeticiones')}
       ${boton('restaurar', 'Restaurar un respaldo', 'Carga un archivo guardado antes')}
       ${boton('borrar', 'Borrar todo', 'Elimina tus datos de este teléfono')}
     </div>
@@ -40,6 +44,7 @@ function resumen(p, estado, ia) {
     <p class="sec">Más</p>
     <div class="lista">
       ${fila('#/perfil/evidencia', 'La evidencia detrás de tu plan', 'De qué estudios sale cada número')}
+      ${fila('#/privacidad', 'Privacidad y uso', 'Qué se guarda, dónde y para quién es la app')}
       ${fila('#/tratamiento', 'Mi tratamiento', 'Si tomas un medicamento con receta: dosis, síntomas y resumen para tu médico')}
     </div>
     <p class="nota">${esc(AVISOS.medico)}</p>
@@ -54,7 +59,7 @@ function evidencia(ctx) {
   const vol = rutina?.rangoVolumen || VOLUMEN[p.objetivo]?.[p.nivel] || [6, 9, 12];
   const pres = PRESCRIPCION[p.objetivo] || PRESCRIPCION.musculo;
   const extra = p.nivel === 'principiante' ? 1 : 0;
-  const conDieta = dietaLista(p);
+  const conDieta = dietaLista(p) && !cuidar(p); // a quien marcó trastorno alimentario no se le enseñan calorías ni metas de peso
   const dieta = conDieta ? dietaActual(ctx.estado) : { objetivo: p.objetivo };
   const energia = ENERGIA[dieta.objetivo] || ENERGIA.salud;
   const ajuste = typeof energia.ajuste === 'object' ? (energia.ajuste[p.nivel] ?? 0) : energia.ajuste;
@@ -81,9 +86,9 @@ function evidencia(ctx) {
       `Tus calorías salen de la fórmula de <b>Mifflin-St Jeor</b>: calcula lo que tu cuerpo gasta en reposo (${num(dieta.tmb)} kcal) según tu peso, estatura, edad y sexo, se multiplica por tu actividad diaria y por lo que aportan tus entrenamientos, y da un mantenimiento de ~${num(dieta.mantenimiento)} kcal. A eso se le suma el ajuste de tu objetivo (<b>${ajuste === 0 ? 'mantenimiento' : `${ajuste > 0 ? '+' : '−'}${PCT(Math.abs(ajuste))} %`}</b>), con un piso mínimo de seguridad. Tu meta actual: <b>${num(dieta.kcal)} kcal al día</b>.`,
       'Mifflin y cols. 1990 (Am J Clin Nutr); Frankenfield y cols. 2005')}
     ${!conDieta ? '' : bloque('Proteína',
-      `Tu plan marca <b>${num(dieta.prot)} g de proteína al día</b>: ${PCT(PROTEINA[dieta.objetivo])} g por kilo de peso, repartidas en ${dieta.comidas} comidas de ~${num(dieta.protPorComida)} g. Con eso le das al músculo lo que necesita para recuperarse, sobre todo cuando comes con déficit.`,
+      `Tu plan marca <b>${num(dieta.prot)} g de proteína al día</b>: ${p.medicamento === 'glp1' ? GLP1.protGkg : PROTEINA[dieta.objetivo]} g por kilo de peso, repartidas en ${dieta.comidas} comidas de ~${num(dieta.protPorComida)} g. Con eso le das al músculo lo que necesita para recuperarse, sobre todo cuando comes con déficit.`,
       'Morton y cols. 2018 (Br J Sports Med); ISSN 2017')}
-    ${bloque('Pérdida de grasa sin pasarte',
+    ${cuidar(p) ? '' : bloque('Pérdida de grasa sin pasarte',
       `Para bajar grasa el déficit es moderado (<b>~${PCT(Math.abs(ENERGIA.grasa.ajuste))} %</b> bajo tu mantenimiento) y el ritmo buscado es de <b>${PCT(Math.abs(ENERGIA.grasa.ritmoSemanal[1]))}–${PCT(Math.abs(ENERGIA.grasa.ritmoSemanal[0]))} % de tu peso por semana</b>. Bajar más rápido suele costar músculo y es más difícil de sostener.`,
       'Helms y cols. 2014 (JISSN); Murphy y Koehler 2022')}
     ${bloque('Cardio y salud',
@@ -106,39 +111,29 @@ export default {
   montar(el, ctx) {
     en(el, 'click', '[data-a="invitar"]', () => invitar(ctx.estado.perfil));
     en(el, 'click', '[data-poner]', (e, b) => { ctx.guardar({ [b.dataset.poner]: b.dataset.poner === 'sonido' ? b.dataset.valor === 'si' : b.dataset.valor }); b.parentNode.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
-    en(el, 'click', '[data-a="respaldar"]', () => {
-      const blob = new Blob([exportar()], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
+    const bajar = (contenido, tipo, nombre) => {
+      const url = URL.createObjectURL(new Blob([contenido], { type: tipo }));
       const a = document.createElement('a');
       a.href = url;
-      a.download = `doble-l-fit-respaldo-${hoy()}.json`;
+      a.download = nombre;
       document.body.append(a);
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 4000);
+    };
+    en(el, 'click', '[data-a="csv"]', () => {
+      if (!ctx.estado.sesiones.length) return aviso('Todavía no tienes entrenamientos');
+      const c = (v) => { const t = String(v); return `"${/^[=+\-@]/.test(t) ? "'" : ''}${t.replace(/"/g, '""')}"`; };
+      const filas = ctx.estado.sesiones.flatMap((s) => s.ejercicios.flatMap((e) => e.series.map((x, i) => [s.fecha, c(s.nombre), c(ctx.datos.porId.ejercicio[e.id]?.nombre || e.id), i + 1, ...(esTiempo(e.id) ? ['', '', x.reps] : [mostrar(x.kg), x.reps, ''])].join(','))));
+      bajar(`\ufeffFecha,Entrenamiento,Ejercicio,Serie,Peso (${unidad()}),Repeticiones,Segundos\r\n${filas.join('\r\n')}`, 'text/csv;charset=utf-8', `doble-l-fit-historial-${hoy()}.csv`);
+      aviso('Historial guardado en tus archivos');
+    });
+    en(el, 'click', '[data-a="respaldar"]', () => {
+      bajar(exportar(), 'application/json', `doble-l-fit-respaldo-${hoy()}.json`);
       ctx.guardar({ respaldo: hoy() });
       aviso('Copia guardada en tus archivos');
     });
-    en(el, 'click', '[data-a="restaurar"]', () => {
-      const entrada = el.querySelector('[data-archivo]');
-      if (entrada) entrada.click();
-    });
-    en(el, 'change', '[data-archivo]', (e, entrada) => {
-      const archivo = entrada.files && entrada.files[0];
-      if (!archivo) return;
-      const lector = new FileReader();
-      lector.onload = () => {
-        try {
-          importar(String(lector.result));
-          aviso('Respaldo restaurado');
-          location.reload();
-        } catch (error) {
-          aviso(error.message || 'No se pudo leer el respaldo');
-        }
-      };
-      lector.onerror = () => aviso('No se pudo leer el archivo');
-      lector.readAsText(archivo);
-    });
+    escucharRespaldo(el);
     en(el, 'click', '[data-a="borrar"]', () => {
       const c = hoja('Borrar todo', `
         <p class="nota">Se borran de este teléfono tu perfil, tu rutina, tu historial, tus pesos y tu diario. No se puede deshacer.</p>

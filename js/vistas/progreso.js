@@ -1,11 +1,12 @@
 // Tu progreso: calendario, medallas, fuerza por ejercicio, peso, fotos e historial.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, fecha, num, demo, ayuda, leerFoto, NOMBRE_MUSCULO } from '../ui.js';
-import { cuidar, dietaActual, dietaLista, avanceDe } from '../plan.js';
+import { cuidar, dietaActual, dietaLista, avanceDe, anotarPeso } from '../plan.js';
 import { ajusteAdaptativo } from '../motor-dieta.js';
-import { e1rm, esAsistido } from '../motor-rutina.js';
+import { e1rm, esAsistido, esTiempo } from '../motor-rutina.js';
 import { hoy, historialDe, diaSemana } from '../store.js';
 import { peso, mostrar } from '../unidades.js';
-import { medallas, metaSemana } from '../logros.js';
+import { medallas, metaSemana, seriesPorMusculo, ultimasSemanas, resumenMes, mesDe, nombreMes } from '../logros.js';
+import { cuerpo } from '../cuerpo.js';
 import { guardarArchivo, leerArchivo, borrarArchivo } from '../archivos.js';
 import { tiraSemana, tarjetaReto, montarReto } from './hoy.js';
 
@@ -58,17 +59,30 @@ function calendario(estado) {
   const n = Array.from({ length: dias }, (_, i) => iso(i + 1)).filter((f) => hechos.has(f)).length;
   return `<div class="tarjeta" data-cal><div class="entre"><button class="icono" data-mes="1" aria-label="Mes anterior">${ICONO.atras}</button><h3>${esc(d.toLocaleDateString('es-MX', { month: 'long', year: 'numeric' }))}</h3><button class="icono" data-mes="-1" aria-label="Mes siguiente" ${mes ? '' : 'disabled'}>${ICONO.flecha}</button></div>
     <div class="cal"><i>L</i><i>M</i><i>M</i><i>J</i><i>V</i><i>S</i><i>D</i>${'<span class="hueco"></span>'.repeat(diaSemana(d))}${celdas.join('')}</div>
-    <p class="nota centro"><b>${n}</b> ${n === 1 ? 'día entrenado' : 'días entrenados'} este mes</p></div>`;
+    ${cuidar(estado.perfil) ? '' : `<p class="nota centro"><b>${n}</b> ${n === 1 ? 'día entrenado' : 'días entrenados'} este mes</p>`}</div>`;
 }
 
 // Series de los últimos 7 días por músculo.
 function volumen(ctx) {
   const limite = new Date(`${hoy()}T00:00:00`).getTime() - 6 * 864e5;
-  const v = {};
-  ctx.estado.sesiones.filter((s) => new Date(`${s.fecha}T12:00:00`).getTime() >= limite).forEach((s) => s.ejercicios.forEach((e) => { const m = ctx.datos.porId.ejercicio[e.id]?.musculo; if (m) v[m] = (v[m] || 0) + e.series.length; }));
+  const v = seriesPorMusculo(ctx.estado.sesiones.filter((s) => new Date(`${s.fecha}T12:00:00`).getTime() >= limite), (id) => ctx.datos.porId.ejercicio[id]);
   const l = Object.entries(v).sort((a, b) => b[1] - a[1]);
-  if (!l.length) return '';
-  return `<div class="tarjeta"><h3>Músculos de los últimos 7 días</h3>${l.map(([m, n]) => `<div class="barra"><div class="barra-txt"><span>${esc(NOMBRE_MUSCULO[m] || m)}</span><b>${n}<i> series</i></b></div><div class="barra-via"><div class="barra-lleno" style="width:${(n / l[0][1]) * 100}%"></div></div></div>`).join('')}</div>`;
+  const meta = ctx.estado.rutina?.rangoVolumen?.[0] || 6;
+  const mapa = cuerpo(Object.fromEntries(l.map(([m, n]) => [m, n / meta])));
+  if (!l.length) return `<div class="tarjeta mapa"><h3>Tus músculos, últimos 7 días</h3>${mapa}<p class="nota centro">Nada todavía esta semana. Entrena y se van encendiendo.</p></div>`;
+  const mapaTxt = '<div class="leyenda"><span class="n1"></span>poco<span class="n2"></span>medio<span class="n3"></span>bien trabajado</div>';
+  if (cuidar(ctx.estado.perfil)) return `<div class="tarjeta mapa"><h3>Tus músculos, últimos 7 días</h3>${mapa}${mapaTxt}</div>`;
+  return `<div class="tarjeta mapa"><h3>Tus músculos, últimos 7 días</h3>${mapa}${mapaTxt}
+    <details class="abre"><summary>Ver series por músculo</summary><p class="nota">Cuenta una serie si es el músculo principal y media si sólo ayuda. «Bien trabajado» es llegar cerca del mínimo semanal de tu plan (${meta} series).</p>${l.map(([m, n]) => `<div class="barra"><div class="barra-txt"><span>${esc(NOMBRE_MUSCULO[m] || m)}</span><b>${num(n, 1)}<i> series</i></b></div><div class="barra-via"><div class="barra-lleno" style="width:${(n / l[0][1]) * 100}%"></div></div></div>`).join('')}</details></div>`;
+}
+
+// Días entrenados por semana, contra los días que tú elegiste.
+function semanas(estado) {
+  const meta = metaSemana(estado);
+  const l = ultimasSemanas(estado);
+  const max = Math.max(meta, ...l.map((s) => s.dias));
+  return `<div class="tarjeta"><div class="entre"><h3>Tus últimas 8 semanas</h3><span class="nota">meta: ${meta} ${meta === 1 ? 'día' : 'días'}</span></div>
+    <div class="columnas" style="--meta:${meta / max}" role="img" aria-label="Días entrenados por semana: ${l.map((s) => s.dias).join(', ')}">${l.map((s, i) => `<div class="${s.dias >= s.meta ? 'llena' : ''}"><i style="height:${(s.dias / max) * 100}%"></i><b>${s.dias || ''}</b><small>${i === l.length - 1 ? 'Esta' : new Date(`${s.fecha}T12:00:00`).toLocaleDateString('es-MX', { day: 'numeric', month: 'short' }).replace('.', '')}</small></div>`).join('')}</div></div>`;
 }
 
 function fotos(estado) {
@@ -78,6 +92,9 @@ function fotos(estado) {
     <button class="btn sec fino" data-a="foto">${ICONO.camara} ${l.length ? 'Agregar foto de hoy' : 'Mi primera foto'}</button><input type="file" accept="image/*" data-archivo-foto hidden></div>`;
 }
 
+const deSerie = (s, id) => (esTiempo(id) ? `${s.reps} s` : s.kg ? `${peso(s.kg)} × ${s.reps}` : `${s.reps} reps`);
+// Una lista larga enseña los primeros y guarda el resto en «ver más».
+const enPartes = (l, n, mas) => `<div class="lista">${l.slice(0, n).join('')}</div>${l.length > n ? `<details class="abre"><summary>${mas}</summary><div class="lista">${l.slice(n).join('')}</div></details>` : ''}`;
 const totalSeries = (s) => s.ejercicios.reduce((t, e) => t + e.series.length, 0);
 
 export default {
@@ -87,23 +104,27 @@ export default {
     const { estado } = ctx;
     const { sesiones, pesos } = estado;
     const perfil = estado.perfil || {};
-    const ajuste = dietaLista(perfil) ? ajusteAdaptativo(perfil, dietaActual(estado), pesos) : null;
+    const ajuste = dietaLista(perfil) ? ajusteAdaptativo(perfil, dietaActual(estado), pesos, { hoy: hoy(), ultimo: estado.ajusteFecha }) : null;
     const conHist = ctx.datos.ejercicios.map((ej) => ({ ej, h: historialDe(ej.id) })).filter((x) => x.h.length).sort((a, b) => b.h.length - a.h.length).slice(0, 12);
     const lista = medallas(estado, (id) => ctx.datos.porId.ejercicio[id]);
     const ganadas = lista.filter((m) => m.ganada).length;
+    const delMes = resumenMes(estado, mesDe(), (id) => ctx.datos.porId.ejercicio[id]);
     const suave = cuidar(perfil); // sin medallas, fotos del cuerpo ni empujón a pesarse
 
     return `
     ${sesiones.length ? tiraSemana(estado) : `<div class="tarjeta realce"><h2>Aquí vas a ver tu avance</h2><p class="nota">Termina tu primer entrenamiento y aquí aparecen ${suave ? '' : 'tu primera medalla, '}tus días y los pesos que levantas.</p><a class="btn" href="#/hoy">Ver qué toca hoy</a></div>`}
+    ${sesiones.length ? volumen(ctx) : ''}
+    ${!suave && delMes ? `<a class="tarjeta fila realce" href="#/logro/mes/${mesDe()}"><span class="redondo">${ICONO.compartir}</span><div class="crece"><h3>Tu ${esc(nombreMes(mesDe()))} en una imagen</h3><p class="nota">${delMes.entrenos} ${delMes.entrenos === 1 ? 'entreno' : 'entrenos'}. Lista para tus historias.</p></div><span class="fin">${ICONO.flecha}</span></a>` : ''}
     ${sesiones.length ? tarjetaReto(estado) : ''}
+    ${!suave && sesiones.length ? semanas(estado) : ''}
     ${calendario(estado)}
     ${suave ? '' : `<div class="entre"><p class="sec">Medallas</p><span class="nota">${ganadas} de ${lista.length}</span></div>
     <div class="medallas">${lista.map((m) => `<button data-medalla="${m.id}" aria-label="${esc(m.nombre)}${m.ganada ? ', ganada' : ''}"><span class="medalla ${m.ganada ? 'ganada' : ''}">${m.icono}</span><small>${esc(m.nombre)}</small></button>`).join('')}</div>`}
-    ${conHist.length ? `<div class="entre"><p class="sec">Tu fuerza</p>${ayuda('fuerza', '¿Qué es esto?')}</div><div class="lista">${conHist.map(({ ej, h }) => {
+    ${conHist.length ? `<div class="entre"><p class="sec">Tu fuerza</p>${ayuda('fuerza', '¿Qué es esto?')}</div>${enPartes(conHist.map(({ ej, h }) => {
       const a = avanceDe(ej, h);
       return `<button data-ej="${esc(ej.id)}">${demo(ej, 'mini')}<div class="crece"><b>${esc(ej.nombre)}</b><small>${a.etiqueta} ${a.valor}</small></div>
         <span class="fin">${a.avance ? `<span class="etq bien">${a.avance}</span>` : ''}${chispa(serieDe(ej, h).map((p) => p.v))}</span></button>`;
-    }).join('')}</div>${volumen(ctx)}` : ''}
+    }), 5, 'Ver más ejercicios')}` : ''}
     ${['glp1', 'otro'].includes(perfil.medicamento) || estado.trat ? '<a class="tarjeta realce" href="#/tratamiento"><div class="entre"><h3>Mi tratamiento</h3><span class="etq acento">Para tu médico</span></div><p class="nota">Dosis, síntomas del día, medidas y laboratorio. Arma tu resumen semanal para mandarlo a tu médico.</p></a>' : ''}
     ${suave ? '' : `<p class="sec">Peso corporal</p>
     <div class="tarjeta">
@@ -116,7 +137,7 @@ export default {
       ${ajuste && ajuste.cambio !== 0 ? `<button class="btn" data-a="ajustar" data-cambio="${ajuste.cambio}">Aplicar ajuste (${ajuste.cambio > 0 ? '+' : ''}${ajuste.cambio} kcal)</button>` : ''}
     </div>
     ${fotos(estado)}`}
-    ${sesiones.length ? `<p class="sec">Historial</p><div class="lista">${[...sesiones].reverse().slice(0, 15).map((s) => `<button data-sesion="${sesiones.indexOf(s)}"><div class="crece"><b>${esc(s.nombre)}</b><small>${fecha(s.fecha)} · ${s.minutos} min</small></div><span class="fin">${totalSeries(s)} series</span></button>`).join('')}</div>` : ''}`;
+    ${sesiones.length ? `<p class="sec">Historial</p>${enPartes([...sesiones].reverse().slice(0, 30).map((s) => `<button data-sesion="${sesiones.indexOf(s)}"><div class="crece"><b>${esc(s.nombre)}</b><small>${fecha(s.fecha)} · ${s.minutos} min</small></div><span class="fin">${totalSeries(s)} series</span></button>`), 5, 'Ver más entrenamientos')}` : ''}`;
   },
   montar(el, ctx) {
     montarReto(el, ctx);
@@ -140,18 +161,18 @@ export default {
       const h = historialDe(ej.id);
       const puntos = serieDe(ej, h);
       hoja(ej.nombre, `${puntos.length > 1 ? grafica(puntos, esAsistido(ej) ? 'Kilos de ayuda' : 'Fuerza estimada') : `<p class="nota">${h.length > 1 ? 'La gráfica usa series con peso de hasta 12 repeticiones. Aquí está lo que has hecho.' : 'Con dos entrenamientos aparece tu gráfica.'}</p>`}
-        <div class="lista">${[...h].reverse().slice(0, 10).map((s) => `<div><div class="crece"><b>${fecha(s.fecha)}</b><small>${s.series.map((x) => `${peso(x.kg)} × ${x.reps}`).join(' · ')}</small></div></div>`).join('')}</div>
+        <div class="lista">${[...h].reverse().slice(0, 10).map((s) => `<div><div class="crece"><b>${fecha(s.fecha)}</b><small>${s.series.map((x) => deSerie(x, ej.id)).join(' · ')}</small></div></div>`).join('')}</div>
         <a class="btn sec" href="#/guia/ejercicio/${esc(ej.id)}">Ver cómo se hace</a>`);
     });
     en(el, 'click', '[data-a="anotar"]', () => {
       const kg = Number(String($('[data-peso]', el).value).replace(',', '.'));
       if (!(kg >= 30 && kg <= 300)) return aviso('Escribe un peso entre 30 y 300 kg');
-      ctx.guardar((s) => { s.pesos = [...s.pesos.filter((p) => p.fecha !== hoy()), { fecha: hoy(), kg }]; });
+      ctx.guardar((s) => anotarPeso(s, kg));
       aviso('Peso anotado');
       ctx.refrescar();
     });
     en(el, 'click', '[data-a="ajustar"]', (e, b) => {
-      ctx.guardar((s) => { s.ajusteKcal = (s.ajusteKcal || 0) + (Number(b.dataset.cambio) || 0); });
+      ctx.guardar((s) => { s.ajusteKcal = (s.ajusteKcal || 0) + (Number(b.dataset.cambio) || 0); s.ajusteFecha = hoy(); });
       aviso('Ajuste aplicado a tus calorías');
       ctx.refrescar();
     });
@@ -187,7 +208,7 @@ export default {
       if (!s) return;
       const c = hoja(s.nombre, `
         <p class="nota">${fecha(s.fecha)} · ${s.minutos} min · ${totalSeries(s)} series</p>
-        ${s.ejercicios.map((x) => `<p class="sec">${esc(ctx.datos.porId.ejercicio[x.id]?.nombre || x.id)}</p><p class="nota">${x.series.map((y) => `${peso(y.kg)} × ${y.reps}`).join(' · ')}</p>`).join('')}
+        ${s.ejercicios.map((x) => `<p class="sec">${esc(ctx.datos.porId.ejercicio[x.id]?.nombre || x.id)}</p><p class="nota">${x.series.map((y) => deSerie(y, x.id)).join(' · ')}</p>`).join('')}
         <a class="btn" href="#/logro/${i}">${ICONO.compartir} Ver mi tarjeta</a>
         <button class="btn peligro" data-borrar>Borrar esta sesión</button>`);
       en(c, 'click', '[data-borrar]', (ev, btn) => {

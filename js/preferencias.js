@@ -17,43 +17,89 @@ export const ALERGIAS = {
   ajonjoli: { nombre: 'Ajonjolí', re: /ajonjoli/, txt: /ajonjoli|sesamo|tahini/ },
 };
 
-// Separa lo escrito a mano: «brócoli, hígado y pescado» → ['brocoli', 'higado', 'pescado'].
+// Qué evita cada opción de «Algo que no comas», con las mismas palabras que usa `contiene` en los datos.
+const EVITA = { res: ['res'], cerdo: ['cerdo'], pollo: ['pollo'], pescado: ['pescado', 'mariscos'], huevo: ['huevo'], lacteos: ['leche'], leguminosas: ['leguminosas'], carne: ['res', 'cerdo', 'pollo', 'pescado', 'mariscos'] };
+
+// Lo que la gente escribe a mano, llevado a esas mismas palabras. Si es alergia, se toma en grande: «camarón» quita todos los mariscos.
+const EN_ALERGIA = [
+  [/gluten|trigo|celiac|^harina$|^pan$/, ['trigo']], [/leche|lact|queso|caseina|suero|yogur/, ['leche']], [/cacahuat|cacahuet|\bmani\b/, ['cacahuate']],
+  [/frutos? secos?/, ['nueces', 'cacahuate']], [/nuez|nueces|almendra|pistache|avellana|oleaginosa/, ['nueces']],
+  [/marisc|camaron|crustace|molusc|pulpo|ostion|langost|jaiba|almeja|calamar|cangrejo|mejillon/, ['mariscos']], [/pescad|atun|salmon|tilapia|sardina|bacalao|trucha/, ['pescado']],
+  [/huevo|clara|yema|albumina/, ['huevo']], [/soya|soja|tofu|edamame/, ['soya']], [/ajonjoli|sesamo|tahini/, ['ajonjoli']],
+  [/^res$|carnes? (de res|rojas?)/, ['res']], [/cerdo|puerco/, ['cerdo']], [/^pollo$|^pavo$|^aves?$/, ['pollo']], [/legumin/, ['leguminosas']],
+];
+const EN_GUSTO = [
+  [/^mariscos?$/, ['mariscos']], [/^pescados?$/, ['pescado']], [/^lacteos?$/, ['leche']], [/^carnes?$/, ['res', 'cerdo']], [/^res$|carnes? (de res|rojas?)/, ['res']],
+  [/^(carne de )?(cerdo|puerco)$/, ['cerdo']], [/^pollo$/, ['pollo']], [/^huevos?$/, ['huevo']], [/frutos? secos?|^nuez$|^nueces$/, ['nueces']], [/^legumin/, ['leguminosas']], [/^gluten$|^trigo$/, ['trigo']], [/^soya$/, ['soya']],
+];
+const RELLENO = new Set('soy somos alergico alergica alergia alergias intolerante intolerancia a al la el lo los las un una unos unas de del no ni me mi mis te da dan hace hacen dano cae caen mal muy gusta gustan gustaria como comer puedo tolero tengo quiero nada todo toda todos todas tipo cualquier que con sin tenga tengan lleve lleven contenga ninguna ninguno creo poco tambien solo'.split(' '));
+
+// Separa lo escrito a mano: «Soy alérgica al camarón y al cacahuate.» → ['camaron', 'cacahuate'].
 export function palabras(txt) {
   return sinAcentos(txt)
-    .split(/[,;\n/]+|\s+y\s+|\s+o\s+/)
-    .map((p) => p.trim().replace(/^(el|la|los|las|un|una|nada de|no como|no me gusta|soy alergico a|alergia a(l)?)\s+/, '').trim())
+    .split(/[,;:.!¡¿?()"'«»/\n]+|\s+(?:y|e|o|u|ni)\s+/)
+    .map((p) => {
+      const t = p.trim().split(/\s+/);
+      while (t.length && RELLENO.has(t[0])) t.shift();
+      while (t.length && RELLENO.has(t[t.length - 1])) t.pop();
+      return t.join(' ');
+    })
     .filter((p) => p.length >= 3);
 }
+const traducir = (p, tabla) => { const t = p.replace(/^leche de (?=almendra|soya|soja|coco|avena)/, ''); return tabla.filter(([re]) => re.test(t)).flatMap(([, v]) => v); };
 
 // ¿El texto (nombre del alimento o plato) contiene alguna de las palabras? Acepta plural simple.
 export function coincide(texto, lista) {
   if (!lista.length) return false;
-  const t = ` ${sinAcentos(texto).replace(/[^a-z0-9ñ ]+/g, ' ')} `;
-  return lista.some((p) => {
-    const raiz = p.length > 4 ? p.replace(/(es|s)$/, '') : p;
-    return t.includes(` ${raiz}`) || t.includes(` ${p}`);
-  });
+  const t = ` ${sinAcentos(texto).replace(/[^a-z0-9 ]+/g, ' ')} `;
+  // Las cortas van completas: «pan» no debe quitar el queso panela.
+  return lista.some((p) => (p.length > 4 ? t.includes(` ${p.replace(/(es|s)$/, '')}`) : t.includes(` ${p} `) || t.includes(` ${p}s `) || t.includes(` ${p}es `)));
 }
 
 const textoAlimento = (a) => `${a.id.replace(/_/g, ' ')} ${a.nombre} ${(a.alias || []).join(' ')}`;
 
-// Palabras que la persona escribió (no le gusta + alergias), ya separadas. Se guarda en caché por texto.
-let cache = { k: null, v: [] };
+// Lo que la persona escribió (no le gusta + alergias), ya separado y traducido. Se guarda en caché por texto.
+let cache = { k: null, v: null };
 function escritas(perfil) {
   const k = `${perfil?.noGustaTxt || ''}|${perfil?.alergiaTxt || ''}`;
-  if (cache.k !== k) cache = { k, v: [...palabras(perfil?.noGustaTxt), ...palabras(perfil?.alergiaTxt)] };
+  if (cache.k !== k) {
+    const gusto = palabras(perfil?.noGustaTxt);
+    const alergia = palabras(perfil?.alergiaTxt);
+    cache = { k, v: { lista: [...gusto, ...alergia], alergenos: alergia.flatMap((p) => traducir(p, EN_ALERGIA)), evita: gusto.flatMap((p) => traducir(p, EN_GUSTO)) } };
+  }
   return cache.v;
 }
+// Palabras escritas que la app no sabe a qué corresponden: hay que decírselo a la persona, no callarlo.
+export function sinReconocer(txt, alimentos, esAlergia) {
+  return palabras(txt).filter((p) => !traducir(p, esAlergia ? EN_ALERGIA : EN_GUSTO).length && !alimentos.some((a) => coincide(textoAlimento(a), [p])));
+}
 
-export function bloqueadoPorAlergia(a, perfil) {
+// `contiene` viene en los datos: 'huevo' se nota en el plato, '~huevo' suele ir escondido y ['res', 'pollo'] es para elegir uno.
+// Alergia: bloquea aunque vaya escondido o sea sólo una de las opciones. Gusto o costumbre: sólo lo que se nota.
+function choca(contiene, perfil) {
+  const { alergenos, evita } = escritas(perfil);
+  const todo = new Set(contiene.flat().map((x) => x.replace('~', '')));
+  if ([...((perfil && perfil.alergias) || []), ...alergenos].some((k) => todo.has(k))) return true;
+  const no = new Set([...((perfil && perfil.noCome) || []).flatMap((k) => EVITA[k] || []), ...evita]);
+  return contiene.some((x) => (Array.isArray(x) ? x.every((y) => no.has(y)) : no.has(x)));
+}
+const conAlergia = (perfil) => Boolean(((perfil && perfil.alergias) || []).length || escritas(perfil).alergenos.length);
+
+export function alimentoBloqueado(a, perfil) {
+  if (coincide(textoAlimento(a), escritas(perfil).lista)) return true;
+  if (a.contiene) return choca(a.contiene, perfil);
   return ((perfil && perfil.alergias) || []).some((k) => ALERGIAS[k] && ALERGIAS[k].re.test(a.id));
 }
-export function alimentoBloqueado(a, perfil) {
-  return bloqueadoPorAlergia(a, perfil) || coincide(textoAlimento(a), escritas(perfil));
+// plato: { nombre, contiene }. Si no sabemos qué lleva y la persona tiene alergias, no se recomienda.
+export function platoBloqueado(plato, perfil) {
+  if (coincide(plato.nombre, escritas(perfil).lista)) return true;
+  return plato.contiene ? choca(plato.contiene, perfil) : conAlergia(perfil);
 }
-export function platoBloqueado(nombre, perfil) {
-  const t = sinAcentos(nombre);
-  return ((perfil && perfil.alergias) || []).some((k) => ALERGIAS[k] && ALERGIAS[k].txt.test(t)) || coincide(nombre, escritas(perfil));
+// Para consejos en texto libre: ¿menciona algo que la persona no puede o no quiere comer?
+export function textoBloqueado(texto, perfil) {
+  const t = sinAcentos(texto);
+  const { lista, alergenos } = escritas(perfil);
+  return [...((perfil && perfil.alergias) || []), ...alergenos].some((k) => ALERGIAS[k] && ALERGIAS[k].txt.test(t)) || coincide(texto, lista);
 }
 
 // ---------- Gustos por secciones ----------

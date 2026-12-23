@@ -2,9 +2,10 @@
 import { esc, en, ICONO, barra, demoViva, aro, aviso, hoja, cerrarHoja } from '../ui.js';
 import { cuidar, siguienteDia, entrenoHoy, dietaActual, dietaLista, totalDia, ejercicioDe, musculosDia } from '../plan.js';
 import { tocaDescarga, nombreDia } from '../motor-rutina.js';
-import { semanaActual, racha, reto, metaSemana, SEMANAS_RETO } from '../logros.js';
+import { semanaActual, racha, reto, metaSemana, SEMANAS_RETO, resumenMes, mesAnterior, nombreMes } from '../logros.js';
 import { hoy } from '../store.js';
 import { instalada, pasosInstalar } from './cuestionario.js';
+import { abrirCorto } from './entreno.js';
 
 const saludo = () => { const h = new Date().getHours(); return h < 12 ? 'Buenos días' : h < 19 ? 'Buenas tardes' : 'Buenas noches'; };
 
@@ -12,7 +13,7 @@ export function tiraSemana(estado) {
   const dias = semanaActual(estado);
   const r = racha(estado);
   return `<div class="semana"><div class="semana-dias">${dias.map((d) => `<span class="${d.hecho ? 'hecho' : ''} ${d.hoy ? 'es-hoy' : ''}">${d.hecho ? ICONO.check : d.letra}</span>`).join('')}</div>
-    <p class="nota"><b>${dias.filter((d) => d.hecho).length} de ${metaSemana(estado)}</b> esta semana${r > 1 && !cuidar(estado.perfil) ? ` · <span class="racha">${ICONO.fuego}${r} semanas seguidas</span>` : ''}</p></div>`;
+    ${cuidar(estado.perfil) ? '' : `<p class="nota"><b>${dias.filter((d) => d.hecho).length} de ${metaSemana(estado)}</b> esta semana${r > 1 ? ` · <span class="racha">${ICONO.fuego}${r} semanas seguidas</span>` : ''}</p>`}</div>`;
 }
 
 export function tarjetaReto(estado) {
@@ -60,7 +61,7 @@ export default {
     } else {
       entreno = `<div class="heroe">${demoViva(ejercicioDe(estado, datos, dia, 0), `<div class="crece"><span class="etq acento">${estado.enCurso ? 'Lo dejaste a medias' : nuevo ? 'Tu primer día' : 'Hoy toca'}</span><h2>${esc(nombreDia(dia))}</h2><p>${musculosDia(estado, datos, dia).map(esc).join(' · ')}<br>${dia.ejercicios.length} ejercicios · unos ${dia.minutos} min</p></div>`, 'alta')}
         <a class="btn enorme" href="#/sesion/${idx}">${estado.enCurso ? 'Continuar' : 'Empezar a entrenar'}</a>
-        <a class="enlace" href="#/entreno/${idx}">Ver los ejercicios</a></div>`;
+        <div class="dos-enlaces"><a class="enlace" href="#/entreno/${idx}">Ver los ejercicios</a>${!estado.enCurso && dia.minutos > 32 ? '<button class="enlace" data-a="corto">Tengo poco tiempo</button>' : ''}</div></div>`;
     }
 
     let comida;
@@ -79,11 +80,17 @@ export default {
     const copia = estado.sesiones.length >= 5 && viejo ? tarjetaCon('#/perfil', ICONO.candado, 'Guarda una copia', 'Tu historial vive sólo en este teléfono. En Perfil toca «Respaldar mis datos».') : '';
     const comoApp = !instalada() && !estado.sinInstalar && !nuevo ? `<div class="tarjeta fila"><button class="crece izq" data-a="instalar"><h3>Ponla como app</h3><p class="nota">Se abre desde tu pantalla de inicio.</p></button><button class="icono" data-a="no-instalar" aria-label="Quitar este aviso">${ICONO.cerrar}</button></div>` : '';
 
+    // Los primeros días del mes se ofrece el resumen del mes que acabó.
+    const pasado = mesAnterior();
+    const mesPasado = new Date().getDate() <= 7 && !cuidar(perfil) && resumenMes(estado, pasado, (id) => datos.porId.ejercicio[id]) ? tarjetaCon(`#/logro/mes/${pasado}`, ICONO.compartir, `Tu ${nombreMes(pasado)} en una imagen`, 'Lo que entrenaste, listo para presumir.') : '';
+
     return `
       <div><p class="sec">${esc(fecha)}</p><h2 class="titulo">${saludo()}${perfil.nombre ? `, ${esc(perfil.nombre)}` : ''}.</h2></div>
       ${nuevo ? '' : tiraSemana(estado)}
       ${entreno}
       ${tocaDescarga(semanasPlan) && !hecho ? '<p class="nota"><span class="etq ojo">Semana ligera</span> Llevas varias semanas seguidas. Si te sientes cansado o estancado, esta semana haz la mitad de las series con el mismo peso; si te sientes bien, sigue normal.</p>' : ''}
+      ${nuevo && perfil.lugar === 'gimnasio' && perfil.nivel === 'principiante' ? tarjetaCon('#/primer', ICONO.info, 'Tu primer día en el gimnasio', 'Qué llevar, qué hacer al llegar y qué decir.') : ''}
+      ${mesPasado}
       ${tarjetaReto(estado)}
       ${comida}${copia}${comoApp}
       <div class="lista">
@@ -93,6 +100,7 @@ export default {
   },
   montar(el, ctx) {
     montarReto(el, ctx);
+    en(el, 'click', '[data-a="corto"]', () => abrirCorto(ctx, siguienteDia(ctx.estado)));
     en(el, 'click', '[data-a="instalar"]', () => hoja('Ponla en tu pantalla de inicio', `<p class="nota">Primero, en Perfil toca «Respaldar mis datos»: en iPhone lo que anotaste en Safari no se pasa solo. Al abrirla como app usa «Restaurar un respaldo».</p>${pasosInstalar()}<a class="btn" href="#/perfil">Ir a Perfil</a>`));
     en(el, 'click', '[data-a="no-instalar"]', () => { ctx.guardar({ sinInstalar: true }); cerrarHoja(); ctx.refrescar(); });
   },

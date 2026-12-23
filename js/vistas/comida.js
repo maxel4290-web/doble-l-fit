@@ -1,7 +1,7 @@
 // Comida: diario del día, foto del plato, menú con lo que hay en casa y opciones para comer fuera.
 import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, barra, num, sinAcentos, AVISO_IA } from '../ui.js';
 import { cuidar, dietaActual, dietaLista, totalDia } from '../plan.js';
-import { macrosDe, armarMenu, sumar, permitido, platoPermitido, REPARTO, rankearPlatos } from '../motor-dieta.js';
+import { macrosDe, armarMenu, sumar, permitido, platoPermitido, textoPermitido, REPARTO, rankearPlatos } from '../motor-dieta.js';
 import { hoy } from '../store.js';
 import { analizarFoto, pedirFoto } from '../ia.js';
 import { guiaNutricion } from './guia-nutricion.js';
@@ -13,6 +13,8 @@ const GRUPOS = { proteina_animal: 'Carnes, huevo y pescado', lacteo: 'Lácteos',
 const MOMENTOS = ['Desayuno', 'Comida', 'Cena', 'Colación'];
 let semilla = 0;
 let menu = null;
+let menuDe = ''; // con qué perfil se armó: si cambias alergias, metas o es otro día, ya no vale
+const llaveMenu = (e) => JSON.stringify([e.perfil, e.ajusteKcal, e.fuera, hoy()]);
 let salto = 0; // cuántas veces pidió «otra idea»
 let lugarFuera = null; // a dónde va a comer (cadena o tipo de lugar)
 const NIVEL = (pts) => (pts >= 0.72 ? ['bien', 'Mejor'] : pts >= 0.5 ? ['', 'Con medida'] : ['ojo', 'Mejor evitar']);
@@ -23,23 +25,35 @@ function quePedir(ctx, d, tipo) {
   const p = ctx.estado.perfil;
   const cad = (ctx.datos.fuera?.cadenas || []).find((c) => c.nombre === lugarFuera);
   const lug = (ctx.datos.lugares || []).find((l) => l.lugar === lugarFuera);
+  const suave = cuidar(p);
+  const evita = (p.alergias || []).length || p.alergiaTxt;
+  const ojo = evita ? '<p class="cuidado ojo"><span><b>Avisa de tu alergia antes de pedir.</b> Quitamos lo que normalmente la lleva, pero no vemos la receta, las salsas ni si se cocina junto con otra cosa.</span></p>' : '';
+  const nada = '<p class="vacio">Con lo que marcaste no encontré aquí nada que te pueda recomendar. Prueba otro lugar o pregunta directo en la cocina.</p>';
+  // Con antecedente de trastorno alimentario: ideas sin números, sin orden de mejor a peor y sin etiquetas.
+  if (suave && (cad || lug)) {
+    const nombres = cad ? cad.opciones.filter((o) => platoPermitido(o, p)).map((o) => o.nombre) : lug.opciones.map(([n, x], i) => [n, { nombre: x, contiene: lug.contiene?.[i] }]).filter(([n, x]) => n !== 'evitar' && platoPermitido(x, p)).map(([, x]) => x.nombre);
+    return `${ojo}${nombres.length ? `<ul class="pasos">${nombres.slice(0, 12).map((n) => `<li>${esc(n)}</li>`).join('')}</ul><p class="nota">Son ideas, no reglas: pide lo que se te antoje y sigue lo que llevas con tu especialista.</p>` : nada}`;
+  }
   if (cad && d) {
     const frac = (REPARTO[d.comidas] || REPARTO[4]).find(([t]) => t === tipo)?.[1] || 0.3;
     const meta = { kcal: d.kcal * frac, prot: d.protPorComida };
     const top = rankearPlatos(cad.opciones, meta, p);
-    return `<p class="nota num-k">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta.kcal)} kcal</b> y <b>${num(meta.prot)} g de proteína</b>.</p>
+    if (!top.length) return ojo + nada;
+    const consejos = (cad.consejos || []).filter((x) => textoPermitido(x, p));
+    return `${ojo}<p class="nota num-k">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta.kcal)} kcal</b> y <b>${num(meta.prot)} g de proteína</b>.</p>
       <ol class="rank">${top.map((o, i) => { const [c, t] = NIVEL(o.puntos); return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(o.nombre)}</b><small class="num-k">${num(o.kcal)} kcal${o.prot != null ? ` · ${num(o.prot)} g proteína` : ''}${o.nota ? ` · ${esc(o.nota)}` : ''}</small><span class="etq ${c}">${t}</span></div><button class="btn sec fino" data-usar="${o.kcal}|${o.prot ?? ''}">Lo pido</button></li>`; }).join('')}</ol>
-      ${(cad.consejos || []).length ? `<ul class="pasos">${cad.consejos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${consejos.length ? `<ul class="pasos">${consejos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       ${top.length < 10 ? `<p class="nota">Sólo hay ${top.length} platillos con datos oficiales de ${esc(cad.nombre)}${(p.noCome || []).length ? ' que sí comes' : ''}.</p>` : ''}
       ${top.some((o) => o.prot == null) ? '<p class="nota">Esta cadena no publica la proteína: el orden va por calorías y por si el plato es de pollo, pescado o huevo.</p>' : ''}${cad.confianza === 'baja' ? '<p class="nota"><span class="etq ojo">Ojo</span> Los datos de esta cadena tienen errores visibles; tómalos como aproximados.</p>' : ''}
       <p class="nota">Los menús cambian: confirma en la sucursal. Fuente: ${esc(cad.fuente || '')}</p>`;
   }
   if (!lug) return '';
-  const ops = lug.opciones.filter(([, n]) => platoPermitido(n, p)).slice(0, 10);
+  const ops = lug.opciones.filter(([, n], i) => platoPermitido({ nombre: n, contiene: lug.contiene?.[i] }, p)).slice(0, 10);
+  if (!ops.length) return ojo + nada;
   const frac = d ? (REPARTO[d.comidas] || REPARTO[4]).find(([t]) => t === tipo)?.[1] || 0.3 : 0;
   const meta = d ? d.kcal * frac : 0;
   const cuanto = (s) => cuantoPedir(s, meta, lug.opciones);
-  return `${d ? `<p class="nota num-k">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta)} kcal</b>: con eso te digo cuánto pedir.</p>` : ''}
+  return `${ojo}${d ? `<p class="nota num-k">Para tu ${esc(tipo.toLowerCase())} buscas unas <b>${num(meta)} kcal</b>: con eso te digo cuánto pedir.</p>` : ''}
     <ol class="rank">${ops.map(([nivel, n, nota, s], i) => { const [c, t] = TIER[nivel]; return `<li><span class="rank-n">${i + 1}</span><div class="crece"><b>${esc(n)}</b>${nota ? `<small>${esc(nota)}</small>` : ''}${s ? cuanto(s) : ''}<span class="etq ${c}">${t}</span></div></li>`; }).join('')}</ol>
     <p class="nota">Aquí no hay calorías oficiales: el orden va por cómo se prepara (asado o a la plancha antes que frito, empanizado o con queso). Las cantidades son aproximadas, con la guía de alimentos de la Secretaría de Salud.</p>`;
 }
@@ -130,27 +144,28 @@ const sinPlan = () => `
     <a class="btn enorme" href="#/cuestionario/comida">Armar mi plan</a></div>
   <div class="lista"><a href="#/comida/fuera"><div class="crece"><b>Voy a comer fuera</b><small>Qué conviene pedir en cada lugar</small></div><span class="fin">${ICONO.flecha}</span></a></div>`;
 
+const gramos = (inp) => { const g = Number(String(inp.value).replace(',', '.')); return g > 0 && g < 3000 ? g : 0; };
 // Hoja para elegir gramos de un alimento y anotarlo.
 function hojaPorcion(ctx, a) {
   const g0 = a.porcion?.g || 100;
   const c = hoja(a.nombre, `
     <p class="nota num-k">Por 100 g: ${num(a.por100.kcal)} kcal · ${num(a.por100.prot, 1)} g proteína · ${num(a.por100.carb, 1)} g carbohidratos · ${num(a.por100.grasa, 1)} g grasa${a.estado ? ` · ${esc(a.estado)}` : ''}</p>
-    ${a.nota ? `<p class="nota"><span class="etq ojo">Aproximado</span> ${esc(a.nota)}</p>` : ''}
+    ${a.nota ? `<p class="nota num-k"><span class="etq ojo">Aproximado</span> ${esc(a.nota)}</p>` : ''}
     <div class="rejilla">
       <label class="campo"><span>Gramos</span><input inputmode="decimal" data-g value="${g0}"></label>
       <label class="campo"><span>Comida</span><select data-mo>${MOMENTOS.map((m) => `<option ${m === momentoAhora() ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
     </div>
     ${a.porcion ? `<div class="chips">${[0.5, 1, 1.5, 2].map((f) => `<button class="chip" data-f="${f}">${f === 1 ? '' : `${f} × `}${esc(a.porcion.nombre)}</button>`).join('')}</div>` : ''}
-    <div class="dato"><span>Esto aporta</span><b data-res></b></div>
+    <div class="dato num-k"><span>Esto aporta</span><b data-res></b></div>
     <button class="btn" data-ok>Anotar</button>`);
   const inp = $('[data-g]', c);
-  const pinta = () => { $('[data-res]', c).textContent = macrosTxt(macrosDe(a, Number(inp.value) || 0)); };
+  const pinta = () => { $('[data-res]', c).innerHTML = macrosTxt(macrosDe(a, gramos(inp))); };
   pinta();
   inp.addEventListener('input', pinta);
   en(c, 'click', '[data-f]', (e, b) => { inp.value = Math.round(g0 * Number(b.dataset.f)); pinta(); });
   en(c, 'click', '[data-ok]', () => {
-    const g = Number(String(inp.value).replace(',', '.'));
-    if (!(g > 0 && g < 3000)) return aviso('Revisa los gramos');
+    const g = gramos(inp);
+    if (!g) return aviso('Revisa los gramos');
     anotar(ctx, [{ alimento: a, g }], $('[data-mo]', c).value);
     cerrarHoja();
     aviso('Anotado');
@@ -182,10 +197,10 @@ function hojaFoto(ctx, r) {
     ${(r.otros || []).length ? `<p class="nota">Puede llevar además: ${esc(r.otros.join(', '))}. Si lo lleva, agrégalo con «Buscar alimento» (el aceite y las salsas suman mucho).</p>` : ''}
     ${r.duda ? `<p class="nota">${esc(r.duda)}</p>` : ''}
     <label class="campo"><span>Comida</span><select data-mo>${MOMENTOS.map((m) => `<option ${m === momentoAhora() ? 'selected' : ''}>${m}</option>`).join('')}</select></label>
-    <div class="dato"><span>Total estimado</span><b data-res></b></div>
+    <div class="dato num-k"><span>Total estimado</span><b data-res></b></div>
     <button class="btn" data-ok>Anotar</button>`);
-  const leer = () => items.map((i, n) => ({ alimento: i.a, g: Number($(`[data-n="${n}"]`, c).value) || 0 }));
-  const pinta = () => { $('[data-res]', c).textContent = macrosTxt(sumar(leer().map((x) => macrosDe(x.alimento, x.g)))); };
+  const leer = () => items.map((i, n) => ({ alimento: i.a, g: gramos($(`[data-n="${n}"]`, c)) }));
+  const pinta = () => { $('[data-res]', c).innerHTML = macrosTxt(sumar(leer().map((x) => macrosDe(x.alimento, x.g)))); };
   pinta();
   c.addEventListener('input', pinta);
   en(c, 'click', '[data-ok]', () => {
@@ -217,6 +232,7 @@ async function conFoto(boton, tarea, alTener) {
 const COMUNES = ['huevo_entero_crudo', 'pechuga_pollo_cruda', 'res_molida_90_cruda', 'atun_agua', 'jamon_pavo', 'queso_panela', 'leche_semidescremada', 'yogur_griego_sin_grasa', 'frijol_negro_cocido', 'lenteja_cocida', 'tortilla_maiz', 'arroz_blanco_cocido', 'avena_cruda', 'pan_integral', 'papa_cruda', 'pasta_cocida', 'platano', 'manzana', 'papaya', 'jitomate', 'cebolla', 'nopal_cocido', 'calabacita_cruda', 'zanahoria_cruda', 'espinaca_cruda', 'lechuga_romana', 'brocoli_crudo', 'aguacate', 'aceite_oliva', 'cacahuate_tostado'];
 function alacena(ctx) {
   const tengo = new Set(ctx.estado.alacena);
+  if (menuDe !== llaveMenu(ctx.estado)) menu = null;
   const porGrupo = {};
   const si = ctx.datos.alimentos.filter((a) => !['preparado', 'azucar', 'bebida'].includes(a.grupo) && permitido(a, ctx.estado.perfil));
   const comunes = COMUNES.map((id) => si.find((a) => a.id === id)).filter(Boolean);
@@ -274,6 +290,8 @@ function fuera(ctx) {
   const fh = d && fueraHoy(ctx.estado);
   const ahora = momentoAhora();
   const sel = fh?.tipo || (reparto.find(([t]) => t === ahora) || reparto.find(([t]) => t === 'Comida') || reparto[0] || ['Comida'])[0];
+  // Los consejos que mencionan algo que no comes no se enseñan.
+  const reglas = cuidar(ctx.estado.perfil) ? [] : (f.reglas || []).map((r) => ({ ...r, consejos: r.consejos.filter((x) => textoPermitido(x, ctx.estado.perfil)) })).filter((r) => r.consejos.length);
   const chip = (valor, texto) => `<button class="chip" data-lugar="${esc(valor)}">${esc(texto)}</button>`;
   const ajuste = () => {
     if (!fh) return '';
@@ -289,7 +307,7 @@ function fuera(ctx) {
       <button class="btn sec fino" data-a="fuera-quitar">Ya no voy a comer fuera</button>`;
   };
   return `
-    <div><h2 class="titulo">${lugarFuera ? esc(lugarFuera.replace(/ \(.*\)/, '')) : '¿A dónde vas a comer?'}</h2><p class="sub">${lugarFuera ? 'De lo que más te conviene a lo que menos.' : 'Elige el lugar y te digo qué pedir.'}</p></div>
+    <div><h2 class="titulo">${lugarFuera ? esc(lugarFuera.replace(/ \(.*\)/, '')) : '¿A dónde vas a comer?'}</h2><p class="sub">${lugarFuera ? cuidar(ctx.estado.perfil) ? 'Ideas para pedir.' : 'De lo que más te conviene a lo que menos.' : 'Elige el lugar y te digo qué pedir.'}</p></div>
     ${lugarFuera ? `<button class="btn sec" data-lugar="">Cambiar de lugar</button><div data-adonde>${quePedir(ctx, d, sel)}</div>` : `
       <p class="sec">Tipo de lugar</p><div class="chips suelto">${(ctx.datos.lugares || []).map((l) => chip(l.lugar, l.lugar.replace(/ \(.*\)/, ''))).join('')}</div>
       <p class="sec">Cadenas con datos oficiales</p>${d ? `<div class="chips suelto">${(f.cadenas || []).map((c) => chip(c.nombre, c.nombre)).join('')}</div>` : '<p class="nota">Con tu plan de comida te ordeno también los menús de las cadenas según tus calorías. <a href="#/cuestionario/comida"><b>Armar mi plan</b></a></p>'}`}
@@ -300,13 +318,13 @@ function fuera(ctx) {
         <label class="campo"><span>Proteína (opcional)</span><input inputmode="numeric" data-fuera-prot value="${fh?.prot || ''}" placeholder="g"></label></div>
       <button class="btn ${fh ? 'sec' : ''}" data-a="fuera-ajustar">${fh ? 'Volver a ajustar' : 'Ajustar mi día'}</button>
       ${ajuste()}</details>` : ''}
-    <div class="tarjeta"><h3>En cualquier lugar</h3><ol class="pasos">
+    ${cuidar(ctx.estado.perfil) ? '' : `<div class="tarjeta"><h3>En cualquier lugar</h3><ol class="pasos">
       <li>Primero la proteína: pollo, res, pescado, huevo o frijoles como base del plato.</li>
       <li>Asado, a la plancha o al carbón en vez de frito o empanizado.</li>
       <li>Bebida sin calorías: agua, agua mineral, café o refresco sin azúcar.</li>
       <li>Salsas, aderezos y queso extra aparte: tú decides cuánto.</li>
-      <li>Si el plato es grande, come despacio y guarda la mitad.</li></ol></div>
-    ${(f.reglas || []).length ? `<details class="tarjeta"><summary><b>Más consejos por lugar</b></summary>${f.reglas.map((r) => `<h3>${esc(r.lugar)}</h3><ul class="pasos">${r.consejos.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>`).join('')}</details>` : ''}`;
+      <li>Si el plato es grande, come despacio y guarda la mitad.</li></ol></div>`}
+    ${reglas.length ? `<details class="tarjeta"><summary><b>Más consejos por lugar</b></summary>${reglas.map((r) => `<h3>${esc(r.lugar)}</h3><ul class="pasos">${r.consejos.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>`).join('')}</details>` : ''}`;
 }
 
 export default {
@@ -316,7 +334,7 @@ export default {
     if (ctx.params[0] === 'fuera') return fuera(ctx);
     if (!dietaLista(ctx.estado.perfil)) return sinPlan();
     if (ctx.params[0] === 'alacena') return alacena(ctx);
-    if (ctx.params[0] === 'guia') return guiaNutricion(ctx);
+    if (ctx.params[0] === 'guia') return cuidar(ctx.estado.perfil) ? '<p class="vacio">Aquí no te ponemos calorías ni metas de peso. Tu alimentación llévala con tu especialista.</p><a class="btn sec" href="#/comida">Volver a mi comida</a>' : guiaNutricion(ctx);
     if (ctx.params[0] === 'semana') return vistaSemana(ctx);
     if (ctx.params[0] === 'suplementos') return vistaSuplementos(ctx);
     return diario(ctx);
@@ -335,7 +353,8 @@ export default {
       ctx.refrescar();
     });
     en(el, 'click', '[data-a="foto"]', (e, b) => conFoto(b, 'comida', (r) => hojaFoto(ctx, r)));
-    en(el, 'click', '[data-borrar]', (e, b) => { ctx.guardar((s) => { s.diario[hoy()].splice(Number(b.dataset.borrar), 1); }); ctx.refrescar(); });
+    const pintado = hoy(); // si pasa la medianoche con la pantalla abierta, se borra del día que se ve
+    en(el, 'click', '[data-borrar]', (e, b) => { ctx.guardar((s) => { s.diario[pintado]?.splice(Number(b.dataset.borrar), 1); }); ctx.refrescar(); });
 
     // Comer fuera: a dónde va
     en(el, 'click', '[data-lugar]', (e, b) => { lugarFuera = b.dataset.lugar || null; ctx.refrescar(); });
@@ -363,6 +382,7 @@ export default {
     const armar = () => {
       const disp = ctx.estado.alacena.map((id) => ctx.datos.porId.alimento[id]).filter(Boolean);
       menu = armarMenu(disp, dietaActual(ctx.estado), semilla, { perfil: ctx.estado.perfil, fuera: fueraHoy(ctx.estado) });
+      menuDe = llaveMenu(ctx.estado);
       $('[data-menu]', el).innerHTML = pintarMenu(ctx);
     };
     en(el, 'click', '[data-al]', (e, b) => {

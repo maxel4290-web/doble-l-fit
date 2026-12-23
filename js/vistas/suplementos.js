@@ -3,7 +3,7 @@
 // y GLP-1.md (aviso conjunto 2025) para el multivitamínico.
 import { esc, en, num } from '../ui.js';
 import { hoy } from '../store.js';
-import { dietaActual } from '../plan.js';
+import { dietaActual, cuidar } from '../plan.js';
 
 const pesos = (n) => `$${num(n)}`;
 const NOMBRE = { proteina: 'Proteína en polvo', creatina: 'Creatina', multi: 'Multivitamínico', vitd: 'Vitamina D', omega3: 'Omega-3', cafeina: 'Cafeína o pre-entreno' };
@@ -11,10 +11,11 @@ const NOMBRE = { proteina: 'Proteína en polvo', creatina: 'Creatina', multi: 'M
 function tarjetaDe(id, p, d) {
   const kg = p.peso;
   const glp = p.medicamento === 'glp1';
+  const suave = cuidar(p);
   if (id === 'creatina') return `<div class="tarjeta"><h3>Creatina</h3><ul class="pasos">
     <li><b>3 a 5 g al día</b>, todos los días, a la hora que quieras (también los días que no entrenas).</li>
     <li>No hace falta la fase de carga ni dejarla por temporadas. Tarda unas 4 semanas en llenar el músculo.</li>
-    <li>Al empezar puede subir tu peso por agua: no es grasa. Tenlo en cuenta al pesarte las primeras semanas.</li>
+    ${suave ? '' : '<li>Al empezar puede subir tu peso por agua: no es grasa. Tenlo en cuenta al pesarte las primeras semanas.</li>'}
     <li>Si tienes una enfermedad del riñón, consulta a tu médico antes de tomarla.</li></ul>
     <p class="nota" style="font-size:12px">Fuente: Kreider y cols. 2017, posición de la ISSN (J Int Soc Sports Nutr); Antonio y cols. 2021.</p></div>`;
   if (id === 'cafeina') return `<div class="tarjeta"><h3>Cafeína o pre-entreno</h3><ul class="pasos">
@@ -24,7 +25,7 @@ function tarjetaDe(id, p, d) {
     <li>Cerca de la hora de dormir, aun 100 mg pueden quitarte el sueño.</li></ul>
     <p class="nota" style="font-size:12px">Fuente: Guest y cols. 2021, posición de la ISSN; EFSA 2015.</p></div>`;
   if (id === 'proteina') return `<div class="tarjeta"><h3>Proteína en polvo</h3><ul class="pasos">
-    <li>Es comida práctica, no magia: te ayuda a llegar a tus ${d.prot} g de proteína al día con pocas calorías.</li>
+    <li>Es comida práctica, no magia${suave ? ': sirve cuando no te da tiempo de cocinar' : `: te ayuda a llegar a tus ${d.prot} g de proteína al día con pocas calorías`}.</li>
     <li>Un scoop suele traer 20–25 g. Ya la metemos en tu menú de la semana; anótala cuando la tomes.</li>
     <li>Tomarla pegada al entrenamiento no da ventaja si cumples la proteína del día.</li></ul>
     <p class="nota" style="font-size:12px">Fuente: Jäger y cols. 2017 y Morton y cols. 2018; Schoenfeld y cols. 2013.</p></div>`;
@@ -50,7 +51,7 @@ export function vistaSuplementos(ctx) {
   const creas = (s.creatinas || []).filter((x) => x.precio_mxn && x.costo_5g).sort((a, b) => a.costo_5g - b.costo_5g);
   return `
     <div><h2 class="titulo">Suplementos</h2><p class="sub">Son opcionales: tu plan funciona sin ellos. Aquí ves cómo tomar los que ya usas y cuál conviene por precio.</p></div>
-    ${mios.length ? `<div class="tarjeta realce"><h3>Hoy ya tomé</h3><div class="chips" style="flex-wrap:wrap;overflow:visible">${mios.map((id) => `<button class="chip" data-suple="${id}" aria-pressed="${tomados.has(id)}">${esc(NOMBRE[id] || id)}</button>`).join('')}</div></div>
+    ${mios.length ? `<div class="tarjeta realce"><h3>Hoy ya tomé</h3><div class="chips" style="flex-wrap:wrap;overflow:visible">${mios.map((id) => `<button class="chip" data-suple="${esc(id)}" aria-pressed="${tomados.has(id)}">${esc(NOMBRE[id] || id)}</button>`).join('')}</div></div>
       ${mios.map((id) => tarjetaDe(id, p, d)).join('')}` : '<p class="nota">No marcaste suplementos. Si empiezas a tomar alguno, cámbialo en Perfil, «Mi comida».</p>'}
     ${p.suplementosTxt ? `<div class="tarjeta"><h3>${esc(p.suplementosTxt)}</h3><p class="nota">No tenemos una guía con fuente para esto. Revisa la dosis con tu médico y no pases de lo que dice la etiqueta.</p></div>` : ''}
     <p class="sec">Comparar proteínas en polvo</p>
@@ -60,7 +61,7 @@ export function vistaSuplementos(ctx) {
       <div class="chips" style="flex-wrap:wrap;overflow:visible">${[[0, 'Cualquier precio'], [700, 'Hasta $700'], [1000, 'Hasta $1,000'], [1500, 'Hasta $1,500']].map(([n, t]) => `<button class="chip" data-tope="${n}" aria-pressed="${filtro.tope === n}">${t}</button>`).join('')}</div>
       <div class="chips" style="flex-wrap:wrap;overflow:visible">${[['', 'Todas'], ['suero', 'De suero (whey)'], ['aislado', 'Aislada'], ['vegana', 'Vegana']].map(([v, t]) => `<button class="chip" data-tipo="${v}" aria-pressed="${filtro.tipo === v}">${t}</button>`).join('')}</div>
       ${protes.length ? `<table class="tabla-simple"><thead><tr><th>Proteína</th><th class="num">Bote</th><th class="num">25 g prot</th></tr></thead><tbody>
-      ${protes.map((x, i) => `<tr><td><b>${i + 1}. ${esc(x.marca)} ${esc(x.producto)}</b><br><small>${esc(x.tipo || '')}${x.prot_g && x.porcion_g ? ` · ${x.prot_g} g prot en ${x.porcion_g} g` : ''}${x.kcal ? ` · ${x.kcal} kcal` : ''}${x.certificacion ? ` · <span class="etq bien">${esc(x.certificacion)}</span>` : ''}${(x.sabores || []).length ? `<br>Sabores: ${esc(x.sabores.slice(0, 6).join(', '))}` : ''}<br>${esc(x.tienda || '')}</small></td>
+      ${protes.map((x, i) => `<tr><td><b>${i + 1}. ${esc(x.marca)} ${esc(x.producto)}</b><br><small>${esc(x.tipo || '')}${x.prot_g && x.porcion_g ? ` · ${x.prot_g} g prot en ${x.porcion_g} g` : ''}${x.kcal ? `<span class="num-k"> · ${x.kcal} kcal</span>` : ''}${x.certificacion ? ` · <span class="etq bien">${esc(x.certificacion)}</span>` : ''}${(x.sabores || []).length ? `<br>Sabores: ${esc(x.sabores.slice(0, 6).join(', '))}` : ''}<br>${esc(x.tienda || '')}</small></td>
         <td class="num">${pesos(x.precio_mxn)}<br><small>${num((x.bote_g || 0) / 1000, 2)} kg</small></td><td class="num"><b>${pesos(x.costo_25g_prot)}</b></td></tr>`).join('')}</tbody></table>` : '<p class="nota">Ninguna con ese filtro.</p>'}
       <p class="nota">Un sello como Informed Sport o NSF quiere decir que un laboratorio externo revisó que no traiga sustancias prohibidas. Precios en línea, consulta ${esc(s.consulta || '')}; cambian seguido.</p></div>` : '<p class="nota">La comparación de marcas todavía no está cargada.</p>'}
     ${creas.length ? `<p class="sec">Comparar creatinas</p><div class="tarjeta"><table class="tabla-simple"><thead><tr><th>Creatina</th><th class="num">Bote</th><th class="num">Dosis de 5 g</th></tr></thead><tbody>

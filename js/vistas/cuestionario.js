@@ -1,10 +1,11 @@
 // Preguntas por bloques cortos: la rutina primero (1 minuto) y la comida sólo cuando la persona entra a Comida.
 import { OBJETIVOS, NIVELES, ACTIVIDAD, AVISOS } from '../reglas.js';
-import { generarRutina, EQUIPO_SIEMPRE } from '../motor-rutina.js';
+import { generarRutina, EQUIPO_SIEMPRE, nombreDia } from '../motor-rutina.js';
 import { NO_COME } from '../motor-dieta.js';
-import { ALERGIAS, seccionesGustos } from '../preferencias.js';
-import { esc, en, $, aviso, ICONO } from '../ui.js';
-import { hoy } from '../store.js';
+import { ALERGIAS, seccionesGustos, sinReconocer } from '../preferencias.js';
+import { esc, en, $, aviso, ICONO, hoja, cerrarHoja } from '../ui.js';
+import { hechasDe, anotarPeso } from '../plan.js';
+import { importarArchivo, hayDanado } from '../store.js';
 
 const AYUDA_OBJ = {
   musculo: 'Entrenar para crecer y comer un poco más',
@@ -18,7 +19,7 @@ const NOMBRE_OBJ = { recomposicion: 'Definir', salud: 'Salud y condición', glut
 const LUGARES = [['gimnasio', 'En un gimnasio', 'Usamos lo normal: máquinas, poleas y mancuernas'], ['casa_mancuernas', 'En casa con mancuernas', 'Mancuernas y, si hay, un banco'], ['sin_equipo', 'En casa sin equipo', 'Sólo tu cuerpo']];
 const DIAS = [2, 3, 4, 5, 6];
 const MINUTOS = [[30, '30 min'], [45, '45 min'], [60, '1 hora'], [75, '1 h 15'], [90, '1 h 30']];
-const EDAD = { id: 'edad', tipo: 'cifra', ph: 'años', min: 14, max: 90, error: 'Revisa la edad (de 14 a 90 años).' };
+const EDAD = { id: 'edad', tipo: 'cifra', ph: 'años', min: 18, max: 90, error: 'Doble L Fit es para mayores de 18 años. Revisa la edad.' };
 
 // Cada paso junta una o más partes. «solo»: una sola elección, avanza al tocarla. Lo opcional se puede dejar vacío.
 const BLOQUES = {
@@ -81,11 +82,26 @@ export const fotoDe = (e, datos) => {
 const elegible = (datos) => datos.equipo.filter((e) => GRUPO_EQUIPO[e.categoria] && !EQUIPO_SIEMPRE.includes(e.id));
 
 // ---------- Portada ----------
+// Los links de TikTok, Instagram y Facebook se abren dentro de su app: ahí no se puede instalar y lo guardado se puede perder.
+const dentroDeOtra = () => /musical_ly|bytedance|tiktok|instagram|FBAN|FBAV/i.test(navigator.userAgent);
 const enIphone = () => /iPhone|iPad/.test(navigator.userAgent);
 export const instalada = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
 export const pasosInstalar = () => (enIphone()
   ? '<ol class="pasos"><li>Toca <b>Compartir</b> en Safari (el cuadro con la flecha hacia arriba).</li><li>Elige <b>Agregar a inicio</b>.</li><li>Ábrela desde el ícono.</li></ol>'
   : '<ol class="pasos"><li>Abre el menú del navegador.</li><li>Elige <b>Agregar a pantalla principal</b> o <b>Instalar app</b>.</li><li>Ábrela desde el ícono.</li></ol>');
+
+// Restaurar un respaldo: lo usan la bienvenida y Perfil.
+export function escucharRespaldo(el) {
+  en(el, 'click', '[data-a="restaurar"]', () => $('[data-archivo]', el).click());
+  en(el, 'change', '[data-archivo]', async (e, entrada) => {
+    const archivo = entrada.files?.[0];
+    entrada.value = '';
+    if (!archivo) return;
+    try { await importarArchivo(archivo); } catch (error) { aviso(error.message || 'No se pudo leer el respaldo'); return; }
+    location.hash = '#/hoy';
+    location.reload();
+  });
+}
 
 function pintarPortada() {
   const i = invitacion;
@@ -94,9 +110,12 @@ function pintarPortada() {
       <h2 class="titulo gigante">Tu rutina,<br>en un minuto.</h2>
       <p class="sub">Qué hacer, cómo se hace cada ejercicio y cuándo subir de peso.</p>
       ${i ? `<div class="tarjeta realce"><span class="etq acento">Te invitaron</span><h3>Entrenen con el mismo plan</h3><p class="nota">${esc(NOMBRE_OBJ[i.objetivo] || OBJETIVOS[i.objetivo].nombre)} · ${i.dias} días por semana · ${i.minutos} min. Contesta tres cosas y listo.</p></div>` : ''}
-      <button class="btn enorme" data-a="empezar">${i ? 'Aceptar y empezar' : 'Empezar'}</button>
-      <p class="promesa">${ICONO.candado}<span><b>Gratis, sin cuenta y sin correo.</b> Lo que contestas se queda en tu celular.</span></p>
-      ${instalada() ? '' : `<details class="tarjeta"><summary><b>Ponla en tu pantalla de inicio</b></summary><p class="nota">Se abre como app. Hazlo antes de empezar: en iPhone, lo que anotes en Safari no se pasa a la app.</p>${pasosInstalar()}</details>`}
+      ${dentroDeOtra() ? `<div class="tarjeta realce"><h3>Primero ábrela en ${enIphone() ? 'Safari' : 'Chrome'}</h3><p class="nota">Aquí adentro tu rutina se puede perder. Toca los tres puntos o el ícono de compartir y elige <b>Abrir en el navegador</b>. Si no aparece, copia el link y pégalo allá.</p><button class="btn" data-a="copiar">Copiar el link</button></div>` : ''}
+      ${hayDanado() ? '<p class="cuidado ojo"><span><b>No pudimos leer lo que tenías guardado.</b> Si guardaste una copia, restáurala abajo.</span></p>' : ''}
+      <button class="btn ${dentroDeOtra() ? 'sec' : 'enorme'}" data-a="empezar">${dentroDeOtra() ? 'Seguir aquí de todos modos' : i ? 'Aceptar y empezar' : 'Empezar'}</button>
+      <button class="enlace" data-a="restaurar">Ya la usaba: restaurar mi respaldo</button><input type="file" accept=".json,application/json" data-archivo hidden>
+      <p class="promesa">${ICONO.candado}<span><b>Gratis, sin cuenta y sin correo.</b> Lo que contestas se queda en tu celular. Para mayores de 18. <a class="liga" href="#/privacidad">Privacidad</a></span></p>
+      ${instalada() || dentroDeOtra() ? '' : `<details class="tarjeta"><summary><b>Ponla en tu pantalla de inicio</b></summary><p class="nota">Se abre como app. Hazlo antes de empezar: en iPhone, lo que anotes en Safari no se pasa a la app.</p>${pasosInstalar()}</details>`}
     </div></div>`;
 }
 
@@ -105,7 +124,7 @@ function pintarParte(p, ctx) {
   const v = r[p.id];
   const cab = `${p.etiqueta && !p.junto ? `<h3 class="pregunta">${esc(p.etiqueta)}</h3>` : ''}${p.ayuda ? `<p class="nota">${esc(p.ayuda)}</p>` : ''}`;
   const boton = (clase, val, dentro, si, varias) => `<button class="${clase}" data-${varias ? 'multi' : 'uno'}="${esc(val)}" data-id="${p.id}" aria-pressed="${Boolean(si)}">${dentro}</button>`;
-  const texto = p.texto ? `<label class="campo"><span>${esc(p.texto[1])}</span><input data-texto="${p.texto[0]}" value="${esc(r[p.texto[0]] || '')}" placeholder="${esc(p.texto[2])}" autocomplete="off"></label>` : '';
+  const texto = p.texto ? `<label class="campo"><span>${esc(p.texto[1])}</span><input data-texto="${p.texto[0]}" value="${esc(r[p.texto[0]] || '')}" placeholder="${esc(p.texto[2])}" autocomplete="off"></label><p class="nota" data-raras="${p.texto[0]}" role="status">${raras(p.texto[0], ctx)}</p>` : '';
   if (p.tipo === 'una') return `${cab}<div class="opciones">${p.opciones.map(([val, nom, ay]) => boton('opcion', val, `<b>${esc(nom)}</b>${ay ? `<small>${esc(ay)}</small>` : ''}`, v === val)).join('')}</div>`;
   if (p.tipo === 'dos') return `${cab}<div class="opciones dos">${p.opciones.map(([val, nom]) => boton('opcion', val, `<b>${nom}</b>`, v === val)).join('')}</div>`;
   if (p.tipo === 'numero') return `${cab}<div class="opciones fila7" style="grid-template-columns:repeat(${p.opciones.length},1fr)">${p.opciones.map((n) => boton('opcion', n, n, v === n)).join('')}</div>`;
@@ -169,7 +188,15 @@ export function leerInvitacion(t) {
   return bien ? { objetivo, dias: Number(dias), minutos: Number(minutos), lugar } : null;
 }
 
-function terminar(ctx) {
+// Se dice en el momento qué palabra no se reconoció: con una alergia no se puede callar.
+function raras(campo, ctx) {
+  if (!['alergiaTxt', 'noGustaTxt'].includes(campo)) return '';
+  const l = sinReconocer(r[campo], ctx.datos.alimentos, campo === 'alergiaTxt');
+  if (!l.length) return '';
+  return `<span class="etq ojo">Ojo</span> No encontré ${l.map((p) => `«${esc(p)}»`).join(', ')} en nuestra lista. Revisa cómo se escribe; si está bien, la app no puede quitarlo por ti: cuídalo tú.`;
+}
+
+function terminar(ctx, seguro = false) {
   const perfil = { ...r };
   LISTAS.forEach((k) => { perfil[k] = (perfil[k] || []).filter((x) => x !== 'ninguna'); });
   ['noGustaTxt', 'alergiaTxt', 'suplementosTxt', 'nombre'].forEach((k) => { perfil[k] = String(perfil[k] || '').trim(); });
@@ -177,10 +204,19 @@ function terminar(ctx) {
   const previo = ctx.estado.perfil;
   const igual = (k) => Boolean(previo) && String([...(previo[k] || ['todo'])].sort()) === String([...(perfil[k] || ['todo'])].sort());
   const cambioPlan = !previo || !ctx.estado.rutina || ['objetivo', 'nivel', 'dias', 'minutos', 'lugar'].some((k) => previo[k] !== perfil[k]) || !igual('molestias') || !igual('equipo');
+  // Cambiar el plan arma otra rutina: antes de perder un entrenamiento abierto o los días que editaste, se pregunta.
+  const abiertas = hechasDe(ctx.estado.enCurso);
+  const propios = (ctx.estado.rutina?.dias || []).filter((d) => d.mio).map(nombreDia);
+  if (cambioPlan && !seguro && (abiertas || propios.length)) {
+    const c = hoja('Se arma una rutina nueva', `${abiertas ? `<p class="nota"><b>Tienes un entrenamiento a medias con ${abiertas} ${abiertas === 1 ? 'serie' : 'series'}.</b> Si sigues, se descarta.</p>` : ''}${propios.length ? `<p class="nota"><b>Se quitan los días que tú armaste:</b> ${propios.map(esc).join(', ')}.</p>` : ''}<p class="nota">Tu historial se conserva.</p>
+      ${abiertas ? `<a class="btn" href="#/sesion/${ctx.estado.enCurso.diaIdx}" data-cerrar>Terminar primero mi entrenamiento</a>` : ''}<button class="btn ${abiertas ? 'peligro' : ''}" data-ok>${abiertas ? 'Descartarlo y armar la nueva' : 'Armar la nueva'}</button><button class="btn sec" data-cerrar>Volver</button>`);
+    en(c, 'click', '[data-ok]', () => { cerrarHoja(); terminar(ctx, true); });
+    return;
+  }
   ctx.guardar((s) => {
     s.perfil = perfil;
     if (cambioPlan) { s.rutina = generarRutina(perfil, ctx.datos.ejercicios, ctx.datos.equipo); s.cambios = {}; s.ajusteKcal = 0; s.enCurso = null; }
-    if (bloque === 'comida' && s.pesos[s.pesos.length - 1]?.kg !== perfil.peso) s.pesos = [...s.pesos.filter((x) => x.fecha !== hoy()), { fecha: hoy(), kg: perfil.peso }];
+    if (bloque === 'comida' && s.pesos[s.pesos.length - 1]?.kg !== perfil.peso) anotarPeso(s, perfil.peso);
   });
   navigator.storage?.persist?.().catch(() => {}); // le pide al navegador no borrar los datos
   const de = bloque;
@@ -208,6 +244,10 @@ export default {
   },
   montar(el, ctx) {
     const repintar = () => { el.innerHTML = pintar(ctx); window.scrollTo(0, 0); };
+    if ($('[data-archivo]', el)) escucharRespaldo(el);
+    en(el, 'click', '[data-a="copiar"]', async () => {
+      try { await navigator.clipboard.writeText(location.href); aviso('Link copiado: pégalo en tu navegador'); } catch { hoja('Copia este link', `<label class="campo"><input readonly value="${esc(location.href)}" aria-label="Link de la app"></label><p class="nota">Déjalo presionado para copiarlo.</p>`); }
+    });
     en(el, 'click', '[data-a="empezar"]', () => {
       portada = false;
       if (invitacion) { Object.assign(r, invitacion); paso = pasoDe('nivel'); }
@@ -231,6 +271,7 @@ export default {
       if (id === 'noQuiere') $('[data-cuenta]', el).textContent = set.size ? `${set.size} fuera` : 'Opcional';
     });
     en(el, 'input', '[data-texto]', (e, inp) => { r[inp.dataset.texto] = inp.value; });
+    en(el, 'change', '[data-texto]', (e, inp) => { const n = $(`[data-raras="${inp.dataset.texto}"]`, el); if (n) n.innerHTML = raras(inp.dataset.texto, ctx); });
     en(el, 'input', '[data-cifra]', (e, inp) => { r[inp.dataset.cifra] = Number(String(inp.value).replace(',', '.')) || null; });
     en(el, 'input', '[data-pres-txt]', (e, inp) => {
       r.presupuesto = Number(String(inp.value).replace(/[^0-9]/g, '')) || 0;

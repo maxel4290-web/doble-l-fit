@@ -87,6 +87,8 @@ export function disponible(ej, perfil) {
 
 // Se aguantan por tiempo o distancia: la rutina cuenta repeticiones, así que no los pone sola (están en la guía).
 const POR_TIEMPO = /^(plancha|plancha_lateral|sentadilla_pared|paseo_granjero)$/;
+export const esTiempo = (id) => POR_TIEMPO.test(id);
+export const RANGO_TIEMPO = [10, 30]; // segundos: Harvard, Tecnica-fina/Core-y-cardio.md
 // Versiones fáciles para quien empieza: con más nivel sólo salen si no hay otra.
 const FACILES = ['lagartija_rodillas', 'sentadilla_caja'];
 
@@ -122,10 +124,28 @@ function candidatos(lib, slot, perfil, catEquipo = {}) {
   return sinFaciles.length ? sinFaciles : orden;
 }
 
-function minutosDe(dia) {
+export function minutosDe(dia) {
   const seg = dia.ejercicios.reduce((t, x) => t + x.series * (SEG_POR_SERIE_TRABAJO + x.descanso), 0);
   return Math.round(MIN_CALENTAMIENTO + seg / 60);
 }
+
+function volumenDe(dias, gluteo) {
+  const volumen = {};
+  dias.forEach((d) => d.ejercicios.forEach((x) => { volumen[x.slot.musculo] = (volumen[x.slot.musculo] || 0) + x.series; }));
+  // Glúteo: conteo fraccionado de Pelland 2026 como en el informe (sentadilla y zancada 1, prensa y peso muerto rumano 0.5, abducción 1).
+  if (gluteo) {
+    let extra = 0;
+    dias.forEach((d) => d.ejercicios.forEach((x) => {
+      if (x.slot.musculo === 'cuadriceps' && x.slot.tipo === C) extra += /prensa/.test(x.id) ? x.series * 0.5 : x.series;
+      if (x.slot.musculo === 'femoral' && x.slot.patron === 'bisagra') extra += x.series * 0.5;
+      if (x.slot.musculo === 'abductor') extra += x.series;
+    }));
+    volumen.gluteo = Math.round(((volumen.gluteo || 0) + extra) * 2) / 2;
+  }
+  return volumen;
+}
+
+const EN_NOMBRE = { pecho: 'pecho', espalda: 'espalda', hombro: 'hombro', biceps: 'bíceps', triceps: 'tríceps', cuadriceps: 'pierna', femoral: 'femoral', gluteo: 'glúteo', pantorrilla: 'pantorrilla' };
 
 export function generarRutina(perfil, lib, equipo = []) {
   const catEquipo = Object.fromEntries(equipo.map((e) => [e.id, e.categoria]));
@@ -158,14 +178,16 @@ export function generarRutina(perfil, lib, equipo = []) {
 
   const usados = {}; // rota ejercicios del mismo hueco entre días
   const elegidosSemana = new Set();
+  const sinCubrir = new Set();
   const dias = division.dias.map((clave, idx) => {
     const plantilla = DIAS_USO[clave];
     const enDia = new Set();
     let compuestos = 0;
+    const faltan = new Set(); // músculos sin ningún ejercicio posible con tu equipo y lo que cuidamos
     const ejercicios = [];
     plantilla.slots.forEach((slot) => {
       const lista = candidatos(lib, slot, perfil, catEquipo).filter((e) => !enDia.has(e.id));
-      if (!lista.length) return;
+      if (!lista.length) { if (slot.musculo !== 'abdomen') faltan.add(slot.musculo); return; }
       const k = `${slot.patron}|${slot.musculo}`;
       const n = usados[k] || 0;
       // Prioriza uno que no se haya usado esta semana, para dar variedad.
@@ -204,6 +226,16 @@ export function generarRutina(perfil, lib, equipo = []) {
       ejercicios.push({ id: ej.id, slot, series: minSerie(false), reps: [...pres.aislamiento.reps], rir: pres.aislamiento.rir + extraRir, descanso: pres.aislamiento.descanso });
     }
     const dia = { clave, nombre: plantilla.nombre, diaSemana: division.semana[idx], ejercicios };
+    // Si el nombre del día promete un músculo que no se pudo cubrir, el día se llama por lo que sí trae.
+    const hay = [...new Set(ejercicios.map((x) => x.slot.musculo))].filter((m) => m !== 'abdomen');
+    const sin = [...faltan].filter((m) => !hay.includes(m) && EN_NOMBRE[m]);
+    if (sin.some((m) => plantilla.nombre.toLowerCase().includes(EN_NOMBRE[m])) || (!hay.length && sin.length)) {
+      const l = hay.map((m) => EN_NOMBRE[m]).filter(Boolean).slice(0, 3);
+      const n = l.length ? `${l.slice(0, -1).join(', ')}${l.length > 1 ? ' y ' : ''}${l[l.length - 1]}` : 'abdomen';
+      dia.nombre = n[0].toUpperCase() + n.slice(1);
+      dia.propio = true;
+      sin.forEach((m) => sinCubrir.add(EN_NOMBRE[m]));
+    }
 
     // Pocos ejercicios bien hechos rinden más que muchos con 2 series: tope de ejercicios según el tiempo.
     // Se quitan primero aislamientos de un músculo que ya se trabaja ese día, luego los del final.
@@ -268,27 +300,18 @@ export function generarRutina(perfil, lib, equipo = []) {
   dias.forEach((d) => { d.minutos = minutosDe(d); });
 
   if (dias.some((d) => d.recortado)) notas.push(`Ajustamos el plan a tus ${perfil.minutos} minutos: se quedó lo que más rinde. Si un día tienes más tiempo, agrega una serie a los últimos ejercicios.`);
+  if (sinCubrir.size) notas.unshift(`Con el equipo que tienes y lo que cuidamos por ti no encontré ejercicios seguros de ${[...sinCubrir].join(', ')}: esos días van con lo que sí puedes hacer. Si tienes más equipo, cámbialo en tu perfil.`);
   if (gluteo) notas.push('Baja profundo en la sentadilla y aprieta arriba en el hip thrust: la sentadilla completa hizo crecer más el glúteo que la media (Kubo 2019). Mide tu cadera y toma fotos cada 4 semanas; la báscula sola no cuenta la historia.');
   if (perfil.nivel === 'principiante') notas.push('Empieza con pesos que domines. Las primeras semanas el avance viene de aprender el movimiento.');
   if ((perfil.molestias || []).length) notas.push('Quitamos ejercicios que suelen molestar en las zonas que marcaste. Si algo duele (dolor agudo, no cansancio), detente y cámbialo.');
   if (perfil.edad >= 60) notas.push('Sube de peso poco a poco y ten de dónde agarrarte en los ejercicios de equilibrio.');
 
+  ponerLlaves(dias);
   // Series semanales reales por músculo, para mostrar el porqué.
-  const volumen = {};
-  dias.forEach((d) => d.ejercicios.forEach((x) => { volumen[x.slot.musculo] = (volumen[x.slot.musculo] || 0) + x.series; }));
-  // Glúteo: conteo fraccionado de Pelland 2026 como en el informe (sentadilla y zancada 1, prensa y peso muerto rumano 0.5, abducción 1).
-  if (gluteo) {
-    let extra = 0;
-    dias.forEach((d) => d.ejercicios.forEach((x) => {
-      if (x.slot.musculo === 'cuadriceps' && x.slot.tipo === C) extra += /prensa/.test(x.id) ? x.series * 0.5 : x.series;
-      if (x.slot.musculo === 'femoral' && x.slot.patron === 'bisagra') extra += x.series * 0.5;
-      if (x.slot.musculo === 'abductor') extra += x.series;
-    }));
-    volumen.gluteo = Math.round(((volumen.gluteo || 0) + extra) * 2) / 2;
-  }
+  const volumen = volumenDe(dias, gluteo);
 
   return {
-    creada: new Date().toISOString().slice(0, 10),
+    creada: new Date().toISOString(), // con hora: dos rutinas del mismo día no se confunden
     division: division.nombre,
     objetivo: perfil.objetivo,
     nivel: perfil.nivel,
@@ -328,8 +351,68 @@ export function variantesSinEquipo(ej, lib, perfil) {
     .slice(0, 6);
 }
 
+// ---------- Ayudas para cargar y para días cortos ----------
+// Discos por lado. barra: lo que pesa la barra (0 en máquinas de discos). Devuelve los discos y lo que no se puede completar.
+export const DISCOS_KG = [25, 20, 15, 10, 5, 2.5, 1.25];
+export const DISCOS_LB = [45, 35, 25, 10, 5, 2.5];
+export function discosPorLado(total, barra, juego) {
+  let falta = Math.round(((total - barra) / 2) * 100) / 100;
+  const discos = [];
+  if (falta < 0) return { discos, falta: 0, menos: true };
+  juego.forEach((d) => { while (falta >= d - 1e-6) { discos.push(d); falta = Math.round((falta - d) * 100) / 100; } });
+  return { discos, falta: Math.round(falta * 2 * 100) / 100, menos: false };
+}
+
+// Series ligeras antes del primer ejercicio pesado (Entrenamiento.md, tema 10: de 1 a 3 series ligeras del primer ejercicio;
+// los porcentajes son propuesta de la app). Con poco peso basta una.
+export function calentamiento(kg, salto) {
+  if (!(kg >= salto * 4)) return [];
+  const pasos = kg >= salto * 8 ? [[0.5, 8], [0.7, 5], [0.85, 2]] : [[0.5, 8]];
+  return pasos.map(([p, reps]) => ({ kg: Math.max(salto, Math.floor((kg * p) / salto) * salto), reps })).filter((x, i, l) => x.kg < kg && (!i || x.kg > l[i - 1].kg));
+}
+
+// «Hoy tengo poco tiempo»: los primeros ejercicios del día (van de más a menos importantes) con menos series.
+// Entrenamiento.md, tabla D: hasta 30 min, 3 o 4 ejercicios de 2 series; 45 min, 5 o 6 de 2 o 3.
+export function versionCorta(dia, minutos) {
+  const tope = minutos <= 30 ? 2 : 3;
+  const l = dia.ejercicios.slice(0, minutos <= 20 ? 3 : minutos <= 30 ? 4 : 6).map((x) => ({ ...x, series: Math.min(x.series, tope) }));
+  while (minutosDe({ ejercicios: l }) > minutos + 2) {
+    const x = [...l].reverse().find((y) => y.series > 2);
+    if (x) x.series -= 1; else if (l.length > 2) l.pop(); else break;
+  }
+  return l.map((x) => x.series);
+}
+
+// ---------- Tu propia rutina ----------
+// Un ejercicio que agregas tú: series, repeticiones, reserva y descanso salen de la misma tabla que la rutina automática.
+export function huecoPara(ej, perfil) {
+  const tipo = ej.compuesto ? C : A;
+  const pres = PRESCRIPCION[perfil.objetivo] || PRESCRIPCION.musculo;
+  const p = perfil.objetivo === 'fuerza' && (!ej.compuesto || !(ej.equipo || []).length) ? PRESCRIPCION.musculo[tipo] : pres[tipo];
+  return { id: ej.id, slot: { patron: ej.patron, musculo: ej.musculo, tipo }, series: 3, reps: [...p.reps], rir: p.rir + (perfil.nivel === 'principiante' ? RIR_EXTRA_PRINCIPIANTE : 0), descanso: p.descanso };
+}
+
+// Después de editar: minutos de cada día y series por músculo.
+export function recalcular(rutina) {
+  rutina.dias.forEach((d) => { d.minutos = minutosDe(d); });
+  rutina.volumen = volumenDe(rutina.dias, rutina.objetivo === 'gluteo');
+}
+
 // Nombre vigente de un día o división: las rutinas guardadas antes traen el nombre viejo.
-export const nombreDia = (dia) => (DIAS[dia.clave] || GLUTEO[dia.clave] || dia).nombre;
+// La primera vez que aparece un día conserva su llave de siempre; si se repite en la semana, la segunda estrena una y se lleva los cambios que compartían.
+export function ponerLlaves(dias, cambios = {}) {
+  const vistas = new Set(dias.map((d) => d.llave).filter(Boolean));
+  dias.forEach((d) => {
+    if (d.llave) return;
+    let k = d.clave;
+    for (let n = 2; vistas.has(k); n += 1) k = `${d.clave}-${n}`;
+    vistas.add(k);
+    d.llave = k;
+    if (k !== d.clave) Object.keys(cambios).filter((x) => x.startsWith(`${d.clave}:`)).forEach((x) => { cambios[`${k}:${x.split(':')[1]}`] ??= cambios[x]; });
+  });
+}
+
+export const nombreDia = (dia) => (dia.mio || dia.propio ? dia : DIAS[dia.clave] || GLUTEO[dia.clave] || dia).nombre;
 
 // ---------- Progresión ----------
 // Cómo se escribe un peso en los textos; la app lo cambia a libras si así lo eliges.

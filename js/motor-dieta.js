@@ -1,5 +1,5 @@
 // Motor de dieta: calorías, macros, ajuste con el peso real y armado de platos.
-import { alimentoBloqueado, platoBloqueado, claveGusto } from './preferencias.js';
+import { alimentoBloqueado, platoBloqueado, textoBloqueado, claveGusto } from './preferencias.js';
 import { nombrarPlato } from './platillos.js';
 import {
   ACTIVIDAD, ENERGIA, KCAL_MINIMAS, PROTEINA, PROTEINA_POR_COMIDA, GRASA_MIN_GKG, GRASA_PCT,
@@ -56,6 +56,7 @@ export function calcularDieta(p, ajusteExtra = 0) {
   const glp = p.medicamento === 'glp1';
   const piso = Math.max(glp ? GLP1.kcalRiesgo[p.sexo === 'mujer' ? 'mujer' : 'hombre'] : KCAL_MINIMAS[p.sexo === 'mujer' ? 'mujer' : 'hombre'], tmb * 0.9);
   if (glp) avisos.push('Estás en tratamiento con GLP-1: el medicamento ya baja tu apetito. Tu meta de calorías es una referencia; lo que más importa es llegar a tu proteína y no quedarte muy por debajo. Revisa tu plan con tu médico.');
+  const enPiso = kcal <= piso;
   if (kcal < piso) {
     kcal = piso;
     avisos.push('Ajustamos tus calorías al mínimo seguro. Bajar más rápido no conviene: se pierde músculo y cuesta sostenerlo.');
@@ -81,6 +82,7 @@ export function calcularDieta(p, ajusteExtra = 0) {
     protPorComida: Math.round(Math.max(PROTEINA_POR_COMIDA * ref, prot / comidas)),
     ritmoSemanalKg: e.ritmoSemanal.map((x) => Math.round(x * p.peso * 100) / 100),
     avisos,
+    enPiso,
   };
 }
 
@@ -101,14 +103,23 @@ export function tendenciaPeso(registros) {
 }
 
 // Calorías adaptativas: compara el cambio real con el esperado y propone mover las calorías.
-export function ajusteAdaptativo(p, dieta, registros) {
+// cuando: { hoy, ultimo } = fecha de hoy y del último ajuste aplicado ('YYYY-MM-DD').
+export function ajusteAdaptativo(p, dieta, registros, cuando = null) {
   if ((p.condiciones || []).some((c) => c === 'embarazo' || c === 'tca')) return { cambio: 0, motivo: 'Por lo que marcaste en tu salud, la app no ajusta calorías según tu peso. Revísalo con tu médico o nutriólogo.' };
   const t = tendenciaPeso(registros);
   if (!t || t.semanas < 2) return { cambio: 0, motivo: 'Registra tu peso al menos 2 veces por semana durante 3 semanas para ajustar con tus datos reales.' };
+  if (cuando) {
+    const dias = (f) => Math.round((new Date(`${cuando.hoy}T12:00:00`) - new Date(`${f}T12:00:00`)) / 864e5);
+    const ult = registros.map((x) => x.fecha).sort().pop();
+    if (dias(ult) > 7) return { cambio: 0, motivo: 'Tu último peso ya tiene más de una semana. Pésate unos días y te digo si conviene ajustar.' };
+    if (cuando.ultimo && dias(cuando.ultimo) < 14) return { cambio: 0, motivo: `Ya ajustaste tus calorías hace poco. Dale 2 semanas a tu cuerpo: lo revisamos en ${14 - dias(cuando.ultimo)} ${14 - dias(cuando.ultimo) === 1 ? 'día' : 'días'}.` };
+  }
   const [min, max] = ENERGIA[dieta.objetivo].ritmoSemanal.map((x) => x * p.peso);
   const c = t.cambioSemanal;
   const txt = `${c >= 0 ? '+' : ''}${c.toFixed(2)} kg por semana`;
   if (c < min - 0.1) return { cambio: AJUSTE_ADAPTATIVO_KCAL, motivo: `Tu peso va ${txt}: más rápido hacia abajo de lo planeado. Sube ${AJUSTE_ADAPTATIVO_KCAL} kcal.` };
+  if (c > max + 0.1 && (p.edad < 18 || imc(p) < 18.5)) return { cambio: 0, motivo: `Tu peso va ${txt}. No bajamos tus calorías: tu peso está bajo para tu estatura.` };
+  if (c > max + 0.1 && dieta.enPiso) return { cambio: 0, motivo: `Tu peso va ${txt}, pero ya estás en el mínimo seguro de calorías. No conviene bajar más: camina un poco más o platícalo con un nutriólogo.` };
   if (c > max + 0.1) return { cambio: -AJUSTE_ADAPTATIVO_KCAL, motivo: `Tu peso va ${txt}: por arriba de lo planeado. Baja ${AJUSTE_ADAPTATIVO_KCAL} kcal.` };
   return { cambio: 0, motivo: `Tu peso va ${txt}: dentro de lo planeado. No cambies nada.` };
 }
@@ -146,15 +157,15 @@ export const GUSTOS = {
   manzana: ['Manzana', /manzana/], aguacate: ['Aguacate', /aguacate/], nueces: ['Nueces y cacahuates', /nuez|almendra|cacahuate/],
 };
 export function permitido(a, perfil) {
-  if (alimentoBloqueado(a, perfil)) return false;
+  if (alimentoBloqueado(a, perfil)) return false; // ya cuenta alergias y lo que no come, por lo que lleva cada alimento
   // Lo que marcó en «Marca lo que no te gustaría en tu dieta».
   if (((perfil && perfil.noQuiere) || []).includes(claveGusto(a))) return false;
   return !((perfil && perfil.noCome) || []).some((k) => { const r = NO_COME[k]; return r && (r.grupo === a.grupo || r.re.test(a.id)); });
 }
-export const platoPermitido = (nombre, perfil) => {
-  const t = String(nombre).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  if (platoBloqueado(nombre, perfil)) return false;
-  return !((perfil && perfil.noCome) || []).some((k) => NO_COME[k] && NO_COME[k].txt.test(t));
+export const platoPermitido = (plato, perfil) => !platoBloqueado(plato, perfil);
+export const textoPermitido = (texto, perfil) => {
+  const t = String(texto).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return !textoBloqueado(texto, perfil) && !((perfil && perfil.noCome) || []).some((k) => NO_COME[k] && NO_COME[k].txt.test(t));
 };
 // Gustos nuevos: clave por nombre base (g:...). Los viejos (pollo, res...) siguen sirviendo.
 export const favorito = (a, perfil) => { const c = claveGusto(a); return ((perfil && perfil.gustos) || []).some((k) => k === c || (GUSTOS[k] && GUSTOS[k][1].test(a.id))); };
@@ -175,7 +186,7 @@ export function rankearPlatos(opciones, meta, perfil) {
     return glp ? 0.3 * cabe + 0.5 * dens + 0.2 * prot : 0.35 * cabe + 0.45 * dens + 0.2 * prot;
   };
   const todos = opciones
-    .filter((o) => o.kcal > 0 && platoPermitido(o.nombre, perfil))
+    .filter((o) => o.kcal > 0 && platoPermitido(o, perfil))
     .map((o) => ({ ...o, puntos: puntos(o) }))
     .sort((a, b) => b.puntos - a.puntos);
   // Del 1 (mejor) al 10 (peor): las 7 mejores y las 3 peores, para ver también qué evitar.

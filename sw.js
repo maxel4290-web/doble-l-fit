@@ -2,8 +2,8 @@
 // Al instalarse guarda todo menos las fotos; las fotos se guardan al verlas y app.js baja las de tu rutina.
 // Si se agrega un archivo de js, css o datos va en BASE: herramientas/prueba-sin-conexion.py avisa si falta alguno.
 // Al publicar cambios hay que subir este número: cada versión se guarda completa y no se mezcla con la anterior.
-const CACHE = 'doblel-fit-v5';
-const FOTOS = 'doblel-fotos-v1'; // aparte, para no bajarlas en cada versión; se sube sólo si cambian las fotos
+const CACHE = 'doblel-fit-v6';
+const FOTOS = 'doblel-fotos-v2'; // aparte, para no bajarlas en cada versión; se sube sólo si cambian las fotos
 const EN_PRUEBAS = self.location.hostname === 'localhost'; // aquí sí se pide primero a la red
 const BASE = [
   './',
@@ -16,6 +16,7 @@ const BASE = [
   'datos/ejercicios.json',
   'datos/equipo.json',
   'datos/lugares-ranking.json',
+  'datos/movimiento.json',
   'datos/precios.json',
   'datos/suplementos.json',
   'datos/tecnica/core-cardio.json',
@@ -28,6 +29,8 @@ const BASE = [
   'js/app.js',
   'js/archivos.js',
   'js/cotizador.js',
+  'js/cuerpo.js',
+  'js/ficha.js',
   'js/ia.js',
   'js/logros.js',
   'js/motor-dieta.js',
@@ -42,6 +45,7 @@ const BASE = [
   'js/unidades.js',
   'js/vistas/comida.js',
   'js/vistas/cuestionario.js',
+  'js/vistas/editar.js',
   'js/vistas/entreno.js',
   'js/vistas/glp1.js',
   'js/vistas/guia-nutricion.js',
@@ -51,6 +55,8 @@ const BASE = [
   'js/vistas/logro.js',
   'js/vistas/menu-comun.js',
   'js/vistas/perfil.js',
+  'js/vistas/primer-dia.js',
+  'js/vistas/privacidad.js',
   'js/vistas/progreso.js',
   'js/vistas/semana.js',
   'js/vistas/sesion.js',

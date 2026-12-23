@@ -3,6 +3,7 @@
 // y arma un resumen para llevárselo a su médico.
 import { esc, en, $, $$, aviso, fecha, num } from '../ui.js';
 import { hoy } from '../store.js';
+import { cuidar, anotarPeso } from '../plan.js';
 import { graficaPeso } from './progreso.js';
 import { guardarArchivo, leerArchivo, borrarArchivo } from '../archivos.js';
 
@@ -63,7 +64,7 @@ function panel(ctx) {
       <label class="campo"><span>Otro síntoma o nota del día</span><input data-sint-nota value="${esc(sh.nota || '')}" placeholder="Ej.: me llené muy rápido en la comida"></label>
       <div class="botones"><button class="btn sec fino" data-a="sin-sintomas">Hoy sin síntomas</button><button class="btn sec fino" data-a="sint-guardar">Guardar nota</button></div></div>
 
-    <div class="tarjeta"><h3>Peso, medidas y talla</h3>
+    ${cuidar(ctx.estado.perfil) ? '' : `<div class="tarjeta"><h3>Peso, medidas y talla</h3>
       <div class="rejilla"><label class="campo"><span>Peso (kg)</span><input inputmode="decimal" data-me="peso" placeholder="${esc(ctx.estado.pesos.at(-1)?.kg || '')}"></label>
         <label class="campo"><span>Cintura (cm)</span><input inputmode="decimal" data-me="cintura" placeholder="${esc(ult.cintura || '')}"></label></div>
       <div class="rejilla"><label class="campo"><span>Cadera (cm)</span><input inputmode="decimal" data-me="cadera" placeholder="${esc(ult.cadera || '')}"></label>
@@ -72,7 +73,7 @@ function panel(ctx) {
         <label class="campo"><span>Talla de ropa</span><input data-me-talla placeholder="${esc(ult.talla || 'Ej.: M o 32')}"></label></div>
       <button class="btn sec fino" data-a="medidas">Guardar medidas</button>
       ${graficaPeso(ctx.estado.pesos || [])}
-      ${med.length ? `<table class="tabla-simple"><thead><tr><th>Fecha</th><th class="num">Cintura</th><th class="num">Cadera</th><th class="num">Talla</th></tr></thead><tbody>${[...med].reverse().slice(0, 5).map((x) => `<tr><td>${fecha(x.fecha)}</td><td class="num">${x.cintura ?? '—'}</td><td class="num">${x.cadera ?? '—'}</td><td class="num">${esc(x.talla || '—')}</td></tr>`).join('')}</tbody></table>` : ''}</div>
+      ${med.length ? `<table class="tabla-simple"><thead><tr><th>Fecha</th><th class="num">Cintura</th><th class="num">Cadera</th><th class="num">Talla</th></tr></thead><tbody>${[...med].reverse().slice(0, 5).map((x) => `<tr><td>${fecha(x.fecha)}</td><td class="num">${x.cintura ?? '—'}</td><td class="num">${x.cadera ?? '—'}</td><td class="num">${esc(x.talla || '—')}</td></tr>`).join('')}</tbody></table>` : ''}</div>`}
 
     <div class="tarjeta"><h3>Mis estudios de laboratorio</h3>
       <p class="nota">Sube la foto o el PDF de tus resultados y, si quieres, anota los valores. Tú marcas si salió alto, normal o bajo según lo que dice tu hoja de resultados.</p>
@@ -125,9 +126,10 @@ function textoReporte(ctx) {
   l.push(`Medicamento: ${nombreMed(m) || '—'} · dosis actual ${dosisTxt(m)} · ${m.frec || ''}${m.inicio ? ` · desde ${fecha(m.inicio)}` : ''}`);
   if (m.indicacion) l.push(`Indicación del médico: ${m.indicacion}`);
   l.push(`Aplicaciones esta semana: ${apps.length ? apps.map((a) => `${fecha(a.fecha)} ${a.dosis} ${a.unidad || ''}`).join(', ') : 'ninguna anotada'}`);
-  if (act) l.push(`Peso: ${num(act.kg, 1)} kg (${fecha(act.fecha)})${ini && ini !== act ? ` · al inicio ${num(ini.kg, 1)} kg · cambio ${num(act.kg - ini.kg, 1)} kg` : ''}`);
+  const suave = cuidar(e.perfil); // sin peso ni medidas
+  if (act && !suave) l.push(`Peso: ${num(act.kg, 1)} kg (${fecha(act.fecha)})${ini && ini !== act ? ` · al inicio ${num(ini.kg, 1)} kg · cambio ${num(act.kg - ini.kg, 1)} kg` : ''}`);
   const um = med.at(-1);
-  if (um) l.push(`Medidas (${fecha(um.fecha)}): ${['cintura', 'cadera', 'brazo', 'muslo'].filter((k) => um[k]).map((k) => `${k} ${um[k]} cm`).join(', ')}${um.talla ? `, talla ${um.talla}` : ''}`);
+  if (um && !suave) l.push(`Medidas (${fecha(um.fecha)}): ${['cintura', 'cadera', 'brazo', 'muslo'].filter((k) => um[k]).map((k) => `${k} ${um[k]} cm`).join(', ')}${um.talla ? `, talla ${um.talla}` : ''}`);
   l.push(`Síntomas en 7 días: ${s.cuenta.length ? s.cuenta.map(([n, c]) => `${n} ${c.dias} día(s), máx. ${INT[c.max]}`).join('; ') : 'ninguno anotado'}`);
   s.notas.forEach((n) => l.push(`  · ${n}`));
   const fuera = (t.labs || []).filter((x) => x.estado === 'alto' || x.estado === 'bajo');
@@ -139,6 +141,7 @@ function textoReporte(ctx) {
 
 function reporte(ctx) {
   const { t, desde, pesos, ini, act, s, apps, med } = datosReporte(ctx);
+  const suave = cuidar(ctx.estado.perfil);
   const m = t.med || {};
   const labs = [...(t.labs || [])].reverse();
   return `
@@ -152,10 +155,10 @@ function reporte(ctx) {
         ${m.indicacion ? `<p class="nota">Indicación del médico: ${esc(m.indicacion)}</p>` : ''}
         ${(t.cambiosDosis || []).length ? `<p class="nota">Cambios de dosis: ${(t.cambiosDosis || []).map((c) => `${fecha(c.fecha)} → ${esc(c.dosis)} ${esc(c.unidad)}`).join(' · ')}</p>` : ''}
         <p class="nota">Aplicaciones o tomas esta semana: ${apps.length ? apps.map((a) => `${fecha(a.fecha)} (${esc(a.dosis)} ${esc(a.unidad || '')})`).join(', ') : 'ninguna anotada'}</p></div>
-      <div class="tarjeta"><h3>Peso</h3>
+      ${suave ? '' : `<div class="tarjeta"><h3>Peso</h3>
         ${act ? `<p><b>${num(act.kg, 1)} kg</b> el ${fecha(act.fecha)}${ini && ini !== act ? ` · al iniciar ${num(ini.kg, 1)} kg · <b>${act.kg - ini.kg <= 0 ? '' : '+'}${num(act.kg - ini.kg, 1)} kg</b>` : ''}</p>` : '<p class="nota">Sin pesos anotados.</p>'}
-        ${graficaPeso(pesos)}</div>
-      ${med.length ? `<div class="tarjeta"><h3>Medidas y talla</h3><table class="tabla-simple"><thead><tr><th>Fecha</th><th class="num">Cintura</th><th class="num">Cadera</th><th class="num">Brazo</th><th class="num">Muslo</th><th class="num">Talla</th></tr></thead><tbody>
+        ${graficaPeso(pesos)}</div>`}
+      ${med.length && !suave ? `<div class="tarjeta"><h3>Medidas y talla</h3><table class="tabla-simple"><thead><tr><th>Fecha</th><th class="num">Cintura</th><th class="num">Cadera</th><th class="num">Brazo</th><th class="num">Muslo</th><th class="num">Talla</th></tr></thead><tbody>
         ${[...med].reverse().slice(0, 8).map((x) => `<tr><td>${fecha(x.fecha)}</td>${['cintura', 'cadera', 'brazo', 'muslo'].map((k) => `<td class="num">${x[k] ?? '—'}</td>`).join('')}<td class="num">${esc(x.talla || '—')}</td></tr>`).join('')}</tbody></table></div>` : ''}
       <div class="tarjeta"><h3>Síntomas de la semana</h3>
         <p class="nota">${s.diasCon} día(s) con síntomas · ${s.diasSin} día(s) marcados sin síntomas.</p>
@@ -233,7 +236,7 @@ export default {
       if (kg && (kg < 30 || kg > 300)) return aviso('Revisa el peso en kilos');
       if (!kg && Object.keys(x).length === 1) return aviso('Escribe al menos un dato');
       ctx.guardar((s) => {
-        if (kg) { s.pesos = s.pesos.filter((p) => p.fecha !== hoy()); s.pesos.push({ fecha: hoy(), kg }); }
+        if (kg) anotarPeso(s, kg);
         if (Object.keys(x).length > 1) { s.trat = s.trat || {}; s.trat.medidas = (s.trat.medidas || []).filter((m) => m.fecha !== hoy()); s.trat.medidas.push(x); }
       });
       aviso('Guardado'); ctx.refrescar();

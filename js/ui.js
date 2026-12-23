@@ -34,6 +34,11 @@ export const ICONO = {
   buscar: trazo('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>'),
   reloj: trazo('<circle cx="12" cy="12.5" r="7.5"/><path d="M12 8.5v4l2.5 2"/>'),
   info: trazo('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/>'),
+  editar: trazo('<path d="M5 19l.8-3.6L16 5.2a1.7 1.7 0 0 1 2.4 0l.4.4a1.7 1.7 0 0 1 0 2.4L8.6 18.2z"/>'),
+  subir: trazo('<path d="m6 14.5 6-6 6 6"/>'),
+  bajar: trazo('<path d="m6 9.5 6 6 6-6"/>'),
+  nota: trazo('<path d="M6 4.5h12v10l-4.5 5H6zM13.5 19.5v-5H18M9 8.5h6M9 11.5h4"/>'),
+  disco: trazo('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M12 6.2a5.8 5.8 0 0 1 5.8 5.8"/>'),
   basura: trazo('<path d="M5 7.5h14M9.5 7.5v-3h5v3M7 7.5l.8 12h8.4l.8-12"/>'),
 };
 
@@ -93,6 +98,7 @@ export const AVISO_IA = '<p class="nota">La foto se manda a un servicio de intel
 
 export const SIN_FOTO = ['curl_femoral_toalla', 'patada_gluteo_liga', 'abduccion_sentada_liga']; // faltan por hacer: no se piden para no fallar
 export function demo(ej, clase = '') {
+  if (ej.vacio) return `<div class="demo vacia ${clase}">${ICONO.mas}</div>`;
   const musculo = esc(NOMBRE_MUSCULO[ej.musculo] || ej.musculo);
   const foto = (n, pie) => `<div class="demo ${clase}" data-musculo="${esc(ej.musculo)}">
     ${SIN_FOTO.includes(ej.id) ? ICONO.entreno : `<img src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" loading="lazy" onerror="this.remove()">`}
@@ -101,11 +107,36 @@ export function demo(ej, clase = '') {
   return `<div class="demo-par">${foto(1, '1 · Inicio')}${foto(2, '2 · Final')}</div>`;
 }
 
+// Dónde está la persona en cada foto (datos/movimiento.json): sirve para que no brinque al cambiar de una a otra y para la flecha.
+let puntos = {};
+export const ponerPuntos = (p) => { puntos = p || {}; };
+function flecha(f) {
+  if (!f) return '';
+  const [x1, y1, x2, y2] = f;
+  const largo = Math.hypot(x2 - x1, y2 - y1) || 1;
+  const cx = (x1 + x2) / 2 - ((y2 - y1) / largo) * largo * 0.16; // curva leve, como se mueve de verdad una articulación
+  const cy = (y1 + y2) / 2 + ((x2 - x1) / largo) * largo * 0.16;
+  const g = Math.atan2(y2 - cy, x2 - cx);
+  const p = (a) => `${(x2 - 3.4 * Math.cos(g + a)).toFixed(1)} ${(y2 - 3.4 * Math.sin(g + a)).toFixed(1)}`;
+  const d = `M${x1} ${y1}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2} ${y2}`;
+  return `<svg class="flecha-mov" viewBox="0 0 100 75" aria-hidden="true"><path class="sombra" d="${d}M${p(0.6)}L${x2} ${y2}L${p(-0.6)}"/><path class="trazo" pathLength="100" d="${d}"/><path class="punta" d="M${p(0.6)}L${x2} ${y2}L${p(-0.6)}"/></svg>`;
+}
+// Las dos posiciones alineadas dentro de un cuadro 4:3 que cubre el marco.
+function escena(ej) {
+  const m = puntos[ej.id];
+  const img = (n) => `<img class="p${n}" ${m ? `style="transform:translate(${m[n === 1 ? 'a' : 'b'][0]}%,${m[n === 1 ? 'a' : 'b'][1]}%) scale(${m[n === 1 ? 'a' : 'b'][2]})"` : ''} src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" onerror="this.closest('.viva').classList.add('sin-foto');this.remove()">`;
+  return `<div class="escena">${img(1)}${img(2)}${flecha(m?.f)}</div>`;
+}
 // Las dos posiciones en un solo cuadro que se alterna solo: se ve el movimiento sin video.
 export function demoViva(ej, extra = '', clase = '') {
-  const img = (n) => `<img class="p${n}" src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" onerror="this.parentNode.classList.add('sin-foto');this.remove()">`;
-  const no = SIN_FOTO.includes(ej.id);
-  return `<div class="viva ${clase} ${no ? 'vacia' : ''}">${no ? ICONO.entreno : img(1) + img(2)}<div class="viva-txt">${extra}</div></div>`;
+  const no = ej.vacio || SIN_FOTO.includes(ej.id);
+  return `<div class="viva ${clase} ${no ? 'vacia' : ''}">${no ? ICONO.entreno : escena(ej)}<div class="viva-txt">${extra}</div></div>`;
+}
+// Visor grande: el movimiento solo, o parado en cada posición para verla con calma.
+export function visor(ej) {
+  if (SIN_FOTO.includes(ej.id)) return `<div class="viva vacia">${ICONO.entreno}</div>`;
+  return `<div class="visor" data-fase="auto"><div class="viva limpia">${escena(ej)}<div class="fase"><span>1 · Empieza así</span><span>2 · Llega hasta aquí</span></div></div>
+    <div class="seg" role="group" aria-label="Qué posición ver"><button data-fase-ver="auto" aria-pressed="true">Movimiento</button><button data-fase-ver="1" aria-pressed="false">Inicio</button><button data-fase-ver="2" aria-pressed="false">Final</button></div></div>`;
 }
 
 // Palabras de gimnasio, explicadas con un toque. Cualquier botón con data-ayuda="clave" las abre (app.js).
@@ -114,6 +145,7 @@ export const GLOSARIO = {
   fuerza: ['¿Qué es la fuerza estimada?', 'Es el peso que quizá podrías levantar una sola vez, calculado con tus series (fórmula de Epley). No lo intentes para probarlo: sirve para comparar tu avance. Sólo cuenta series de 12 repeticiones o menos y es más confiable con 10 o menos.'],
   series: ['¿Series y repeticiones?', 'Una repetición es hacer el movimiento una vez. Una serie es hacerlo varias veces seguidas. «3 series de 8 a 12» es: haz de 8 a 12, descansa y repítelo 3 veces.'],
   ayuda: ['¿Kilos de ayuda?', 'En esta máquina las placas te empujan hacia arriba: más placas es más fácil. Avanzar es ir quitando ayuda.'],
+  segundos: ['¿Cómo se cuenta?', 'Este ejercicio se aguanta. Toca «Empezar a contar», sostén la posición y toca «Ya bajé» cuando pierdas la postura. Se anota solo.'],
   calentar: ['Cómo calentar', '5 minutos de cardio suave. Antes del primer ejercicio pesado, haz 2 o 3 series ligeras subiendo el peso: por ejemplo la mitad de tu peso × 8, luego un poco más × 5 y casi todo × 2. Si es tu primera vez, basta con una serie muy ligera.'],
 };
 export const ayuda = (clave, texto) => `<button class="ayuda" data-ayuda="${clave}">${texto}<i>?</i></button>`;

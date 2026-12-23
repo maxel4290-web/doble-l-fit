@@ -1,7 +1,7 @@
 // Consultas compartidas sobre el plan del usuario.
 import { calcularDieta, sumar } from './motor-dieta.js';
 import { hoy } from './store.js';
-import { mejorMarca, esAsistido } from './motor-rutina.js';
+import { mejorMarca, esAsistido, esTiempo } from './motor-rutina.js';
 import { NOMBRE_MUSCULO } from './ui.js';
 import { peso as kg, mostrar, unidad } from './unidades.js';
 
@@ -10,6 +10,13 @@ export const cuidar = (p) => (p?.condiciones || []).includes('tca');
 
 // ---- Sesión abierta ----
 export const completo = (reg) => reg.series.every((s) => s.hecha);
+// Series ya marcadas, contando las del ejercicio que cambiaste a media sesión.
+export const hechasDe = (curso) => (curso ? [...(curso.aparte || []), ...curso.ejercicios].reduce((n, e) => n + e.series.filter((s) => s.hecha).length, 0) : 0);
+// Anotar el peso de hoy también actualiza tu perfil: de ahí salen tus calorías.
+export function anotarPeso(s, kg) {
+  s.pesos = [...s.pesos.filter((p) => p.fecha !== hoy()), { fecha: hoy(), kg }];
+  if (s.perfil) s.perfil.peso = kg;
+}
 // El siguiente ejercicio con series por hacer, empezando después del actual.
 export function pendiente(curso, desde) {
   const n = curso.ejercicios.length;
@@ -26,7 +33,8 @@ export function acabarDescanso(s) {
 
 // Ejercicio que toca en un hueco, respetando los cambios del usuario.
 export function ejercicioDe(estado, datos, dia, i) {
-  const id = estado.cambios[`${dia.clave}:${i}`] || dia.ejercicios[i].id;
+  if (!dia.ejercicios[i]) return { id: '', nombre: 'Día vacío', musculo: '', vacio: true, tecnica: [], errores: [], variantes: [], equipo: [] };
+  const id = estado.cambios[`${dia.llave || dia.clave}:${i}`] || dia.ejercicios[i].id;
   return datos.porId.ejercicio[id] || datos.porId.ejercicio[dia.ejercicios[i].id] || { id, nombre: id, musculo: dia.ejercicios[i].slot.musculo, tecnica: [], errores: [], variantes: [], equipo: [] };
 }
 
@@ -35,7 +43,9 @@ export function siguienteDia(estado) {
   const dias = estado.rutina?.dias || [];
   if (!dias.length) return 0;
   const ult = [...estado.sesiones].reverse().find((s) => s.rutina === estado.rutina.creada);
-  return ult ? (ult.diaIdx + 1) % dias.length : 0;
+  const desde = ult ? ult.diaIdx + 1 : 0;
+  for (let k = 0; k < dias.length; k += 1) { const i = (desde + k) % dias.length; if (dias[i].ejercicios.length) return i; } // se salta los días vacíos
+  return 0;
 }
 
 export const entrenoHoy = (estado) => estado.sesiones.find((s) => s.fecha === hoy());
@@ -68,7 +78,7 @@ export function avanceDe(ej, historial) {
     return { etiqueta: 'Fuerza estimada', valor: entero(marca), avance: mostrar(marca) - mostrar(primera) >= 0.5 ? `+${entero(marca - primera)}` : '' };
   }
   const mejor = historial.flatMap((h) => h.series).reduce((a, b) => (b.kg > a.kg || (b.kg === a.kg && b.reps > a.reps) ? b : a));
-  return { etiqueta: 'Mejor serie', valor: mejor.kg ? `${kg(mejor.kg)} × ${mejor.reps}` : `${mejor.reps} repeticiones`, avance: '' };
+  return { etiqueta: 'Mejor serie', valor: mejor.kg ? `${kg(mejor.kg)} × ${mejor.reps}` : `${mejor.reps} ${esTiempo(ej.id) ? 'segundos' : 'repeticiones'}`, avance: '' };
 }
 
 export const textoPlan = (x) => `${x.series} series de ${x.reps[0]} a ${x.reps[1]}`;
