@@ -48,11 +48,11 @@ function cambia(ej, datos, perfil) {
     ${equipos.length ? `<p class="sec">Equipo que usa</p><div class="lista">${equipos.map((m) => `<a href="#/guia/maquina/${esc(m.id)}"><div class="crece"><b>${esc(m.nombre)}</b><small>${esc(NOMBRE_CATEGORIA[m.categoria] || m.categoria || '')}</small></div>${flecha}</a>`).join('')}</div>` : ''}`;
 }
 
-export function ficha(ej, datos, perfil, { cambios = true } = {}) {
+export function ficha(ej, datos, perfil, { cambios = true, titulo = '' } = {}) {
   const f = datos.fina?.[ej.id] || {};
   const tabs = [['hazlo', 'Hazlo', hazlo(ej, f)], ['acomoda', 'Acomódate', acomodate(f)], ['evita', 'Evita', evita(ej, f)], ...(cambios ? [['cambia', 'Cámbialo', cambia(ej, datos, perfil)]] : [])].filter((x) => x[2]);
   const fuentes = lista(f.fuentes).filter((x) => x && x.cita);
-  return `${visor(ej)}
+  return `${visor(ej, titulo)}
     ${dondeSeSiente(ej)}
     <div class="pestanas"><div class="seg" role="group" aria-label="Partes de la ficha">${tabs.map(([id, t], i) => `<button data-pest="${id}" aria-pressed="${!i}">${t}</button>`).join('')}</div>
       ${tabs.map(([id, , html], i) => `<div class="panel-pest" data-panel-de="${id}" ${i ? 'hidden' : ''}>${html}</div>`).join('')}</div>

@@ -112,6 +112,7 @@ async function guardarFotos() {
 }
 
 window.addEventListener('hashchange', navegar);
+window.addEventListener('scroll', () => document.body.classList.toggle('bajo', window.scrollY > 90), { passive: true });
 
 // El descanso sigue corriendo aunque te salgas a ver la guía: se ve arriba y avisa al terminar.
 setInterval(() => {

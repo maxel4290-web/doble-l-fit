@@ -112,7 +112,8 @@ export default {
     const suave = cuidar(perfil); // sin medallas, fotos del cuerpo ni empujón a pesarse
 
     return `
-    ${sesiones.length ? tiraSemana(estado) : `<div class="tarjeta realce"><h2>Aquí vas a ver tu avance</h2><p class="nota">Termina tu primer entrenamiento y aquí aparecen ${suave ? '' : 'tu primera medalla, '}tus días y los pesos que levantas.</p><a class="btn" href="#/hoy">Ver qué toca hoy</a></div>`}
+    <h2 class="titulo">Tu progreso</h2>
+    ${sesiones.length ? tiraSemana(estado) : `<div class="tarjeta realce"><h2>Aquí vas a ver tu avance</h2><p class="nota">Termina tu primer entrenamiento y aquí aparecen ${suave ? '' : 'tu primera medalla, '}tus días y los pesos que levantas.</p><a class="btn blanco" href="#/hoy">Ver qué toca hoy</a></div>`}
     ${sesiones.length ? volumen(ctx) : ''}
     ${!suave && delMes ? `<a class="tarjeta fila realce" href="#/logro/mes/${mesDe()}"><span class="redondo">${ICONO.compartir}</span><div class="crece"><h3>Tu ${esc(nombreMes(mesDe()))} en una imagen</h3><p class="nota">${delMes.entrenos} ${delMes.entrenos === 1 ? 'entreno' : 'entrenos'}. Lista para tus historias.</p></div><span class="fin">${ICONO.flecha}</span></a>` : ''}
     ${sesiones.length ? tarjetaReto(estado) : ''}

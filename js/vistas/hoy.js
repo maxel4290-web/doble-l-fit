@@ -1,6 +1,6 @@
 // Pantalla de inicio: qué toca hoy, tu semana, tu reto y tu comida.
-import { esc, en, ICONO, barra, demoViva, aro, aviso, hoja, cerrarHoja } from '../ui.js';
-import { cuidar, siguienteDia, entrenoHoy, dietaActual, dietaLista, totalDia, ejercicioDe, musculosDia } from '../plan.js';
+import { esc, en, $, ICONO, barra, fotoGrande, aro, aviso, hoja, cerrarHoja } from '../ui.js';
+import { cuidar, siguienteDia, entrenoHoy, dietaActual, dietaLista, totalDia, ejercicioDe } from '../plan.js';
 import { tocaDescarga, nombreDia } from '../motor-rutina.js';
 import { semanaActual, racha, reto, metaSemana, SEMANAS_RETO, resumenMes, mesAnterior, nombreMes } from '../logros.js';
 import { hoy } from '../store.js';
@@ -53,15 +53,19 @@ export default {
     const fecha = new Date().toLocaleDateString('es-MX', { weekday: 'long', day: 'numeric', month: 'long' });
     const nuevo = !estado.sesiones.length;
 
+    // Portada: la foto del entreno llena la pantalla y lo demás queda abajo, al deslizar.
+    const quien = cuidar(perfil) || nuevo ? `${saludo()}${perfil.nombre ? `, ${esc(perfil.nombre)}` : ''}` : `${semanaActual(estado).filter((d) => d.hecho).length} de ${metaSemana(estado)} esta semana`;
+    const portada = (i, etq, titulo, texto, botones) => `<section class="portada">${fotoGrande(ejercicioDe(estado, datos, rutina.dias[i], 0))}<div class="velo"></div>
+      <div class="capa"><p class="paso-n">${etq}</p><h2 class="${titulo.length > 24 ? 'largo' : ''}">${esc(titulo)}</h2><p class="linea">${texto}</p>${botones}
+      <button class="mas-abajo" data-a="abajo">Tu semana y tu comida ${ICONO.bajar}</button></div></section>`;
     let entreno;
     if (hecho && !estado.enCurso) {
-      entreno = `<div class="tarjeta realce"><span class="etq bien">Hecho hoy</span><h2>${esc(hecho.nombre)}</h2>
-        <p class="nota">${hecho.ejercicios.reduce((n, e) => n + e.series.length, 0)} series en ${hecho.minutos} min. Ahora toca comer bien y descansar.</p>
-        <div class="botones"><a class="btn fino" style="flex:1" href="#/logro/${estado.sesiones.indexOf(hecho)}">${ICONO.compartir} Compartir</a><a class="btn sec fino" style="flex:1" href="#/entreno/${idx}">Ver lo que sigue</a></div></div>`;
+      entreno = portada(Math.min(hecho.diaIdx ?? idx, rutina.dias.length - 1), `<span class="palomita">${ICONO.check}</span> Hecho hoy`, hecho.nombre, `${hecho.ejercicios.reduce((n, e) => n + e.series.length, 0)} series en ${hecho.minutos} min. Ahora toca comer bien y descansar.`,
+        `<a class="btn blanco" href="#/logro/${estado.sesiones.indexOf(hecho)}">${ICONO.compartir} Compartir</a><div class="dos-enlaces"><a class="enlace" href="#/entreno/${idx}">Ver lo que sigue</a></div>`);
     } else {
-      entreno = `<div class="heroe">${demoViva(ejercicioDe(estado, datos, dia, 0), `<div class="crece"><span class="etq acento">${estado.enCurso ? 'Lo dejaste a medias' : nuevo ? 'Tu primer día' : 'Hoy toca'}</span><h2>${esc(nombreDia(dia))}</h2><p>${musculosDia(estado, datos, dia).map(esc).join(' · ')}<br>${dia.ejercicios.length} ejercicios · unos ${dia.minutos} min</p></div>`, 'alta')}
-        <a class="btn enorme" href="#/sesion/${idx}">${estado.enCurso ? 'Continuar' : 'Empezar a entrenar'}</a>
-        <div class="dos-enlaces"><a class="enlace" href="#/entreno/${idx}">Ver los ejercicios</a>${!estado.enCurso && dia.minutos > 32 ? '<button class="enlace" data-a="corto">Tengo poco tiempo</button>' : ''}</div></div>`;
+      entreno = portada(idx, estado.enCurso ? 'Lo dejaste a medias' : quien, nombreDia(dia), `${estado.enCurso ? estado.enCurso.ejercicios.length : dia.ejercicios.length} ejercicios, unos ${estado.enCurso?.corta || dia.minutos} minutos`,
+        `<a class="btn blanco" href="#/sesion/${idx}">${estado.enCurso ? 'Continuar' : 'Empezar'}</a>
+        <div class="dos-enlaces"><a class="enlace" href="#/entreno/${idx}">Ver los ejercicios</a>${!estado.enCurso && dia.minutos > 32 ? '<button class="enlace" data-a="corto">Tengo poco tiempo</button>' : ''}</div>`);
     }
 
     let comida;
@@ -85,9 +89,9 @@ export default {
     const mesPasado = new Date().getDate() <= 7 && !cuidar(perfil) && resumenMes(estado, pasado, (id) => datos.porId.ejercicio[id]) ? tarjetaCon(`#/logro/mes/${pasado}`, ICONO.compartir, `Tu ${nombreMes(pasado)} en una imagen`, 'Lo que entrenaste, listo para presumir.') : '';
 
     return `
-      <div><p class="sec">${esc(fecha)}</p><h2 class="titulo">${saludo()}${perfil.nombre ? `, ${esc(perfil.nombre)}` : ''}.</h2></div>
-      ${nuevo ? '' : tiraSemana(estado)}
       ${entreno}
+      <div data-abajo><p class="sec">${esc(fecha)}</p><h2 class="titulo">${saludo()}${perfil.nombre ? `, ${esc(perfil.nombre)}` : ''}.</h2></div>
+      ${nuevo ? '' : tiraSemana(estado)}
       ${tocaDescarga(semanasPlan) && !hecho ? '<p class="nota"><span class="etq ojo">Semana ligera</span> Llevas varias semanas seguidas. Si te sientes cansado o estancado, esta semana haz la mitad de las series con el mismo peso; si te sientes bien, sigue normal.</p>' : ''}
       ${nuevo && perfil.lugar === 'gimnasio' && perfil.nivel === 'principiante' ? tarjetaCon('#/primer', ICONO.info, 'Tu primer día en el gimnasio', 'Qué llevar, qué hacer al llegar y qué decir.') : ''}
       ${mesPasado}
@@ -100,6 +104,7 @@ export default {
   },
   montar(el, ctx) {
     montarReto(el, ctx);
+    en(el, 'click', '[data-a="abajo"]', () => $('[data-abajo]', el).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }));
     en(el, 'click', '[data-a="corto"]', () => abrirCorto(ctx, siguienteDia(ctx.estado)));
     en(el, 'click', '[data-a="instalar"]', () => hoja('Ponla en tu pantalla de inicio', `<p class="nota">Primero, en Perfil toca «Respaldar mis datos»: en iPhone lo que anotaste en Safari no se pasa solo. Al abrirla como app usa «Restaurar un respaldo».</p>${pasosInstalar()}<a class="btn" href="#/perfil">Ir a Perfil</a>`));
     en(el, 'click', '[data-a="no-instalar"]', () => { ctx.guardar({ sinInstalar: true }); cerrarHoja(); ctx.refrescar(); });

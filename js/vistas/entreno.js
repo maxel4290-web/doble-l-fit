@@ -1,5 +1,5 @@
 // Plan de la semana y detalle de cada día.
-import { esc, en, ICONO, demo, hoja, cerrarHoja, NOMBRE_MUSCULO, aviso, ayuda } from '../ui.js';
+import { esc, en, ICONO, demo, fotoEn, fotoGrande, hoja, cerrarHoja, NOMBRE_MUSCULO, aviso, ayuda } from '../ui.js';
 import { ejercicioDe, siguienteDia, textoPlan, textoDescanso, musculosDia, cuidar, hechasDe } from '../plan.js';
 import { sustitutosDe, generarRutina, nombreDia, versionCorta, minutosDe, esTiempo, RANGO_TIEMPO } from '../motor-rutina.js';
 import { OBJETIVOS } from '../reglas.js';
@@ -17,11 +17,10 @@ function semana(ctx) {
   return `
     <div><p class="sec">${esc(OBJETIVOS[rutina.objetivo]?.corto || '')}</p>
     <h2 class="titulo">Tu semana: ${rutina.dias.length} días</h2></div>
-    <div class="lista dias">${rutina.dias.map((d, i) => `
-      <a href="#/entreno/${i}">
-        ${demo(ejercicioDe(ctx.estado, ctx.datos, d, 0), 'mini')}
-        <div class="crece"><b>${esc(nombreDia(d))}${i === toca ? ' <span class="etq acento">Sigue</span>' : ''}</b><small>${musculosDia(ctx.estado, ctx.datos, d).map(esc).join(' · ')}<br>${d.ejercicios.length ? `${d.ejercicios.length} ejercicios · unos ${d.minutos} min` : 'Vacío: toca para agregar ejercicios'}</small></div>
-        <span class="fin">${ICONO.flecha}</span>
+    <div class="franjas">${rutina.dias.map((d, i) => `
+      <a class="franja ${i === toca ? 'sigue' : ''}" href="#/entreno/${i}">
+        ${d.ejercicios.length ? fotoEn(ejercicioDe(ctx.estado, ctx.datos, d, 0).id, i === toca ? 1.15 : 1.75) : `<span class="sin-foto-c">${ICONO.mas}</span>`}
+        <div><p>${i === toca ? '<span class="etq blanca">Sigue</span>' : `Día ${i + 1}`}</p><h3>${esc(nombreDia(d))}</h3><small>${musculosDia(ctx.estado, ctx.datos, d).map(esc).join(' · ')}<br>${d.ejercicios.length ? `${d.ejercicios.length} ejercicios · unos ${d.minutos} min` : 'Vacío: toca para agregar ejercicios'}</small></div>
       </a>`).join('')}</div>
     ${rutina.dias.length < 7 ? `<button class="btn sec" data-a="dia-nuevo">${ICONO.mas} Agregar un día mío</button>` : ''}
     ${cuidados(ctx)}
@@ -78,10 +77,11 @@ function fichaDia(ctx, idx) {
   if (!dia) return '<p class="vacio">Ese día no existe.</p>';
   if (!dia.ejercicios.length) return `<div><p class="sec">Día ${idx + 1}</p><h2 class="titulo">${esc(nombreDia(dia))}</h2></div><p class="vacio">Este día está vacío.</p><a class="btn" href="#/editar/${idx}">Agregar ejercicios</a>`;
   return `
-    <div class="fila"><div class="crece"><p class="sec">Día ${idx + 1} · unos ${dia.minutos} min</p><h2 class="titulo">${esc(nombreDia(dia))}</h2></div>
-      ${cuerpo(musculosDeDia(ctx, dia), { clase: 'chico' })}</div>
+    <section class="encabezado">${fotoGrande(ejercicioDe(ctx.estado, ctx.datos, dia, 0))}<div class="velo"></div>
+      <div class="capa fila"><div class="crece"><p class="paso-n">Día ${idx + 1} · unos ${dia.minutos} min</p><h2 class="${nombreDia(dia).length > 24 ? 'largo' : ''}">${esc(nombreDia(dia))}</h2></div>
+      ${cuerpo(musculosDeDia(ctx, dia), { clase: 'chico' })}</div></section>
     <div class="botones suelto">${ayuda('series', 'Series y repeticiones')}${ayuda('reserva', '¿Cuándo paro?')}<a class="btn sec fino" href="#/editar/${idx}">${ICONO.editar} Editar</a></div>
-    <div class="lista">${dia.ejercicios.map((x, i) => {
+    <div class="lista ejercicios">${dia.ejercicios.map((x, i) => {
       const ej = ejercicioDe(ctx.estado, ctx.datos, dia, i);
       return `<div>
         ${demo(ej, 'mini')}
@@ -91,7 +91,7 @@ function fichaDia(ctx, idx) {
     }).join('')}</div>
     <p class="nota">¿Una no te acomoda? Toca las flechas y te doy otras que trabajan lo mismo.</p>
     ${dia.minutos > 32 && !ctx.estado.enCurso ? `<button class="btn sec" data-a="corto">${ICONO.reloj} Hoy tengo poco tiempo</button>` : ''}
-    <div class="pie-fijo"><a class="btn" href="#/sesion/${idx}">Empezar este entrenamiento</a></div>`;
+    <div class="pie-fijo"><a class="btn blanco" href="#/sesion/${idx}">Empezar este entrenamiento</a></div>`;
 }
 
 // Manda un link con el mismo plan (objetivo, nivel, días, minutos y lugar). No lleva nombre ni datos personales.

@@ -1,6 +1,7 @@
-// Sesión en vivo: un ejercicio a la vez, la meta ya puesta, un toque para marcar la serie y el descanso en la misma pantalla.
-import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, demo, demoViva, ayuda, aro, NOMBRE_MUSCULO } from '../ui.js';
-import { ficha } from '../ficha.js';
+// Sesión en vivo a pantalla completa: cada ejercicio es una lámina y se desliza al siguiente. La meta ya viene puesta,
+// un toque marca la serie y el descanso sale en la misma pantalla.
+import { esc, en, $, ICONO, hoja, cerrarHoja, aviso, demo, fotoGrande, ayuda, GLOSARIO, NOMBRE_MUSCULO } from '../ui.js';
+import { abrirPasos } from '../pasos.js';
 import { ejercicioDe, textoDescanso, completo, pendiente, actualDe, acabarDescanso, hechasDe } from '../plan.js';
 import { medallas, metaSemana } from '../logros.js';
 import { sugerir, variantesSinEquipo, siguienteSerie, esAsistido, esTiempo, RANGO_TIEMPO, mejorMarca, nombreDia, versionCorta, calentamiento, discosPorLado, DISCOS_KG, DISCOS_LB } from '../motor-rutina.js';
@@ -49,7 +50,7 @@ function alCorriente(ctx, dia) {
 const textoSerie = (s, id) => (esTiempo(id) ? `${s.reps} s` : s.kg ? `${peso(s.kg)} × ${s.reps}` : `${s.reps} reps`);
 
 function control(k, etiqueta, valor, vacio) {
-  return `<div class="control" data-control="${k}"><span>${etiqueta}</span><div>
+  return `<div class="control" data-control="${k}"><span aria-hidden="true">${etiqueta}</span><div>
     <button data-paso="-1" aria-label="Menos ${etiqueta.toLowerCase()}">${ICONO.menos}</button>
     <input inputmode="${k === 'kg' ? 'decimal' : 'numeric'}" data-k="${k}" value="${esc(valor)}" placeholder="${vacio}" aria-label="${etiqueta}">
     <button data-paso="1" aria-label="Más ${etiqueta.toLowerCase()}">${ICONO.mas}</button></div></div>`;
@@ -59,8 +60,8 @@ function ejDe(ctx, dia, i) {
   return ctx.datos.porId.ejercicio[ctx.estado.enCurso.ejercicios[i].id] || ejercicioDe(ctx.estado, ctx.datos, dia, i);
 }
 
-// Panel central: controles de la serie que toca, descanso o ejercicio terminado.
-function panel(ctx, dia, i) {
+// Panel: controles de la serie que toca, descanso o ejercicio terminado. vivo = es la lámina que se está viendo.
+function panel(ctx, dia, i, vivo = true) {
   const curso = ctx.estado.enCurso;
   const reg = curso.ejercicios[i];
   const ej = ejDe(ctx, dia, i);
@@ -70,39 +71,33 @@ function panel(ctx, dia, i) {
   const n = reg.series.findIndex((s) => !s.hecha);
   const historial = historialDe(ej.id);
 
-  if (curso.descanso) {
+  if (curso.descanso && vivo) {
     const otro = n < 0 ? pendiente(curso, i) : -1;
     const sig = otro >= 0 ? ejDe(ctx, dia, otro) : null;
     const s = reg.series[n];
     const hecha = [...reg.series].reverse().find((y) => y.hecha);
     const cambio = s && hecha && !seg && siguienteSerie(Number(hecha.kg), Number(hecha.reps), x, saltoDe(ej), asis);
-    return `<section class="tarjeta descanso" data-descanso role="timer">
-      ${aro(1, '<b data-reloj>0:00</b><small>descansa</small>', 'grande')}
-      <div class="crece"><p class="sec">Sigue</p>
-        ${sig ? `<h3>${esc(sig.nombre)}</h3><p class="nota">Ejercicio ${otro + 1} de ${curso.ejercicios.length}</p>` : `<h3>Serie ${n + 1} de ${reg.series.length}</h3><p class="nota"><b>${textoSerie(s, ej.id)}</b>${cambio && cambio.tipo !== 'igual' ? `<br>${esc(cambio.texto)}` : ''}</p>`}
-        <div class="botones"><button class="chip" data-mas-tiempo="-15">−15 s</button><button class="chip" data-mas-tiempo="15">+15 s</button></div></div></section>`;
+    return `<section class="descansa" data-descanso><p>Descansa</p><b data-reloj role="timer">0:00</b><div class="via"><i></i></div>
+      <p class="linea">${sig ? `Sigue <b>${esc(sig.nombre)}</b>` : `Sigue la serie ${n + 1} de ${reg.series.length}: <b>${textoSerie(s, ej.id)}</b>${cambio && cambio.tipo !== 'igual' ? `<br>${esc(cambio.texto)}` : ''}`}</p>
+      <div class="botones"><button class="chip" data-mas-tiempo="-15">−15 s</button><button class="chip" data-mas-tiempo="15">+15 s</button></div></section>`;
   }
-  if (n < 0) {
-    return `<section class="tarjeta listo"><span class="palomita">${ICONO.check}</span><div class="crece"><h3>Ejercicio terminado</h3><p class="nota">${reg.series.length} series. ${pendiente(curso, i) >= 0 ? 'Vamos por el que sigue.' : 'Era el último.'}</p></div></section>`;
-  }
+  if (n < 0) return `<p class="linea"><span class="palomita">${ICONO.check}</span> <b>Ejercicio terminado.</b> ${pendiente(curso, i) >= 0 ? 'Vamos por el que sigue.' : 'Era el último.'}</p>`;
   const s = reg.series[n];
+  const cual = `<p class="linea"><b>Serie ${n + 1} de ${reg.series.length}</b> · ${x.reps[0]} a ${x.reps[1]} ${seg ? 'segundos' : 'reps'}${antes(historial, n, ej.id)}</p>`;
   if (seg) {
     const contando = conteo?.i === i;
-    return `<section class="tarjeta" data-serie="${n}"><div class="entre"><h3>Serie ${n + 1} de ${reg.series.length}</h3><span class="nota">meta: ${x.reps[0]} a ${x.reps[1]} segundos</span></div>
+    return `<section data-serie="${n}">${cual}
       <div class="aguanta"><b data-conteo>${contando ? '0' : s.reps}</b><small>segundos</small></div>
-      ${contando ? '' : '<button class="enlace" data-a="hecha">Ya la hice: anotar estos segundos</button>'}
-      <div class="entre">${ayuda('segundos', '¿Cómo se cuenta?')}${antes(historial, n, ej.id)}</div></section>`;
+      <div class="datos-serie">${ayuda('segundos', '¿Cómo se cuenta?')}${contando ? '' : '<button class="enlace" data-a="hecha">Ya la hice: anotar</button>'}</div></section>`;
   }
   const con = llevaPeso(ej, ctx.datos) || asis;
   const sug = sugerir(historial, x, saltoDe(ej), ctx.estado.perfil?.nivel, asis);
   const hayHecha = reg.series.some((y) => y.hecha);
-  const etq = { subir: ['acento', asis ? 'Menos ayuda' : 'Hoy subes'], bajar: ['ojo', asis ? 'Más ayuda' : 'Hoy bajas'], mantener: ['', 'Igual'], prueba: ['acento', 'Primera vez'] }[sug.tipo];
-  return `<section class="tarjeta" data-serie="${n}">
-    <div class="entre"><h3>Serie ${n + 1} de ${reg.series.length}</h3><span class="nota">meta: ${x.reps[0]} a ${x.reps[1]} reps</span></div>
-    ${hayHecha ? '' : `<p class="nota"><span class="etq ${etq[0]}">${etq[1]}</span> ${!con && sug.tipo === 'prueba' ? `Hazla sólo con tu cuerpo y cuida la técnica. Si no llegas a ${x.reps[0]}, haz las que salgan bien.` : esc(sug.texto.replace(/^Primera vez: (.)/, (_, l) => l.toUpperCase()))}</p>`}
-    <div class="controles">${control('kg', asis ? `Ayuda (${unidad()})` : con ? (unidad() === 'lb' ? 'Libras' : 'Kilos') : `Peso extra (${unidad()})`, s.kg === '' ? '' : mostrar(s.kg), con ? `¿${unidad()}?` : '0')}${control('reps', 'Repeticiones', s.reps, x.reps[0])}</div>
-    <div class="entre">${ayuda('reserva', `Para cuando aún te salgan ${x.rir} más`)}${antes(historial, n, ej.id)}</div>
-    ${asis ? ayuda('ayuda', 'Kilos de ayuda') : ''}${barraDe(ej) != null && Number(s.kg) > 0 ? `<button class="ayuda" data-a="discos">${ICONO.disco} ${esc(textoDiscos(ctx, ej, Number(s.kg)))}</button>` : ''}
+  const texto = !con && sug.tipo === 'prueba' ? `Hazla sólo con tu cuerpo y cuida la técnica. Si no llegas a ${x.reps[0]}, haz las que salgan bien.` : esc(sug.texto.replace(/^Primera vez: (.)/, (_, l) => l.toUpperCase()));
+  return `<section data-serie="${n}">${cual}
+    ${hayHecha || sug.tipo === 'mantener' ? '' : `<p class="consejo">${texto}</p>`}
+    <div class="controles">${control('kg', asis ? `${unidad()} de ayuda` : con ? (unidad() === 'lb' ? 'libras' : 'kilos') : `${unidad()} extra`, s.kg === '' ? '' : mostrar(s.kg), con ? `¿${unidad()}?` : '0')}${control('reps', 'repeticiones', s.reps, x.reps[0])}</div>
+    <div class="datos-serie">${ayuda('reserva', `Para cuando te salgan ${x.rir} más`)}${asis ? ayuda('ayuda', 'Ayuda') : ''}${barraDe(ej) != null && Number(s.kg) > 0 ? `<button class="ayuda" data-a="discos">${ICONO.disco} ${esc(textoDiscos(ctx, ej, Number(s.kg)))}</button>` : ''}</div>
   </section>`;
 }
 
@@ -110,7 +105,7 @@ function panel(ctx, dia, i) {
 function antes(historial, n, id) {
   const ult = historial[historial.length - 1];
   if (!ult) return '';
-  return `<span class="nota antes">La vez pasada: <b>${esc(textoSerie(ult.series[Math.min(n, ult.series.length - 1)], id))}</b></span>`;
+  return `<br>La vez pasada: ${esc(textoSerie(ult.series[Math.min(n, ult.series.length - 1)], id))}`;
 }
 
 // ---- Discos ----
@@ -144,49 +139,59 @@ function hojaDiscos(ctx, ej, kg, alCambiar) {
 // ---- Calentamiento del primer ejercicio pesado ----
 function calienta(ctx, ej, reg) {
   const kg = Number(reg.series.find((s) => !s.hecha)?.kg) || 0;
-  const pasos = llevaPeso(ej, ctx.datos) && !esAsistido(ej) ? calentamiento(kg, saltoDe(ej)) : [];
-  if (!pasos.length) return `<div>${ayuda('calentar', 'Primero calienta 5 minutos')}</div>`;
+  return llevaPeso(ej, ctx.datos) && !esAsistido(ej) ? calentamiento(kg, saltoDe(ej)) : [];
+}
+function hojaCalienta(ctx, ej, reg) {
+  const pasos = calienta(ctx, ej, reg);
   const ya = ctx.estado.enCurso.calento || [];
-  return `<section class="calienta"><div class="entre"><b>Calienta con esto</b>${ayuda('calentar', 'Cómo')}</div>
-    <div class="chips suelto">${pasos.map((p, i) => `<button class="chip" data-calento="${i}" aria-pressed="${ya.includes(i)}">${peso(limpio(p.kg))} × ${p.reps}</button>`).join('')}</div></section>`;
+  const c = hoja('Primero calienta', `<p class="sub">${GLOSARIO.calentar[1]}</p>
+    ${pasos.length ? `<p class="sec">Para ${esc(ej.nombre)}, hoy</p><div class="chips suelto">${pasos.map((p, i) => `<button class="chip" data-calento="${i}" aria-pressed="${ya.includes(i)}">${peso(limpio(p.kg))} × ${p.reps}</button>`).join('')}</div>` : ''}
+    <button class="btn" data-cerrar>Ya calenté</button>`);
+  en(c, 'click', '[data-calento]', (e, b) => {
+    const i = Number(b.dataset.calento);
+    ctx.guardar((s) => { const l = new Set(s.enCurso.calento || []); if (!l.delete(i)) l.add(i); s.enCurso.calento = [...l]; });
+    b.setAttribute('aria-pressed', ctx.estado.enCurso.calento.includes(i));
+  });
 }
 
-function pie(ctx, i) {
+function pie(ctx, i, vivo = true) {
   const curso = ctx.estado.enCurso;
   const reg = curso.ejercicios[i];
   const hecho = completo(reg);
   if (pendiente(curso, i) < 0 && hecho) return '<button class="btn" data-a="terminar">Terminar entrenamiento</button>';
-  if (curso.descanso) return `<button class="btn sec" data-a="saltar">Ya descansé, seguir</button>`;
+  if (curso.descanso && vivo) return '<button class="btn blanco" data-a="saltar">Ya descansé, seguir</button>';
   if (hecho) return '<button class="btn" data-a="siguiente">Siguiente ejercicio</button>';
   if (esTiempo(reg.id)) return conteo?.i === i ? `<button class="btn enorme" data-a="parar">${ICONO.check} Ya bajé</button>` : '<button class="btn enorme" data-a="contar">Empezar a contar</button>';
   return `<button class="btn enorme" data-a="hecha">${ICONO.check} Serie lista</button>`;
 }
 
+// Lo que va sobre la foto. Sólo la lámina que se ve responde a los toques; las vecinas son una copia quieta (sin data-*).
+function capa(ctx, dia, i, vivo) {
+  const curso = ctx.estado.enCurso;
+  const reg = curso.ejercicios[i];
+  const ej = ejDe(ctx, dia, i);
+  const nota = ctx.estado.notas?.[ej.id];
+  const nadie = !curso.ejercicios.some((e) => e.series.some((s) => s.hecha));
+  const largo = ej.nombre.length > 34 ? 'largo' : ej.nombre.length > 20 ? 'medio' : '';
+  const boton = (a, icono, texto, extra = '') => `<button data-a="${a}" ${extra}><i>${icono}</i><span>${texto}</span></button>`;
+  const html = `<div class="lado">${boton('tecnica', ICONO.ver, 'Cómo')}${completo(reg) ? '' : boton('ocupada', ICONO.cambiar, 'Cambiar', 'aria-label="Está ocupada: cambiar ejercicio"')}${boton('nota', ICONO.nota, 'Nota', `class="b-nota ${nota ? 'con' : ''}"`)}${boton('opciones', ICONO.puntos, 'Más')}</div>
+    <h2 class="${largo}">${esc(ej.nombre)}</h2>
+    ${nota && !(curso.descanso && vivo) ? `<p class="mi-nota-c">${ICONO.nota}<span>${esc(nota)}</span></p>` : ''}
+    ${reg.series.some((s) => s.hecha) ? `<div class="hechas">${reg.series.map((s, n) => (s.hecha ? `<button data-editar="${n}" aria-label="Corregir serie ${n + 1}">${ICONO.check}${esc(textoSerie(s, ej.id))}${s.record ? ' <em>récord</em>' : ''}</button>` : '')).join('')}</div>` : ''}
+    <div data-panel data-ej="${i}">${panel(ctx, dia, i, vivo)}</div>
+    <div class="pie-c" data-pie>${pie(ctx, i, vivo)}</div>
+    ${nadie ? '<button class="enlace" data-a="calentar">Primero calienta 5 minutos</button>' : `<p class="pista">${conteo ? '' : i < curso.ejercicios.length - 1 ? 'Desliza para ver el que sigue' : 'Es el último de hoy'}</p>`}`;
+  return vivo ? html : html.replace(/ data-/g, ' x-').replace(/<(button|input)/g, '<$1 tabindex="-1"');
+}
+
+const tramos = (curso, i) => curso.ejercicios.map((e, k) => `<button data-ir="${k}" aria-label="Ejercicio ${k + 1}" ${k === i ? 'aria-current="step"' : ''}><i style="width:${(e.series.filter((s) => s.hecha).length / e.series.length) * 100}%"></i></button>`).join('');
+
 function cuerpo(ctx) {
   const curso = ctx.estado.enCurso;
   const dia = ctx.estado.rutina.dias[curso.diaIdx];
   const i = actualDe(curso);
-  const x = dia.ejercicios[i];
-  const reg = curso.ejercicios[i];
-  const ej = ejDe(ctx, dia, i);
-  const nota = ctx.estado.notas?.[ej.id];
-  const primero = !curso.ejercicios.some((e) => e.series.some((s) => s.hecha));
-  return `
-    <div class="tramos" role="group" aria-label="Ejercicios de hoy">${curso.ejercicios.map((e, k) => { const h = e.series.filter((s) => s.hecha).length / e.series.length; return `<button data-ir="${k}" aria-label="Ejercicio ${k + 1}" ${k === i ? 'aria-current="step"' : ''}><i style="width:${h * 100}%"></i></button>`; }).join('')}</div>
-    ${demoViva(ej, `<div class="crece"><span class="etq">${esc(NOMBRE_MUSCULO[ej.musculo] || '')} · ${i + 1} de ${curso.ejercicios.length}</span><h2>${esc(ej.nombre)}</h2></div><button class="btn sec fino" data-a="tecnica">¿Cómo se hace?</button>`)}
-    ${nota ? `<button class="mi-nota" data-a="nota">${ICONO.nota}<span>${esc(nota)}</span></button>` : ''}
-    ${primero ? calienta(ctx, ej, reg) : ''}
-    <div data-panel data-ej="${i}">${panel(ctx, dia, i)}</div>
-    ${reg.series.some((s) => s.hecha) ? `<div class="hechas">${reg.series.map((s, n) => (s.hecha ? `<button data-editar="${n}" aria-label="Corregir serie ${n + 1}"><small>${n + 1}</small>${esc(textoSerie(s, ej.id))}${s.record ? ' <em>récord</em>' : ''}</button>` : '')).join('')}</div>` : ''}
-    <div class="botones">
-      <button class="btn sec fino" data-a="ocupada" style="flex:1" ${reg.series.every((s) => s.hecha) ? 'hidden' : ''}>${ICONO.cambiar} Está ocupada</button>
-      ${nota ? '' : `<button class="btn sec fino" data-a="nota">${ICONO.nota} Nota</button>`}
-      ${reg.series.length > x.series && !reg.series[reg.series.length - 1].hecha ? `<button class="btn sec fino" data-a="menos" aria-label="Quitar la serie que agregaste">${ICONO.menos} Serie</button>` : ''}
-      <button class="btn sec fino" data-a="mas" aria-label="Agregar una serie">${ICONO.mas} Serie</button>
-    </div>
-    <p class="nota centro">Descanso: ${textoDescanso(x.descanso)} · La pantalla no se apaga mientras entrenas.</p>
-    <button class="enlace" data-a="antes">Terminar antes o descartar</button>
-    <div class="pie-fijo" data-pie>${pie(ctx, i)}</div>`;
+  return `<div class="tramos fijo" role="group" aria-label="Ejercicios de hoy">${tramos(curso, i)}</div>
+    <div class="reel"><div class="cinta">${curso.ejercicios.map((e, k) => `<section class="lamina" data-k="${k}" data-id="${esc(e.id)}">${fotoGrande(ejDe(ctx, dia, k))}<div class="velo"></div><div class="capa"></div></section>`).join('')}</div></div>`;
 }
 
 // Hay otra sesión con series anotadas: no se pisa sin preguntar.
@@ -198,10 +203,6 @@ function pintarOtra(ctx, idx) {
       <p class="nota">Tienes series anotadas en ese entrenamiento. Termínalo primero para no perderlas.</p>
       <a class="btn" href="#/sesion/${ctx.estado.enCurso.diaIdx}">Seguir con ese</a>
       <button class="btn peligro" data-a="pisar">Descartarlo y empezar ${esc(nombreDia(dias[idx]))}</button></div>`;
-}
-
-export function resumenTecnica(ctx, ej) {
-  return ficha(ej, ctx.datos, ctx.estado.perfil, { cambios: false });
 }
 
 export default {
@@ -236,24 +237,98 @@ export default {
       const d = curso()?.descanso;
       if (!d) return;
       const queda = Math.ceil((d.fin - Date.now()) / 1000);
-      if (queda <= 0) { terminarDescanso(); sonar('fin'); return; }
+      if (queda <= 0) { if (!dedo) { terminarDescanso(); sonar('fin'); } return; }
       const t = $('[data-reloj]', el);
       const texto = `${Math.floor(queda / 60)}:${String(queda % 60).padStart(2, '0')}`;
       if (t && t.textContent !== texto) {
         t.textContent = texto;
         if (queda <= 3) sonar('tic');
-        $('[data-descanso] .lleno', el)?.setAttribute('stroke-dasharray', `${Math.min(100, ((d.fin - Date.now()) / 1000 / d.total) * 100)} 100`);
+        const via = $('[data-descanso] .via i', el);
+        if (via) via.style.width = `${Math.min(100, ((d.fin - Date.now()) / 1000 / d.total) * 100)}%`;
       }
     };
-    const repintar = (arriba) => { el.innerHTML = cuerpo(ctx); pintarReloj(); if (arriba) window.scrollTo(0, 0); };
+    // ---- Láminas ----
+    const reel = $('.reel', el);
+    const cinta = $('.cinta', el);
+    const laminas = [...cinta.children];
+    let dedo = null; // { x, y, eje, puntos }: mientras se arrastra
+    const mover = (dy = 0, animar = true) => {
+      cinta.style.transition = animar ? '' : 'none';
+      cinta.style.transform = `translate3d(0, calc(${yo() * -100}% + ${dy}px), 0)`;
+    };
+    const repintar = () => {
+      const i = yo();
+      $('.tramos', el).innerHTML = tramos(curso(), i);
+      laminas.forEach((l, k) => {
+        const { id } = curso().ejercicios[k];
+        if (l.dataset.id !== id) { l.dataset.id = id; $('.foto-grande-c', l).outerHTML = fotoGrande(ejDe(ctx, dia, k)); }
+        const vivo = k === i;
+        l.inert = !vivo;
+        l.classList.toggle('viendo', vivo);
+        l.classList.toggle('lejos', Math.abs(k - i) > 1);
+        l.classList.toggle('en-descanso', vivo && Boolean(curso().descanso));
+        $('.capa', l).innerHTML = capa(ctx, dia, k, vivo);
+      });
+      pintarReloj();
+      mover();
+    };
     const terminarDescanso = () => {
       ctx.guardar(acabarDescanso);
-      repintar(true);
+      repintar();
     };
+    // Deslizar como en TikTok. Lo decide la app (distancia o velocidad) y no el navegador, para que sea igual en todos los teléfonos.
+    // El descanso sigue corriendo al cambiar de ejercicio.
+    const irA = (k) => { if (k !== yo()) ctx.guardar((s) => { s.enCurso.actual = k; }); repintar(); };
+    const vecina = (dy) => { const k = yo() + (dy < 0 ? 1 : -1); return k >= 0 && k < laminas.length ? k : -1; };
+    reel.addEventListener('touchstart', (e) => { dedo = e.touches.length === 1 && !conteo ? { x: e.touches[0].clientX, y: e.touches[0].clientY, eje: '', puntos: [] } : null; }, { passive: true });
+    reel.addEventListener('touchmove', (e) => {
+      if (!dedo) return;
+      const { clientX: x, clientY: y } = e.touches[0];
+      const dy = y - dedo.y;
+      if (!dedo.eje) {
+        if (Math.max(Math.abs(dy), Math.abs(x - dedo.x)) < 8) return;
+        dedo.eje = Math.abs(dy) > Math.abs(x - dedo.x) ? 'y' : 'x';
+        if (dedo.eje === 'y' && document.activeElement?.matches('input')) document.activeElement.blur();
+      }
+      if (dedo.eje !== 'y') return;
+      if (e.cancelable) e.preventDefault();
+      dedo.puntos = [...dedo.puntos.filter((p) => e.timeStamp - p.t < 90), { y, t: e.timeStamp }];
+      mover(vecina(dy) < 0 ? dy * 0.25 : dy, false);
+    }, { passive: false });
+    const soltar = (e) => {
+      const d = dedo;
+      dedo = null;
+      if (d?.eje !== 'y' || !curso()) return;
+      const [p, u] = [d.puntos[0], d.puntos[d.puntos.length - 1]];
+      const dy = u.y - d.y;
+      const v = u.t > p.t ? (u.y - p.y) / (u.t - p.t) : 0; // px por milisegundo
+      const pasa = e.type === 'touchend' && (Math.abs(dy) > reel.clientHeight * 0.2 || (Math.abs(dy) > 24 && Math.abs(v) > 0.3 && v * dy > 0));
+      const k = pasa ? vecina(dy) : -1;
+      if (k >= 0) irA(k); else mover();
+    };
+    reel.addEventListener('touchend', soltar);
+    reel.addEventListener('touchcancel', soltar);
+    let rueda = 0;
+    reel.addEventListener('wheel', (e) => { // en computadora, con la rueda
+      if (Math.abs(e.deltaY) < 12 || conteo || Date.now() - rueda < 600) return;
+      rueda = Date.now();
+      const k = vecina(-e.deltaY);
+      if (k >= 0) irA(k);
+    }, { passive: true });
+    reel.addEventListener('scroll', () => { reel.scrollTop = 0; }); // el navegador a veces la recorre al enfocar un campo
+    // El teclado del teléfono tapa lo de abajo: los controles suben con él. 
+    const vv = window.visualViewport;
+    const acomoda = () => {
+      if (!el.isConnected) { vv?.removeEventListener('resize', acomoda); vv?.removeEventListener('scroll', acomoda); return; }
+      const tapado = vv ? Math.max(0, window.innerHeight - vv.height - vv.offsetTop) : 0;
+      reel.style.setProperty('--tapado', `${tapado > 80 ? tapado : 0}px`);
+      reel.classList.toggle('tecleando', tapado > 80);
+    };
+    vv?.addEventListener('resize', acomoda); vv?.addEventListener('scroll', acomoda);
     clearInterval(reloj);
     reloj = setInterval(pintarReloj, 250);
     pantallaEncendida(true);
-    pintarReloj();
+    repintar();
 
     // ---- Kilos y repeticiones ----
     // Al cambiar el peso se actualizan los discos y el calentamiento, sin tocar los campos.
@@ -262,8 +337,6 @@ export default {
       const kg = Number(reg().series[ahora()]?.kg) || 0;
       const b = $('[data-a="discos"]', el);
       if (b && kg > 0) b.innerHTML = `${ICONO.disco} ${esc(textoDiscos(ctx, ej, kg))}`;
-      const c = $('.calienta', el);
-      if (c) c.outerHTML = calienta(ctx, ej, reg());
     };
     const poner = (k, v) => ctx.guardar((s) => { const y = s.enCurso.ejercicios[actualDe(s.enCurso)].series[ahora()]; if (y) y[k] = v; });
     en(el, 'input', '[data-panel] input', (e, inp) => {
@@ -282,12 +355,8 @@ export default {
     };
     en(el, 'click', '[data-a="parar"]', parar);
     en(el, 'click', '[data-a="discos"]', () => { const ej = ejDe(ctx, dia, yo()); hojaDiscos(ctx, ej, Number(reg().series[ahora()]?.kg) || 0, () => { $('[data-panel]', el).innerHTML = panel(ctx, dia, yo()); }); });
-    en(el, 'click', '[data-calento]', (e, b) => {
-      const i = Number(b.dataset.calento);
-      ctx.guardar((s) => { const l = new Set(s.enCurso.calento || []); if (!l.delete(i)) l.add(i); s.enCurso.calento = [...l]; });
-      b.setAttribute('aria-pressed', ctx.estado.enCurso.calento.includes(i));
-    });
-    en(el, 'click', '[data-a="nota"]', () => {
+    en(el, 'click', '[data-a="calentar"]', () => hojaCalienta(ctx, ejDe(ctx, dia, yo()), reg()));
+    const abrirNota = () => {
       const ej = ejDe(ctx, dia, yo());
       const c = hoja('Tu nota', `<p class="nota">Para acordarte la próxima vez en <b>${esc(ej.nombre)}</b>: la altura del asiento, el agarre, lo que sentiste.</p>
         <label class="campo"><input data-nota maxlength="120" value="${esc(ctx.estado.notas?.[ej.id] || '')}" placeholder="Ej.: asiento en el 4" aria-label="Tu nota"></label><button class="btn" data-ok>Guardar</button>`);
@@ -296,7 +365,8 @@ export default {
         ctx.guardar((s) => { s.notas = { ...(s.notas || {}) }; if (v) s.notas[ej.id] = v; else delete s.notas[ej.id]; });
         cerrarHoja(); repintar();
       });
-    });
+    };
+    en(el, 'click', '[data-a="nota"]', abrirNota);
     en(el, 'focusin', '[data-panel] input', (e, inp) => inp.select());
     en(el, 'click', '[data-paso]', (e, b) => {
       const inp = b.parentNode.querySelector('input');
@@ -346,7 +416,7 @@ export default {
         const falta = lista.some((y) => !y.hecha) || pendiente(s.enCurso, i) >= 0;
         s.enCurso.descanso = falta ? { fin: Date.now() + x.descanso * 1000, total: x.descanso } : null;
       });
-      repintar(true);
+      repintar();
       if (record) { sonar('record'); aviso(`¡Récord en ${ej.nombre}!`); }
     };
     en(el, 'click', '[data-a="hecha"]', () => (conteo ? parar() : marcar()));
@@ -357,7 +427,7 @@ export default {
       ctx.guardar((s) => { const d = s.enCurso.descanso; if (d) { d.fin += mas * 1000; d.total = Math.max(d.total + mas, 1); } });
       pintarReloj();
     });
-    en(el, 'click', '[data-ir]', (e, b) => { ctx.guardar((s) => { s.enCurso.actual = Number(b.dataset.ir); s.enCurso.descanso = null; }); conteo = null; repintar(true); });
+    en(el, 'click', '[data-ir]', (e, b) => { if (!conteo) irA(Number(b.dataset.ir)); });
 
     // Corregir una serie ya marcada.
     en(el, 'click', '[data-editar]', (e, b) => {
@@ -382,13 +452,23 @@ export default {
         cerrarHoja(); repintar();
       });
     });
-    en(el, 'click', '[data-a="mas"]', () => {
-      ctx.guardar((s) => { const l = s.enCurso.ejercicios[yo()].series; const u = l[l.length - 1]; l.push({ kg: u?.kg ?? '', reps: u?.reps ?? '', hecha: false }); });
-      aviso('Agregué una serie');
-      repintar();
+    en(el, 'click', '[data-a="tecnica"]', () => abrirPasos(ejDe(ctx, dia, yo()), ctx.datos, ctx.estado.perfil));
+    en(el, 'click', '[data-a="opciones"]', () => {
+      const i = yo();
+      const x = dia.ejercicios[i];
+      const sobra = reg().series.length > x.series && !reg().series[reg().series.length - 1].hecha;
+      const fila = (a, icono, t, d = '') => `<button data-a="${a}"><span class="redondo">${icono}</span><div class="crece"><b>${t}</b>${d ? `<small>${d}</small>` : ''}</div></button>`;
+      const c = hoja('Más opciones', `<div class="lista">${fila('mas', ICONO.mas, 'Agregar una serie')}${sobra ? fila('menos', ICONO.menos, 'Quitar la serie que agregaste') : ''}${fila('nota', ICONO.nota, 'Mi nota', 'Altura del asiento, agarre…')}${fila('calentar', ICONO.fuego, 'Cómo calentar')}${fila('antes', ICONO.check, 'Terminar antes', 'Guardar lo que llevas o descartarlo')}</div>
+        <p class="nota">Descanso de este ejercicio: ${textoDescanso(x.descanso)}. La pantalla no se apaga mientras entrenas.</p>`);
+      en(c, 'click', '[data-a="mas"]', () => {
+        ctx.guardar((s) => { const l = s.enCurso.ejercicios[i].series; const u = l[l.length - 1]; l.push({ kg: u?.kg ?? '', reps: u?.reps ?? '', hecha: false }); });
+        cerrarHoja(); aviso('Agregué una serie'); repintar();
+      });
+      en(c, 'click', '[data-a="menos"]', () => { ctx.guardar((s) => { const l = s.enCurso.ejercicios[i].series; if (!l[l.length - 1].hecha) l.pop(); }); cerrarHoja(); repintar(); });
+      en(c, 'click', '[data-a="nota"]', abrirNota);
+      en(c, 'click', '[data-a="calentar"]', () => hojaCalienta(ctx, ejDe(ctx, dia, i), reg()));
+      en(c, 'click', '[data-a="antes"]', terminarAntes);
     });
-    en(el, 'click', '[data-a="menos"]', () => { ctx.guardar((s) => { const l = s.enCurso.ejercicios[yo()].series; if (!l[l.length - 1].hecha) l.pop(); }); repintar(); });
-    en(el, 'click', '[data-a="tecnica"]', () => { const ej = ejDe(ctx, dia, yo()); hoja(ej.nombre, resumenTecnica(ctx, ej)); });
 
     // Máquina ocupada: otra opción para lo mismo, sólo por hoy y sin el equipo ocupado.
     // Lo que ya hiciste del anterior no se pierde: se guarda aparte y cuenta al terminar.
@@ -414,9 +494,9 @@ export default {
         ${opciones.length ? `<div class="lista">${opciones.map((x) => `<button data-var="${esc(x.id)}">${demo(x, 'mini')}<div class="crece"><b>${esc(x.nombre)}</b><small>${esc(NOMBRE_MUSCULO[x.musculo] || '')} · ${esc((x.equipo || []).map((id) => ctx.datos.porId.equipo[id]?.nombre).filter(Boolean)[0] || 'Sin equipo')}</small></div></button>`).join('')}</div>` : '<p class="vacio">No encontré otra opción con el equipo de tu gimnasio.</p>'}
         ${luego >= 0 && luego !== i ? '<button class="btn sec" data-luego>Dejarlo para después</button>' : ''}
         <button class="btn sec" data-siempre>Cambiarlo para siempre en mi rutina</button>`);
-      en(c, 'click', '[data-var]', (ev, bv) => { cambiarA(i, ctx.datos.porId.ejercicio[bv.dataset.var]); cerrarHoja(); aviso('Cambiado sólo por hoy'); repintar(true); });
-      en(c, 'click', '[data-luego]', () => { ctx.guardar((s) => { s.enCurso.actual = luego; s.enCurso.descanso = null; }); cerrarHoja(); repintar(true); });
-      en(c, 'click', '[data-siempre]', () => { cerrarHoja(); abrirCambio(ctx, dia, i, () => { cambiarA(i, ejercicioDe(ctx.estado, ctx.datos, dia, i), false); repintar(true); }); });
+      en(c, 'click', '[data-var]', (ev, bv) => { cambiarA(i, ctx.datos.porId.ejercicio[bv.dataset.var]); cerrarHoja(); aviso('Cambiado sólo por hoy'); repintar(); });
+      en(c, 'click', '[data-luego]', () => { ctx.guardar((s) => { s.enCurso.actual = luego; s.enCurso.descanso = null; }); cerrarHoja(); repintar(); });
+      en(c, 'click', '[data-siempre]', () => { cerrarHoja(); abrirCambio(ctx, dia, i, () => { cambiarA(i, ejercicioDe(ctx.estado, ctx.datos, dia, i), false); repintar(); }); });
     });
 
     // ---- Cerrar ----
@@ -445,13 +525,13 @@ export default {
       ctx.ir(`logro/${ctx.estado.sesiones.length - 1}`);
     };
     en(el, 'click', '[data-a="terminar"]', terminar);
-    en(el, 'click', '[data-a="antes"]', () => {
+    const terminarAntes = () => {
       const hechas = hechasDe(curso());
       const total = hechas + curso().ejercicios.flatMap((e) => e.series).filter((s) => !s.hecha).length;
       const c = hoja('¿Hasta aquí por hoy?', `<p class="nota">${hechas ? `Llevas ${hechas} de ${total} series. Lo que hiciste cuenta: guárdalo.` : 'Todavía no marcas ninguna serie.'}</p>
         ${hechas ? '<button class="btn" data-ok>Guardar lo que hice</button>' : ''}<button class="btn sec" data-cerrar>Seguir entrenando</button><button class="btn peligro" data-tirar>Descartar sin guardar</button>`);
       en(c, 'click', '[data-ok]', terminar);
       en(c, 'click', '[data-tirar]', () => { ctx.guardar({ enCurso: null }); cerrarHoja(); ctx.ir('hoy'); });
-    });
+    };
   },
 };

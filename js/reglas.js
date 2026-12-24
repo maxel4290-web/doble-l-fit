@@ -2,7 +2,7 @@
 // 10-Proyectos/app-gimnasio/Investigacion/Entrenamiento.md y Nutricion.md
 // Si cambia la evidencia, se cambia aquí y nada más.
 
-export const APP = { nombre: 'Doble L Fit', version: '0.3.0', contacto: '' }; // contacto: correo que Axel elija para dudas de privacidad
+export const APP = { nombre: 'Doble L Fit', version: '0.4.0', contacto: '' }; // contacto: correo que Axel elija para dudas de privacidad
 
 export const OBJETIVOS = {
   musculo: { nombre: 'Ganar músculo', corto: 'Músculo' },

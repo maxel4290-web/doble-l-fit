@@ -1,13 +1,13 @@
 // Cierre del entrenamiento (o del reto): lo que lograste y una tarjeta vertical para compartir en historias.
 import { cuidar } from '../plan.js';
-import { esc, en, $, ICONO, aviso, num, NOMBRE_MUSCULO, SIN_FOTO } from '../ui.js';
+import { esc, en, $, ICONO, aviso, num, NOMBRE_MUSCULO, SIN_FOTO, cajaDe } from '../ui.js';
 import { mostrar, unidad } from '../unidades.js';
 import { recordsDe, medallas, reto, semanaActual, racha, metaSemana, SEMANAS_RETO, seriesPorMusculo, kilosDe, comparacion, resumenMes, nombreMes, mesDe } from '../logros.js';
 import { pintarCuerpo } from '../cuerpo.js';
 
 const A = 1080;
 const H = 1920;
-let fondo = 'foto'; // foto | cuerpo | aurora | mia
+let fondo = 'foto'; // foto | cuerpo | aro | mia
 let miFoto = null; // imagen elegida; sólo vive en memoria
 
 const cargarImg = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
@@ -71,10 +71,15 @@ function caja(c, x, y, w, h, r) {
   if (c.roundRect) c.roundRect(x, y, w, h, r);
   else { c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
 }
-function mancha(c, x, y, r, color) {
-  const g = c.createRadialGradient(x, y, 0, x, y, r);
-  g.addColorStop(0, color); g.addColorStop(1, `${color.slice(0, 7)}00`);
-  c.fillStyle = g; c.fillRect(0, 0, A, H);
+// La foto del ejercicio, tan grande como se pueda sin cortar a la persona. Regresa dónde termina.
+function persona(c, img, id) {
+  const [x0, y0, x1, y1] = cajaDe(id).map((v) => v / 100);
+  const w = Math.min(1900, Math.max(A, Math.min((A * 0.94) / (x1 - x0), 1000 / ((y1 - y0) * 0.75))));
+  const h = w * 0.75;
+  const x = Math.min(0, Math.max(A - w, A / 2 - ((x0 + x1) / 2) * w));
+  const y = Math.min(200, 1120 - h * Math.min(1, y1 + 0.04));
+  c.drawImage(img, x, y, w, h);
+  return [y, y + h];
 }
 function velo(c, y0, y1, a, b) {
   const g = c.createLinearGradient(0, y0, 0, y1);
@@ -98,39 +103,28 @@ async function dibujar(lienzo, d, ctx, sigue) {
   const mia = fondo === 'mia' && miFoto;
   const img = mia ? miFoto : fondo === 'foto' && d.foto && !SIN_FOTO.includes(d.foto) ? await cargarImg(`img/ejercicios/${d.foto}-2.webp`) : null;
   if (!sigue()) return;
-  c.fillStyle = '#0c0a12';
+  c.fillStyle = '#08080c';
   c.fillRect(0, 0, A, H);
   if (mia) cubrir(c, img, 0, 0, A, H, 0.35);
-  else if (img) cubrir(c, img, 0, 250, A, 860);
   if (img) {
-    velo(c, 0, 250, '#0c0a12', mia ? '#0c0a1200' : '#0c0a12');
-    if (!mia) velo(c, 250, 420, '#0c0a12', '#0c0a1200');
-    velo(c, 700, 1112, '#0c0a1200', '#0c0a12f5');
-    c.fillStyle = '#0c0a12f5'; c.fillRect(0, 1112, A, H - 1112);
+    const [sube, baja] = mia ? [0, H] : persona(c, img, d.foto);
+    if (sube > 0) velo(c, sube - 2, sube + 200, '#08080c', '#08080c00');
+    else velo(c, 0, 330, '#08080cd9', '#08080c00');
+    velo(c, Math.min(baja, 1180) - 420, Math.min(baja, 1180), '#08080c00', '#08080cf5');
+    c.fillStyle = '#08080cf5'; c.fillRect(0, Math.min(baja, 1180), A, H);
   }
-  if (!mia) { mancha(c, 80, 60, 640, '#a78bfa47'); mancha(c, 1060, 1320, 760, '#f472b642'); mancha(c, 40, 1840, 700, '#5b21b68c'); }
   // Logo
   c.save(); c.translate(84, 150); c.scale(2.3, 2.3);
   c.fillStyle = '#F5F5F7'; c.fill(new Path2D('M3 3h6.5v19.5H21V29H3z'));
   c.fillStyle = '#A78BFA'; c.fill(new Path2D('M29 29h-6.5V9.5H11V3h18z')); c.restore();
   c.textBaseline = 'middle'; c.fillStyle = '#fff'; c.font = '700 46px Inter'; c.fillText('Doble L Fit', 178, 188);
   c.textBaseline = 'alphabetic';
-  const morado = c.createLinearGradient(84, 0, 996, 0);
-  morado.addColorStop(0, '#c4b0ff'); morado.addColorStop(1, '#f58cc4');
-  // Sin foto, el centro lo llena un aro con lo que llevas de la semana (o del reto).
-  if (!img && !mapa) {
-    const [n, de] = d.aro;
-    c.lineWidth = 46; c.lineCap = 'round';
-    c.strokeStyle = '#ffffff1f'; c.beginPath(); c.arc(540, 610, 250, 0, 7); c.stroke();
-    if (n) { const g = c.createLinearGradient(290, 360, 790, 860); g.addColorStop(0, '#a78bfa'); g.addColorStop(1, '#f472b6'); c.strokeStyle = g; c.beginPath(); c.arc(540, 610, 250, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, n / de)); c.stroke(); }
-    c.textAlign = 'center'; c.fillStyle = '#fff'; c.font = '800 200px Inter'; c.fillText(String(n), 540, 660);
-    c.fillStyle = '#c9c5d6'; c.font = '600 42px Inter'; c.fillText(d.aroTxt ? `de ${de} ${d.aroTxt}` : d.avance == null ? `de ${de} esta semana` : `de ${de} entrenos`, 540, 730); c.textAlign = 'left';
-  }
+  const morado = '#a78bfa';
   // El texto se arma de abajo hacia arriba para que nada choque
   let y = 1620;
   if (d.como) {
-    c.font = '700 40px Inter'; c.fillStyle = '#fff'; c.textAlign = 'center';
-    c.fillText(`Como cargar ${d.como}`, 540, y + 14); c.textAlign = 'left';
+    c.font = '700 40px Inter'; c.fillStyle = '#fff'; c.textAlign = 'left';
+    c.fillText(`Como cargar ${d.como}`, 80, y + 14);
   } else (d.semana || semanaActual(ctx.estado)).forEach((s, i) => {
     const x = 130 + i * 136.6;
     c.beginPath(); c.arc(x, y, 44, 0, 7);
@@ -159,11 +153,28 @@ async function dibujar(lienzo, d, ctx, sigue) {
     y -= 90;
   }
   if (d.musculos.length) { c.fillStyle = '#e4dcff'; c.font = '600 42px Inter'; c.fillText(d.musculos.join('  ·  '), 84, y); y -= 76; }
-  c.font = '800 100px Inter'; c.letterSpacing = '-3px'; c.fillStyle = '#fff';
-  renglones(c, d.titulo, 912).reverse().forEach((l) => { c.fillText(l, 84, y); y -= 104; });
+  c.font = '750 128px Inter'; c.letterSpacing = '-6px'; c.fillStyle = '#fff';
+  const grande = renglones(c, d.titulo, 930);
+  c.font = '750 104px Inter';
+  // Más chica si así cabe en menos renglones o si no quedan más de dos.
+  const chica = grande.length > 2 || renglones(c, d.titulo, 930).length < grande.length;
+  if (!chica) c.font = '750 128px Inter';
+  const paso = chica ? 104 : 124;
+  renglones(c, d.titulo, 930).reverse().forEach((l) => { c.fillText(l, 80, y); y -= paso; });
   c.letterSpacing = '0px';
-  c.fillStyle = morado; c.font = '700 40px Inter'; c.fillText(d.sobre, 84, y + 8);
-  // El mapa ocupa lo que queda entre el logo y el texto.
+  c.fillStyle = '#fff'; c.font = '600 42px Inter'; c.fillText(d.sobre, 84, y + 8);
+  // Sin foto, lo que queda entre el logo y el texto lo llena un aro con lo que llevas de la semana (o del reto)…
+  if (!img && !mapa) {
+    const [n, de] = d.aro;
+    const cy = 250 + (y - 60 - 250) / 2;
+    const radio = Math.min(290, (y - 60 - 250) / 2 - 40);
+    c.lineWidth = 46; c.lineCap = 'round';
+    c.strokeStyle = '#ffffff1f'; c.beginPath(); c.arc(540, cy, radio, 0, 7); c.stroke();
+    if (n) { c.strokeStyle = morado; c.beginPath(); c.arc(540, cy, radio, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, n / de)); c.stroke(); }
+    c.textAlign = 'center'; c.fillStyle = '#fff'; c.font = '750 200px Inter'; c.fillText(String(n), 540, cy + 45);
+    c.fillStyle = '#dcd8e6'; c.font = '600 38px Inter'; c.fillText(d.aroTxt ? `de ${de} ${d.aroTxt}` : d.avance == null ? `de ${de} esta semana` : `de ${de} entrenos`, 540, cy + 112); c.textAlign = 'left';
+  }
+  // …o el mapa del cuerpo.
   if (mapa) {
     const max = Math.max(...Object.values(d.series), 1);
     const alto = Math.min(860, y - 60 - 250);
@@ -193,14 +204,14 @@ export default {
     const r = racha(estado);
     const nombre = estado.perfil.nombre ? `, ${esc(estado.perfil.nombre)}` : '';
     const frase = esMes ? (d.totalRecords ? `Rompiste ${d.totalRecords} ${d.totalRecords === 1 ? 'marca' : 'marcas'} este mes.` : '') : d.records.length ? `Superaste tu marca en ${d.records.length === 1 ? esc(d.records[0].ej.nombre) : `${d.records.length} ejercicios`}.` : !esReto && r > 1 && !cuidar(estado.perfil) ? `Llevas ${r} semanas seguidas cumpliendo.` : '';
-    return `<div class="listo-cab"><h2 class="titulo gigante">${esMes ? `Así fue tu ${esc(d.titulo.toLowerCase())}.` : esReto ? (d.avance >= 1 ? '¡Lo lograste!' : 'Vas en camino.') : `¡Bien hecho${nombre}!`}</h2>${frase ? `<p class="sub">${frase}</p>` : ''}</div>
+    return `<div class="listo-cab corta"><h2 class="titulo gigante">${esMes ? `Así fue tu ${esc(d.titulo.toLowerCase())}.` : esReto ? (d.avance >= 1 ? '¡Lo lograste!' : 'Vas en camino.') : `¡Bien hecho${nombre}!`}</h2>${frase ? `<p class="sub">${frase}</p>` : ''}</div>
       ${nuevas.map((m) => `<div class="medalla-nueva"><span class="medalla ganada">${m.icono}</span><div><small>Medalla nueva</small><b>${esc(m.nombre)}</b></div></div>`).join('')}
       <canvas class="historia" width="${A}" height="${H}" role="img" aria-label="Tarjeta para compartir: ${esc(d.titulo)}"></canvas>
       <div class="seg" role="group" aria-label="Fondo de la tarjeta">
-        <button data-fondo="foto">Foto</button>${d.series ? '<button data-fondo="cuerpo">Cuerpo</button>' : ''}<button data-fondo="aurora">Aro</button><button data-fondo="mia">Mi foto</button></div>
+        <button data-fondo="foto">Foto</button>${d.series ? '<button data-fondo="cuerpo">Cuerpo</button>' : ''}<button data-fondo="aro">Aro</button><button data-fondo="mia">Mi foto</button></div>
       <input type="file" accept="image/*" data-mia hidden>
       <p class="nota centro">Tu foto no sale del teléfono: sólo se usa para armar esta imagen.</p>
-      <div class="pie-fijo"><div class="botones"><a class="btn sec" href="#/${esMes ? 'progreso' : 'hoy'}" style="flex:0 0 34%">Listo</a><button class="btn" data-a="compartir">${ICONO.compartir} Compartir</button></div></div>`;
+      <div class="pie-fijo"><div class="botones"><a class="btn sec" href="#/${esMes ? 'progreso' : 'hoy'}" style="flex:0 0 34%">Listo</a><button class="btn blanco" data-a="compartir">${ICONO.compartir} Compartir</button></div></div>`;
   },
   montar(el, ctx) {
     const lienzo = $('canvas', el);

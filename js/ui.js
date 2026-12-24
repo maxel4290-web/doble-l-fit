@@ -37,6 +37,8 @@ export const ICONO = {
   editar: trazo('<path d="M5 19l.8-3.6L16 5.2a1.7 1.7 0 0 1 2.4 0l.4.4a1.7 1.7 0 0 1 0 2.4L8.6 18.2z"/>'),
   subir: trazo('<path d="m6 14.5 6-6 6 6"/>'),
   bajar: trazo('<path d="m6 9.5 6 6 6-6"/>'),
+  ver: trazo('<path d="M8.5 6v12l9.5-6z" fill="currentColor"/>'),
+  puntos: trazo('<path d="M6 12h.01M12 12h.01M18 12h.01" stroke-width="3"/>'),
   nota: trazo('<path d="M6 4.5h12v10l-4.5 5H6zM13.5 19.5v-5H18M9 8.5h6M9 11.5h4"/>'),
   disco: trazo('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.2"/><path d="M12 6.2a5.8 5.8 0 0 1 5.8 5.8"/>'),
   basura: trazo('<path d="M5 7.5h14M9.5 7.5v-3h5v3M7 7.5l.8 12h8.4l.8-12"/>'),
@@ -124,18 +126,30 @@ function flecha(f) {
 // Las dos posiciones alineadas dentro de un cuadro 4:3 que cubre el marco.
 function escena(ej) {
   const m = puntos[ej.id];
-  const img = (n) => `<img class="p${n}" ${m ? `style="transform:translate(${m[n === 1 ? 'a' : 'b'][0]}%,${m[n === 1 ? 'a' : 'b'][1]}%) scale(${m[n === 1 ? 'a' : 'b'][2]})"` : ''} src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" onerror="this.closest('.viva').classList.add('sin-foto');this.remove()">`;
+  const img = (n) => `<img class="p${n}" ${m ? `style="transform:translate(${m[n === 1 ? 'a' : 'b'][0]}%,${m[n === 1 ? 'a' : 'b'][1]}%) scale(${m[n === 1 ? 'a' : 'b'][2]})"` : ''} src="img/ejercicios/${esc(ej.id)}-${n}.webp" alt="${esc(ej.nombre)}: ${n === 1 ? 'posición inicial' : 'posición final'}" onerror="this.closest('.viva,.foto-grande-c').classList.add('sin-foto');this.remove()">`;
   return `<div class="escena">${img(1)}${img(2)}${flecha(m?.f)}</div>`;
 }
-// Las dos posiciones en un solo cuadro que se alterna solo: se ve el movimiento sin video.
-export function demoViva(ej, extra = '', clase = '') {
-  const no = ej.vacio || SIN_FOTO.includes(ej.id);
-  return `<div class="viva ${clase} ${no ? 'vacia' : ''}">${no ? ICONO.entreno : escena(ej)}<div class="viva-txt">${extra}</div></div>`;
+// Foto de pantalla completa: las fotos son horizontales, así que se acerca hasta que la persona llena el marco sin cortarse
+// (caja c de movimiento.json) y el resto se rellena con la misma foto ya desenfocada (m).
+export function fotoGrande(ej) {
+  if (ej.vacio || SIN_FOTO.includes(ej.id)) return `<div class="foto-grande-c vacia">${ICONO.entreno}</div>`;
+  const [x0, y0, x1, y1] = puntos[ej.id]?.c || [15, 5, 85, 95];
+  const v = { cx: (x0 + x1) / 200, cy: (y0 + y1) / 200, bw: Math.max(0.2, (x1 - x0) / 100), bh: Math.max(0.3, (y1 - y0) / 100) };
+  return `<div class="foto-grande-c" style="${Object.entries(v).map(([k, n]) => `--${k}:${n.toFixed(3)}`).join(';')}">${puntos[ej.id]?.m ? `<img class="ambiente" src="data:image/webp;base64,${puntos[ej.id].m}" alt="">` : ''}<div class="marco">${escena(ej)}</div></div>`;
+}
+// Foto que llena un recuadro de la forma que se pida (ancho/alto) sin sacar a la persona. Usa la misma caja c.
+export const cajaDe = (id) => puntos[id]?.c || [15, 5, 85, 95];
+export function fotoEn(id, forma, n = 1) {
+  if (!id || SIN_FOTO.includes(id)) return `<span class="sin-foto-c">${ICONO.entreno}</span>`;
+  const [x0, y0, x1, y1] = cajaDe(id);
+  const k = 4 / 3 / forma; // más de 1: sobra a los lados; menos de 1: sobra arriba y abajo
+  const pos = (centro, sobra) => Math.round(Math.max(0, Math.min(1, (centro * sobra - 0.5) / (sobra - 1 || 1))) * 100);
+  return `<img src="img/ejercicios/${esc(id)}-${n}.webp" alt="" loading="lazy" style="object-position:${k > 1.01 ? pos((x0 + x1) / 200, k) : 50}% ${k < 0.99 ? pos((y0 + y1) / 200, 1 / k) : 50}%" onerror="const s=document.createElement('span');s.className='sin-foto-c';this.replaceWith(s)">`;
 }
 // Visor grande: el movimiento solo, o parado en cada posición para verla con calma.
-export function visor(ej) {
-  if (SIN_FOTO.includes(ej.id)) return `<div class="viva vacia">${ICONO.entreno}</div>`;
-  return `<div class="visor" data-fase="auto"><div class="viva limpia">${escena(ej)}<div class="fase"><span>1 · Empieza así</span><span>2 · Llega hasta aquí</span></div></div>
+export function visor(ej, texto = '') {
+  if (SIN_FOTO.includes(ej.id)) return `<div class="visor-c">${fotoGrande(ej)}<div class="velo"></div>${texto}</div>`;
+  return `<div class="visor" data-fase="auto"><div class="visor-c">${fotoGrande(ej)}<div class="velo"></div><div class="fase"><span>1 · Empieza así</span><span>2 · Llega hasta aquí</span></div>${texto}</div>
     <div class="seg" role="group" aria-label="Qué posición ver"><button data-fase-ver="auto" aria-pressed="true">Movimiento</button><button data-fase-ver="1" aria-pressed="false">Inicio</button><button data-fase-ver="2" aria-pressed="false">Final</button></div></div>`;
 }
 
@@ -151,7 +165,7 @@ export const GLOSARIO = {
 export const ayuda = (clave, texto) => `<button class="ayuda" data-ayuda="${clave}">${texto}<i>?</i></button>`;
 
 // Aro de avance: valor de 0 a 1.
-export const aro = (f, dentro = '', clase = '') => `<div class="aro ${clase}"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><circle cx="60" cy="60" r="52"/><circle class="lleno" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${Math.max(0, Math.min(1, f)) * 100} 100"/></svg><div>${dentro}</div></div>`;
+export const aro = (f, dentro = '', clase = '') => `<div class="aro ${clase}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="lleno" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${Math.max(0, Math.min(1, f)) * 100} 100"/></svg><div>${dentro}</div></div>`;
 
 export const NOMBRE_MUSCULO = {
   pecho: 'Pecho', espalda: 'Espalda', hombro: 'Hombro', biceps: 'Bíceps', triceps: 'Tríceps', cuadriceps: 'Cuádriceps',

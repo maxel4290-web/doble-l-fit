@@ -3,7 +3,7 @@ import { OBJETIVOS, NIVELES, ACTIVIDAD, AVISOS } from '../reglas.js';
 import { generarRutina, EQUIPO_SIEMPRE, nombreDia } from '../motor-rutina.js';
 import { NO_COME } from '../motor-dieta.js';
 import { ALERGIAS, seccionesGustos, sinReconocer } from '../preferencias.js';
-import { esc, en, $, aviso, ICONO, hoja, cerrarHoja } from '../ui.js';
+import { esc, en, $, aviso, ICONO, hoja, cerrarHoja, fotoEn, fotoGrande } from '../ui.js';
 import { hechasDe, anotarPeso } from '../plan.js';
 import { importarArchivo, hayDanado } from '../store.js';
 
@@ -71,14 +71,12 @@ let r = null; // respuestas en curso
 let portada = false;
 let invitacion = null;
 const pasos = () => BLOQUES[bloque];
+const FONDO = { objetivo: 'dominada', nivel: 'curl_mancuernas', lugar: 'jalon_al_pecho' }; // foto detrás de las preguntas de una sola respuesta
 
 const GRUPO_EQUIPO = { selectorizada: 'Máquinas de placas', discos: 'Máquinas de discos', poleas: 'Poleas', peso_libre: 'Peso libre', accesorio: 'Bancos y accesorios' };
 // Foto de cada equipo: la de un ejercicio que se hace en él (posición 1). Algunos se eligen a mano porque se ve mejor el equipo.
 const FOTO_EQUIPO = { smith: 'sentadilla_smith', rack: 'sentadilla_barra', barra_olimpica: 'peso_muerto', mancuernas: 'curl_mancuernas', banco_ajustable: 'press_inclinado_mancuernas', polea_ajustable: 'extension_triceps_polea', barra_dominadas: 'dominada', jalon_polea_alta: 'jalon_al_pecho' };
-export const fotoDe = (e, datos) => {
-  const id = [FOTO_EQUIPO[e.id], ...(e.ejercicios || [])].find((x) => x && datos.porId.ejercicio[x]);
-  return id ? `img/ejercicios/${id}-1.webp` : '';
-};
+export const idFotoDe = (e, datos) => [FOTO_EQUIPO[e.id], ...(e.ejercicios || [])].find((x) => x && datos.porId.ejercicio[x]) || '';
 const elegible = (datos) => datos.equipo.filter((e) => GRUPO_EQUIPO[e.categoria] && !EQUIPO_SIEMPRE.includes(e.id));
 
 // ---------- Portada ----------
@@ -105,14 +103,14 @@ export function escucharRespaldo(el) {
 
 function pintarPortada() {
   const i = invitacion;
-  return `<div class="portada"><div class="portada-foto"><img src="img/ejercicios/remo_sentado_polea-2.webp" alt=""></div>
-    <div class="portada-txt">
-      <h2 class="titulo gigante">Tu rutina,<br>en un minuto.</h2>
-      <p class="sub">Qué hacer, cómo se hace cada ejercicio y cuándo subir de peso.</p>
+  return `<div class="portada bienvenida">${fotoGrande({ id: 'remo_sentado_polea', nombre: 'Remo sentado en polea' })}<div class="velo"></div>
+    <div class="capa">
+      <h2>Tu rutina, en un minuto.</h2>
+      <p class="linea">Qué hacer, cómo se hace cada ejercicio y cuándo subir de peso.</p>
       ${i ? `<div class="tarjeta realce"><span class="etq acento">Te invitaron</span><h3>Entrenen con el mismo plan</h3><p class="nota">${esc(NOMBRE_OBJ[i.objetivo] || OBJETIVOS[i.objetivo].nombre)} · ${i.dias} días por semana · ${i.minutos} min. Contesta tres cosas y listo.</p></div>` : ''}
       ${dentroDeOtra() ? `<div class="tarjeta realce"><h3>Primero ábrela en ${enIphone() ? 'Safari' : 'Chrome'}</h3><p class="nota">Aquí adentro tu rutina se puede perder. Toca los tres puntos o el ícono de compartir y elige <b>Abrir en el navegador</b>. Si no aparece, copia el link y pégalo allá.</p><button class="btn" data-a="copiar">Copiar el link</button></div>` : ''}
       ${hayDanado() ? '<p class="cuidado ojo"><span><b>No pudimos leer lo que tenías guardado.</b> Si guardaste una copia, restáurala abajo.</span></p>' : ''}
-      <button class="btn ${dentroDeOtra() ? 'sec' : 'enorme'}" data-a="empezar">${dentroDeOtra() ? 'Seguir aquí de todos modos' : i ? 'Aceptar y empezar' : 'Empezar'}</button>
+      <button class="btn ${dentroDeOtra() ? 'sec' : 'blanco'}" data-a="empezar">${dentroDeOtra() ? 'Seguir aquí de todos modos' : i ? 'Aceptar y empezar' : 'Empezar'}</button>
       <button class="enlace" data-a="restaurar">Ya la usaba: restaurar mi respaldo</button><input type="file" accept=".json,application/json" data-archivo hidden>
       <p class="promesa">${ICONO.candado}<span><b>Gratis, sin cuenta y sin correo.</b> Lo que contestas se queda en tu celular. Para mayores de 18. <a class="liga" href="#/privacidad">Privacidad</a></span></p>
       ${instalada() || dentroDeOtra() ? '' : `<details class="tarjeta"><summary><b>Ponla en tu pantalla de inicio</b></summary><p class="nota">Se abre como app. Hazlo antes de empezar: en iPhone, lo que anotes en Safari no se pasa a la app.</p>${pasosInstalar()}</details>`}
@@ -145,7 +143,7 @@ function pintarParte(p, ctx) {
   const todo = elegible(ctx.datos);
   const tengo = new Set(Array.isArray(r.equipo) ? r.equipo : todo.map((e) => e.id));
   return `<div class="botones"><button class="btn sec fino" data-eq-todo="1" style="flex:1">Marcar todo</button><button class="btn sec fino" data-eq-todo="0" style="flex:1">Quitar todo</button></div>
-    ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="eq-rejilla">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="eq" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${fotoDe(e, ctx.datos) ? `<img src="${fotoDe(e, ctx.datos)}" alt="" loading="lazy">` : ''}<span class="eq-ok">${ICONO.check}</span><b>${esc(e.nombre)}</b>${e.como_reconocer ? `<small>${esc(e.como_reconocer)}</small>` : ''}</button>`).join('')}</div>`).join('')}
+    ${Object.entries(GRUPO_EQUIPO).map(([cat, nom]) => `<p class="sec">${nom}</p><div class="eq-rejilla">${todo.filter((e) => e.categoria === cat).map((e) => `<button class="eq" data-eq="${esc(e.id)}" aria-pressed="${tengo.has(e.id)}">${fotoEn(idFotoDe(e, ctx.datos), 1)}<span class="eq-ok">${ICONO.check}</span><b>${esc(e.nombre)}</b>${e.como_reconocer ? `<small>${esc(e.como_reconocer)}</small>` : ''}</button>`).join('')}</div>`).join('')}
     <p class="nota">La foto muestra un modelo común; el de tu gimnasio puede verse distinto pero se usa igual.</p>`;
 }
 
@@ -158,13 +156,13 @@ function pintar(ctx) {
     return x === juntos[0] ? `<div class="rejilla tres">${juntos.map((y) => pintarParte(y, ctx)).join('')}</div>` : '';
   }).join('');
   const conBoton = !p.solo || r[p.partes[0].id] != null;
-  return `${n > 1 ? `<div class="avance"><div style="width:${((paso + 1) / n) * 100}%"></div></div>` : ''}
-    <div>${n > 1 ? `<p class="sec">${paso + 1} de ${n}</p>` : ''}<h2 class="titulo">${esc(p.titulo)}</h2>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}</div>
+  return `${p.solo ? `<div class="fondo-foto">${fotoEn(FONDO[p.partes[0].id], 0.46, 2)}</div>` : ''}${n > 1 ? `<div class="tramos pregunta-n" role="img" aria-label="Pregunta ${paso + 1} de ${n}">${pasos().map((_, i) => `<span class="${i <= paso ? 'va' : ''}"></span>`).join('')}</div>` : ''}
+    <div><h2 class="titulo">${esc(p.titulo)}</h2>${p.sub ? `<p class="sub">${esc(p.sub)}</p>` : ''}</div>
     ${partes}
     ${p.nota ? `<p class="nota">${esc(p.nota)}</p>` : ''}
     <div class="pie-fijo"><div class="botones">
       ${paso > 0 ? '<button class="btn sec" data-a="atras" style="flex:0 0 34%">Atrás</button>' : ''}
-      ${conBoton ? `<button class="btn" data-a="sigue">${paso === n - 1 ? BOTON[bloque] : 'Continuar'}</button>` : ''}
+      ${conBoton ? `<button class="btn blanco" data-a="sigue">${paso === n - 1 ? BOTON[bloque] : 'Continuar'}</button>` : ''}
     </div></div>`;
 }
 

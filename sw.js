@@ -2,7 +2,7 @@
 // Al instalarse guarda todo menos las fotos; las fotos se guardan al verlas y app.js baja las de tu rutina.
 // Si se agrega un archivo de js, css o datos va en BASE: herramientas/prueba-sin-conexion.py avisa si falta alguno.
 // Al publicar cambios hay que subir este número: cada versión se guarda completa y no se mezcla con la anterior.
-const CACHE = 'doblel-fit-v6';
+const CACHE = 'doblel-fit-v7';
 const FOTOS = 'doblel-fotos-v2'; // aparte, para no bajarlas en cada versión; se sube sólo si cambian las fotos
 const EN_PRUEBAS = self.location.hostname === 'localhost'; // aquí sí se pide primero a la red
 const BASE = [
@@ -36,6 +36,7 @@ const BASE = [
   'js/motor-dieta.js',
   'js/motor-rutina.js',
   'js/plan.js',
+  'js/pasos.js',
   'js/platillos.js',
   'js/preferencias.js',
   'js/reglas.js',

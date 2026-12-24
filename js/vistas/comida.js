@@ -97,8 +97,8 @@ function sugerencia(ctx) {
   const momento = siguienteComida(ctx.estado);
   const c = momento && comidaDeHoy(ctx, momento, salto);
   if (!c || !c.items.length) return '';
-  return `<div class="tarjeta realce" data-idea><div class="entre"><span class="etq acento">Idea para tu ${momento.toLowerCase()}</span><span class="nota">${macrosTxt(c.total)}</span></div>
-    <h2>${esc(c.platillo?.nombre || momento)}</h2>${c.platillo?.como ? `<p class="nota">${esc(c.platillo.como)}</p>` : ''}
+  return `<div class="tarjeta idea" data-idea><p class="paso-n">Idea para tu ${momento.toLowerCase()}</p>
+    <h2>${esc(c.platillo?.nombre || momento)}</h2>${c.platillo?.como ? `<p class="nota">${esc(c.platillo.como)}</p>` : ''}<p class="nota num-k"><b>${macrosTxt(c.total)}</b></p>
     <details class="abre"><summary>Ingredientes y gramos</summary>${ingredientes(c)}</details>
     <div class="botones"><button class="btn fino" data-a="comi" style="flex:1">Me lo comí</button><button class="btn sec fino" data-a="otra-idea" style="flex:1">Otra idea</button></div></div>`;
 }
@@ -111,8 +111,8 @@ function diario(ctx) {
   const resta = d.kcal - t.kcal;
   const fila = (href, titulo, texto) => `<a href="#/comida/${href}"><div class="crece"><b>${titulo}</b><small>${texto}</small></div><span class="fin">${ICONO.flecha}</span></a>`;
   return `
-    <div><p class="sec">Hoy</p><h2 class="titulo">${cuidar(ctx.estado.perfil) ? 'Tu comida' : resta >= 0 ? `Te quedan ${num(resta)} kcal` : `Vas ${num(-resta)} kcal arriba`}</h2></div>
-    <div class="tarjeta">
+    ${cuidar(ctx.estado.perfil) ? '<h2 class="titulo">Tu comida</h2>' : `<h2 class="cifra ${resta < 0 ? 'pasada' : ''}"><small>${resta >= 0 ? 'Te quedan' : 'Vas arriba'}</small> <b>${num(Math.abs(resta))}</b> <small>kcal hoy</small></h2>`}
+    <div class="bloque">
       ${cuidar(ctx.estado.perfil) ? '<p class="nota">Aquí no te ponemos calorías ni metas de peso. Usa las ideas de platillos y lleva tu alimentación con tu especialista.</p>' : `${barra(t.kcal, d.kcal, 'Calorías', 'kcal')}${barra(t.prot, d.prot, 'Proteína', 'g')}
       <details class="abre"><summary>Carbohidratos, grasa, fibra y agua</summary>${barra(t.carb, d.carb, 'Carbohidratos', 'g')}${barra(t.grasa, d.grasa, 'Grasa', 'g')}
         <p class="nota">Agua: alrededor de ${d.aguaL} L al día, más si sudas mucho. Fibra: unos ${d.fibra} g.</p></details>`}
@@ -141,7 +141,7 @@ function diario(ctx) {
 const sinPlan = () => `
   <div><h2 class="titulo">Come para tu objetivo</h2><p class="sub">Son 4 pasos y te armo platillos con comida mexicana.</p></div>
   <div class="tarjeta realce"><ul class="ventajas"><li>${ICONO.check}Cuánto comer, con tus datos</li><li>${ICONO.check}Platillos para la semana</li><li>${ICONO.check}Lista del súper con precios y tu presupuesto</li><li>${ICONO.check}Qué pedir cuando comes fuera</li></ul>
-    <a class="btn enorme" href="#/cuestionario/comida">Armar mi plan</a></div>
+    <a class="btn blanco" href="#/cuestionario/comida">Armar mi plan</a></div>
   <div class="lista"><a href="#/comida/fuera"><div class="crece"><b>Voy a comer fuera</b><small>Qué conviene pedir en cada lugar</small></div><span class="fin">${ICONO.flecha}</span></a></div>`;
 
 const gramos = (inp) => { const g = Number(String(inp.value).replace(',', '.')); return g > 0 && g < 3000 ? g : 0; };

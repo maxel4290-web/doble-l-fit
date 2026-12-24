@@ -40,7 +40,7 @@ export function vistaSemana(ctx) {
   return `
     <div><h2 class="titulo">Tu semana</h2><p class="sub">7 días de comida con tus gustos<span class="num-k">, tu meta de ${num(dietaActual(ctx.estado).kcal)} kcal</span> y lo que cuesta en el súper.</p></div>
     <div class="tarjeta realce">
-      <div class="entre"><h3>Costo de la semana</h3><b style="font-size:22px">${pesos(plan.total)}</b></div>
+      <div class="entre"><h3>Costo de la semana</h3><b class="costo">${pesos(plan.total)}</b></div>
       ${pres ? `<div class="barra-pres ${plan.alcanza ? '' : 'pasa'}"><div style="width:${pct}%"></div></div>
         <p class="nota">${plan.alcanza ? `<span class="etq bien">Te alcanza</span> Tu presupuesto es ${pesos(pres)}; te sobran ${pesos(pres - plan.total)}.` : `<span class="etq ojo">No alcanza</span> Con ${pesos(pres)} no logramos cubrir tu plan completo. Lo más barato que armamos cuesta ${pesos(plan.total)}.`}</p>
         ${plan.quitados.length ? `<p class="nota">Para bajar de ${pesos(plan.inicial)} a ${pesos(plan.total)} cambiamos por opciones más baratas: salen menos cosas caras, como ${esc(cortos(plan.quitados))}.</p>` : ''}`
